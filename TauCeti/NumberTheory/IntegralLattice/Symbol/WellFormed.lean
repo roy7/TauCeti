@@ -8,10 +8,12 @@ module
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.Oddity
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.WellFormed
-public import TauCeti.NumberTheory.IntegralLattice.Symbol.Determinant
+import TauCeti.NumberTheory.IntegralLattice.Symbol.Determinant
 import TauCeti.NumberTheory.IntegralLattice.Dyadic.Oddity
 import TauCeti.NumberTheory.IntegralLattice.Symbol.OddityFormula
 import TauCeti.NumberTheory.Padics.PadicVal.Int
+public import TauCeti.NumberTheory.IntegralLattice.Symbol.Genus
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
 
 /-!
 # Genus symbols and their well-formedness

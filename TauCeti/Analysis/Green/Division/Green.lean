@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Division.Basic
-public import TauCeti.Analysis.Green.BoundaryChain.CurveIntegral
+import TauCeti.Analysis.Green.BoundaryChain.CurveIntegral
+public import TauCeti.Analysis.Green.BoundaryChain.Relations
+public import TauCeti.Analysis.Green.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Green's theorem for independent finite directional divisions

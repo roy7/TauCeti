@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Module.AEval
-public import TauCeti.Algebra.Module.LocalizedModule.Projection
-public import TauCeti.Algebra.Module.LocalizedModule.Coprime
+import TauCeti.Algebra.Polynomial.Module.AEval
+import TauCeti.Algebra.Module.LocalizedModule.Projection
+import TauCeti.Algebra.Module.LocalizedModule.Coprime
 import TauCeti.Algebra.Polynomial.RingDivision
+public import Mathlib.Algebra.Polynomial.Module.AEval
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # Localizing polynomial modules at separated evaluation points

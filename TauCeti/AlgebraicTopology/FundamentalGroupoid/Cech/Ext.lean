@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Cech.Diagram
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
 
 /-!
 # Uniqueness for the fundamental-groupoid Čech cocone

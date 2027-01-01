@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Cyclic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Cyclic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
 import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import TauCeti.Algebra.AddCircle
 
 /-!
 # The local invariant of the carry class of an unramified character

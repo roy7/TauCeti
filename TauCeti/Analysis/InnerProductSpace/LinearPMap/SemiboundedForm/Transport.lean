@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SemiboundedForm
-public import TauCeti.LinearAlgebra.LinearPMap.Conj
+import TauCeti.LinearAlgebra.LinearPMap.Conj
 
 /-!
 # Restriction and unitary transport of semibounded forms

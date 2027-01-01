@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorProduct.Symmetric
-public import TauCeti.RepresentationTheory.Continuous.Subrepresentation
+import TauCeti.RepresentationTheory.Continuous.Subrepresentation
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct
 
 /-!

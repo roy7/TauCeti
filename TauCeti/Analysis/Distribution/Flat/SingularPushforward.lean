@@ -12,6 +12,8 @@ import TauCeti.Analysis.Distribution.Flat.Lipschitz.Localization
 import TauCeti.Analysis.Distribution.Mass.Compactness
 import TauCeti.MeasureTheory.Integral.Lebesgue.Sublevel.Basic
 import TauCeti.Topology.MetricSpace.Lipschitz.Compact
+import TauCeti.Analysis.Distribution.Mass.Support
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Pushforward along maps which are Lipschitz off a closed set

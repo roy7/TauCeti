@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
-public import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.MvPowerSeries.Rename
 public import Mathlib.RingTheory.PowerSeries.Restricted
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
 
 /-!
 # The two models of the one-variable restricted power-series ring

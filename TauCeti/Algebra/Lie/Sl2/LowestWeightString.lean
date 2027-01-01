@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.WeightString
+import TauCeti.Algebra.Lie.Sl2.WeightString
+public import Mathlib.Algebra.Lie.Sl2
 
 /-!
 # The string of a lowest weight vector of integral weight

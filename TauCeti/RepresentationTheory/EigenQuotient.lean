@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.DirectSum
-public import TauCeti.RepresentationTheory.Intertwining.Span
+import TauCeti.RepresentationTheory.BaseChange.DirectSum
+import TauCeti.RepresentationTheory.Intertwining.Span
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.LinearAlgebra.Span.Range
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Eigenquotients of families of representations

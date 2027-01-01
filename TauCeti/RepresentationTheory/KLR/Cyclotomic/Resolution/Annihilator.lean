@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Integral
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Integral
 import TauCeti.Algebra.Polynomial.Center
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # A monic annihilator for the cyclotomic induction presentation

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DG.Functor.Basic
+import TauCeti.CategoryTheory.DG.Functor.Basic
 public import TauCeti.CategoryTheory.DG.FullSubcategory
 public import TauCeti.Algebra.Homology.Monoidal.Braiding
 public import TauCeti.CategoryTheory.Enriched.NaturalTransformation.Composition
-public import TauCeti.CategoryTheory.Enriched.NaturalTransformation.Inverse
+import TauCeti.CategoryTheory.Enriched.NaturalTransformation.Inverse
+import TauCeti.Algebra.Homology.Monoidal.Summand
 
 /-!
 # DG natural transformations and their components

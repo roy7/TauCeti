@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
-public import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
+import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Chart-local simplex currents on Riemannian manifolds

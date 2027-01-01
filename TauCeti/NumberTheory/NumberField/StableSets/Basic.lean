@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.NumberField.DirichletDensityBounds
 public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimesAbove
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
 
 /-!
 # Stable and persistent sets of primes

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.PrimePowerOrder
+import TauCeti.NumberTheory.DirichletCharacter.PrimePowerOrder
 public import TauCeti.NumberTheory.ModularForms.Newforms.Twist
 import TauCeti.NumberTheory.DirichletCharacter.CoprimeLevel
 import TauCeti.NumberTheory.DirichletCharacter.PrimePowerModulus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Twists of newforms by characters of `ℓ`-power order

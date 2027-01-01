@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
-public import TauCeti.Topology.VectorBundle.Associated.BaseMap
+import TauCeti.Topology.VectorBundle.Associated.BaseMap
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
-public import TauCeti.Topology.VectorBundle.Associated.LinearMap
-public import TauCeti.Topology.VectorBundle.Associated.Prod
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney
+import TauCeti.Topology.VectorBundle.Associated.LinearMap
+import TauCeti.Topology.VectorBundle.Associated.Prod
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Euler classes of associated bundles and of sums of weight lines

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Suzuki.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Presentation
+import TauCeti.GroupTheory.SpecificGroups.CFSG.BasicProperties.Sporadic.Suzuki.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Presentation
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Basic
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness of the permutation model of `Suz`

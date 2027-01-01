@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Unitary
-public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Relation
-public import TauCeti.Algebra.Lie.GeneralLinear.KHighest
+import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Relation
+import TauCeti.Algebra.Lie.GeneralLinear.KHighest
 public import TauCeti.Algebra.Lie.Prod.Lp
 
 /-!

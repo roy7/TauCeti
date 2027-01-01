@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.HopfLink.LinkSurgery
 import TauCeti.Algebra.MvPolynomial.AevalConstX
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The homology of the generalized Floer complexes of the Hopf link as `𝔽₂[U]`-towers

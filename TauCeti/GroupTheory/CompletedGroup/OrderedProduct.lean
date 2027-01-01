@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.GroupTheory.CompletedGroup.Map
-public import TauCeti.Data.Finset.Sort
+import TauCeti.Data.Finset.Sort
 public import Mathlib.Algebra.Group.Support
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Ordered products in completed groups

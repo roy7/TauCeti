@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 public import Mathlib.Probability.Distributions.Binomial
 import TauCeti.Algebra.Order.Ring.GeomSum
 import TauCeti.MeasureTheory.Measure.Tail
@@ -14,6 +14,11 @@ import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
 import TauCeti.Probability.Distributions.Binomial.Chernoff
 import TauCeti.Probability.Distributions.Binomial.Complement
 import TauCeti.Probability.GaltonWatson.Thinning
+import TauCeti.Combinatorics.SimpleGraph.Exploration.Component
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # The number of vertices of `G(V, p)` reachable from given vertices

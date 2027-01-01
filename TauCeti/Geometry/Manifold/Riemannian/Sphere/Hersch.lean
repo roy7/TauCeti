@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Inversion
+import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Inversion
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import TauCeti.Geometry.Euclidean.Inversion
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Basic
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
 
 /-!
 # Intrinsic conformality of Hersch transformations

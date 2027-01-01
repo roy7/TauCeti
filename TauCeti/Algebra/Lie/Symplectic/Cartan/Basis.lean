@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Symplectic.Killing
-public import TauCeti.LinearAlgebra.BilinearForm.OrthonormalBasis
+import TauCeti.Algebra.Lie.Symplectic.Killing
+import TauCeti.LinearAlgebra.BilinearForm.OrthonormalBasis
+public import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
+public import TauCeti.Algebra.Lie.Symplectic.Cartan.Basic
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # An orthonormal basis of `sp l ℝ` for the Cartan metric

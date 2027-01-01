@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
+import TauCeti.Geometry.Diffeomorphism.Action
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps of smooth mapping tori

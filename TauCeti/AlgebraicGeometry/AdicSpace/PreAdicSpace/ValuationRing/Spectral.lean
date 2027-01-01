@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyAffinoid
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ValuationRing.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Plus.Stalk
 import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The space of valuation rings of a pre-adic space is spectral

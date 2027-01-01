@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
+import TauCeti.Data.Finsupp.Multiset
 
 /-!
 # Multisets of indices of a linearly independent family

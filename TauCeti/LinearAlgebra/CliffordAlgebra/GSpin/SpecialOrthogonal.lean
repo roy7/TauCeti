@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
+import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
 public import TauCeti.LinearAlgebra.CliffordAlgebra.GSpin.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Kernel
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Kernel
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
 
 /-!
 # The general spin group as a central extension of the special orthogonal group

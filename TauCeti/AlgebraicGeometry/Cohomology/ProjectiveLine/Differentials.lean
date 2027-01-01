@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.ProjectiveLine
+import TauCeti.AlgebraicGeometry.Modules.Differentials.ProjectiveLine
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.TwistingSheaf.NegativeTwist
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.TwistingSheaf.NegativeTwist
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
 
 /-!
 # The normalized trace on projective-line differentials

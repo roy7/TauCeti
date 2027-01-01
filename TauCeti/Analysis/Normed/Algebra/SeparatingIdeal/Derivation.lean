@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Radical
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Radical
+import TauCeti.RingTheory.Jacobson.Basic
 public import TauCeti.RingTheory.Jacobson.NonUnital
 import TauCeti.Analysis.Normed.Algebra.Jacobson
+public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Automatic continuity of derivations on semisimple Banach algebras

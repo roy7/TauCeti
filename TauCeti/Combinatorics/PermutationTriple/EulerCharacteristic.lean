@@ -11,6 +11,8 @@ import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 import TauCeti.GroupTheory.Perm.SwapFactors
 import TauCeti.GroupTheory.Perm.SigmaCongr
 import Mathlib.Logic.Equiv.Fin.Rotate
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Euler characteristic of a permutation triple

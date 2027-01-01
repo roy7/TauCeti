@@ -5,14 +5,30 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
-public import TauCeti.Geometry.Manifold.Complex.CWModel
-public import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicTorus
-public import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.AlgebraicTopology.Singular.Torus.Exterior
+import TauCeti.Geometry.Manifold.Complex.CWModel
+import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicTorus
+import TauCeti.Topology.Homotopy.Punctured.StarConvex
 import TauCeti.AlgebraicTopology.Cellular.Dimension
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Homeomorph.ULift
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import TauCeti.RingTheory.MvPolynomial.AlgebraicTorus
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Algebra.Field.ULift
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Equiv
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The algebraic torus `(ℂ*)ⁿ` and its torus model

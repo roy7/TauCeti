@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Datum
-public import TauCeti.RepresentationTheory.BaseChange.Quotient
+import TauCeti.RepresentationTheory.BaseChange.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Periodic systems of modules indexed by the lattices of an EL datum

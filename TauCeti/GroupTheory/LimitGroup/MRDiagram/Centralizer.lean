@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.DehnTwist
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
 public import TauCeti.GroupTheory.LimitGroup.MRDiagram.LimitGroups
+public import TauCeti.GroupTheory.BigPowers
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # The twist diagram of an extension of a centralizer

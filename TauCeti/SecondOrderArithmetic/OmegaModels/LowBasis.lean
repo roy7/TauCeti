@@ -13,6 +13,10 @@ import TauCeti.Computability.Primrec.List
 import TauCeti.Computability.SingleOracle.BitString
 import TauCeti.Computability.SingleOracle.Relative
 import TauCeti.Data.List.Sections
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # The Relativized Low Basis Theorem

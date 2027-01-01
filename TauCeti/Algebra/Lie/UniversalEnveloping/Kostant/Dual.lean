@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Dual
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Antipode
+import TauCeti.Algebra.Lie.UniversalEnveloping.Dual
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Antipode
 public import TauCeti.LinearAlgebra.Dual.Lattice
+public import TauCeti.Algebra.HopfAlgebra.Module.Dual.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
 
 /-!
 # Integral duals of Kostant-stable lattices

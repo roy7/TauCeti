@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ConstantSpeed
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Analysis.ConstantSpeed
+import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
+import TauCeti.Topology.MetricSpace.Arclength.Basic
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Constant speed and metric derivatives

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Analysis.SpecialFunctions.Artanh
-public import TauCeti.MeasureTheory.Integral.Exp.Decay
+import TauCeti.Analysis.SpecialFunctions.Artanh
+import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 /-!
 # The Haagerup–Zsidó kernel

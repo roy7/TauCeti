@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Fourier
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.MeasureTheory.Function.Lp.Indicator
+import Mathlib.Analysis.CStarAlgebra.Hom
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Positivity and faithfulness of the identity Fourier coefficient

@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.HadamardPerron.OrthogonalSum
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import Mathlib.Tactic.Positivity
+public import TauCeti.Dynamics.HadamardPerron.InvariantFamily
 
 /-!
 # Examples for the Hadamard–Perron theorem

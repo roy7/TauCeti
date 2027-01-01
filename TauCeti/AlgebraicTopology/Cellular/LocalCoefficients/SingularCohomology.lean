@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Cohomology
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.SkeletalLimit
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.SkeletalLimit
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Basic
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Colimit
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cellular cohomology with values in a local system is singular cohomology

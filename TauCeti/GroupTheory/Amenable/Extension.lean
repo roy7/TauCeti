@@ -8,10 +8,13 @@ module
 public import Mathlib.GroupTheory.Index
 public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.GroupTheory.Amenable.Prod
-public import TauCeti.GroupTheory.Amenable.Subgroup
+import TauCeti.GroupTheory.Amenable.Subgroup
 import TauCeti.GroupTheory.Amenable.Finite
 import TauCeti.GroupTheory.Amenable.Quotient
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
+public import TauCeti.GroupTheory.Amenable.Discrete
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extensions of amenable discrete groups

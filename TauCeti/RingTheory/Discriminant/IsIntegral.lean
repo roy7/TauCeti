@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Discriminant
-public import TauCeti.RingTheory.Trace.Regular
+import TauCeti.RingTheory.Trace.Regular
 
 /-!
 # Integrality of discriminants in algebras over a field

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo.Intertwining
 public import TauCeti.NumberTheory.LocalField.Tame.Presentation
-public import TauCeti.RingTheory.Deformation.Problem.Unipotent
+import TauCeti.RingTheory.Deformation.Problem.Unipotent
 import TauCeti.Algebra.Ring.SquareZero
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.FinTwo
 import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Deformation.Problem.Basic
 
 /-!
 # Rank-two lifts with unipotent inertia

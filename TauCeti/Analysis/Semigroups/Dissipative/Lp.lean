@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Defs
+import TauCeti.Analysis.Semigroups.Defs
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Analysis.Semigroups.Dissipative.Duality
 import TauCeti.MeasureTheory.Function.Lp.Duality
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dissipativity on `Lᵖ` in integral form

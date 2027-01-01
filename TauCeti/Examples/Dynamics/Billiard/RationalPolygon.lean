@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.PolygonalTable.ReflectionGroup.InteriorAngle
+import TauCeti.Dynamics.Billiard.PolygonalTable.ReflectionGroup.InteriorAngle
 
 import Mathlib.Geometry.Euclidean.Angle.Unoriented.RightAngle
 import Mathlib.Geometry.Euclidean.Triangle
@@ -13,6 +13,9 @@ import Mathlib.NumberTheory.Real.Irrational
 import Mathlib.Tactic.FinCases
 import TauCeti.Analysis.Complex.Rectangle
 import TauCeti.LinearAlgebra.Complex.AffineIndependent
+public import TauCeti.Dynamics.Billiard.PolygonalTable.ReflectionGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the angle criterion on polygonal tables

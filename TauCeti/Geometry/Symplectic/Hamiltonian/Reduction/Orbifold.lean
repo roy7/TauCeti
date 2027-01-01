@@ -7,8 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SlicePresentation
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbifold presentation of a locally free reduced space

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Ring.Action.ConjAct
 public import TauCeti.RingTheory.IntegralOrder.Basic
-public import TauCeti.RingTheory.IntegralOrder.Quadratic
+import TauCeti.RingTheory.IntegralOrder.Quadratic
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # Toral orders

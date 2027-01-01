@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.CLMApply
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 public import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Data.Nat.Choose.Sum
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Seminorm
 
 /-!
 # Compact chart bounds for smooth linear multipliers

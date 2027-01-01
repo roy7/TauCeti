@@ -9,6 +9,9 @@ public import Mathlib.RingTheory.MvPowerSeries.Restricted
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
 import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Rueckert
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate algebras are unique factorisation domains

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 public import TauCeti.Geometry.Lie.Adjoint.Derivation
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector
 import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The enveloping algebra acting on smooth vectors

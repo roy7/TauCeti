@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PGroupInvariants
-public import TauCeti.RepresentationTheory.OfModule
-public import TauCeti.RepresentationTheory.Induction.Restriction
-public import TauCeti.RepresentationTheory.Quotient
+import TauCeti.RepresentationTheory.PGroupInvariants
+import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Quotient
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.GroupTheory.PGroup
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Simple modules descend through a normal `p`-subgroup

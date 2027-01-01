@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.DeRham.Map
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import Mathlib.LinearAlgebra.Isomorphisms
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 
 /-!
 # Subcomplexes of the de Rham complex

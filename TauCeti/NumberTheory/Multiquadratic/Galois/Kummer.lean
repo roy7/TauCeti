@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
 import TauCeti.GroupTheory.ExponentPrime.Basic
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import Mathlib.FieldTheory.PrimitiveElement
+import TauCeti.FieldTheory.IntermediateField.Quadratic
 
 /-!
 # An exponent-two Galois extension is multiquadratic

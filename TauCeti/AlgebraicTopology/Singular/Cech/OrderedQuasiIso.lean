@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.OrderedCech.Cover
-public import TauCeti.Algebra.Homology.TotalComplex.Basic
+import TauCeti.Algebra.Homology.OrderedCech.Cover
+import TauCeti.Algebra.Homology.TotalComplex.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cech
-public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
 
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
-import TauCeti.AlgebraicTopology.Singular.Subspace
+public import TauCeti.AlgebraicTopology.Singular.Subspace
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Chains
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The ordered Čech--singular total complex computes singular homology

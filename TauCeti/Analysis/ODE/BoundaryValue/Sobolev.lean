@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.BoundaryValue
+import TauCeti.Analysis.ODE.BoundaryValue
 public import TauCeti.MeasureTheory.Function.LocallyIntegrable
 public import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
@@ -15,6 +15,9 @@ import TauCeti.Analysis.ODE.Gronwall.Uniqueness
 import TauCeti.Analysis.ODE.Regularity
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.Caratheodory
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # The Sobolev realization of a linear boundary value problem on `[0, 1]`

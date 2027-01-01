@@ -11,6 +11,7 @@ import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Data.Nat.Interval
 import TauCeti.NumberTheory.AlmostPrime
 import TauCeti.NumberTheory.ArithmeticFunction.Liouville
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Selberg's parity sequences

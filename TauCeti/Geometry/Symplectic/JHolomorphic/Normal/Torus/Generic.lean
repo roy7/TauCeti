@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Perturbation
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Perturbation
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Fredholm.ConstantNullity
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.SmoothCokern
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.ZeroCount
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Index
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Generic normal operators of a torus are nondegenerate

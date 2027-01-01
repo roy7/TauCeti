@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
+import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
 public import TauCeti.RingTheory.LaurentSeries.CompleteFiltration
 public import TauCeti.Analysis.Meromorphic.Rescale
-public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.LaurentSeries.Lattice
 import TauCeti.RingTheory.LaurentSeries.Multiplication
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Quotient
 
 /-!
 # Completing meromorphic germs with a fixed order bound

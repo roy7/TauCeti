@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Module
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Module
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Units
+public import TauCeti.Algebra.GroupAction.TypeTags
 
 /-!
 # Labute's abelianized character kernel

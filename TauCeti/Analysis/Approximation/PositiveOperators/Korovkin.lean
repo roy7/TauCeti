@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.Module.PositiveLinearMap
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.ContinuousMap.Compact
 public import Mathlib.Topology.ContinuousMap.Ordered
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
 import Mathlib.Topology.Order.Compact
 import TauCeti.Analysis.Approximation.PositiveOperators.Basic
 import TauCeti.Topology.ContinuousOn.CompactDomination

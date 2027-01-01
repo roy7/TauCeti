@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.Decomposition
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Projection
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Geometry.RealAnalytic.Semianalytic.Decomposition
+import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Projection
+import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected components of partially semialgebraic sets

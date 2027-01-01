@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
 public import TauCeti.RingTheory.Huber.Pair
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import Mathlib.Topology.Algebra.UniformRing
@@ -14,6 +14,9 @@ import TauCeti.RingTheory.Huber.AdicHom.Completion
 import TauCeti.Topology.Algebra.Algebra.Subalgebra
 import TauCeti.Topology.Algebra.UniformRing
 import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+public import TauCeti.RingTheory.Huber.TensorProduct.Topology
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # The separated completed tensor ring

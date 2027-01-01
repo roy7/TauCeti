@@ -15,6 +15,11 @@ import TauCeti.FieldTheory.Galois.GaloisClosure
 import TauCeti.FieldTheory.Normal.FixedField
 import TauCeti.FieldTheory.SplittingField.Basic
 import TauCeti.GroupTheory.Solvable.Basic
+import TauCeti.FieldTheory.Galois.Restriction
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The solvable closure

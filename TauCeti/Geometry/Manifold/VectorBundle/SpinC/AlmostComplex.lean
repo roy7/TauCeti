@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
 import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.UnitaryLift
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.ComplexStructure
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Extension
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Smoothness of the canonical `Spinᶜ` structure

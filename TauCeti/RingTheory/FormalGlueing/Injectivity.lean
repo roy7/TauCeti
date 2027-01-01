@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.RingTheory.FormalGlueing.Torsion
 public import Mathlib.Algebra.Module.LocalizedModule.Basic
 import TauCeti.RingTheory.Flat.IsBaseChange
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Injectivity of formal-gluing comparison maps

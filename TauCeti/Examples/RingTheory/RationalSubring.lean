@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Polynomial.Coeff
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.Ideal.ScalarTorsion
+import TauCeti.RingTheory.Ideal.ScalarTorsion
 public import TauCeti.RingTheory.RationalSubring
 
 /-!

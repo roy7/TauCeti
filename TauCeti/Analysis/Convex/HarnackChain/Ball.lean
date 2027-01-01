@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Convex
-public import TauCeti.Analysis.Convex.HarnackChain
+import TauCeti.Analysis.Convex.HarnackChain
 
 /-!
 # Harnack chains inside a ball

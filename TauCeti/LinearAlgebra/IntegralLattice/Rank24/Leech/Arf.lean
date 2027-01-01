@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ModTwo
-public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Classification
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.ModTwo
+import TauCeti.LinearAlgebra.QuadraticForm.Arf.Classification
 import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.NormEightVectors.Count
+public import TauCeti.LinearAlgebra.IntegralLattice.Quadratic
+public import TauCeti.LinearAlgebra.QuadraticForm.ModTwo
+public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.ModTwo
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Basic
+import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Leech lattice modulo two as a quadratic space

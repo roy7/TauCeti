@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
-public import TauCeti.AlgebraicTopology.Singular.Pontryagin.MooreLoop
+import TauCeti.AlgebraicTopology.Singular.Pontryagin.MooreLoop
 public import TauCeti.AlgebraicTopology.Sphere.Stiefel.DoubleLoop
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
+public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
+public import TauCeti.Topology.Category.TopCat.MonObj
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
 
 /-!
 # The meridian loops of a sphere as a Pontryagin product

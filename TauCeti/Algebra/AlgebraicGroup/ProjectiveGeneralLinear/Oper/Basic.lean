@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
-public import TauCeti.RingTheory.Derivation.LogDeriv
-public import TauCeti.RingTheory.Derivation.Matrix.UpperTriangular
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
+import TauCeti.RingTheory.Derivation.LogDeriv
+import TauCeti.RingTheory.Derivation.Matrix.UpperTriangular
 public import TauCeti.RingTheory.Derivation.Schwarzian
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Fin.Adjacent
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Mirabolic
 import TauCeti.RingTheory.Derivation.Basic
+public import TauCeti.LinearAlgebra.Matrix.Hessenberg.Basic
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.Basic
+public import TauCeti.RingTheory.Derivation.Matrix.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Opers for `PGLₙ`, and the canonical form for `PGL₂`

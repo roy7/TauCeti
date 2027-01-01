@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
+import TauCeti.Geometry.Symplectic.Floer.QuadraticEstimate
 import TauCeti.Analysis.Sobolev.Morrey.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.FDeriv
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The quadratic estimate for the Floer operator in `W^{1,p}` on convex domains

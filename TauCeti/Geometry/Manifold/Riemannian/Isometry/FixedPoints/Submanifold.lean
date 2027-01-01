@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
-public import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
+import TauCeti.Geometry.Manifold.LinearSlice
 
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Components
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The fixed set of a group of isometries is an embedded submanifold

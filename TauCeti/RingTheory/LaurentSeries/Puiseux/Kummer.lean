@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.HahnSeries.Twist
 public import TauCeti.RingTheory.LaurentSeries.Level.Kummer
 public import TauCeti.RingTheory.RootsOfUnity.TateModule
+import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.Algebra.Algebra.Equiv
 
 /-!
 # The Kummer action of compatible roots of unity on Puiseux series

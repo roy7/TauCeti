@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Relative
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Relative
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Admissible.Contractible
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Block structures of a symplectic suspension relative to parameter faces and spatial regions

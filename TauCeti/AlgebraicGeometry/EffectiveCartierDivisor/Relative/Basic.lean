@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
-public import TauCeti.RingTheory.Flat.QuotientRegular
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.RingTheory.Flat.QuotientRegular
 import TauCeti.Algebra.Regular.SMul
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 
 /-!
 # Relative effective Cartier divisors

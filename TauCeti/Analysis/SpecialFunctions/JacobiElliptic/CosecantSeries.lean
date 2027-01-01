@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.QuarterPeriods
+import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.QuarterPeriods
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
@@ -23,6 +23,10 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cosecant.Strip
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.SymmetricSineProd
 import TauCeti.Topology.Algebra.InfiniteSum.Real
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Neville
+public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The expansions of `sn` and `cn` in cosecants

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Basic
-public import TauCeti.Analysis.Distribution.TestFunction.Schwartz
+import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 public import TauCeti.Analysis.Fourier.RieszDerivative.L2
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.NormRpow
 import Mathlib.Analysis.Distribution.SchwartzSpace.CompactSupport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier characterization of the complex homogeneous Sobolev space

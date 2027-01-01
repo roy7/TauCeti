@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.CategoryTheory.Limits.Shapes.Kernels
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.SingleObj
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.SingleObj
 import TauCeti.Data.ZMod.Two
+public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Basic
+public import Mathlib.CategoryTheory.SingleObj
 
 /-!
 # Degree-`2` category homology of `SingleObj (Multiplicative (ZMod 2))`

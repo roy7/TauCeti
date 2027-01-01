@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Semilinear
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.CoprimeDescent
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.CoprimeDescent
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiveTerm
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Continuous first cohomology and an invertible subgroup index

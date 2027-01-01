@@ -7,10 +7,13 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.FieldTheory.GaloisGroups.Label
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
-public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 import TauCeti.Algebra.Polynomial.XPow.SubC
 import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The Galois group of a cubic

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.SepClosedSubfield
+import TauCeti.FieldTheory.Finite.SepClosedSubfield
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Closure
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import Mathlib.FieldTheory.Finite.GaloisField
 
 /-!
 # The field Frobenius of a Lie-type index

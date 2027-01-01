@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Postcomposition
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+public import Mathlib.AlgebraicTopology.Quasicategory.Nerve
 
 /-!
 # Relative right mapping spaces of nerves

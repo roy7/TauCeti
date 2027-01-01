@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Character
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translates of character differences

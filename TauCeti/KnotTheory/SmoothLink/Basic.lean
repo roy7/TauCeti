@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.SmoothCircle
-public import TauCeti.Order.Disjoint
+import TauCeti.Order.Disjoint
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth link presentations

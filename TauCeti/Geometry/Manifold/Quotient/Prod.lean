@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.Prod
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Prod
+import TauCeti.Geometry.Manifold.Instances.Quotient
 public import TauCeti.Topology.Algebra.GroupAction.Prod
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
 
 /-!
 # Products of quotient manifolds

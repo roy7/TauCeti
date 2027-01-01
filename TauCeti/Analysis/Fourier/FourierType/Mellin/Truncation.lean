@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.FourierType.Mellin.Basic
+import TauCeti.Analysis.Fourier.FourierType.Mellin.Basic
 import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.Analysis.MellinTransform.Fourier
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar.Truncation
+public import TauCeti.Analysis.Fourier.FourierType.Basic
+public import TauCeti.MeasureTheory.Measure.Haar.MultHaar
 
 /-!
 # Boundary convergence of truncated Mellin transforms

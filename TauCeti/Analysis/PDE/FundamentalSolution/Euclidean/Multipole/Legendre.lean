@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.Polynomial.ShiftedLegendre
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.SpecialFunctions.Legendre.GeneratingFunction
 import TauCeti.Analysis.SpecialFunctions.Legendre.SchlafliLaplace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The exterior multipole expansion in Legendre polynomials

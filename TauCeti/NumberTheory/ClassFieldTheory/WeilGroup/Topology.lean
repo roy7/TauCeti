@@ -12,7 +12,8 @@ import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.LocallyConstant.Compact
-public import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # The Weil topology on the local Weil group

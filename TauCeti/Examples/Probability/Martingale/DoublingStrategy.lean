@@ -13,6 +13,9 @@ import TauCeti.Probability.Martingale.Difference.Series
 import TauCeti.Probability.Martingale.OptionalStopping
 import TauCeti.Probability.Process.HittingTime.GeometricTail
 import Mathlib.Probability.HasLawExists
+import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.Process.StoppedValue.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The doubling strategy

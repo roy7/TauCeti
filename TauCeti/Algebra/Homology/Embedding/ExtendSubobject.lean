@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.Extend
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-public import TauCeti.Algebra.Homology.Subobject
+import TauCeti.Algebra.Homology.Subobject
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 import TauCeti.CategoryTheory.Subobject.Functor
 

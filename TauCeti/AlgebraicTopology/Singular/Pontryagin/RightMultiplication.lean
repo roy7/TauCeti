@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.AlgebraicTopology.Singular.Contractible
 import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.Prod
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Pontryagin multiplication by a family of points

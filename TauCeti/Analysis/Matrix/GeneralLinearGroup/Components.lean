@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Cartan.Basic
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
 import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Topology.Algebra.Star.Unitary
 import TauCeti.Topology.Connected.Sign
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 
 /-!
 # The connected components of the general linear group

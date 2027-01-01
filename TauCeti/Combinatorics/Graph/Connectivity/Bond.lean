@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.Component
-public import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Restriction
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Restriction
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # Bonds of multigraphs

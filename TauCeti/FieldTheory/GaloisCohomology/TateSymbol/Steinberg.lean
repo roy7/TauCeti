@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IsSepClosed
+import TauCeti.FieldTheory.IsSepClosed
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TateModule.Transfer
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Dividing the pairs `(a, 1 - a)` by transfer

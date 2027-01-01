@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Sigma0.Disc
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Affine
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeightCharacter
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Slash actions on functions analytic on residue discs

@@ -9,9 +9,13 @@ public import TauCeti.LinearAlgebra.Matrix.Charpoly.SimpleZero
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.CoprimeFactors.BlockLocus
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Charpoly
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.RationalRadical
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.RationalRadical
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Radical
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.CentralPhase
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Automorphic kernels, polynomial by polynomial

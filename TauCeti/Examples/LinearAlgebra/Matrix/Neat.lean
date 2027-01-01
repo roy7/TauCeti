@@ -8,12 +8,16 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Neat
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.InnerAut
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.TwoPrimes
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Neat
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.InnerAut
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.TwoPrimes
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Basic
 import Mathlib.RingTheory.Ideal.Int
 import Mathlib.Tactic.NormNum.Prime
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Neat
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Examples of neat and non-neat complex matrices

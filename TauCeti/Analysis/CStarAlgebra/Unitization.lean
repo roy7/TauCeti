@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import TauCeti.Analysis.Normed.Algebra.Unitization.LeftAction
 import Mathlib.Analysis.CStarAlgebra.Multiplier
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # C⋆-algebra structure of the left-action unitization and right-action C⋆-norms

@@ -9,7 +9,7 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Polynomial.FunctorOfL
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Quotient.GeneralLinear
 public import TauCeti.RingTheory.Patching.Polynomial
 import TauCeti.RingTheory.Patching.Lattice
-import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.Algebra.Algebra.Hom
 import TauCeti.LinearAlgebra.Pi.Map
 import TauCeti.LinearAlgebra.Span.ScalarTower
 

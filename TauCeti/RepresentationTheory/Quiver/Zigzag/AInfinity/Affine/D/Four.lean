@@ -7,7 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Backtrack
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Deformation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
 
 /-!
 # A quartic `A∞` structure on the affine `D₄` zigzag algebra, after Liu--Wang

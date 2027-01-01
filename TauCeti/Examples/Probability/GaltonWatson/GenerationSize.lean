@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.GenerationSize
+import TauCeti.Probability.GaltonWatson.GenerationSize
 import TauCeti.Data.ENNReal.Inv
+public import TauCeti.Probability.GaltonWatson.Extinction
 
 /-!
 # Examples: generation sizes of the Bienaymé–Galton–Watson tree

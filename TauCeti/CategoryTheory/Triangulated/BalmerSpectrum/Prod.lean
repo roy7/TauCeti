@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Map
 public import TauCeti.CategoryTheory.Triangulated.Prod
 public import TauCeti.CategoryTheory.Monoidal.Prod
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # The Balmer spectrum of a product

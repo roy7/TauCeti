@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.ReductiveComplement
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Section
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Homogeneous
+import TauCeti.Geometry.Manifold.Riemannian.Homogeneous
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Homogeneous and normal homogeneous metrics on `G ⧸ K`

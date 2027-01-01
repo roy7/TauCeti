@@ -14,6 +14,8 @@ import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Analysis.Normed.Affine.AddTorsor.Bases
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Affine
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Function
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Semialgebraicity of standard simplices and open simplices

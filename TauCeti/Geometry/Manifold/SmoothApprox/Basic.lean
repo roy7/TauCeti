@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Euclidean
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Euclidean
 public import Mathlib.Geometry.Manifold.SmoothApprox
-public import TauCeti.Geometry.Manifold.Homotopy.TimeCollar
+import TauCeti.Geometry.Manifold.Homotopy.TimeCollar
 public import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.ModelTransport.Interior
 import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Topology.MetricSpace.ContinuousRadius
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Geometry.Manifold.Algebra.Structures
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Whitney approximation for maps into manifolds

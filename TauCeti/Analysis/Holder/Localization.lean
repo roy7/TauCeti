@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Leibniz
+import TauCeti.Analysis.Holder.Leibniz
 public import TauCeti.Analysis.Holder.Iterated
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
@@ -14,6 +14,11 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Holder.Jet.Bounds
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Quantitative localization of finite-order Hölder maps

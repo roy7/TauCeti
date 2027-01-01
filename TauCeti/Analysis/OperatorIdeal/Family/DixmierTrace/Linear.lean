@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Positive
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Positive
 public import TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Basic
-public import TauCeti.Analysis.OperatorIdeal.Family.Modulus
+import TauCeti.Analysis.OperatorIdeal.Family.Modulus
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
+import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
+import TauCeti.Analysis.InnerProductSpace.Gram.Factor
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Additivity and linear extension of Dixmier traces

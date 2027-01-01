@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Kaehler.Generators
-public import TauCeti.RingTheory.Huber.NoetherianType.ModuleTopology
+import TauCeti.RingTheory.Huber.Kaehler.Generators
+import TauCeti.RingTheory.Huber.NoetherianType.ModuleTopology
+public import TauCeti.RingTheory.Huber.Kaehler.Basic
+public import TauCeti.RingTheory.Huber.ModuleTopology.NaturallyComplete
+import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.NoetherianType.Basic
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 /-!
 # Finiteness and separatedness of continuous differentials

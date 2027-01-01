@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.FreeMonoid.Basic
+import TauCeti.Algebra.FreeMonoid.Basic
 public import TauCeti.Algebra.GroupWithZero.Weight
+public import Mathlib.Algebra.FreeMonoid.Basic
 
 /-!
 # The pointed monoid of the coordinate axes

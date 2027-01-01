@@ -6,10 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Character
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Weight.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.PointSeparation
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Weight.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.PointSeparation
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
 public import Mathlib.GroupTheory.QuotientGroup.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Finiteness of the normalizer action on characters

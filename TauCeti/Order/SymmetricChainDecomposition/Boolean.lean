@@ -8,6 +8,7 @@ module
 public import TauCeti.Data.Finset.FinTwo
 public import TauCeti.Order.SymmetricChainDecomposition.ProductOfChains
 public import Mathlib.Data.Finset.Grade
+import TauCeti.Order.SymmetricChainDecomposition.Sperner
 
 /-!
 # The Boolean symmetric chain decomposition

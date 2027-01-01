@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Holomorphic
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Holomorphic
+import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.Ramification
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Ramification
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Local multiplicity of a compactified quotient map at an elliptic orbit

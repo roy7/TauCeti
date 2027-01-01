@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.IdealZetaSum
 import TauCeti.NumberTheory.Chebotarev.Density.Ramification
 import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Series
 import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.PrimeSum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Chebotarev density for cyclotomic extensions

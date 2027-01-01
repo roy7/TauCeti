@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.CompressibleEuler.Barotropic.Residual
 public import TauCeti.Analysis.PDE.CompressibleEuler.Characteristic.Hypersurface
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.SMulRight
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inner expression of the barotropic Euler equations

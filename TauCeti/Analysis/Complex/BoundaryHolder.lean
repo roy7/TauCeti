@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.Complex.Schwarz
 public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-public import TauCeti.Analysis.Calculus.DiffContOnCl
-public import TauCeti.Analysis.Complex.AbsMax
-public import TauCeti.Analysis.Complex.Basic
-public import TauCeti.Analysis.SpecialFunctions.Pow.Sector
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.DiffContOnCl
+import TauCeti.Analysis.Complex.AbsMax
+import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Analysis.Complex.Circle.Rotation
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hölder boundary values of holomorphic functions on a disc

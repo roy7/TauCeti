@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.PullbackHom
+import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.PullbackHom
 
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Closed
+public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 
 /-!
 # Kan fibrations of based mapping simplicial sets

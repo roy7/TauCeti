@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
+import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Form
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
 import Mathlib.Algebra.CharP.Reduced
 import Mathlib.RingTheory.SimpleModule.Rank
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The cup form of a Demushkin group and its normal forms

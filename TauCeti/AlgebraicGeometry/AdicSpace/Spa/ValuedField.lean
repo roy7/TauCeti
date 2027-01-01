@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
-public import TauCeti.RingTheory.Valuation.Continuous.Valued
+import TauCeti.RingTheory.Valuation.Continuous.Valued
 public import Mathlib.RingTheory.Valuation.ValuationSubring
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # The closed point of the adic spectrum of a valued field

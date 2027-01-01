@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Separation.Connected
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Module
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
-public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder.CompactOpenSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder.CompactOpenSubgroup
 
 /-!
 # The relative modulus of a closed subgroup

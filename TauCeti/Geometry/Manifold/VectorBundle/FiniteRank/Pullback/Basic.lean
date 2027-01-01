@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
+import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Biproduct
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteRank.Picard
 public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # `C^n` and holomorphic pullbacks of finite-rank bundle cores

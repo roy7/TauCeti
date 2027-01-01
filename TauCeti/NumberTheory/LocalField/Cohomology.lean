@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
+import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Degree-one local Galois cohomology with trivial coefficients

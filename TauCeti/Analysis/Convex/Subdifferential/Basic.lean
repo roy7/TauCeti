@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Convex.Conjugate.Basic
 public import TauCeti.Analysis.Convex.MonotoneSet
 public import Mathlib.Analysis.Asymptotics.Defs
 import TauCeti.Analysis.Convex.Function.Basic
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The subdifferential and conjugate-subgradient reciprocity

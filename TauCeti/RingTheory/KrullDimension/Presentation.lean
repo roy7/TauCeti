@@ -8,10 +8,12 @@ module
 public import Mathlib.RingTheory.Extension.Presentation.Basic
 public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.Data.Set.Card
 import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
+public import TauCeti.Topology.PureDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dimension of finitely presented algebras over a field

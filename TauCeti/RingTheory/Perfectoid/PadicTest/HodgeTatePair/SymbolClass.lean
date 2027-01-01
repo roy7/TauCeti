@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.ExtClass
-public import TauCeti.Algebra.Homology.Ext.FunctorCocycle
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.ExtClass
+import TauCeti.Algebra.Homology.Ext.FunctorCocycle
 public import TauCeti.Algebra.Category.CommAlgCat.UnimodularUnits
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Units
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.DegreeOne
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.DegreeOne
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Restrict
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hodge-Tate map on Grothendieck's symbol `[dT/T]`

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.Continuity
 public import TauCeti.RingTheory.Affinoid.MaximalSpectrum
 public import Mathlib.Analysis.Normed.Unbundled.IsPowMulFaithful
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
-public import TauCeti.Analysis.Normed.Unbundled.RootBound
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Analysis.Normed.Unbundled.RootBound
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+public import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 
 /-!
 # Point norms and the supremum seminorm of an affinoid algebra

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CoveringRadius
 import TauCeti.LinearAlgebra.IntegralLattice.Isometry.HyperbolicPlane
 import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Transvection
 import TauCeti.LinearAlgebra.IntegralLattice.LightCone
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The Enriques lattice `U ⊕ E₈(-1)` and its positive-cone decomposition

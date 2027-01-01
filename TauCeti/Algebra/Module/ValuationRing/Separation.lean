@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ValuationRing
+import TauCeti.Algebra.Module.ValuationRing
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Separation by linear functionals modulo an annihilator

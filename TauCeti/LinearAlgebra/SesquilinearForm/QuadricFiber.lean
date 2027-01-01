@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
+public import Mathlib.Algebra.Star.Basic
 
 /-!
 # Sections of a Hermitian quadric by a linear coordinate

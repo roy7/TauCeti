@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import Mathlib.Topology.Homotopy.Affine
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.Analysis.Normed.Operator.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 
 /-!
 # Differentiable maps act on local homology by the sign of their Jacobian

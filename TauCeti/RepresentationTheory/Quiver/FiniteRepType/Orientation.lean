@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Quiver.Reorient
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Embedding
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Reflection
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Forest
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Embedding
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Reflection
+import TauCeti.RepresentationTheory.Quiver.Reflection.Forest
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+public import TauCeti.Combinatorics.Quiver.UnderlyingGraph
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite representation type of a forest does not depend on the orientation

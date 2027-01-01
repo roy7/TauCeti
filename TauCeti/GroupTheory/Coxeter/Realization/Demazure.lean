@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Coxeter.Realization.Basic
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.DividedDifference
 import TauCeti.LinearAlgebra.SymmetricAlgebra.NonZeroDivisors
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Demazure surjectivity and Demazure operators of a realization

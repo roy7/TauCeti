@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Kaehler.Map
-public import TauCeti.RingTheory.Huber.Kaehler.FiniteType
+import TauCeti.RingTheory.Huber.Kaehler.FiniteType
 
 import TauCeti.RingTheory.Huber.Kaehler.FiniteTarget
 import TauCeti.RingTheory.Huber.TensorProduct.Derivation
+import TauCeti.RingTheory.Huber.NoetherianType.ModuleTopology
+import TauCeti.RingTheory.Huber.Kaehler.Generators
+import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.NoetherianType.Basic
+public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 
 /-!
 # Completed base change for continuous differentials

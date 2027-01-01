@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Integral.Basic
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Valuation
+import TauCeti.RingTheory.Perfectoid.PreTilt.Valuation
 import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 import TauCeti.RingTheory.WittVector.Teichmuller.Valuation
+import TauCeti.RingTheory.Valuation.Continuous.Adic
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+public import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+public import TauCeti.RingTheory.Valuation.Continuous.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The integral approximation lemma

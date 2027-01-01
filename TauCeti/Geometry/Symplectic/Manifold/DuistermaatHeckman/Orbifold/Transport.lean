@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.BasicCohomology
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicCohomology
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Coadjoint
+public import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Gauss–Manin transport between the orbifold presentations of locally free reduced spaces

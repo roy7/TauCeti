@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
+import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import TauCeti.Algebra.Category.ModuleCat.Int
+public import TauCeti.Algebra.Category.ModuleCat.Filtration
+public import TauCeti.CategoryTheory.Filtration.Decreasing
 
 /-!
 # Check: graded pieces do not determine a finitely filtered object

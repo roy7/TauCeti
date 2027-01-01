@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Classical
+import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Classical
 public import TauCeti.Analysis.Pseudodifferential.Symbol.FormalComposition
+public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Homogeneous
 
 /-!
 # The formal composition of homogeneous symbol expansions on an open set

@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Analysis.Normed.Ring.Ultra
 public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.ApproximatingMonoid
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.ApproximatingMonoid
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.MostFrobenii.Attached.Basic
+public import TauCeti.Topology.Algebra.ApproximatingMonoid
 
 /-!
 # Attached representations from Hecke eigenvalues of uniform limits

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Modular
-public import TauCeti.Analysis.Contour.Argument.CyclePV
-public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Immersion
+import TauCeti.Analysis.Contour.Argument.CyclePV
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Immersion
 
 import TauCeti.Analysis.Contour.NullHomologous
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Winding.Basic
+import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Containment
+public import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Basic
+public import Mathlib.Analysis.Meromorphic.Order
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.On
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The logarithmic integral along the boundary contour

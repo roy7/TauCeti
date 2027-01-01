@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fintype.BigOperators
-public import TauCeti.LinearAlgebra.Trace.Pi
-public import TauCeti.RingTheory.Semisimple.Burnside
-public import TauCeti.RingTheory.Semisimple.Multiplicity
-public import TauCeti.RingTheory.SimpleModule.Basic
+import TauCeti.Data.Fintype.BigOperators
+import TauCeti.LinearAlgebra.Trace.Pi
+import TauCeti.RingTheory.Semisimple.Burnside
+import TauCeti.RingTheory.Semisimple.Multiplicity
+import TauCeti.RingTheory.SimpleModule.Basic
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.RingTheory.CompositionSeries.AdditiveFunctions
+import TauCeti.RingTheory.SimpleModule.Isotypic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Semisimple modules are determined by their traces

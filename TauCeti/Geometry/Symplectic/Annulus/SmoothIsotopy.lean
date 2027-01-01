@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Annulus.Isotopy
+import TauCeti.Geometry.Symplectic.Annulus.Isotopy
 public import TauCeti.Geometry.Symplectic.Annulus.PoincareBirkhoffLift
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Geometry.Symplectic.Annulus.AreaCorrection
 import TauCeti.Topology.Instances.AddCircle.Annulus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Two fixed points of an area-preserving annulus map isotopic to the identity

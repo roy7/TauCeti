@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 public import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle
 public import Mathlib.RingTheory.QuotSMulTop
-public import TauCeti.CategoryTheory.Triangulated.LiftingObstruction
-public import TauCeti.RingTheory.Regular.Category
+import TauCeti.CategoryTheory.Triangulated.LiftingObstruction
+import TauCeti.RingTheory.Regular.Category
+public import Mathlib.RingTheory.Regular.Category
 
 /-!
 # Splitting of the triangle of a short exact sequence

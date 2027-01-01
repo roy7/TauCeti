@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
-public import TauCeti.Algebra.Star.Projection.Dilation
+import TauCeti.Algebra.Star.Projection.Dilation
+import TauCeti.Algebra.Star.SelfAdjoint
 
 /-!
 # Positive contractions as compressions of projections

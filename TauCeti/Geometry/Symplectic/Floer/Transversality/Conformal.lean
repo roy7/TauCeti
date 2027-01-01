@@ -9,9 +9,14 @@ public import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 public import Mathlib.RingTheory.Finiteness.Cofinite
 public import Mathlib.MeasureTheory.Function.L2Space
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
+import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
 import TauCeti.Analysis.Sobolev.Conformal.Orthogonal
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Adjoint
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Variations of the data and the cokernel of the linearized Floer operator on `W^{1,2}`

@@ -7,10 +7,10 @@ module
 
 public import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 public import Mathlib.RingTheory.Unramified.LocalStructure
-public import TauCeti.RingTheory.Etale.StandardEtale.Normal
-public import TauCeti.RingTheory.Kaehler.Fiber
-public import TauCeti.RingTheory.Unramified.Differentials
-public import TauCeti.RingTheory.MvPolynomial.IntegrallyClosed
+import TauCeti.RingTheory.Etale.StandardEtale.Normal
+import TauCeti.RingTheory.Kaehler.Fiber
+import TauCeti.RingTheory.Unramified.Differentials
+import TauCeti.RingTheory.MvPolynomial.IntegrallyClosed
 
 /-!
 # Smoothness away from an element, from unramified maps to affine space

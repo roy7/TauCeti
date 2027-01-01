@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Limit
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
+import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Limit
+import TauCeti.RingTheory.MvPolynomial.Lazard.Uniform
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Algebra.Polynomial.Bivariate
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+public import Mathlib.Analysis.Analytic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Lazard evaluations from Laurent branches

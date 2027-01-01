@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ModuleResolution
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ModuleResolution
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
 public import TauCeti.RingTheory.GlobalDimension
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Global dimension and uniform Ext-Euler bounds

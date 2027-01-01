@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Discriminant
+import TauCeti.Analysis.Polynomial.Puiseux.Discriminant
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Local delineability from constant discriminant order

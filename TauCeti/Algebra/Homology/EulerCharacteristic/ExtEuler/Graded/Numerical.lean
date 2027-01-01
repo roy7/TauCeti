@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Map
-public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
-public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Map
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
+import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Basic
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Sesquilinear
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Numerical quotients of the graded Ext-Euler pairing

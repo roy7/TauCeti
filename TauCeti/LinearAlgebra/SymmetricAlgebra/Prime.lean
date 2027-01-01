@@ -9,8 +9,9 @@ public import Mathlib.Algebra.MvPolynomial.Division
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Noetherian
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Degree-one elements of a symmetric algebra as prime elements

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.FlatModuli
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # The topology of the moduli spaces of flat connections

@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Embeddings
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.IntegralClosure.Map
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
 
 /-!
 # The Gauss sum power `Φ(P) = g(P)^m`

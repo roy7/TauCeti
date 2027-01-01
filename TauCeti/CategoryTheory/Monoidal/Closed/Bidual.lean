@@ -7,10 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
 public import TauCeti.CategoryTheory.Monoidal.Closed.Dualizable
-public import TauCeti.CategoryTheory.Monoidal.Closed.Basic
-public import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
-public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+public import Mathlib.CategoryTheory.Monoidal.Closed.InternalCurrying
 
 /-!
 # Biduality with an invertible target

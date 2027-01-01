@@ -7,12 +7,15 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Tame.Quotient
 public import TauCeti.Topology.Algebra.Group.Profinite.Presentation.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Procyclic
+import TauCeti.Topology.Algebra.Group.Profinite.Procyclic
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Ring.Card
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The Iwasawa presentation of the tame quotient

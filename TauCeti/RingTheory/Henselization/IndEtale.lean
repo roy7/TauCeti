@@ -12,6 +12,7 @@ import Mathlib.RingTheory.Artinian.Module
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.Flat.Jacobson
 import TauCeti.RingTheory.Henselization.Quotient
+import TauCeti.RingTheory.Henselization.Filtered
 
 /-!
 # The henselization is ind-étale

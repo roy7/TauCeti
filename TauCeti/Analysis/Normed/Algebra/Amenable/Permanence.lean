@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Amenable.Diagonal
+import TauCeti.Analysis.Normed.Algebra.Amenable.Diagonal
 public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+public import TauCeti.Analysis.Normed.Algebra.Amenable.Basic
 
 /-!
 # Permanence properties of amenable Banach algebras

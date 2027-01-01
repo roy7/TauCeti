@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Geometry.MeasureTheory.Varifold.Circle
-public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Flow
+import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Flow
 
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
@@ -14,6 +14,12 @@ import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Dynamics.Flow.VectorField
 import TauCeti.Geometry.Euclidean.Volume.Sphere
+public import TauCeti.Geometry.MeasureTheory.Varifold.Pushforward
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+public import Mathlib.Dynamics.Flow
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # The unit circle moved by a dilating flow

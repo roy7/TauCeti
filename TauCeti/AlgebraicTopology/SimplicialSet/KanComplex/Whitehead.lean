@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.TrivialFibration
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
 import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopyGroup
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import Mathlib.Tactic.Continuity
 
 /-!
 # Whitehead's theorem for Kan complexes

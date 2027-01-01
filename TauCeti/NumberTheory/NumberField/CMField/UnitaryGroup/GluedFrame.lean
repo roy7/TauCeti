@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.GluedBasis
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Frame
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Frame
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Finite frames of graded Gram matrices from glued bases

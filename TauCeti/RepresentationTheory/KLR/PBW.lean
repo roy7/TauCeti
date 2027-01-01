@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Length
-public import TauCeti.LinearAlgebra.Graded.ExtendByZero
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.LinearAlgebra.Graded.ExtendByZero
 public import TauCeti.RepresentationTheory.KLR.PolynomialNilCoxeter.Basic
-public import TauCeti.RepresentationTheory.KLR.Scalars
+import TauCeti.RepresentationTheory.KLR.Scalars
 public import TauCeti.RepresentationTheory.KLR.Spanning
 public import TauCeti.RepresentationTheory.KLR.Basis
-public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basis
+import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Basis
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
 import Mathlib.Tactic.NoncommRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The PBW theorem: the associated graded of the crossing filtration

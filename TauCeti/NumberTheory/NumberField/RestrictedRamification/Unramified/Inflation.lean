@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStru
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.QuotientMap
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.NormalClosure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # `H¹(G_{K,S}, M)` as the classes of `H¹(K, M)` unramified outside `S`

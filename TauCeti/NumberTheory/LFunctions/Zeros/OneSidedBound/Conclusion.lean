@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.GRH
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.FromMainInequality
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Nonvanishing
 

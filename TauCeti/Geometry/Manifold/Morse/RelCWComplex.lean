@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Classical.Finite
-public import TauCeti.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Geometry.Manifold.Morse.Cell.Attachment
 public import TauCeti.Geometry.Manifold.Morse.Cell.Map
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellMap
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cells of a critical level form a relative CW complex

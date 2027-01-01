@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.EpiMono
-public import TauCeti.Geometry.Hodge.Orthogonal
+import TauCeti.Geometry.Hodge.EpiMono
+import TauCeti.Geometry.Hodge.Orthogonal
 public import TauCeti.Geometry.Hodge.Prod
 public import TauCeti.Geometry.Hodge.Retract
-public import TauCeti.Order.Atoms
+import TauCeti.Order.Atoms
 public import TauCeti.Order.SupIndep
 public import Mathlib.CategoryTheory.Simple
 

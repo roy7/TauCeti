@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Evaluation
 import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart quantizations between vector bundles on the Sobolev scale

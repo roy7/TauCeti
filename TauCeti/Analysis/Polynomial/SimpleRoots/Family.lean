@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Basic
-public import TauCeti.Topology.PiCurry.Analytic
+import TauCeti.Analysis.Polynomial.SimpleRoots.Basic
+import TauCeti.Topology.PiCurry.Analytic
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Analytic.Linear
+public import TauCeti.RingTheory.Polynomial.SymmetricPower
+public import TauCeti.Topology.PiCurry
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Analytic coordinate changes for families of simple roots

@@ -12,6 +12,8 @@ import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Complex.Wirtinger.RealBoundary.Reflection
 import TauCeti.Analysis.Sobolev.Local.Reflection.Odd
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The similarity principle up to a totally real boundary for a variable structure

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.OperatorIdeal.Nuclear.Basic
 public import TauCeti.Analysis.Normed.Operator.Nuclear
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Trace-class gauge bounded by the nuclear norm

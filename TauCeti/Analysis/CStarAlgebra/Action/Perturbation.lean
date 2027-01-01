@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.Generator.Basic
+import TauCeti.Analysis.CStarAlgebra.Action.Generator.Basic
 public import TauCeti.Analysis.CStarAlgebra.Action.Inner
 public import TauCeti.Analysis.CStarAlgebra.Action.Multiplier
 public import TauCeti.Analysis.ODE.DysonSeries
 import TauCeti.Analysis.Normed.Algebra.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # Bounded perturbations of C⋆-dynamics

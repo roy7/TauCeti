@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny.DualMeasure
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Chamber.Basic
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Chamber.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.MeasureTheory.Measure.WithDensity
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman density with a finite generic stabilizer

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
-public import TauCeti.Algebra.Category.ModuleCat.Invariants
-public import TauCeti.Algebra.Homology.Linear
+import TauCeti.Algebra.Category.ModuleCat.Invariants
+import TauCeti.Algebra.Homology.Linear
 public import TauCeti.AlgebraicTopology.Singular.EquivariantChains
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Representation
-public import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
 import TauCeti.RepresentationTheory.SignDet
 
 /-!

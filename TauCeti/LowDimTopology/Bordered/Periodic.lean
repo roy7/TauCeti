@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import TauCeti.LowDimTopology.Bordered.Domain
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The `α`-multiplicities detect the periodic domains of a bordered Heegaard diagram

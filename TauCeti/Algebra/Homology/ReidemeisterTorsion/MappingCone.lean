@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Homology
 public import TauCeti.Algebra.Homology.ModuleCat.HomotopyCofiber
-public import TauCeti.Algebra.Homology.ModuleCat.Shift.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Shift.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 import TauCeti.LinearAlgebra.Alternating.Append
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basis
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 /-!
 # Torsion of shifted complexes and of mapping cones

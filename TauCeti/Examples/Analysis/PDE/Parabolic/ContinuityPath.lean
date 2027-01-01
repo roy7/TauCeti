@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.SeparatedSolution
+import TauCeti.Analysis.PDE.Parabolic.Holder.SeparatedSolution
 import TauCeti.Analysis.InnerProductSpace.Laplacian.PlaneWave
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Separated solutions along the method-of-continuity path from `Δ` to `2 Δ`

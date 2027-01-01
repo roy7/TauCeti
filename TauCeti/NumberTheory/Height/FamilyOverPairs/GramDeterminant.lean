@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.GeometryOfNumbers.Covolume.Basic
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 import TauCeti.NumberTheory.Height.FamilyOverPairs.ProductFormula
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The product formula for covolume bounds

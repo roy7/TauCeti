@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.Center
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Principal
+import TauCeti.RingTheory.Idempotents.Primitive.Central
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Scalar extension of blocks

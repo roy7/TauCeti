@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusPerron
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Semisimple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusPerron
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Semisimple
+public import TauCeti.CategoryTheory.Semisimple.FrobeniusPerron
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Character
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
+public import TauCeti.CategoryTheory.Preadditive.Schur
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Pseudo-unitary fusion categories

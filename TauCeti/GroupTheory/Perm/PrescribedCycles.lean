@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.Perm.Cycle.Basic
 public import Mathlib.Order.Partition.Finpartition
 public import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.GroupTheory.Perm.FiberSubgroup
-import TauCeti.GroupTheory.Perm.Partition
+public import TauCeti.GroupTheory.Perm.Partition
 import TauCeti.Order.Partition.Finpartition
 import TauCeti.RepresentationTheory.Symmetric.ClassSize
 

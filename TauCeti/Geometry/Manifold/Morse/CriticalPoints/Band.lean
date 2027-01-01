@@ -11,6 +11,8 @@ import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Data.Set.Card
 import TauCeti.Topology.Instances.Real.SeparatingGrid
 import TauCeti.Topology.Order.Sublevel
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points in compact bands and critical-band cuts

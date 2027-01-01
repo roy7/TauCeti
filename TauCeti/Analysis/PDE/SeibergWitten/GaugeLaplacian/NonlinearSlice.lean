@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 public import TauCeti.Analysis.PDE.SeibergWitten.GaugeAction.Sobolev
 import TauCeti.Analysis.Calculus.LocalSlice
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local gauge slices of the Seiberg–Witten equations on Sobolev spaces

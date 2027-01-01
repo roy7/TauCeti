@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Primary
 public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Sextic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.CubicReciprocity
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
 
 /-!
 # The sextic symbol of four in the Eisenstein integers

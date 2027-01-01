@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Brauer.Compose
-public import TauCeti.Logic.Function.Iterate
+import TauCeti.Logic.Function.Iterate
 
 /-!
 # Stacking Brauer diagrams is associative

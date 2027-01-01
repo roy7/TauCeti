@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.GlueMorphisms
 public import TauCeti.Topology.Spectral.WLocal.Basic
 import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Sheaf
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections over split open covers of pre-adic spaces

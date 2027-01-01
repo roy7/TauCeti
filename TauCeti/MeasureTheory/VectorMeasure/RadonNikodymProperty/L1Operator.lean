@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.L1Space.RepresentableOperator
-public import TauCeti.MeasureTheory.Function.L1Space.VectorMeasure
+import TauCeti.MeasureTheory.Function.L1Space.VectorMeasure
 public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 import TauCeti.MeasureTheory.Function.Lp.InfiniteSum

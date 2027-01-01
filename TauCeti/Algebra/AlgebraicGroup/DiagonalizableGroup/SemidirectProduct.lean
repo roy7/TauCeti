@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semidirect
 public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.OneCocycle
-public import TauCeti.GroupTheory.CrossedCocycle.Splitting
+import TauCeti.GroupTheory.CrossedCocycle.Splitting
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.GroupTheory.GroupExtension.Splitting
 
 /-!
 # Sections of vector-group semidirect products by a diagonalizable group

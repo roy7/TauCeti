@@ -8,9 +8,10 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.Algebra.DirectSum.Component
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.GroupTheory.Perm.KoszulSign
 public import TauCeti.LinearAlgebra.PiTensorProduct.SignedDifferential
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
 
 /-!
 # Koszul-signed permutations of tensor factors

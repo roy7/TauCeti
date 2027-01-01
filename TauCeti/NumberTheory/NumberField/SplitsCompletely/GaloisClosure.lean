@@ -7,13 +7,18 @@ module
 
 public import Mathlib.FieldTheory.Normal.Closure
 public import Mathlib.RingTheory.Unramified.Locus
-public import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
 import Mathlib.NumberTheory.RamificationInertia.Unramified
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.RamificationInertia.Splitting
 import TauCeti.RingTheory.Ideal.PrimesOver.Transport
 import TauCeti.RingTheory.Unramified.AlgEquiv
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.RingTheory.Ideal.Int
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Complete splitting and unramifiedness in composita and Galois closures

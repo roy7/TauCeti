@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.Basic
 public import TauCeti.CategoryTheory.Monoidal.Braided.Centralizer
 public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Right
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 
 /-!
 # Local right modules in a braided monoidal category

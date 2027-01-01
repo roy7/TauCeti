@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.FiberProd
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Extension of a lift of the orthonormal frame bundle commutes with fibre products

@@ -5,13 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Fiber
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Fiber
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
 public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Hom.Fiber
-public import TauCeti.AlgebraicGeometry.LineBundle.Image
+import TauCeti.AlgebraicGeometry.LineBundle.Hom.Fiber
+import TauCeti.AlgebraicGeometry.LineBundle.Image
 import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Pullback
 import TauCeti.AlgebraicGeometry.LineBundle.Epimorphism
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
 
 /-!
 # Relative zero divisors of line-bundle functionals

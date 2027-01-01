@@ -18,6 +18,8 @@ import TauCeti.RepresentationTheory.Spin.Polarization.Split.Nondegenerate
 import TauCeti.RingTheory.Etale.QuadraticRoot
 import TauCeti.RingTheory.Localization.IntegerMultiple
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nondegenerate quadratic forms of even rank are split étale locally

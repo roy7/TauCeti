@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Topology.Category.BasedTopologicalSpace
 public import TauCeti.Topology.Category.TopPair.Quotient
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The cofiber sequence of a based pair

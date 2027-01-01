@@ -8,7 +8,11 @@ module
 import Mathlib.LinearAlgebra.Dimension.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.GroupTheory.Torsion.Basic
-public import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Fundamental systems of S-units

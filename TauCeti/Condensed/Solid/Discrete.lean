@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Condensed.Discrete.Characterization
-public import TauCeti.Condensed.Free
-public import TauCeti.Condensed.Solid
+import TauCeti.Condensed.Free
+import TauCeti.Condensed.Solid
 public import TauCeti.Condensed.Solid.Free
 public import TauCeti.Topology.DiscreteQuotient
 import TauCeti.Topology.LocallyConstant.Compact
 import TauCeti.Topology.LocallyConstant.Product
+import TauCeti.Topology.Category.Profinite.Extend
 
 /-!
 # Discrete condensed modules are solid

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.ODE.RungeKutta.ExplicitEuler
 public import TauCeti.Analysis.ODE.RungeKutta.Implicit.Midpoint
-public import TauCeti.Analysis.ODE.RungeKutta.Symplectic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
+import TauCeti.Analysis.ODE.RungeKutta.Symplectic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.Basic
 import TauCeti.Analysis.ODE.RungeKutta.Invariants
 import TauCeti.Examples.Analysis.ODE.RungeKutta.AlgebraicStability
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
 
 /-!
 # Examples: symplectic and non-symplectic Runge–Kutta methods

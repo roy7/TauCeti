@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Polynomial.CoeffList
 public import Mathlib.Data.List.Lex
 public import Mathlib.Order.Prod.Lex.Basic
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
-public import TauCeti.Algebra.Polynomial.Coeff.List
+import TauCeti.Algebra.Polynomial.Coeff.List
 public import TauCeti.NumberTheory.NumberField.Enumeration.DefiningPolys
 public import TauCeti.NumberTheory.NumberField.Enumeration.T2
 

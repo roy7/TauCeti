@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.Symmetric.Standard
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Regression examples: the ordinary characters of the blocks of `S₃` at `p = 2`

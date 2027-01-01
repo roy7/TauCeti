@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Decomposition
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Decomposition
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Pairing
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Pairing
-public import TauCeti.Algebra.NilHecke.Coinvariant.Dimension
+import TauCeti.Algebra.NilHecke.Coinvariant.Dimension
+public import TauCeti.QuantumGroups.QuantumInteger.Factorial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Quantum factorials in cyclotomic induction on projective classes

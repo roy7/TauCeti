@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Information
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.Information
-public import TauCeti.Probability.Ergodic.Maker
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Information
+import TauCeti.InformationTheory.CondExpPartitionEntropy.Information
+import TauCeti.Probability.Ergodic.Maker
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Ergodic.InvariantSigma
+public import TauCeti.InformationTheory.CondExpPartitionEntropy.SupInformation.Basic
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
+public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+public import Mathlib.Dynamics.Ergodic.Ergodic
 
 /-!
 # The Shannon–McMillan–Breiman theorem

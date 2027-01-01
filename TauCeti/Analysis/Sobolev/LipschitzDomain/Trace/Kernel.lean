@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.PartitionOfUnity
+import TauCeti.Analysis.Sobolev.LipschitzDomain.PartitionOfUnity
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Basic
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Functions of zero trace on a Lipschitz domain

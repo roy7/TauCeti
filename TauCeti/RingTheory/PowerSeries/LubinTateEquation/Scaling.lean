@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.LubinTateEquation.Basic
+import TauCeti.RingTheory.PowerSeries.LubinTateEquation.Basic
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+public import Mathlib.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
 
 /-!
 # Scaling a parameter in a Lubin–Tate equation

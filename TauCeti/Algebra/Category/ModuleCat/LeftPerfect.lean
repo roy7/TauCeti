@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Simple
+import TauCeti.Algebra.Category.ModuleCat.Simple
 public import TauCeti.RingTheory.Jacobson.LeftPerfect
 import TauCeti.RingTheory.Jacobson.Semiprimary
+public import Mathlib.CategoryTheory.Simple
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Simple quotients over left perfect rings

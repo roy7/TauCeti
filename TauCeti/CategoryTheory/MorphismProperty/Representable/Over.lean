@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Comma.Over
 public import TauCeti.CategoryTheory.Comma.Presheaf.OverYoneda
-public import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+public import Mathlib.CategoryTheory.MorphismProperty.Representable
 
 /-!
 # Relative representability over a base

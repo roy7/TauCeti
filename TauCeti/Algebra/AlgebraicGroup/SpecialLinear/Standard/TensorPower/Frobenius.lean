@@ -13,6 +13,7 @@ import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Constructions
 import TauCeti.CategoryTheory.Monoidal.Mono
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Frobenius twist of a tensor power of the standard representation of `SL₂`

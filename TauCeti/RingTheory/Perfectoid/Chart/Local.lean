@@ -12,6 +12,10 @@ import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.PowerSeries.Adic.Complete
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
 import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ring of a chart is complete local

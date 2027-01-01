@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.Polynomial.Basic
+import TauCeti.Algebra.NilHecke.Polynomial.Basic
 public import TauCeti.Algebra.NilHecke.Grading
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
+import TauCeti.RingTheory.MvPolynomial.Demazure.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded polynomial nilHecke module

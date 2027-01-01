@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Index
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Count.Support
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Monotone
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Counting Floer trajectories of index one in a closed symplectic manifold

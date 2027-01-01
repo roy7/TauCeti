@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Reorder
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Reorder
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Basic
+public import TauCeti.Data.List.OneDegenerateOrder
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 
 /-!
 # The characteristic polynomial of a Coxeter element does not depend on the ordering

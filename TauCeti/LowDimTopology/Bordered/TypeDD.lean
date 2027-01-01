@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeD
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Type `DD` structures and exterior tensor products of type `D` structures

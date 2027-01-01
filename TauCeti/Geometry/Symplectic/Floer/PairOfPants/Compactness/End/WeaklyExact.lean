@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.WeaklyExact
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Breaking
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Breaking
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Breaking along an end of the pair of pants in a closed weakly exact manifold

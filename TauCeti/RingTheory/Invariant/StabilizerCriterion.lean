@@ -7,10 +7,11 @@ module
 
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
-public import TauCeti.RingTheory.Invariant.Etale
+import TauCeti.RingTheory.Invariant.Etale
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.RingTheory.Ideal.Inertia
 import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
+public import Mathlib.RingTheory.Etale.Locus
 
 /-!
 # The stabilizer criterion for étaleness over a normal domain

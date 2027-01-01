@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Boundary
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Basic
+import TauCeti.Geometry.Convex.PolyhedralCochain.Subdivision.Basic
 import TauCeti.Analysis.Convex.Exposed.Separation
 
 /-!

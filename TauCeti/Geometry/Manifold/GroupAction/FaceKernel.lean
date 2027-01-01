@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.GroupAction.FaceKernel
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Geometry.Manifold.GroupAction.Straightening
 import TauCeti.Topology.OpenPartialHomeomorph.CornerFace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Faces detect the ineffective kernel of a finite smooth action

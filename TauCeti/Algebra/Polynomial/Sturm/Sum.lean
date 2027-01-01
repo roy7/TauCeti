@@ -6,7 +6,12 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.Local
-public import TauCeti.Data.Finset.Jumps
+import TauCeti.Data.Finset.Jumps
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Polynomial.Roots
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Signed root sums for alternating Sturm chains
 

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.PermutationOrbit
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.Convex.PermutationOrbit
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 
 import TauCeti.Analysis.Convex.Majorization
 import TauCeti.Analysis.InnerProductSpace.Positive.Superadditive
+public import Mathlib.Analysis.InnerProductSpace.Positive
 
 /-!
 # Rotfel'd–Thompson majorization for positive semidefinite sums

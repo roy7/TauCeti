@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Remainder
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Remainder
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.SpecialFunctions.Integrals.StretchedExponential
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.SummatoryTail
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.NumberTheory.Chebyshev
 
 /-!
 # Transfer from twisted prime sums to first Riesz remainders

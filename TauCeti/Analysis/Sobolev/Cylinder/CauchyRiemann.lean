@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.RealCoordinates
-public import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.RealCoordinates
+import TauCeti.Analysis.Sobolev.Cylinder.WeakDeriv
+import TauCeti.Analysis.Sobolev.Cylinder.Periodization
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regularity of `W^{1,p}` solutions of Cauchy–Riemann equations on the cylinder

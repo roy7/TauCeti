@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.NullFamily
-public import TauCeti.Analysis.Normed.Operator.Surjective
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Analysis.Normed.Operator.Surjective
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Triangular perturbations of the identity of `C₀(ℕ, E)`

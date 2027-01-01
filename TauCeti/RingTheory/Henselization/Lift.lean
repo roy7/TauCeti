@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Henselian
 public import TauCeti.RingTheory.Henselization.Algebra
 import TauCeti.RingTheory.Henselization.Jacobson
 import TauCeti.RingTheory.Henselization.Section
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The universal property of the henselization of a pair

@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
 public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
 import TauCeti.Geometry.Manifold.Complex.HessianEquation.Uniqueness
 import Mathlib.Topology.Separation.Connected
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The kernel of the complex Laplacian

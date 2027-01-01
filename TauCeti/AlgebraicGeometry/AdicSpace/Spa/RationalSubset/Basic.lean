@@ -8,6 +8,8 @@ module
 import TauCeti.RingTheory.Valuation.SpanPow
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Presentation
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Rational subsets of the adic spectrum

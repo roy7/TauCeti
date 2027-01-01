@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.Complex.SolutionGerm
-public import TauCeti.Analysis.Complex.Conformal.GlobalBranch
+import TauCeti.Analysis.Complex.Conformal.GlobalBranch
 import TauCeti.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.ODE.Complex.MeromorphicBasis
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Complex.Conformal.Continuation.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Continuation of solutions of complex linear differential equations

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.RoughPath.Sewing.Control
+import TauCeti.Analysis.RoughPath.Sewing.Control
 public import TauCeti.Analysis.RoughPath.YoungIntegral.Basic
+public import TauCeti.Analysis.RoughPath.Control
 
 /-!
 # The Young–Loève estimate with controls

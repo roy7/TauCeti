@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.DifferenceEquation
-public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Horizontal.Matrix
+import TauCeti.Algebra.DualNumber.DifferenceEquation
+import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Horizontal.Matrix
+public import TauCeti.RingTheory.LaurentSeries.Matrix
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Horizontal
+public import TauCeti.Algebra.DualNumber.Map
+public import TauCeti.Algebra.DualNumber.Basic
 
 /-!
 # Square-zero deformations of the trivial difference system

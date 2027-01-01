@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.IsoInserter
+import Mathlib.Tactic.SetLike
 
 /-!
 # A 2-fibre product as a base change of the diagonal

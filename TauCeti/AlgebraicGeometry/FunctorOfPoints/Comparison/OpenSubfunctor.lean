@@ -7,12 +7,13 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Composition
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Composition
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.ResidueField
-public import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
-public import TauCeti.AlgebraicGeometry.Over.Opens
-public import TauCeti.RingTheory.Spectrum.Prime.BasicOpenCover
-public import TauCeti.RingTheory.Spectrum.Prime.RingHom
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import TauCeti.AlgebraicGeometry.Over.Opens
+import TauCeti.RingTheory.Spectrum.Prime.BasicOpenCover
+import TauCeti.RingTheory.Spectrum.Prime.RingHom
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Opens of an LRS-scheme are open subfunctors of its points functor

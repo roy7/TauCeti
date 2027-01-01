@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 public import TauCeti.RingTheory.WittVector.GaussValuation
 public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.Basic
-public import TauCeti.RingTheory.WittVector.Ramified.PTypical
+import TauCeti.RingTheory.WittVector.Ramified.PTypical
 
 /-!
 # Gauss norms on ramified and on `p`-typical Witt vectors

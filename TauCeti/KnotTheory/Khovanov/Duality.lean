@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
-public import TauCeti.Algebra.Homology.LinearHomComplex.Single
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Dimension
+import TauCeti.Algebra.Homology.LinearHomComplex.Single
 public import TauCeti.KnotTheory.Khovanov.Homology
 public import TauCeti.KnotTheory.Khovanov.Mirror
 import Mathlib.Algebra.Category.ModuleCat.Injective
+import TauCeti.Algebra.Homology.Split
+public import TauCeti.Algebra.Homology.Boundaries
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Duality of Khovanov homology under mirroring

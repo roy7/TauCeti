@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Surface.Puncture.Permutation
-public import TauCeti.Topology.Homotopy.Isotopy.Interior
+import TauCeti.Topology.Homotopy.Isotopy.Interior
 
 /-!
 # Every permutation of the punctures of a surface is realized

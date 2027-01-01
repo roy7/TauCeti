@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.GrassmannBundle.Basic
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Maps of Grassmann bundles induced by fibrewise linear isometries

@@ -8,12 +8,15 @@ module
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
 public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
-import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Topology.IsLocalHomeomorph.PuncturedNhds
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Functions on a complex torus and their pullbacks to `ℂ`

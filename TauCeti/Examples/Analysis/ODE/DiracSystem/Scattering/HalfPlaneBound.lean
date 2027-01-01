@@ -9,6 +9,8 @@ public import TauCeti.Analysis.ODE.DiracSystem.Scattering.TransmissionLimit
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.Constant
 import TauCeti.Analysis.ODE.DiracSystem.Scattering.RealPotential.Basic
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks: the half-plane bound for the indicator potential `1_[0, T]`

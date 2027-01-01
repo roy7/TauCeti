@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.FrameGram
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bessel frame Gram fibers

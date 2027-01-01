@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
 -- Non-public: the Giry-measurability of a pushforward is used only inside the proofs below.
 import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # Maps of conditionally i.i.d. families

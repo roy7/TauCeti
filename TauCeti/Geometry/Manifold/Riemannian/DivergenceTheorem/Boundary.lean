@@ -10,6 +10,7 @@ import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.Riemannian.Boundary.Flux
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Integration
 import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The divergence theorem on a Riemannian manifold with boundary

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Prod
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.ModeSobolev
 import Mathlib.Analysis.Normed.Operator.Prod
@@ -13,6 +13,7 @@ import TauCeti.Data.SignType.Basic
 import TauCeti.LinearAlgebra.LinearMap.RegularRestriction
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-torus operator on maps periodic along the circle factor

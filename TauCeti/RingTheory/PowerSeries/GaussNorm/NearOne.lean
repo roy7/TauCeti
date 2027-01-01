@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.GaussNorm
 import Mathlib.RingTheory.Polynomial.GaussNorm
+import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restricted series close to `1`

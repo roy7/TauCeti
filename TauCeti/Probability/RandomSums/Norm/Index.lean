@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.RandomSums.Norm
 import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Reindexing and zero padding of random sums

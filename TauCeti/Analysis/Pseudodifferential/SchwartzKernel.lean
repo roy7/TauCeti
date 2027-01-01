@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Pushforward
-public import TauCeti.Analysis.Distribution.SchwartzKernel.Operations
-public import TauCeti.Analysis.Distribution.TestFunction.Schwartz
+import TauCeti.Analysis.Distribution.Pushforward
+import TauCeti.Analysis.Distribution.SchwartzKernel.Operations
+import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 public import TauCeti.Analysis.Pseudodifferential.OffDiagonalKernel
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
-public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Map
+import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
+import TauCeti.Analysis.Pseudodifferential.Symbol.Map
 public import TauCeti.Topology.Sets.Opens.Prod
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.TensorDensity
 import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+public import TauCeti.Analysis.Distribution.Restriction
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # The Schwartz kernel of a pseudodifferential operator

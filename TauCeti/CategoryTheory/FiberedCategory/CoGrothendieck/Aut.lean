@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Subgroup.Ker
 public import Mathlib.GroupTheory.Subgroup.Center
-public import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Endomorphism
 public import TauCeti.CategoryTheory.FiberedCategory.CoGrothendieck.Map
 
 /-!

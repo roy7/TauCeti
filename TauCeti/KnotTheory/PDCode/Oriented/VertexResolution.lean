@@ -9,6 +9,9 @@ public import TauCeti.KnotTheory.PDCode.Oriented.Component
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Seifert
 public import TauCeti.KnotTheory.PDCode.VertexResolution
 import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Orientations and component counts of crossing resolutions

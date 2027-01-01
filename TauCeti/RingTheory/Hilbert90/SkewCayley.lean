@@ -9,13 +9,15 @@ public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.RingTheory.AdjoinRoot
 public import TauCeti.Algebra.Star.RootQuotient
 public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Hilbert90.Profinite
+import TauCeti.RingTheory.Hilbert90.Profinite
 
 import TauCeti.Algebra.Polynomial.Star
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Comp
 import TauCeti.LinearAlgebra.Charpoly.CoprimeFactor
 import TauCeti.LinearAlgebra.Matrix.Charpoly.ConjTranspose
 import TauCeti.RingTheory.AdjoinRoot.Automorphism
+public import TauCeti.RingTheory.Hilbert90.TameLevel
+public import TauCeti.RingTheory.ProfiniteRing
 
 /-!
 # Skew-Cayley lifts and twisted norm splittings over profinite star rings

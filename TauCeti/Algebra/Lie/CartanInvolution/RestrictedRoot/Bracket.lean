@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Sl2
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Regular
 import TauCeti.Algebra.Lie.CartanInvolution.Spectral
 import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
 import TauCeti.Order.SupIndep
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Brackets of restricted root spaces and subalgebras containing the centralizer of `𝔞`

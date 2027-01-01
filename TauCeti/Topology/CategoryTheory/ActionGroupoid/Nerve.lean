@@ -8,6 +8,11 @@ module
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Nerve
 public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
 public import TauCeti.Topology.CategoryTheory.CoarseSpace
+import TauCeti.Order.Fin.Induction
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The topological nerve and classifying space of an action groupoid

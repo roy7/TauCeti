@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.MaassForms.Fourier.Mode
+import TauCeti.NumberTheory.MaassForms.Fourier.Mode
 public import TauCeti.NumberTheory.MaassForms.SpectralParameter
 import TauCeti.Analysis.ODE.SecondOrder.CauchyEuler
+public import TauCeti.NumberTheory.MaassForms.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The constant term of a Maass form

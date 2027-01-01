@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorK.Homogeneous
+import TauCeti.RingTheory.MilnorK.Homogeneous
 public import TauCeti.RingTheory.MilnorK.PolynomialFiltration.Basic
 public import TauCeti.RingTheory.MilnorK.RatFunc
 import Mathlib.FieldTheory.RatFunc.AsPolynomial

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 public import Mathlib.CategoryTheory.Groupoid
-public import TauCeti.CategoryTheory.FiberedCategory.Fiber
-public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
+import TauCeti.CategoryTheory.FiberedCategory.Fiber
+import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
 import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
+public import Mathlib.CategoryTheory.FiberedCategory.Fiber
+public import Mathlib.CategoryTheory.Comma.Over.Basic
 
 /-!
 # Categories fibred in groupoids

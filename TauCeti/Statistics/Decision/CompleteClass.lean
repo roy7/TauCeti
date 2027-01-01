@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Statistics.Decision.Criteria
+import TauCeti.Statistics.Decision.Criteria
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.LinearAlgebra.Pi
+public import Mathlib.Analysis.Convex.Basic
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Complete classes for finite parameter sets

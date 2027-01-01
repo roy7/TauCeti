@@ -8,6 +8,7 @@ module
 public import TauCeti.Statistics.Nonparametric.GoodnessOfFit
 import TauCeti.Algebra.BigOperators.Fin.IncreasingPairs
 import TauCeti.Probability.Distributions.Uniform.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # The order-statistic formula for the Cramér–von Mises statistic

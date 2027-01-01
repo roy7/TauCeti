@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.UnderlyingAbelian
-public import TauCeti.Topology.Sheaves.Flasque.Module
+import TauCeti.Topology.Sheaves.Flasque.Module
 import Mathlib.Algebra.FiveLemma
+public import TauCeti.Topology.Sheaves.SupportedCohomology.Module
+import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Cohomology with supports of a sheaf of modules and of its underlying abelian sheaf

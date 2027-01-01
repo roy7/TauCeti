@@ -8,6 +8,8 @@ module
 public import Mathlib.Data.Rat.Lemmas
 public import Mathlib.Data.PNat.Defs
 public import TauCeti.Combinatorics.PermutationTriple.CycleData
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Orders and geometry types of permutation triples

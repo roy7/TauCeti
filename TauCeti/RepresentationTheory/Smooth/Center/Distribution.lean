@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Center.Basic
-public import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
+import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
 public import TauCeti.RepresentationTheory.Smooth.Hecke.Action
 public import TauCeti.Topology.LocallyConstant.Distribution.Basic
+import TauCeti.CategoryTheory.Center.Linear
 
 /-!
 # The smooth centre as invariant distributions

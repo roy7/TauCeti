@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
-public import TauCeti.Geometry.Manifold.Measure.Differentiable
-public import TauCeti.Geometry.Manifold.Riemannian.Invariant
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
+import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
+import TauCeti.Geometry.Manifold.Measure.Differentiable
+import TauCeti.Geometry.Manifold.Riemannian.Invariant
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
 import TauCeti.GroupTheory.GroupAction.FixedPoints
+public import TauCeti.Geometry.Manifold.Measure
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Fixed sets of isometries are null or have interior

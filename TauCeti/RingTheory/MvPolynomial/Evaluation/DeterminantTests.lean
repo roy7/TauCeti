@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.BlockDet
+import TauCeti.RingTheory.MvPolynomial.Evaluation.BlockDet
 public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DetConjLinear
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.LinearAlgebra.Matrix.StdBasis
+public import TauCeti.LinearAlgebra.Determinant.Block
 
 /-!
 # Degree bounds for determinant tests

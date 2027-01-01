@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Add
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Degree
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Add
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 -- Proof-only: `monicity!` and `field_simp`.
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.FieldSimp
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # The degree is a quadratic form

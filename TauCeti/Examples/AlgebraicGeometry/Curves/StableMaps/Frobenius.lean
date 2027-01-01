@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.DualNumber.Basic
 public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.PointedPrestable
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Automorphism
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.FrobeniusEndomorphism
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.FrobeniusEndomorphism
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Translation
 public import TauCeti.Examples.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The relative Frobenius of the projective line: stable, rigid, with infinitesimal automorphisms

@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
 import TauCeti.Analysis.Complex.Conformal.LocalIndex
 import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.MeasureTheory.Function.RankOne
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.RegularValue
 
 /-!
 # Zeros of nearly holomorphic maps

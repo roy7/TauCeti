@@ -9,9 +9,11 @@ public import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit
 public import TauCeti.GroupTheory.SurfaceGroup.Free
 public import TauCeti.GroupTheory.SurfaceGroup.PureMappingClass
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Dihedral
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
+import TauCeti.RepresentationTheory.Irreducible.Absolute.OfGL
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.GroupTheory.OrderOfElement.InfiniteOrder
+public import TauCeti.RepresentationTheory.OfGL
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
 
 /-!
 # Dihedral representations of punctured torus groups

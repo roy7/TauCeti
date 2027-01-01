@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Hierarchy.Closure
-public import TauCeti.Computability.Hierarchy.One
-public import TauCeti.Computability.Jump.Iterate
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.Jump.Iterate
 import TauCeti.Computability.SingleOracle.Primrec
+public import TauCeti.Computability.Hierarchy.Basic
+public import TauCeti.Computability.Jump.Basic
+import TauCeti.Computability.Primrec.FiniteSet
 
 /-!
 # Relativized Post's theorem and strictness of the arithmetical hierarchy

@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Cauchy.Affine
+import TauCeti.Probability.Distributions.Cauchy.Affine
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
+public import Mathlib.Probability.Distributions.Cauchy
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weak continuity of Cauchy laws

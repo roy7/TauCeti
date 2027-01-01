@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocallyPrincipal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The sheaf of a sum of Weil divisors

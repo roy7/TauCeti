@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.Twist
+import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence.Twist
 public import TauCeti.Algebra.Lie.Current.CompletedCoordinateAction
 public import TauCeti.Algebra.Lie.Current.CompletedModules
+public import TauCeti.Algebra.Category.ModuleCat.Twist
 
 /-!
 # Twisting smooth modules over the completed enveloping algebra

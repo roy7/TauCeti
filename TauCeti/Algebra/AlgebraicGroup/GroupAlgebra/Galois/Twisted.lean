@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Defs
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Defs
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Invariants
 public import TauCeti.Algebra.MonoidAlgebra.CharacterTwist
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
-public import TauCeti.RepresentationTheory.GaloisDescent.FixedSubalgebra
-public import TauCeti.RingTheory.Invariant.Basic
-public import TauCeti.RingTheory.Invariant.FixedSubalgebra
+import TauCeti.RepresentationTheory.GaloisDescent.FixedSubalgebra
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.FixedSubalgebra
 
 /-!
 # Galois actions on a group algebra twisted by a crossed cocycle

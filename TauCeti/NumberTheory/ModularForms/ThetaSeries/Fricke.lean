@@ -8,8 +8,11 @@ module
 public import TauCeti.Algebra.Module.ZLattice.Scaling
 public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.GeneralLevel
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
+import TauCeti.NumberTheory.ModularForms.Fricke.CharacterSpace
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Theta series under the Fricke matrix

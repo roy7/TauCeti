@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Corners.Support
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Collar
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Collar
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.FundamentalClass
 import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Interior
 
 /-!
 # The twisted fundamental class of a manifold with boundary

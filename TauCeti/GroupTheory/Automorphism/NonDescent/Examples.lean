@@ -7,7 +7,8 @@ module
 
 public import Mathlib.GroupTheory.FreeGroup.Basic
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.GroupTheory.Automorphism.NonDescent
+import TauCeti.GroupTheory.Automorphism.NonDescent
+public import TauCeti.GroupTheory.Automorphism.Outer.Basic
 
 /-!
 # Non-descent for the free group on two generators and `S₃`

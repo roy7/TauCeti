@@ -12,6 +12,7 @@ import TauCeti.Dynamics.Flow.Diffeomorph
 import TauCeti.Geometry.Manifold.Diffeomorph.Family
 import TauCeti.Geometry.Manifold.Flow.ChartContraction
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrTarget
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Tubes around continuous paths

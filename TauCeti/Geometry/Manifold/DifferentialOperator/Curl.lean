@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
 public import TauCeti.Geometry.Manifold.Riemannian.Curl
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Specializations
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The curl as a differential operator on one-forms

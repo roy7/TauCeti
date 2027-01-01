@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap.Boundary
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic bootstrapping on a strip with totally real boundary conditions on both edges

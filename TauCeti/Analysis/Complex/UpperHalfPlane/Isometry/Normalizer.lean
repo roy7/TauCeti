@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Quotient
-public import TauCeti.Topology.MetricSpace.Orbit.Normalizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Quotient
+import TauCeti.Topology.MetricSpace.Orbit.Normalizer
+public import TauCeti.Topology.MetricSpace.Orbit.Quotient
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ProjGenLinGroup
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalizers and isometries of hyperbolic quotients

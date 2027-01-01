@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Function.UniformIntegrable
 import TauCeti.MeasureTheory.VectorMeasure.Basic
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.L1Operator
 import TauCeti.Probability.Martingale.Convergence
+import TauCeti.MeasureTheory.Function.L1Space.VectorMeasure
 
 /-!
 # Dyadic martingales of vector measures and the Radon–Nikodým property

@@ -9,6 +9,10 @@ public import TauCeti.Probability.Distributions.Wishart.Basic
 
 import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Rank
 import TauCeti.Probability.Distributions.MatrixNormal.Rank
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Almost-sure rank of Gaussian-Gram Wishart matrices

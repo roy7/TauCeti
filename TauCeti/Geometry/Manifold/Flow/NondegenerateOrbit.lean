@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Return.FixedPoint
+import TauCeti.Geometry.Manifold.Flow.Return.FixedPoint
 import TauCeti.Dynamics.Flow.PeriodBound
 import TauCeti.Geometry.Manifold.Flow.LeastPeriod
 import TauCeti.Geometry.Manifold.Flow.Persistence
 import TauCeti.Geometry.Manifold.Flow.RestPoint
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegenerate closed orbits are isolated

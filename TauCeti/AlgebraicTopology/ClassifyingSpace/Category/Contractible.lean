@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Basic
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Op
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Properties
 import TauCeti.AlgebraicTopology.Homotopy.Whitehead
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.CostructuredArrow
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.CWComplex
 import TauCeti.AlgebraicTopology.SimplicialSet.Realization.FilteredColimit
 import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Colimit
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
 
 /-!
 # Filtered categories have contractible classifying spaces

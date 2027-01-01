@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.NilCoxeter.Skew
+import TauCeti.GroupTheory.Coxeter.NilCoxeter.Skew
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-public import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+public import Mathlib.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.GroupTheory.GroupAction.Ring
+public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 
 /-!
 # The nilCoxeter algebra

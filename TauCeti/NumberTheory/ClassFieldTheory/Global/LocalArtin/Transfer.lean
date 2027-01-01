@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Abelianization.Transfer
+import TauCeti.GroupTheory.Abelianization.Transfer
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Frobenius
 import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
@@ -19,6 +19,10 @@ import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Decomposit
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
 import TauCeti.RingTheory.Ideal.PrimesOver
 import TauCeti.RingTheory.IsGaloisGroup.Dedekind
+import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
+import TauCeti.NumberTheory.NumberField.Frobenius
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Transfer functoriality of the global Artin map in the ground field

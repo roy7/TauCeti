@@ -8,9 +8,10 @@ module
 public import TauCeti.LowDimTopology.Surface.Basic
 public import TauCeti.Topology.Homotopy.Isotopy.FinitePunctures
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Relative
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Subdomain
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Subdomain
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
 import TauCeti.Geometry.Manifold.Boundary.PunctureBasis
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundamentalClass
 
 /-!
 # Orientation-preserving mapping classes of punctured surfaces

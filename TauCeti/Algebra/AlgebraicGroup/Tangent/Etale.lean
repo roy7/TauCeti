@@ -5,16 +5,24 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
-public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.TrivialIdentity
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.TrivialIdentity
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 import Mathlib.Algebra.Field.ULift
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.RingTheory.Ideal.Pure
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import Mathlib.RingTheory.Etale.Descent
+import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+public import TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Étale affine groups and their Lie algebras

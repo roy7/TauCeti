@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Transversal
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Transversal
 import all TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Order.Graph
 import TauCeti.GroupTheory.Perm.InvariantRelation.BitMask
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Basic
 
 /-!
 # The order of the permutation model of the Fischer group `Fi₂₂`

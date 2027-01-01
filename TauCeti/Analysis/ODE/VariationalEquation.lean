@@ -12,6 +12,8 @@ import Mathlib.Analysis.Calculus.FDeriv.Partial
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.ODE.Gronwall.TwoSided
 import TauCeti.Analysis.ODE.Propagator.ParameterContinuity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The variational equation of a nonautonomous flow

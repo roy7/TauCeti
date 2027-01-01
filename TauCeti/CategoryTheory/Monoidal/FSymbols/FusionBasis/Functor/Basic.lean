@@ -6,8 +6,10 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
-public import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Monoidal.Linear
 import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
+public import TauCeti.CategoryTheory.Linear.FullyFaithful
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transport of normalized fusion bases

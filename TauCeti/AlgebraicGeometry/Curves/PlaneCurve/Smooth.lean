@@ -7,9 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.PlaneCurve.Basic
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
-public import TauCeti.RingTheory.Smooth.Hypersurface
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.RingTheory.Smooth.Hypersurface
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+public import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Smooth projective plane curves

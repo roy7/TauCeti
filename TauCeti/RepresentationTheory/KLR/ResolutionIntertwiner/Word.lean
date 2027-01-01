@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Adjacent
+import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Adjacent
 import TauCeti.Data.Fin.Mk
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Locality
+public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Basic
+public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The reverse cyclotomic resolution word

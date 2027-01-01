@@ -12,6 +12,7 @@ public import TauCeti.Order.Peck.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Lie.Sl2.Lefschetz
 import TauCeti.Order.Peck.Stanley
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Proctor structures

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Legwise
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fusing two legs along a subgroup of index two

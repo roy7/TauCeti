@@ -7,7 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Dagger.SignedCup
 public import TauCeti.CategoryTheory.Dagger.UnitaryDual
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.SelfDuality
+import TauCeti.CategoryTheory.Monoidal.Pivotal.SelfDuality
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The sign of an isomorphism to the right dual

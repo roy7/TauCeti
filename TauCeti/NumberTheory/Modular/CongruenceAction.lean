@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.Modular.Level
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Combinatorics.PermutationTriple.Decidable
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Congruence subgroups through their coset actions

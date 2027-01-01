@@ -6,6 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Geometric.Integral
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Integral geometric realizations in rank one and two

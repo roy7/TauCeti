@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Error
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
 
 /-!
 # The ends of a solution of the associativity family solve the end equations

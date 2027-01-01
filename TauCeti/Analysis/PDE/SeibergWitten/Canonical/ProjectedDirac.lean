@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Dirac
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Dirac
 import Mathlib.Tactic.NormNum.RealSqrt
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Symplectic.Complex.ZeroOneCovector
 import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The projected Dirac equation bounds `∂bar_a α`

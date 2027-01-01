@@ -14,6 +14,7 @@ import TauCeti.Analysis.Asymptotics.DiscreteVolterra
 import TauCeti.Analysis.PSeries
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Recessive solutions of second-order linear difference equations

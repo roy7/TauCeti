@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 import TauCeti.Algebra.Ring.TwoPowMulThreePow
 import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # The Weierstrass invariant algebra away from 6

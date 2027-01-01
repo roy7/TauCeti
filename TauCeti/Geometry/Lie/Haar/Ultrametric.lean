@@ -12,7 +12,7 @@ public import TauCeti.Geometry.Lie.Tangent.Differential
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Normed.Group.Ultra
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
 import TauCeti.MeasureTheory.Function.Jacobian.Ultrametric
 import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar

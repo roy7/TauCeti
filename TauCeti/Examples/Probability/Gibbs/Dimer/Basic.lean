@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Examples.Combinatorics.SimpleGraph.Matching.Dimer
 public import TauCeti.Probability.Gibbs.Dimer.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the dimer specification and dimer Gibbs measures

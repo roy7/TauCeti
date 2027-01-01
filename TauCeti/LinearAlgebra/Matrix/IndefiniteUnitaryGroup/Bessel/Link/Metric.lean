@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
-public import TauCeti.Data.Matrix.Mul
-public import TauCeti.LinearAlgebra.Matrix.ConjTranspose
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
-public import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
-public import TauCeti.LinearAlgebra.Matrix.PosDef.Smul
-public import TauCeti.LinearAlgebra.Matrix.Range
+import TauCeti.Data.Matrix.Mul
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Smul
+import TauCeti.LinearAlgebra.Matrix.Range
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.SplitGram
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The link metric

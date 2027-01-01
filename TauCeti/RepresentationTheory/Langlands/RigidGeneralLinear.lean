@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import TauCeti.Topology.Algebra.Group.Connected
 import Mathlib.Analysis.Complex.Convex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rigid centralizers for general linear parameters with scalar centralizer

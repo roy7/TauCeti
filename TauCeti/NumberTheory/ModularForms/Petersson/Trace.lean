@@ -10,6 +10,10 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
 public import TauCeti.NumberTheory.ModularForms.Petersson.FiniteIndex
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+import TauCeti.NumberTheory.ModularForms.WithCenter
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # The Petersson adjoint of the trace and of the double coset operators

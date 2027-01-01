@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Coupling
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+public import TauCeti.Analysis.PDE.Vortex.Symmetry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Translations and rotations of the moduli space of framed plane vortices

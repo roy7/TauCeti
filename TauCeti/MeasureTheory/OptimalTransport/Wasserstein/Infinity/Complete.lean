@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Complete
-public import TauCeti.MeasureTheory.OptimalTransport.Chain
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
+import TauCeti.MeasureTheory.Function.Lp.Complete
+import TauCeti.MeasureTheory.OptimalTransport.Chain
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 
 /-!
 # Chains of laws with summable `W_∞` jumps

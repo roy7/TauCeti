@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Compact
-public import TauCeti.Analysis.Normed.Module.Complexification.Supremum
+import TauCeti.Analysis.Normed.Module.Complexification.Supremum
 public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
 import TauCeti.Topology.ContinuousMap.Ordered
+public import TauCeti.Analysis.Normed.Module.Complexification
 
 /-!
 # The complexification of `C(K, ℝ)`

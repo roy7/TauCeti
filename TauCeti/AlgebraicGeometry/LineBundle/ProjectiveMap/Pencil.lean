@@ -7,6 +7,7 @@ module
 import TauCeti.Order.CompleteLattice.Basic
 
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Point
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.LinearEquation
 
 /-!
 # Pencils of sections of a line bundle

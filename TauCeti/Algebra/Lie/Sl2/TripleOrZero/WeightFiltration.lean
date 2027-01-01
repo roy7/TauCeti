@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.LinearAlgebra.LinearIndependent.SpanEq
+import TauCeti.LinearAlgebra.Eigenspace.ZeroEndomorphism
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
 
 /-!
 # The increasing weight filtration of a zero-inclusive triple

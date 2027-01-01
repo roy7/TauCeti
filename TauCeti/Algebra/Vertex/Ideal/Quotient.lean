@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Ideal.Basic
 public import TauCeti.Algebra.Vertex.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Quotients of formal vertex algebras by ideals

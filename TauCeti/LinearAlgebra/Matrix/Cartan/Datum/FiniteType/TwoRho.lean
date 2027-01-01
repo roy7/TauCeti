@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.LongestElement
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Symmetrizer
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Symmetrizer
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.TwoRho
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.WeightForm.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.LinearAlgebra.RootSystem.Symmetrizer
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The coweight representing twice the Weyl vector in finite type

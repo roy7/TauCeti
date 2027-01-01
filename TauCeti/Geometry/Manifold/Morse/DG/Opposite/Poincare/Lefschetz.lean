@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Duality
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel
+import TauCeti.Algebra.Homology.DG.Twisted.Shift
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Chain-level Poincaré–Lefschetz duality for sublevels in DG Morse homology

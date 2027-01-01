@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Optimization.ProximalGradient
-public import TauCeti.Analysis.Optimization.ProximalMap.SoftThreshold
-public import TauCeti.Analysis.Optimization.LeastSquares
+import TauCeti.Analysis.Optimization.ProximalMap.SoftThreshold
+import TauCeti.Analysis.Optimization.LeastSquares
+public import TauCeti.Analysis.SpecialFunctions.SoftThreshold
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Explicit proximal gradient steps for quadratic objectives

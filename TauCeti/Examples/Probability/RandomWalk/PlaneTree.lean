@@ -10,6 +10,8 @@ public import TauCeti.Probability.GaltonWatson.ConditionedTree
 import TauCeti.Combinatorics.Tree.Plane.Enumeration
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.RandomWalk.Endpoints
+public import Mathlib.Data.Int.Notation
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples: the simple random walk and the contours of plane trees

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.RademacherLocalization
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.RademacherLocalization
 import TauCeti.Analysis.Fourier.Multiplier.Limit
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.Topology.Order.IsLUB
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Randomized localization on open frequency bands

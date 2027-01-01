@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
-public import TauCeti.Geometry.Contact.Sphere
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.Geometry.Contact.Sphere
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
-public import TauCeti.Geometry.Symplectic.Complex.CoordinateSpace
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Shriek
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Symplectic.Complex.CoordinateSpace
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Shriek
+import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Thom
+public import TauCeti.Geometry.Manifold.FiberBundle.ChartedSpaceProd
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Subdomain
+public import TauCeti.AlgebraicTopology.Cohomology.Shriek.Lefschetz
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Example: a codisc tube in `T*S³` missing the zero section

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.OrthogonalSum
 import Mathlib.MeasureTheory.Integral.Prod
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 
 /-!
 # The identity term in a deep-level period

@@ -11,6 +11,7 @@ public import TauCeti.Probability.Process.Filtration.NullAugmentation
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Process.Filtration.RightCont
 
 /-!
 # Natural filtrations, deterministic translation and future increments

@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pushforward.Close
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.ProperPushforward
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Pullback
 public import TauCeti.Topology.Maps.Proper.CompactlyGenerated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Functoriality of pullback and pushforward in the normal topologies

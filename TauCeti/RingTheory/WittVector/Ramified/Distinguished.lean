@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Ramified.Jacobson
+import TauCeti.RingTheory.WittVector.Ramified.Jacobson
 public import TauCeti.RingTheory.WittVector.Ramified.Uniformizer
 
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Basic
+public import TauCeti.RingTheory.WittVector.Ramified.Teichmuller
 
 /-!
 # Distinguished elements of ramified Witt vectors

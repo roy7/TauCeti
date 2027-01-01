@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.Algebra.Homology.Ext.Realization
 import TauCeti.CategoryTheory.Abelian.Exact
 import TauCeti.CategoryTheory.Preadditive.OverAut
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 
 /-!
 # Extensions and lifts along a square-zero thickening

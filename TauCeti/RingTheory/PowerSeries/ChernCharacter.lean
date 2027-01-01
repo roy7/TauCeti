@@ -12,6 +12,9 @@ import Mathlib.Algebra.Module.Rat
 import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Elementary
 import TauCeti.RingTheory.PowerSeries.Derivative
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Chern character polynomials

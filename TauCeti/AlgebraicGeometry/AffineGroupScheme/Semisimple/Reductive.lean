@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Reductive
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Reductive
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Reductive.Basic
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Semisimple.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple affine group schemes are reductive

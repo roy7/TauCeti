@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Transfer
 public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Class
-public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Discriminant
+import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Discriminant
+public import TauCeti.LinearAlgebra.QuadraticForm.Transfer.Class
+public import TauCeti.FieldTheory.GaloisCohomology.Corestriction.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # The first Stiefel–Whitney class of a transferred line

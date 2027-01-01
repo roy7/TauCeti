@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Extension
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Extension
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 
 /-!
 # Extending smooth families of tame and compatible almost complex structures

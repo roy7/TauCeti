@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.RepresentationTheory.Augmentation.Basic
 import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # An obstruction to semisimplicity of linearized transitive actions

@@ -10,12 +10,13 @@ module
 -- norm form that the Hermitian product is built from, comes from `TauCeti.Algebra.Octonion.
 -- Derivation`, which also re-exports `TauCeti.Algebra.Lie.Derivation.Basic`.
 public import TauCeti.Algebra.AlbertAlgebra.Basic
-public import TauCeti.Algebra.Octonion.Derivation
+import TauCeti.Algebra.Octonion.Derivation
 -- Non-public: `Mathlib.Tactic.LinearCombination` is used only inside the proof of the Leibniz rule
 -- on the scalar diagonal, and `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` only inside the
 -- proof of the rank bound at the end of the file.
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Algebra.Lie.Derivation.Basic
 
 /-!
 # Octonion derivations act on the split Albert algebra

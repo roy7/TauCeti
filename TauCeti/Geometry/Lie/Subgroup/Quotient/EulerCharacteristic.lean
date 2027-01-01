@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.Geometry.Lie.Subgroup.Quotient
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.GroupAction
 import TauCeti.Geometry.Manifold.EuclideanNeighborhoodRetract
 import TauCeti.Geometry.Manifold.Topology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Closed subgroups with homogeneous spaces of nonzero Euler characteristic

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 -- Proof-only: an element is a unit exactly when its residue is nonzero.
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Equation
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Nonsingular
 -- Proof-only: a vector with a unit coordinate is unimodular.
 import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Point
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # The Bosma–Lenstra addition laws over a local ring

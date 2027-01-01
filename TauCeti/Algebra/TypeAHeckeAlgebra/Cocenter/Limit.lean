@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Monoid
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.CycleWord
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Topology.Algebra.Ring.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Limits of block-multiplicative traces on the finite Hecke algebras

@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
-public import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
+import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Normed.Operator.Banach
+public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Algebra.Order.Field.Power
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The partial operator of an operator on a common domain: normed spaces

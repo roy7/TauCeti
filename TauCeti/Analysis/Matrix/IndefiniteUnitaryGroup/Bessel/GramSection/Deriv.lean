@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Bounds
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The logarithmic derivative of the Gram section

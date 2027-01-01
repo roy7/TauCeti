@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.Cube
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
 import TauCeti.MeasureTheory.Function.LpSeminorm.Norm
 import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
+public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 
 /-!
 # Finite Paley–Walsh bounds and their optimal constants

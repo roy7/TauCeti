@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ExponentNorms
-public import TauCeti.RingTheory.Norm.Units
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ExponentNorms
+import TauCeti.RingTheory.Norm.Units
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
 import TauCeti.NumberTheory.Multiquadratic.CoprimeSquarefree
@@ -16,6 +16,9 @@ import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.RingTheory.Norm.Quadratic
 import Mathlib.Tactic.NormNum.LegendreSymbol
 import Mathlib.Tactic.NormNum.Prime
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The Hasse norm principle fails for `ℚ(√13, √17)`

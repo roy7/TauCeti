@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Generators
-public import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Ends.Basic
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.Combinatorics.SimpleGraph.Cayley.Constructions
 import TauCeti.Combinatorics.SimpleGraph.Ends.BoxProd
+public import Mathlib.Combinatorics.SimpleGraph.Cayley
 
 /-!
 # Ends of a finitely generated group

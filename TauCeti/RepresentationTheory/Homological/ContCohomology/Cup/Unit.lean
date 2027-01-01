@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The unit of the cup product on continuous cohomology

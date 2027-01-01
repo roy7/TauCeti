@@ -9,9 +9,10 @@ public import TauCeti.Geometry.Diffeology.DifferentialForm.Basic
 public import TauCeti.Geometry.Diffeology.Manifold
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.ModelSpace
+import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 
 /-!
 # Differential forms on a manifold as plotwise forms

@@ -10,6 +10,8 @@ public import TauCeti.Probability.SherringtonKirkpatrick.Basic
 import TauCeti.Algebra.BigOperators.Sym
 import TauCeti.Data.Matrix.DotProduct.Pi
 import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The energy field of a mixed `p`-spin model from independent couplings

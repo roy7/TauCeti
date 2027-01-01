@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Content.Graded.Dimension
+import TauCeti.RepresentationTheory.KLR.Content.Graded.Dimension
 public import Mathlib.Algebra.Polynomial.Laurent
 import TauCeti.Algebra.Polynomial.Laurent.Basic
+public import TauCeti.RepresentationTheory.KLR.Content.Grading
+public import TauCeti.RepresentationTheory.KLR.Content.Basis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The graded rank of a fixed-content quiver Hecke algebra over its centre

@@ -12,6 +12,13 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.AlgebraicTopology.Singular.Reduced
+public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integral and mod-two singular homology

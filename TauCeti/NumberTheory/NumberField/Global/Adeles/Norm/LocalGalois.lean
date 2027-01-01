@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.TameLevel
+import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.TameLevel
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
 import TauCeti.FieldTheory.Galois.PrimeDegree
 import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Profinite
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
 import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction.PrimeOrder
 import TauCeti.RingTheory.Hilbert90.Profinite
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 /-!
 # Local norms of `1`-units at a place fixed by an automorphism

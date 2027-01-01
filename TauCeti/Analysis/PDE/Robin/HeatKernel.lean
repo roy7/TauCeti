@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Robin.Eigenbasis
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Robin heat kernel on an interval

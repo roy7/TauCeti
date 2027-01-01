@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.BaseChange
+import TauCeti.RingTheory.Kaehler.BaseChange
+public import Mathlib.RingTheory.Kaehler.Basic
 
 /-!
 # Kähler differentials of a pushout

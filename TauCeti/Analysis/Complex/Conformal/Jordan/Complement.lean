@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Domain
+import TauCeti.Analysis.Complex.Conformal.Jordan.Domain
 import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
@@ -13,6 +13,13 @@ import TauCeti.Analysis.Complex.Inversion
 import TauCeti.Analysis.Normed.Field.Inversion
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.Logic.Equiv.Set
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Carathéodory's theorem for both complementary domains of a Jordan curve

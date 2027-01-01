@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
 -- Proof-only: the points of `W` are those of its base change along the identity.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
 -- Proof-only: the `y`-coordinate of a point with rational `x` is rational.
@@ -17,6 +17,7 @@ import TauCeti.Algebra.Module.Torsion.Basic
 -- Proof-only: the absorption of integral elements by an algebraically closed field
 -- (`IsIntegral.mem_range_algebraMap_of_minpoly_splits`).
 import Mathlib.RingTheory.Adjoin.Field
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Jacobian.Point
 
 /-!
 # Torsion points over an algebraically closed field are already rational

@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Lie.Current.ConnectionCoordinate
 public import TauCeti.Algebra.Lie.Current.HamiltonianReduction.DrinfeldSokolov
 public import TauCeti.Algebra.Lie.Oper.FunctionAlgebra
 import Mathlib.Algebra.CharZero.Infinite
+import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Invariance
+public import TauCeti.Algebra.Lie.Sl2.Principal
+public import TauCeti.Algebra.Lie.Sl2.Spectrum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Coordinate invariance of the Drinfeld–Sokolov bracket

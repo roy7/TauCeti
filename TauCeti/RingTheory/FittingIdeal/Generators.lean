@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.LinearAlgebra.Determinant.Basic
 
 /-!
 # Computing Fitting ideals from relation generators

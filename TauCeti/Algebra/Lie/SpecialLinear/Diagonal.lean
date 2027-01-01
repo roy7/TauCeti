@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.Classical
 public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
-public import TauCeti.LinearAlgebra.Fin.PartialSums
+import TauCeti.LinearAlgebra.Fin.PartialSums
 
 /-!
 # Simple-coroot coordinates on trace-zero diagonal matrices

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CoordinateTopology
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.CoordinateTopology
 import TauCeti.Data.ZMod.PrincipalUnits
 import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.LocalRing
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Prod.PadicIntCoordinate
+import TauCeti.Algebra.MonoidAlgebra.LocalRing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The completed group algebra `ℤ_p[[ℤ_pˣ]]` as `ℤ_p[Δ]⟦T⟧`

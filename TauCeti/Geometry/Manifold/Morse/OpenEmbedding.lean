@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Deformation
-public import TauCeti.Geometry.Manifold.Morse.RelCWComplex
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.Homotopy.DeformationRetract
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morse deformations of a space with an open manifold part

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
-public import TauCeti.Analysis.ODE.LyapunovPerron.VectorField
+import TauCeti.Analysis.ODE.LyapunovPerron.VectorField
 public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Slice
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Manifold.VectorField.Chart.IntegralCurve
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Local stable and unstable manifolds at a hyperbolic zero of a vector field

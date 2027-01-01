@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.NumberTheory.NahmSeries.Algebraicity.PositiveSolution
+import TauCeti.NumberTheory.NahmSeries.Algebraicity.PositiveSolution
 import TauCeti.LinearAlgebra.Matrix.Integer
+public import TauCeti.NumberTheory.NahmSeries.PositiveSolution
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coordinate fields of the positive Nahm solution

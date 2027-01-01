@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
-public import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
+import TauCeti.NumberTheory.ModularForms.LevelOne.SingularModuli
+import TauCeti.NumberTheory.NumberField.ComplexEmbedding.IsReal
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Quadratic periods and integrality of fractional ideal invariants

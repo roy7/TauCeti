@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Localization.Bousfield
 public import Mathlib.CategoryTheory.Triangulated.Generators
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
-public import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
+import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
 public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
 
 import Mathlib.CategoryTheory.ObjectProperty.ColimitsOfShape

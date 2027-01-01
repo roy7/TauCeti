@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.Restriction.Socle
+import TauCeti.Algebra.NilHecke.Restriction.Socle
 public import TauCeti.Algebra.TensorProduct.External.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Blocks
 import TauCeti.Algebra.NilHecke.Polynomial.Concatenation
+public import TauCeti.Algebra.NilHecke.Restriction.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The head of a parabolic nilHecke restriction is an outer tensor product

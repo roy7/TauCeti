@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.TensorProduct.Tower
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.Algebra.Algebra.Tower
+public import Mathlib.LinearAlgebra.Basis.Basic
 
 /-!
 # Extending linear maps to tensor products via base change to a field

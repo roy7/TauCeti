@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.RootRelations.DoubleBond
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SpecialIsogeny.FixedWeyl
+import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.Relations
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Weyl.Square
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The middle-node Weyl representative as a product of unipotent elements of the double bond

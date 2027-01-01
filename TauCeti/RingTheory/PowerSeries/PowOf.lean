@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 
 import TauCeti.Algebra.Module.Rat
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Formal powers of power series with constant coefficient one

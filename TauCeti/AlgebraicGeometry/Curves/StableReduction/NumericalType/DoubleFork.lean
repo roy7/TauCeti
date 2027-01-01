@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Fork
 import TauCeti.Data.Fintype.Card.LT
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.AffineD
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Double-ended forks of `(-2)`-indices

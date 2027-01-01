@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Fork
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Fork
 import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Branch
 import TauCeti.Data.Fintype.Card.LT
 import Mathlib.Tactic.IntervalCases
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Chain
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Exceptional configurations of `(-2)`-indices

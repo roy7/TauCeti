@@ -8,6 +8,12 @@ module
 public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.NormBall
 import TauCeti.Algebra.Module.ZLattice.BilinFormDual
 import TauCeti.Analysis.Complex.NoZeroDivisors
+import TauCeti.Algebra.Module.ZLattice.TorsionPoints
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.Calculus.FDeriv.Mul
+import Mathlib.Algebra.Order.Group.Pointwise.Bounds
 
 /-!
 # Good reduction at the trivial valuation

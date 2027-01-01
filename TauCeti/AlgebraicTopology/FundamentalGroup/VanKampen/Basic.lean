@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 public import Mathlib.Algebra.Category.Grp.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 public import Mathlib.CategoryTheory.Limits.Shapes.WidePullbacks
@@ -19,6 +19,9 @@ import TauCeti.AlgebraicTopology.FundamentalGroupoid.Pushout
 import TauCeti.AlgebraicTopology.NotSimplyConnected
 import TauCeti.CategoryTheory.Groupoid.SingleObj
 import TauCeti.Topology.Connected.PathConnected
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Glue
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The based Seifert--van Kampen theorem

@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Support
-public import TauCeti.Probability.Distributions.Zero.Hurdle
+import TauCeti.Probability.Distributions.Poisson.Support
+import TauCeti.Probability.Distributions.Zero.Hurdle
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+public import Mathlib.Probability.Distributions.Poisson.Basic
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Supports of zero-modified Poisson laws

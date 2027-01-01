@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Coherence
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Coherence
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Subcategory
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
 
 /-!
 # Scalar extension on full subcategories of linearized Frobenius modules

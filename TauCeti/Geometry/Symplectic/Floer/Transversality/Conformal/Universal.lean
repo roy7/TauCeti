@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.W1p
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Carrier
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Carrier
 import TauCeti.Analysis.Calculus.ContinuousMap.Parameter
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
 import TauCeti.Geometry.Symplectic.Floer.Transversality.Parametric.Conformal
+public import TauCeti.Analysis.Distribution.TestFunction.SynthesisCarrier
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The universal conformal Floer section over a Banach space of Hamiltonian perturbations

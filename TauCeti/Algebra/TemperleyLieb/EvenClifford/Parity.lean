@@ -9,6 +9,7 @@ public import TauCeti.Algebra.TemperleyLieb.EvenClifford.Fermion
 public import TauCeti.Algebra.TemperleyLieb.EvenClifford.QuadraticHamiltonian
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fermion parity in the Majorana algebra

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 
 /-!
 # Chordal graphs

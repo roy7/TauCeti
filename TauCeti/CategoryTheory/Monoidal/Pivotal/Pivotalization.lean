@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Transport
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.SquaredNorm
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Linear
+import TauCeti.CategoryTheory.Monoidal.Rigid.Linear
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The pivotalization of a rigid category

@@ -6,8 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Frame.Coordinates
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.TransporterBound
+import TauCeti.MeasureTheory.Group.OrbitCutoff.TransporterBound
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.CosetMeasure
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Bases
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unfolding along the Bessel unipotent group with a bounded frame block

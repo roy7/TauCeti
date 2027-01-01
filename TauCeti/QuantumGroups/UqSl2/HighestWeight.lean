@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.Commutator
+import TauCeti.QuantumGroups.UqSl2.Commutator
 public import TauCeti.QuantumGroups.UqSl2.Weights
 
 import TauCeti.Algebra.Ring.Int.Units
 import Mathlib.Tactic
+import TauCeti.Algebra.Group.Action.Pow
 
 /-!
 # Finite highest-weight strings for `U_q(sl₂)`

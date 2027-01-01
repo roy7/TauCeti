@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-public import TauCeti.NumberTheory.LegendreSymbol.ZModChar
+import TauCeti.NumberTheory.LegendreSymbol.ZModChar
 
 /-!
 # The Jacobi symbol under reflection of the denominator

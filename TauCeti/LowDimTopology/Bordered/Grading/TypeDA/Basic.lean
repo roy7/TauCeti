@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.GroupAction.BisetProduct
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Identity
 import TauCeti.Algebra.Group.Action.Pow
 import Mathlib.Tactic.Group
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of type `DA` bimodules and of their box tensor products with type `D` structures

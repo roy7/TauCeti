@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Measure.RieszCapacity.Interval
 import TauCeti.Probability.BrownianMotion.Vector.HausdorffDimension
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Norm.Moments
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The energy of the occupation measure of Brownian motion

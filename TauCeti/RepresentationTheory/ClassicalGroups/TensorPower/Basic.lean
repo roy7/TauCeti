@@ -8,8 +8,8 @@ module
 public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
-public import TauCeti.LinearAlgebra.PiTensorProduct.GeneralLinear
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.LinearAlgebra.PiTensorProduct.GeneralLinear
+import TauCeti.RepresentationTheory.AsAlgebraHom
 public import TauCeti.RepresentationTheory.ClassicalGroups.Standard
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 public import TauCeti.RepresentationTheory.Tensor.Power

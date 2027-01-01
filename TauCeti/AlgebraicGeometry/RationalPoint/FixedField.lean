@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Epi
+import TauCeti.AlgebraicGeometry.Morphisms.Epi
 public import TauCeti.AlgebraicGeometry.RationalPoint.Count
 public import TauCeti.FieldTheory.Galois.FixedField
 

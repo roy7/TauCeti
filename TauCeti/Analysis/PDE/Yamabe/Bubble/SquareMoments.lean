@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.Moments
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Moments
 import TauCeti.Analysis.PDE.Yamabe.Bubble.Decay
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Concentration of the square moments of Yamabe bubbles

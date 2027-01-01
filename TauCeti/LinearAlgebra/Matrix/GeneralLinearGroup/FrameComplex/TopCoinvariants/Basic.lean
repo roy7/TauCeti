@@ -9,6 +9,10 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FrameComplex.Gener
 public import Mathlib.RepresentationTheory.Coinvariants
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.RepresentationTheory.OfMulAction.Coinvariants
+import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The coinvariants of the top homology of the complex of frames

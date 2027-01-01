@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.CoordinateChange.HopfAlgebroid
+import TauCeti.RingTheory.FormalGroup.CoordinateChange.HopfAlgebroid
 public import TauCeti.RingTheory.FormalGroup.LazardRing.Indecomposable
 import Mathlib.RingTheory.Ideal.Int
 import Mathlib.RingTheory.Localization.Ideal
@@ -13,6 +13,11 @@ import TauCeti.Algebra.Algebra.Rat
 import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
 import TauCeti.RingTheory.FormalGroup.Logarithm.InfiniteHeight
 import TauCeti.RingTheory.Localization.Int
+public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Lazard
+public import TauCeti.RingTheory.FormalGroup.Height.Ideal
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Ring.Lemmas
 
 /-!
 # Invariant ideals of the Lazard ring

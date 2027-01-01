@@ -9,9 +9,12 @@ public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import Mathlib.MeasureTheory.Measure.WithDensity
-public import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Ultrametric
-public import TauCeti.MeasureTheory.Measure.ChangeOfVariables
+import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Ultrametric
+import TauCeti.MeasureTheory.Measure.ChangeOfVariables
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Ultra
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Change of variables for Haar measure over ultrametric spaces

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.ZeroLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Lift
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.ZeroLocus
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Lift
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.LineBundle.SectionLift.Inverse
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Sections through theta coordinates of the same type

@@ -10,6 +10,7 @@ import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 import TauCeti.Analysis.Sobolev.BesselPotential.LowerExponent
 import TauCeti.Analysis.Sobolev.BesselPotential.SobolevEmbedding
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Embeddings of locally `H^{s,p}` distributions

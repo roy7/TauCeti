@@ -18,6 +18,10 @@ import TauCeti.Geometry.Symplectic.Plane
 import TauCeti.Geometry.Symplectic.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.Commute
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.Geometry.Symplectic.Hamiltonian.Williamson.Toral
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Williamson's classification: the focus-focus type

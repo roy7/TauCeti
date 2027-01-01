@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Associator
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Associator
 public import Mathlib.CategoryTheory.Functor.Trifunctor
 
 /-!

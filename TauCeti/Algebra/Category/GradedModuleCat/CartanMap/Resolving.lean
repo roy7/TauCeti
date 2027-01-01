@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.Exact.Resolution.FullSubcategory
+import TauCeti.CategoryTheory.Exact.Resolution.FullSubcategory
 public import Mathlib.CategoryTheory.Limits.FullSubcategory
-public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Resolving.Basic
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Resolving.Basic
+public import TauCeti.CategoryTheory.Exact.Resolving
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
 
 /-!
 # Resolving graded modules with projective underlying module

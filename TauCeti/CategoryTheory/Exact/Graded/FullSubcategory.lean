@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Exact.ExtensionClosed
 public import TauCeti.CategoryTheory.Exact.Graded.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.Equivalence
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Graded exact structures on full subcategories

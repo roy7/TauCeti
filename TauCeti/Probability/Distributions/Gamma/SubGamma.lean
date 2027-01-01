@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 public import TauCeti.Probability.Moments.SubGamma
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.Probability.Moments.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Gamma variables are sub-gamma

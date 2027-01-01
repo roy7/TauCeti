@@ -14,6 +14,7 @@ public import TauCeti.RingTheory.CentralIdempotent
 import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Degree.Bounds
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Irreducible
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.VirtualCharacter
 
 /-!
 # Central idempotents of Green's label characters

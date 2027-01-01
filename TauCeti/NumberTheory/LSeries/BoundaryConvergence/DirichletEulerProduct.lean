@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.Endpoint
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.OrderedEulerProduct
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.PrimeSum
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.Endpoint
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.OrderedEulerProduct
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.PrimeSum
 public import TauCeti.NumberTheory.LSeries.DirichletEulerLog
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.Analysis.SpecificLimits.Normed

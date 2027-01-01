@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Orientation.Basis
-public import TauCeti.LinearAlgebra.Prod
-public import TauCeti.LinearAlgebra.Determinant.Prod
+import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Determinant.Prod
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.LinearAlgebra.Dimension.Finrank
 import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.LinearAlgebra.Prod.Shear
 
 /-!
 # Products of linear orientations

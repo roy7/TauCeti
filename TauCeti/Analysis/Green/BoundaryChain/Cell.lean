@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.BoundaryChain.Relations
-public import TauCeti.Analysis.Green.Directional
+import TauCeti.Analysis.Green.BoundaryChain.Relations
+import TauCeti.Analysis.Green.Directional
+public import TauCeti.Analysis.Green.BoundaryChain.Graph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The oriented four-edge boundary of a graph cell

@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
 public import TauCeti.LinearAlgebra.Matrix.OrderedSignCover.Reindex
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
 import TauCeti.GroupTheory.Perm.Basic
 public import TauCeti.GroupTheory.Perm.Cycle.Coeff
 -- The finite certificates evaluate the existing private coordinate table and numbered permutation.
 import all TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.Basic
 import all TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Dynkin
+public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Signed root orbits of the E₆ diagram reversal

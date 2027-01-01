@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
-public import TauCeti.Examples.Analysis.MvPolynomial.Hyperbolic
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Garding
+import TauCeti.Examples.Analysis.MvPolynomial.Hyperbolic
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for Gårding's theorem on the directions of hyperbolicity

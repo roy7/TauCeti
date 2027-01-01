@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AlgebraicValues.PadicUnit
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.AlgebraicValues.PadicUnit
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
 import TauCeti.Topology.Algebra.Star.Unitary
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Characters of weight `e` at determinants of points integral above `p`

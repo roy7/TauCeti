@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+public import Mathlib.AlgebraicTopology.Quasicategory.Basic
+public import TauCeti.AlgebraicTopology.SimplexCategory.Basic
 
 /-!
 # Data for maps into a simplicial join

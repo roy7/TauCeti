@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Smooth.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet
 import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Newton.Existence
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.SlopeSpace.Existence

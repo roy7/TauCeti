@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Subspace
-public import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Subspace
+import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
 import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Countable rectifiability of fibres in the coarea setting

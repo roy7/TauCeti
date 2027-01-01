@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Trivialization
+public import TauCeti.Geometry.Manifold.Instances.Sigma
 
 /-!
 # Tangent trivializations of disjoint unions

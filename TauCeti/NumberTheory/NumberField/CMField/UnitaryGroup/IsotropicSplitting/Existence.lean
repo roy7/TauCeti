@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 import TauCeti.LinearAlgebra.Matrix.Diagonal.Sign
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Composition
 import TauCeti.LinearAlgebra.Matrix.Range
@@ -19,6 +19,11 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Hyperbolic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Landherr
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SignedSpace
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Transfer
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Every isotropic frame is the frame of a splitting

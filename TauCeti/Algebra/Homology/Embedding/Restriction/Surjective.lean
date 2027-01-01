@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.Boundary
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+public import Mathlib.Algebra.Homology.Embedding.Restriction
 
 /-!
 # Restriction along surjective embeddings of complex shapes

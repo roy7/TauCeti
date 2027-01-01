@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Ribbon.Basic
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Nondegenerate
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Ribbon.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Nondegenerate
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.OfBalanced
+public import TauCeti.CategoryTheory.Monoidal.Braided.Ribbon.Basic
+public import TauCeti.CategoryTheory.Semisimple.Basic
 
 /-!
 # Spherical semisimple categories are ribbon

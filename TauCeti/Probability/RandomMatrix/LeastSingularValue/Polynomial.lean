@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors, Claude
 -/
 module
 
-public import TauCeti.Probability.LittlewoodOfford.AntiConcentration
-public import TauCeti.Probability.LittlewoodOfford.Inverse
-public import TauCeti.Probability.RandomMatrix.LeastSingularValue.IIDRows
+import TauCeti.Probability.LittlewoodOfford.AntiConcentration
+import TauCeti.Probability.LittlewoodOfford.Inverse
+import TauCeti.Probability.RandomMatrix.LeastSingularValue.IIDRows
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.HasLaw
+public import TauCeti.Probability.LittlewoodOfford.ControlledSecondMoment
+public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+public import Mathlib.Probability.HasLaw
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # A polynomial lower bound for the least singular value of `M + X`

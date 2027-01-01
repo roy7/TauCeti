@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.KempfNess.Torus
+import TauCeti.Analysis.InnerProductSpace.KempfNess.Torus
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 import TauCeti.Analysis.Normed.Operator.Exponential
+public import TauCeti.Geometry.Lie.Exponential.Units.Subgroup
+public import TauCeti.Analysis.InnerProductSpace.KempfNess.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Example: the hyperbolic one-parameter group of the plane

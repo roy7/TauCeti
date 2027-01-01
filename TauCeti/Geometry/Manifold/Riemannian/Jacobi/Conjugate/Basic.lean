@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Space
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Convexity
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Convexity
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 
 /-!
 # Conjugate parameters and their multiplicity

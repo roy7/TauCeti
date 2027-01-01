@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.LocalizationKernel
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.LocalizationKernel
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Compositum
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.Splitting
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SecondInequality
 import TauCeti.NumberTheory.Cyclotomic.Adjoin
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The sum of the local invariants of a Brauer class

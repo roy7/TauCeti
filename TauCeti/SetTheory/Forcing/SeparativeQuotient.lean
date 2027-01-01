@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Antisymmetrization
-public import TauCeti.Order.Cofinal
-public import TauCeti.Order.PFilter
-public import TauCeti.Order.PFilter.Generic
+import TauCeti.Order.Cofinal
+import TauCeti.Order.PFilter
+import TauCeti.Order.PFilter.Generic
 public import TauCeti.SetTheory.Forcing.Projection
 
 /-!

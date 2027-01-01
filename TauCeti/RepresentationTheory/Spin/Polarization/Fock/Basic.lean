@@ -16,6 +16,8 @@ import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.RepresentationTheory.Spin.Structure
 -- Private: the symmetry of the polar form is used only in the proof of the vacuum formula.
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.Geometry.Symplectic.Complex.QuadraticForm
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The normalized Fock action of a complex structure

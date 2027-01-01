@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.ResidueDegree
+public import TauCeti.NumberTheory.NumberField.ResidueDegree
 
 /-!
 # Natural density of primes of residue degree greater than one

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Braided.Modular.Character
+import TauCeti.CategoryTheory.Monoidal.Braided.Modular.Character
+public import TauCeti.CategoryTheory.Monoidal.Braided.Modular.SMatrix
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
+import TauCeti.CategoryTheory.Semisimple.Rigid
+public import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
 
 /-!
 # The square of the S-matrix and the Verlinde formula

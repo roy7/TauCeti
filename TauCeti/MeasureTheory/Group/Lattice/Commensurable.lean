@@ -11,6 +11,8 @@ import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import TauCeti.Algebra.Group.Subgroup.MulOpposite
 import TauCeti.GroupTheory.Commensurable
 import TauCeti.Topology.Algebra.Group.Cocompact
+import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Commensurable lattices

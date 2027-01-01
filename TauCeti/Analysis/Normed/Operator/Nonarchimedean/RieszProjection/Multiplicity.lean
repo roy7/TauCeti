@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Splitting
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Idempotent
-public import TauCeti.LinearAlgebra.Charpoly.Nilpotent
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Splitting
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Idempotent
+import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
 import TauCeti.Algebra.Ring.Idempotent.Units
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
+import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Multiplicity of a Fredholm zero and the Riesz summand

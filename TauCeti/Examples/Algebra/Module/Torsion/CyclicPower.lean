@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Algebra.Module.Torsion.CyclicPower.AutCount
-public import TauCeti.Algebra.Module.Torsion.CyclicPower.InjectionCount
+import TauCeti.Algebra.Module.Torsion.CyclicPower.AutCount
+import TauCeti.Algebra.Module.Torsion.CyclicPower.InjectionCount
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.Algebra.Module.Torsion.CyclicPower.Card

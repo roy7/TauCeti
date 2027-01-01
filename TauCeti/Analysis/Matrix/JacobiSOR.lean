@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Matrix.StationaryIteration
 public import TauCeti.LinearAlgebra.Matrix.Triangular.StrictPart
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Data.Matrix.Basic
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Jacobi and the successive over-relaxation iterations

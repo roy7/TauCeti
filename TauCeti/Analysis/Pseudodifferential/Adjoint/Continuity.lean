@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Classical
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Continuity
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Continuity
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Continuity of the adjoint symbol and of the remainders of its expansion

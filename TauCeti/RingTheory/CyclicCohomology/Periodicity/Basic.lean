@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.CyclicCohomology.Bicomplex
 public import TauCeti.RingTheory.CyclicCohomology.Hochschild
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.ModuleCat.Extend
+import TauCeti.Algebra.Homology.ModuleCat.Extend
 
 /-!
 # The periodicity map of the cyclic bicomplex

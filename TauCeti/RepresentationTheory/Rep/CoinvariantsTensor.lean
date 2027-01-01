@@ -11,6 +11,10 @@ public import TauCeti.RepresentationTheory.Rep.Ihom
 import TauCeti.RepresentationTheory.Rep.Free
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.CategoryTheory.Exact.KernelCokernelPair
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Change of groups, maps out of tensor coinvariants, and coefficient exactness

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Recut
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSideRecut
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSideRecut
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Off-diagonal unpaired hexagon composites have a mixed-side overlap

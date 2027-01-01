@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
-public import TauCeti.CategoryTheory.Functor.ProZero
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
+import TauCeti.CategoryTheory.Functor.ProZero
+public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Pro-isomorphisms of towers induce isomorphisms on `lim` and `lim¹`

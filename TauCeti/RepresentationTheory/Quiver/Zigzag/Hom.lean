@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
-public import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded homomorphism spaces of the zigzag vertex projectives

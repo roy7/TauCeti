@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
-public import TauCeti.Analysis.Normed.Operator.Compact.Ideal
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
+import TauCeti.Analysis.Normed.Operator.Compact.Ideal
+public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+public import TauCeti.Analysis.CStarAlgebra.Hereditary.Ideal
+import TauCeti.Analysis.InnerProductSpace.RankOne
 
 /-!
 # Strictly positive compact operators

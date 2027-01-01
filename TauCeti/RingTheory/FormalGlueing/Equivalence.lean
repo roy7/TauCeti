@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Counit
+import TauCeti.RingTheory.FormalGlueing.Counit
 import Mathlib.Algebra.Module.Shrink
 import Mathlib.Basic.Countable.Small
 import TauCeti.Algebra.Module.LocalizedModule.BaseChange
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.FormalGlueing.Detection
 import TauCeti.RingTheory.FormalGlueing.Injectivity
 import TauCeti.RingTheory.FormalGlueing.Modules
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.RingTheory.FormalGlueing.Data
 
 /-!
 # Formal glueing is an equivalence

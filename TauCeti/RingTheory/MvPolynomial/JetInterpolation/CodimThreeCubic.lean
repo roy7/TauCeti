@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank.PackedMatrix
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.RingTheory.MvPolynomial.JetInterpolation.Certificate
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cubics through three codimension-three spaces with nine singular points

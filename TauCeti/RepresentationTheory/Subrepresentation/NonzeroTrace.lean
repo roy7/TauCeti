@@ -8,9 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 
 import TauCeti.RepresentationTheory.Subrepresentation.GenEigenspace
+public import Mathlib.RepresentationTheory.Subrepresentation
 
 /-!
 # Nonzero-trace hypotheses around a vector on subrepresentations

@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.LoopBracket
 import TauCeti.RingTheory.Binomial.Finsupp
 import TauCeti.Algebra.Vertex.Truncation
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
+import TauCeti.RingTheory.Binomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Left derivative descent of the mode bracket

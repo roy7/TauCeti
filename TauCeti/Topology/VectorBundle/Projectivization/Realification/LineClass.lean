@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.Topology.VectorBundle.Projectivization.ComplexLineClass
-public import TauCeti.Topology.VectorBundle.Projectivization.LineClass
+import TauCeti.Topology.VectorBundle.Projectivization.LineClass
 public import TauCeti.Topology.VectorBundle.Projectivization.Realification.Basic
 import TauCeti.Topology.FiberBundle.Trivial
 import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
 import TauCeti.Topology.VectorBundle.TrivialEmbedding
+import TauCeti.Topology.FiberBundle.Proper
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The line classes under the complex span

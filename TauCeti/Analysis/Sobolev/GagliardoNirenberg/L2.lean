@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Function.Lp.Curry
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Comp
+import TauCeti.Data.ENNReal.Holder
 
 /-!
 # The `L²`-based Gagliardo–Nirenberg inequality in dimension at least three

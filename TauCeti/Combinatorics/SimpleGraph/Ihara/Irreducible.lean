@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import TauCeti.Combinatorics.SimpleGraph.Hashimoto
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
 import TauCeti.Combinatorics.SimpleGraph.Degree
+public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
 
 /-!
 # Irreducibility of the Hashimoto matrix

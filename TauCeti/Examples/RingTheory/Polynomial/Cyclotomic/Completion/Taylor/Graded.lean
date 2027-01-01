@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
 
 import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Comaximal
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The graded Taylor map: reference values

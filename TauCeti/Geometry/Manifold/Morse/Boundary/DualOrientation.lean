@@ -7,7 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Basis
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ReversedSign
+import TauCeti.Geometry.Manifold.Morse.Boundary.ReversedSign
+public import TauCeti.Geometry.Manifold.Morse.Stable.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse boundary of the opposite function

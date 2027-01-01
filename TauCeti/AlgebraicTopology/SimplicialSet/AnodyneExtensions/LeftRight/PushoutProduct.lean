@@ -15,6 +15,7 @@ import Mathlib.CategoryTheory.LiftingProperties.ParametrizedAdjunction
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # Left and right anodyne extensions and pushout-products

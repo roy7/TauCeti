@@ -7,6 +7,8 @@ module
 
 import TauCeti.Topology.ContinuousMap.Multiplier
 import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous multipliers over p-adic scalars

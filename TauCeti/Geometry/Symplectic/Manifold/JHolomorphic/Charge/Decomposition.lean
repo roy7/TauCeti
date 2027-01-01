@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Charge.Multiplicity
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Disc
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Disc
 import TauCeti.Geometry.Manifold.Transversality.HausdorffMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The weighted decomposition of a positive cohomology assignment

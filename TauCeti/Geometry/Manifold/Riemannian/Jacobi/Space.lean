@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
-import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The vector space of Jacobi fields on a parameter set

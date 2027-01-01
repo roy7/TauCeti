@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.IntegrableExpMul
+import TauCeti.Probability.Distributions.Stable.IntegrableExpMul
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.UniformIntegrable
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
@@ -13,6 +13,7 @@ import TauCeti.Probability.Distributions.Stable.LaplaceIntegral
 import TauCeti.Probability.Distributions.Stable.Operations
 import TauCeti.Probability.Distributions.Stable.Transforms
 import TauCeti.Probability.Moments.Basic
+public import TauCeti.Probability.Distributions.Stable.Basic
 
 /-!
 # Laplace transforms of totally skewed stable laws

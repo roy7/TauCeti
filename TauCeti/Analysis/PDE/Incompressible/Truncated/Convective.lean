@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.Incompressible.Convective.BesselPotential
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.BesselPotential
-public import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation
-public import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
+import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation
+import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.PDE.Incompressible.EnergyEstimate
 

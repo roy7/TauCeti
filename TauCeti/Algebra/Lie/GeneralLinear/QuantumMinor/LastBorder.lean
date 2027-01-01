@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Commutator
+import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Commutator
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Basic
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Last-border expansion of a quantum minor

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SacksSplitting.Code
-public import TauCeti.Computability.SacksSplitting.Degree
-public import TauCeti.Computability.Simple.Lowness
+import TauCeti.Computability.SacksSplitting.Degree
+import TauCeti.Computability.Simple.Lowness
+import TauCeti.Computability.SacksSplitting.Low
+public import TauCeti.Computability.Simple.Low
+import TauCeti.Computability.RE
+import TauCeti.Computability.Enumeration.Domain
 
 /-!
 # Concrete instances and cross-construction consequences of Sacks splitting

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Homology
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Category.FGModuleCat.Homology
+import TauCeti.Algebra.Category.FGModuleCat.Projective
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
+import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Gorenstein-projective modules as Gorenstein-projective objects of `mod-A`

@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Action
 import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Derivative
 import TauCeti.Geometry.Manifold.DifferentialForm.ExactValue
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Stabilizers and the ineffective kernel of the gauge action

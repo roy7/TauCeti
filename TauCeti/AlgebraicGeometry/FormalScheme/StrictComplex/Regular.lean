@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.FormalScheme.ResolutionProperty
 public import TauCeti.AlgebraicGeometry.FormalScheme.StrictComplex.HomologyClass
 import TauCeti.CategoryTheory.GrothendieckGroup.QuasiIso.Approximation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
 
 /-!
 # `K₀` with supports of a regular formal scheme

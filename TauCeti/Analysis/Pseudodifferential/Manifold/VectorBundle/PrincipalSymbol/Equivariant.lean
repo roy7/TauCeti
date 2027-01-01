@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 public import TauCeti.Topology.VectorBundle.IsometricAction
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Diffeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal symbol of an equivariant operator

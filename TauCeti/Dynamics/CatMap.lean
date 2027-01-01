@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.TorusAutomorphism
+import TauCeti.Dynamics.TorusAutomorphism
 public import Mathlib.LinearAlgebra.SymplecticGroup
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.Hyperbolic
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Zeta
 import Mathlib.RingTheory.Polynomial.SmallDegreeVieta
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo.UnitCircle
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Torus
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Arnold's cat map

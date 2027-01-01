@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.IdealSheaf.ReesAlgebra.Sections
 public import TauCeti.AlgebraicGeometry.RelativeSpec.BaseChange
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.RelativeSpec.ClosedImmersion
+public import TauCeti.AlgebraicGeometry.RelativeSpec.Affine
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The relative spectrum of the Rees algebra

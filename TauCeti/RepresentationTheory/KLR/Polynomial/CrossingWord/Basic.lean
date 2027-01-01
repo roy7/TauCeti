@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Braid
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
-public import TauCeti.RepresentationTheory.KLR.CrossingDegree
-public import TauCeti.RingTheory.MvPolynomial.IndependentRenaming
+import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
+import TauCeti.RepresentationTheory.KLR.CrossingDegree
+import TauCeti.RingTheory.MvPolynomial.IndependentRenaming
 public import TauCeti.GroupTheory.Coxeter.DemazureProduct
 
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.Algebra.MvPolynomial.Rename
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RepresentationTheory.KLR.Parameters.Basic
+import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Independence of coloured polynomial crossing words

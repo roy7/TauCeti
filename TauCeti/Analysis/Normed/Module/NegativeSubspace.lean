@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 public import Mathlib.LinearAlgebra.Prod
 public import Mathlib.Topology.Instances.Sign
-public import TauCeti.LinearAlgebra.Prod.Graph
+import TauCeti.LinearAlgebra.Prod.Graph
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # Graph coordinates for negative subspaces

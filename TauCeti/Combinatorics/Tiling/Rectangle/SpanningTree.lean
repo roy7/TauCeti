@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.UnitCurrent
+import TauCeti.Combinatorics.ElectricalNetwork.UnitCurrent
 public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
 import TauCeti.Combinatorics.Tiling.Rectangle.Connected
 import TauCeti.Combinatorics.Tiling.Rectangle.Kirchhoff
 import TauCeti.Combinatorics.Tiling.Rectangle.Resistance
+import TauCeti.Combinatorics.Tiling.Rectangle.Poles
+public import TauCeti.Combinatorics.ElectricalNetwork.TransferCurrent
+public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The sides of a tiled rectangle through spanning trees

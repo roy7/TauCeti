@@ -8,8 +8,13 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.RelativeTrace
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Grassmannian.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Variable powers and the Grassmannian ideal

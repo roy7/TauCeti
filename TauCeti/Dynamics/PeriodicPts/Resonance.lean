@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
-public import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
+import TauCeti.Topology.Algebra.Module.Determinant
 
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Dynamics.PeriodicPts.Basic
@@ -15,6 +15,10 @@ import TauCeti.Logic.Function.Iterate
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
 import TauCeti.Topology.Homotopy.Homotopic.Iterate
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
+public import Mathlib.Basic.Sign.Defs
 
 /-!
 # The signs of the periodic points at a resonant bifurcation

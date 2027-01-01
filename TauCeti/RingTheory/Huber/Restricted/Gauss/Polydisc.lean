@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
-public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+public import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # The plus ring of the closed unit polydisc over a complete field

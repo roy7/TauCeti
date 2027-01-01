@@ -8,9 +8,11 @@ module
 public import Mathlib.RingTheory.Bialgebra.Primitive
 public import Mathlib.RingTheory.HopfAlgebra.Basic
 public import Mathlib.RingTheory.Kaehler.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
-public import TauCeti.Algebra.Coalgebra.BaseChange
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
+import TauCeti.Algebra.Coalgebra.BaseChange
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 
 /-!
 # Kähler differentials of a commutative Hopf algebra

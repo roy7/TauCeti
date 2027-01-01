@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.DividedPowers.RootString.Basic
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # The Chevalley commutator relation for the chain `β`, `α + β`, `2α + β`

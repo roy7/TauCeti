@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedKunneth
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.ZMod
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.ZMod
 import TauCeti.CategoryTheory.GradedObject.Monoidal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse homology of `ℝℙ² × ℝℙ²` in degrees three and above

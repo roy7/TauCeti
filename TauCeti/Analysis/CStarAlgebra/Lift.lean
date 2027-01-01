@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Isometric
-public import TauCeti.Analysis.CStarAlgebra.Quotient
+import TauCeti.Analysis.CStarAlgebra.Quotient
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Cutdown
+public import TauCeti.Analysis.Normed.Ring.TwoSidedIdeal
 
 /-!
 # Norm-preserving lifts through `⋆`-homomorphisms

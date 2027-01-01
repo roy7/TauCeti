@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.SplitPoints
 import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 
 /-!
 # Continuity of the values of characters over a splitting algebra

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
 public import TauCeti.CategoryTheory.Abelian.Injective.MinimalCoresolution
 
 /-!

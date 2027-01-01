@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
+import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.Dimension.Basic
 
 /-!
 # The circle does not fill a sphere of dimension at least two

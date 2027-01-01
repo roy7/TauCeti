@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.RingTheory.Idempotents.Corner.Local
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Algebra homomorphisms to the base field at a primitive idempotent

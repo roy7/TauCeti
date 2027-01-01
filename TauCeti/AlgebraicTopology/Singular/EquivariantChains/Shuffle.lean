@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicTopology.Singular.EquivariantChains
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Pair
 public import TauCeti.Topology.Category.TopPair.Action
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The shuffle product of invariant relative chains

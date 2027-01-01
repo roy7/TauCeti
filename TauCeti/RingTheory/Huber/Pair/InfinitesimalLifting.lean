@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.RingHom.Smooth
 public import Mathlib.RingTheory.RingHom.Unramified
-public import TauCeti.RingTheory.Huber.ModuleTopology.FiniteEtale
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteEtale
 public import TauCeti.RingTheory.Huber.Pair.Finite.Basic
 import TauCeti.RingTheory.Huber.ClosedSubmodule
 import TauCeti.RingTheory.Huber.FiniteModuleTopology
@@ -19,6 +19,9 @@ import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
 import TauCeti.RingTheory.Unramified.Diagonal
 import TauCeti.Topology.Algebra.Module.Finite
 import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Topology.Baire.CompleteMetrizable
 
 /-!
 # Infinitesimal lifting for morphisms of Huber pairs

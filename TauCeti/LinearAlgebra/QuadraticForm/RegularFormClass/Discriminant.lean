@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Choose.Basic
+import TauCeti.Data.Nat.Choose.Basic
 public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Semiring
 import TauCeti.LinearAlgebra.QuadraticForm.Matrix
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The discriminant and the signed discriminant of a regular quadratic form

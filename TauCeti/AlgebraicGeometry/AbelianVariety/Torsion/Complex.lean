@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Rank
 import TauCeti.AlgebraicGeometry.AbelianVariety.Torsion.Count
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AbelianScheme.AbelianVariety
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 
 /-!
 # Torsion of abelian varieties over subfields of `ℂ`

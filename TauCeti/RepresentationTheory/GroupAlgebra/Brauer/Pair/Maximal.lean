@@ -11,6 +11,7 @@ import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Correspondent
 import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.NormalPSubgroup
 import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Trace
 import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+import TauCeti.RingTheory.Idempotents.Corner.Local
 
 /-!
 # Maximal Brauer pairs and defect groups

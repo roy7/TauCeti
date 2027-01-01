@@ -8,6 +8,11 @@ module
 public import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedHallInner
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Family
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PsumScale.Bialgebra
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Skewing for the deformed Hall inner products

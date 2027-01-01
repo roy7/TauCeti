@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Grp
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.MonObj
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Neg
-import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Inverse
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Neg
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Inverse
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Comm
 
 /-!
 # The group law of the projective Weierstrass model

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Category.CommAlgCat.ProjectiveSpace.LinearProjection
 public import TauCeti.RingTheory.NoetherNormalization.GaloisClosure
 public import TauCeti.RingTheory.TestRing
-import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed.LiftNearPrime
 
 /-!

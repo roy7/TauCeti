@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.Lp
+import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.NormDuality
 import TauCeti.Analysis.Fourier.HessianMultiplier.Basic
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.PDE.Incompressible.Fourier
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # The Leray projection is unbounded on `L¹` and on `L^∞`

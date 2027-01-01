@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.OddDegree
-public import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
-public import TauCeti.NumberTheory.Padics.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.D0.Basic
+import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.D0.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Orientation
+import TauCeti.NumberTheory.LocalField.ProP.Demushkin
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
+public import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The pro-`2` Galois group of `ℚ₂`

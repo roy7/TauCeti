@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod.Action
 public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Basic
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Action
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Equivariance of crystalline comparison maps

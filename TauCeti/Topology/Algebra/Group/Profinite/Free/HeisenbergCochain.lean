@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Heisenberg
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Heisenberg
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Graded
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Heisenberg
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Heisenberg cochains on a free pro-`p` group and the coordinates of `gr_1`

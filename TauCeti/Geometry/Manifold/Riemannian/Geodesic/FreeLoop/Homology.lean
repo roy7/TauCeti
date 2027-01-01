@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.CompactApproximation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Component
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
-public import TauCeti.Topology.Homotopy.CompactApproximation
+import TauCeti.AlgebraicTopology.Singular.CompactApproximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Component
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.VertexSlide
+import TauCeti.Topology.Homotopy.CompactApproximation
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Topology.Category.TopCat.Fiber
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The singular homology of the free loop space from broken geodesics

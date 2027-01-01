@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Function
-public import TauCeti.Analysis.Matrix.Exponential.Log
-public import TauCeti.Analysis.Matrix.StrongSubadditivity
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.StrongSubadditivity
 import TauCeti.Analysis.Matrix.PosDef
+public import TauCeti.Analysis.Matrix.Entropy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Lieb's concavity theorem

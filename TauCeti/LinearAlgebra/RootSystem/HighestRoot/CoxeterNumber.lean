@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Short
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
@@ -20,6 +20,10 @@ import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.HighestRoot
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.HighestRoot
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.HighestRoot
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The height of the highest root is one less than the Coxeter number

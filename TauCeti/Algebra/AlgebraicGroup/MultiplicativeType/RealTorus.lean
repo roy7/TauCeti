@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.TwistedConj
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # The complex points of a real torus and the coinvariants of its cocharacters

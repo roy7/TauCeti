@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.Count
+import TauCeti.Probability.PointProcess.Poisson.Count
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
 import TauCeti.Probability.PointProcess.Poisson.Construction
 import TauCeti.Probability.RandomMeasure.Cumulative
 import Mathlib.MeasureTheory.Function.Floor
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import TauCeti.MeasureTheory.Measure.NNReal
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Recognizing temporal Poisson random measures from their counts

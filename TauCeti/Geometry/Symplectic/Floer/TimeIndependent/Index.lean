@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Sobolev
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Fredholm.ClosedRange
@@ -17,6 +17,15 @@ import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.Cylinder.Slice.ZeroMode
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cokernel and index of the linearized operator along a time-independent cylinder

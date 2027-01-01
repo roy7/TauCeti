@@ -14,6 +14,8 @@ import TauCeti.Algebra.MvPolynomial.SchwartzZippel
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
 import TauCeti.RingTheory.MvPolynomial.VanishingOnFinset
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Kakeya sets over finite fields

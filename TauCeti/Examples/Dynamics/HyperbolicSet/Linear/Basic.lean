@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Linear
+import TauCeti.Dynamics.HyperbolicSet.Linear
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Dynamics.HyperbolicSet.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 
 /-!
 # The linear maps `diag(2, 1/2)` and `diag(2, 1)` of `ℝ²`

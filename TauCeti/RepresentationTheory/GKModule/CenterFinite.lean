@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Decomposition
-public import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
+import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Decomposition
+import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
 import TauCeti.RingTheory.Spectrum.Prime.Point
 import TauCeti.RepresentationTheory.Admissible.Quotient
+public import TauCeti.RepresentationTheory.GKModule.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # `Z`-finiteness of Harish-Chandra modules

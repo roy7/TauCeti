@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Units
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Fiber.Basic
+import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Fiber.Basic
 public import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 /-!
 # Quotient geometry of the multiplicative elliptic curve

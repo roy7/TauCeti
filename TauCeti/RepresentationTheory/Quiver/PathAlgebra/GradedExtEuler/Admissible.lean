@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedSimple
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Quotient
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.UniformBound
-public import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Quotient
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.UniformBound
+import TauCeti.Algebra.Category.GradedModuleCat.HomLaurentSupport
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded Euler admissibility of quiver vertex simples

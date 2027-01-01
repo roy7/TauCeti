@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Lattice.Fold
-public import TauCeti.Analysis.Convex.Function.Basic
-public import TauCeti.Combinatorics.Hive.Interpolation
+import TauCeti.Analysis.Convex.Function.Basic
+import TauCeti.Combinatorics.Hive.Interpolation
 public import TauCeti.Combinatorics.Hive.SimplicialInterpolation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith

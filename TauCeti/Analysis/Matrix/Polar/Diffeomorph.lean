@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Cartan.Basic
-public import TauCeti.Analysis.Matrix.Polar.Deformation
+import TauCeti.Analysis.Matrix.Polar.Deformation
 public import TauCeti.Geometry.Manifold.Instances.PositiveDefiniteMatrix.DetOne
 public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
 import TauCeti.Geometry.Lie.SpecialLinear.RealEmbedding
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Polar
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polar coordinates on the general and special linear groups

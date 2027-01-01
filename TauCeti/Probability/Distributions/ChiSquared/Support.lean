@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.ChiSquared.Basic
-public import TauCeti.Probability.Distributions.Gamma.Support
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.Probability.Distributions.Gamma.Support
+import TauCeti.MeasureTheory.Measure.Dirac
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Support of chi-squared laws

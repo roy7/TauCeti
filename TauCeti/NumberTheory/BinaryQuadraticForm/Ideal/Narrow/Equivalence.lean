@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Class
 import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Normalization
 import TauCeti.NumberTheory.BinaryQuadraticForm.PositiveRepresentative
+import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.NarrowPic
 
 /-!
 # Proper classes and the narrow Picard group

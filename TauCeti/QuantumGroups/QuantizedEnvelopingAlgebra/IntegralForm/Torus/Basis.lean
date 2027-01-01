@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Basic
-public import TauCeti.Algebra.BigOperators.Finset.Powerset
+import TauCeti.Algebra.BigOperators.Finset.Powerset
 
 import Mathlib.Algebra.Algebra.Subalgebra.Directed
 import Mathlib.Algebra.Colimit.Finiteness
 import Mathlib.Data.Finsupp.WellFounded
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.RingTheory.Flat.FiniteSubset
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 /-!
 # The `A`-basis of the toral subalgebra of Lusztig's integral form

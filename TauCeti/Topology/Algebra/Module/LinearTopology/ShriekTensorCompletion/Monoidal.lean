@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.Topology.Algebra.Module.Span
 import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Topology.Algebra.LinearMapCompletion
+public import Mathlib.Topology.Algebra.LinearMapCompletion
 
 /-!
 # Symmetry, associativity and products for the completed tensor product

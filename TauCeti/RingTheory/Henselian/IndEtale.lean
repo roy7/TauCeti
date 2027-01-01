@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.RingTheory.Etale.IndEtale
-public import TauCeti.RingTheory.Henselian.Section
+import TauCeti.RingTheory.Henselian.Section
 import TauCeti.Algebra.Category.CommAlgCat.HasColimits
 import TauCeti.Algebra.Category.CommAlgCat.SmallFilteredColimit
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Sections of ind-étale algebras over Henselian pairs and Henselian local rings

@@ -9,6 +9,18 @@ import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.Basic.Complex.Basic
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Localization
+import TauCeti.RingTheory.Localization.AlgHom
+import TauCeti.Topology.JacobsonSpace
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.Topology.Closure
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Topology.Algebra.MvPolynomial.Aeval
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Examples of the chart topology on scheme-valued points

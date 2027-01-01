@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.RankOneTwist
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Relative.Naturality
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Relative.Naturality
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Relative
+import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso.Comp
+import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients.Shift
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Umkehr maps of sublevel pairs twisted by the orientation local systems

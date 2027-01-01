@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Strict
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Strict
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Algebra.Group.Primary.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.AllDegrees
+import TauCeti.GroupTheory.Torsion.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Analysis.Normed.Ring.Lemmas
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The strict cohomological dimension through integral coefficients

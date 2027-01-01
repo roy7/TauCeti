@@ -8,8 +8,10 @@ module
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Approximation
 public import TauCeti.Analysis.CStarAlgebra.State.AmenableTrace.Approximation
 public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
-public import TauCeti.Analysis.CStarAlgebra.State.Tracial
+import TauCeti.Analysis.CStarAlgebra.State.Tracial
 import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Amenable, quasidiagonal and uniform amenable traces

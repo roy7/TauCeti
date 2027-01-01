@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 public import TauCeti.Probability.Distributions.Stable.Basic
 import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Function.Lp.Basic
@@ -18,6 +18,8 @@ import TauCeti.Probability.Distributions.Stable.LinearCombination
 import TauCeti.Probability.Distributions.Stable.Moments
 import TauCeti.Probability.Distributions.Stable.Support
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Isotropic complex symmetric stable laws

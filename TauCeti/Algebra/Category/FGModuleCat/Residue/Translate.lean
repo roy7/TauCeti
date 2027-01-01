@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Sequence
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+import TauCeti.Algebra.Category.FGModuleCat.Residue.AlmostSplit
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
 
 /-!
 # The Auslander–Reiten translate of the residue field

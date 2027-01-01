@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Int.Interval
 public import Mathlib.Data.Fintype.BigOperators
-public import TauCeti.LinearAlgebra.Finsupp.LSum
+import TauCeti.LinearAlgebra.Finsupp.LSum
 public import Mathlib.LinearAlgebra.Finsupp.SumProd
 public import Mathlib.LinearAlgebra.Prod
 public import Mathlib.Logic.Equiv.Sum

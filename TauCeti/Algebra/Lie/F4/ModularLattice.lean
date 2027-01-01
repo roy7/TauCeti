@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Derivation.IntegralExp
+import TauCeti.Algebra.Lie.Derivation.IntegralExp
 public import TauCeti.Algebra.Lie.F4.ChevalleyAction
-public import TauCeti.Algebra.Lie.Weights.Root.IntegralBasis
+import TauCeti.Algebra.Lie.Weights.Root.IntegralBasis
 import Mathlib.Algebra.Lie.AdjointAction.Derivation
+import TauCeti.Algebra.Lie.Weights.Root.KostantStability
+public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
+import TauCeti.Algebra.Lie.Basis.Cartan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.NonSimplyLaced
+public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
+public import Mathlib.Algebra.Lie.Derivation.Basic
 
 /-!
 # The integral and modular Chevalley lattice in type F₄

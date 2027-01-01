@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Fiber
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+import TauCeti.GroupTheory.DoubleCoset.Fiber
 
 /-!
 # Unramified interior fibres of Fuchsian quotient maps

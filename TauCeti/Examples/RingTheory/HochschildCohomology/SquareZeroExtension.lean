@@ -12,7 +12,7 @@ public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.Algebra.TrivSqZeroExt.BaseModule
 public import TauCeti.Algebra.TrivSqZeroExt.SymmetricBimodule
 public import TauCeti.Examples.RingTheory.Extension.SquareZero
-public import TauCeti.RingTheory.HochschildCohomology.CupProduct.Derivations
+import TauCeti.RingTheory.HochschildCohomology.CupProduct.Derivations
 public import TauCeti.RingTheory.HochschildCohomology.SquareZeroExtension.Commutative
 import Mathlib.Algebra.Polynomial.Div
 import TauCeti.Examples.Topology.Algebra.Group.Profinite.Section

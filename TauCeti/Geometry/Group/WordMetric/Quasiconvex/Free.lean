@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Group.WordMetric.Free
+import TauCeti.Geometry.Group.WordMetric.Free
 public import TauCeti.Geometry.Group.WordMetric.Quasiconvex.Basic
 import TauCeti.GroupTheory.FreeGroup.Basis
 import TauCeti.GroupTheory.FreeGroup.FiniteIndex
+import TauCeti.Geometry.Group.WordMetric.Basic
 
 /-!
 # Quasiconvex subgroups of free groups

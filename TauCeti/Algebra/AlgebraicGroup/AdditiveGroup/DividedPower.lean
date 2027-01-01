@@ -9,12 +9,14 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Algebra.Polynomial.HasseDeriv
 public import Mathlib.RingTheory.Nilpotent.Exp
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 import Mathlib.Algebra.BigOperators.ModEq
 import Mathlib.Data.Int.GCD
 import Mathlib.Data.Nat.Factorial.BigOperators
 import Mathlib.Data.Nat.Choose.Lucas
 import Mathlib.Data.Nat.Prime.Factorial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Coalgebra.CoassocSimps
 
 /-!
 # Representations of the additive group are locally finite divided-power families

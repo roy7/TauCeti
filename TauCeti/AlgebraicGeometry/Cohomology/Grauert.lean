@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Grauert
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Comparison
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Ordered
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.Algebra.Homology.ModuleCat.Grauert
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Comparison
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Ordered
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 
 import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Kernel
 import TauCeti.RingTheory.LocalProperties.Fiber.KernelBaseChange
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 
 /-!
 # Grauert's theorem

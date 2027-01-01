@@ -17,6 +17,7 @@ import TauCeti.RepresentationTheory.AsModule.Projective
 import TauCeti.RepresentationTheory.OfModule
 import TauCeti.RingTheory.LocalRing.Basic
 import TauCeti.RingTheory.LocalRing.Module
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters of projective representations over a local ring

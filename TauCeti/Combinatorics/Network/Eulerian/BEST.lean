@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Eulerian.Prescribed
-public import TauCeti.Combinatorics.WeightedDigraph.Charpoly
+import TauCeti.Combinatorics.Network.Eulerian.Prescribed
+import TauCeti.Combinatorics.WeightedDigraph.Charpoly
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.Combinatorics.Network.Eulerian.Bijection
+import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+public import TauCeti.Combinatorics.WeightedDigraph.OutLaplacian
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # The BEST theorem

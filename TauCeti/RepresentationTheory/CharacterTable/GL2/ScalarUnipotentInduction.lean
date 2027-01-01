@@ -8,13 +8,13 @@ module
 -- `Subgroup.indClassFun` is the object the four values below are computed for.
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
 -- `FDRep.ofLinearCharacter` and `TauCeti.indFDRep` are the bodies of the constructions below.
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
 -- `TauCeti.GL2ScalarUnipotent` and `TauCeti.jordanGL` occur in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 -- `Matrix.GeneralLinearGroup.diagonal` occurs in the statements below: the contributing cosets are
 -- those of the
 -- diagonal matrices `diag (c, 1)`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.GL2NonSplitTorusHom` occurs in the elliptic statement below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
 -- `AddChar` occurs in the public construction.
@@ -24,6 +24,8 @@ import TauCeti.GroupTheory.QuotientGroup.Basic
 -- Non-public: the sum of a nontrivial additive character over the nonzero field elements is used
 -- in the Jordan computation.
 import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 
 /-!
 # Induction from the scalar--unipotent subgroup of `GL₂(𝔽_q)`

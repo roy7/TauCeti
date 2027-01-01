@@ -7,6 +7,23 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.Data.Set.BoolIndicator
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.Algebra.Colimit.CommonStage
+import TauCeti.Algebra.Star.PartialIsometry
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.RingTheory.Nilpotent.Units
+import TauCeti.Data.Matrix.Basis
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # The frame block of an element of the unipotent Bessel group

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Quotient
+import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Quotient
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Restriction
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Isometry
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
+public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Isometries preserving a square-zero cycle up to rotation

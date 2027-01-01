@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.Ring.FilteredColimits
 public import Mathlib.Topology.Sheaves.Stalks
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Ideal.Basic
-import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
 import Mathlib.Topology.Sheaves.CommRingCat
 

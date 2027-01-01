@@ -7,7 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.FixedPoints
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Normal
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
+import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
+import TauCeti.Geometry.Symplectic.Manifold.Invariants
+import TauCeti.Geometry.Symplectic.Invariants
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The isotropy representation on the symplectic normal bundle of a fixed submanifold

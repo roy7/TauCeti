@@ -8,6 +8,7 @@ module
 public import Mathlib.Data.Finsupp.Multiset
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Polynomial.Rep
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Evaluation of the PBW polynomial representation

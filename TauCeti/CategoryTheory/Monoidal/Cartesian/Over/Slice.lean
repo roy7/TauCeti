@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Slices of a product over a base

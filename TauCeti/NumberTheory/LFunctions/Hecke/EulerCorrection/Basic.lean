@@ -6,8 +6,10 @@ Authors: OpenAI Codex
 module
 
 public import TauCeti.NumberTheory.LFunctions.Hecke.Primitive.Basic
-public import TauCeti.NumberTheory.NumberField.Ideal.LogNorm
-public import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
+import TauCeti.NumberTheory.NumberField.Ideal.LogNorm
+import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Counting
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zeros and logarithmic derivatives of imprimitive Hecke Euler corrections

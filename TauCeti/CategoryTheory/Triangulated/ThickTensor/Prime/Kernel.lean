@@ -7,6 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.TensorZeroDivisor.Basic
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Prime.Basic
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Prime kernels and tensor zero-divisors

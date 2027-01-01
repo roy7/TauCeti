@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.CoordinateDeriv.Locality
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Basic
 import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 
 /-!
 # Composition with a properly supported operator

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.ConnectedMap
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+import TauCeti.AlgebraicTopology.Homotopy.Relative.ConnectedMap
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
 public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import TauCeti.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The pair of a CW complex and its skeleton is highly connected

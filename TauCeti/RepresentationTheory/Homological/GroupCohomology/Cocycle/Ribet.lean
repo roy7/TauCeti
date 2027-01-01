@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.Algebra.Module.FunctionModule
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.TiedRows
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination.RelationSolutions
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination.RelationSolutions
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 public import TauCeti.RingTheory.DiscreteValuationRing.BlockSolutions
 
@@ -17,6 +17,7 @@ import TauCeti.Algebra.Module.Torsion.Finite
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 import TauCeti.RingTheory.Ideal.ArtinRees
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet cocycles

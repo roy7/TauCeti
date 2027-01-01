@@ -8,14 +8,17 @@ module
 public import Mathlib.AlgebraicGeometry.Artinian
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.IdealSheaf.Over
 import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
 import TauCeti.Topology.NoetherianSpace.ClosedPoints
+import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.RingTheory.KrullDimension.NonZeroDivisors
 
 /-!
 # Finiteness of relative effective Cartier divisors on relative curves

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Analysis.Fourier.ZMod.CirculantNorm
+import TauCeti.Analysis.Fourier.ZMod.CirculantNorm
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Analysis.Fourier.ZMod
+public import Mathlib.LinearAlgebra.Matrix.Circulant
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Stencils, their symbols and their matrices on periodic grids

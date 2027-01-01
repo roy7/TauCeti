@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region
 public import TauCeti.Topology.PathSpace.Moore.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The evaluation of the Latour cells of a saturated region

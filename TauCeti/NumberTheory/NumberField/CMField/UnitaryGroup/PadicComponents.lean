@@ -14,6 +14,8 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gauge
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.InnerProduct
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # The `p`-adic components and the Weyl gauge of a finite adelic unitary point

@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Constant
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Functoriality
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative cohomology with values in a constant system is relative singular cohomology

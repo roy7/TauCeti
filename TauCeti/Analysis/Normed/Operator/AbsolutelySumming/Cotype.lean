@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Gaussian
-public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
+import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Gaussian
+import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
 
 import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Comparison
 import TauCeti.Analysis.Normed.Module.GaussianSum.Rademacher
 import TauCeti.Analysis.RCLike.Basic
+public import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic
+public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Basic
 
 /-!
 # Cotype-2 summing bounds

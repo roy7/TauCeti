@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Convergence
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Convergence
 import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Affine
 import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.UnitInterval
 import TauCeti.MeasureTheory.Function.Lp.HaarBasis.PaleyWalsh
 import TauCeti.MeasureTheory.Integral.ComapSubtype
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Projection
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
+public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+import TauCeti.MeasureTheory.Function.Lp.Dilation
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The exact unconditional Haar constant on shifted grids

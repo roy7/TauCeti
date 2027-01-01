@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Determinant
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
 import Mathlib.Analysis.InnerProductSpace.NormDet
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The Eckart–Young theorem: approximation numbers are singular values

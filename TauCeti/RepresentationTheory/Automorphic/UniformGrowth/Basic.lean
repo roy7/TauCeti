@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Automorphic.DerivedAction
-public import TauCeti.Topology.Algebra.Group.Height
+import TauCeti.Topology.Algebra.Group.Height
+public import TauCeti.Analysis.Asymptotics.ModerateGrowth
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Functions of uniform moderate growth

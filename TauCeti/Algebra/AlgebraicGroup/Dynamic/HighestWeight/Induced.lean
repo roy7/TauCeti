@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Simple
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Simple
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
 public import TauCeti.LinearAlgebra.RootSystem.LongestElement
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
@@ -17,6 +17,20 @@ import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.CoweightCocharacter
 import TauCeti.Algebra.Coalgebra.Comodule.Induced.BigCell
 import TauCeti.LinearAlgebra.RootSystem.Dominance
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Vector
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
+import TauCeti.Algebra.Coalgebra.Comodule.Schur
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Functional
+public import Mathlib.RingTheory.Smooth.Flat
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The highest weight of a representation induced from a character

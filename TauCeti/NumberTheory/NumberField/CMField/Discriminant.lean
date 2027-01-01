@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Kummer.Cyclotomic
-public import TauCeti.NumberTheory.NumberField.CMField.RadicalExtension
+import TauCeti.FieldTheory.Kummer.Cyclotomic
+import TauCeti.NumberTheory.NumberField.CMField.RadicalExtension
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealOrCMSubfield
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
+import TauCeti.RingTheory.RootsOfUnity.NthRoots
+import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # The cyclotomic–radical extension for discriminant descent

@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.WeilNumber.GradedPure
 public import TauCeti.RepresentationTheory.WeilDeligne.BaseChange
 public import TauCeti.RepresentationTheory.WeilDeligne.Restriction
-public import TauCeti.RepresentationTheory.WeilDeligne.Special
+import TauCeti.RepresentationTheory.WeilDeligne.Special
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.End.DiagonalAction
 import TauCeti.LinearAlgebra.End.MonodromyFiltration.Dual
@@ -16,6 +16,11 @@ import TauCeti.LinearAlgebra.End.MonodromyFiltration.TensorProduct
 import TauCeti.NumberTheory.WeilNumber.Power
 import TauCeti.NumberTheory.WeilNumber.Twist
 import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
+import Mathlib.RingTheory.PiTensorProduct
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pure Weil–Deligne parameters

@@ -5,9 +5,10 @@ Authors: Jon Crall, Claude Opus 5, Adam Bornemann
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Yosida
 public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Imaginary-shift Yosida approximations of self-adjoint operators

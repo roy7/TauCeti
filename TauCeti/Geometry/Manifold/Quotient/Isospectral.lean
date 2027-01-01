@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
-public import TauCeti.Geometry.Manifold.Quotient.Sunada
+import TauCeti.Geometry.Manifold.Quotient.Sunada
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+public import TauCeti.Geometry.Manifold.GroupAction.SmoothFunctions
+public import TauCeti.GroupTheory.AlmostConjugate
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Isospectral quotients of a Riemannian manifold

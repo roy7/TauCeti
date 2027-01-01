@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Constructions.Pi
 public import TauCeti.Probability.GaltonWatson.Thinning
 import TauCeti.MeasureTheory.Constructions.Pi.Filter
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Probability.Distributions.Binomial.Basic
 
 /-!
 # Thinning a random number of independent points

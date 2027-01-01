@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Tate's isomorphism criterion for a morphism of representations

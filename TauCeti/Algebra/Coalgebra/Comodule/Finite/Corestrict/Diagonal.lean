@@ -9,7 +9,8 @@ import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Tensor.Product
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.External
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.External
+public import Mathlib.RingTheory.Bialgebra.TensorProduct
 
 /-!
 # Diagonal fusion of finite comodules

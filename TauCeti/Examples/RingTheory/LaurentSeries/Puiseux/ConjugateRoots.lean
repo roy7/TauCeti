@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.ConjugateRoots
+import TauCeti.RingTheory.LaurentSeries.Puiseux.ConjugateRoots
 
 import Mathlib.FieldTheory.RatFunc.Degree
 import TauCeti.RingTheory.PowerSeries.Hensel
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Examples of conjugate roots in the Puiseux field

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Killing.BaseChange
+import TauCeti.Algebra.Lie.Killing.BaseChange
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.BaseChange
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Killing form of the pinned Dynkin-type Lie algebra

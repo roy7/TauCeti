@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Points
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integral points of a diagonalizable group

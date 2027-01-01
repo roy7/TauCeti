@@ -7,10 +7,12 @@ module
 
 public import Mathlib.NumberTheory.PrimesCongruentOne
 public import Mathlib.RepresentationTheory.Maschke
-public import TauCeti.Data.ZMod.ValMinAbs
-public import TauCeti.FieldTheory.Finite.RootsOfUnity
-public import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.Data.ZMod.ValMinAbs
+import TauCeti.FieldTheory.Finite.RootsOfUnity
+import TauCeti.RepresentationTheory.CharacterTable.Values
 public import TauCeti.RingTheory.ZMod.PrimitiveRoot
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Semisimple
 
 /-!
 # Good Dixon primes

@@ -5,11 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.ChiSquared
-public import TauCeti.Probability.Distributions.Gaussian.Affine
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Transforms
-public import TauCeti.Probability.Moments.Determinacy
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import TauCeti.Probability.Distributions.Gaussian.Affine
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Transforms
+import TauCeti.Probability.Moments.Determinacy
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
+import TauCeti.Probability.Moments.Pi
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian constructions of noncentral chi-squared laws

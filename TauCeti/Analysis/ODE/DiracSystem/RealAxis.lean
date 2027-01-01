@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
-public import TauCeti.Analysis.ODE.Propagator.SymmetricPart
+import TauCeti.Analysis.ODE.Propagator.SymmetricPart
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
 import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hermite–Biehler functions of a Dirac system on the real axis

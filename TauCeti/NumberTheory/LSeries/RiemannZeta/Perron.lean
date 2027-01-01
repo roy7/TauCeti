@@ -16,6 +16,12 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Vertical
 import TauCeti.NumberTheory.LFunctions.Continued.RiemannZeta
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import Mathlib.NumberTheory.LSeries.Nonvanishing
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Calculus.LogDeriv
 
 /-!
 # The finite Perron contour for the Riemann zeta function

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
-public import TauCeti.RepresentationTheory.KLR.Spanning
+import TauCeti.RepresentationTheory.KLR.Spanning
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Polynomial finiteness of the cyclotomic resolution terms

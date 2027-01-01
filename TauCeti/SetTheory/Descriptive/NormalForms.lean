@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Descriptive.Silver
+import TauCeti.SetTheory.Descriptive.Silver
+public import TauCeti.SetTheory.Descriptive.BorelReducibility
 
 /-!
 # The beginning of the Borel reducibility order

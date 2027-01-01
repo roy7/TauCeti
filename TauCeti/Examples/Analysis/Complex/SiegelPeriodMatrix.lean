@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.SiegelPeriodMatrix
+import TauCeti.Analysis.Complex.SiegelPeriodMatrix
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks: period equivariance for translations

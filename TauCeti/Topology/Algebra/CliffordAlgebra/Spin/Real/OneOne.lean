@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.OneOne
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.Topology.Algebra.Group.PositiveCharacterKernel
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The topology of `Spin(1, 1)`

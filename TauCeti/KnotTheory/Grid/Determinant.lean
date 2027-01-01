@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.KnotTheory.Grid.Grading.Parity
+import TauCeti.KnotTheory.Grid.Grading.Parity
+public import TauCeti.KnotTheory.Grid.Grading.Integer
+public import Mathlib.Algebra.Polynomial.Laurent
+public import Mathlib.Algebra.Ring.NegOnePow
 
 /-!
 # The grid determinant formula

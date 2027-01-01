@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Algebra
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.Algebra
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.Sobolev.Wkp.CompactSupport
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # Interior products in `W^{k,p}(Ω)` for `k p > dim E`

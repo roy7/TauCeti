@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.EffectiveBounds.CentralBinomialRank
 public import TauCeti.NumberTheory.EffectiveBounds.SmallModel
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Logarithmic coefficient bounds for small models

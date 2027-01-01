@@ -8,6 +8,21 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Coherence
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.TriplePasting
 public import TauCeti.Examples.CategoryTheory.Bicategory.Free
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Square
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Right
+import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Biequivalence
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Pasting
+import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomposition
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictlyUnitary
+import TauCeti.CategoryTheory.Bicategory.Functor.Co
+import TauCeti.CategoryTheory.Bicategory.Adj.Mate
+import TauCeti.CategoryTheory.Bicategory.Adj.Hom
+import TauCeti.CategoryTheory.Bicategory.Adj.Basic
+import TauCeti.CategoryTheory.Bicategory.Free
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Non-strict mates double isomorphism checks

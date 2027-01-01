@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Linear
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Level
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.NormalForm.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Linear
 public import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.Algebra.GroupAction.DiagonalOrbits
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
@@ -19,6 +19,12 @@ import TauCeti.GroupTheory.GroupAction.Stabilizer.GroupWithZero
 import TauCeti.Topology.Algebra.ConstMulAction.Prod
 import TauCeti.Topology.Algebra.ProperAction.Orbit
 import TauCeti.Topology.Instances.RealVectorSpace
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Induced.Model
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The frontier condition near an orbit of a proper Hamiltonian action

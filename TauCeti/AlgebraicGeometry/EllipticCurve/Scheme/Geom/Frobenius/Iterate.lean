@@ -9,6 +9,15 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Frobenius.Isogeny
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Kernel
 import TauCeti.AlgebraicGeometry.Frobenius.Thickening
+import TauCeti.AlgebraicGeometry.Frobenius.Smooth
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+public import TauCeti.AlgebraicGeometry.Frobenius.Twist
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Iterated relative Frobenius of an elliptic curve and its kernel

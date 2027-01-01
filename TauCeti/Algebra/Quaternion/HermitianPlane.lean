@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.LinearAlgebra.Determinant
 public import TauCeti.Algebra.CentralSimple.Subfield
-public import TauCeti.Algebra.QuadraticAlgebra.Hilbert90
+import TauCeti.Algebra.QuadraticAlgebra.Hilbert90
 public import TauCeti.Algebra.Quaternion.QuadraticSubalgebra
 public import TauCeti.LinearAlgebra.ExteriorPower.PlaneStar
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup

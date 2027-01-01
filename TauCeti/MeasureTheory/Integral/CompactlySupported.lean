@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.CompactlySupported
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import TauCeti.Topology.ContinuousMap.CompactlySupported
-public import TauCeti.Topology.PartitionOfUnity.Approximation
+import TauCeti.Topology.PartitionOfUnity.Approximation
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace

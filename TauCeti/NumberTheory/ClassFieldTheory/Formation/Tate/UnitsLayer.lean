@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeThree
-public import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeThree
+import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The third cohomology of the units of a finite Galois extension

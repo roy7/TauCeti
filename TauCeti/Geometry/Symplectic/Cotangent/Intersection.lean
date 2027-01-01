@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Graph
+import TauCeti.Geometry.Symplectic.Cotangent.Graph
 public import TauCeti.Analysis.Calculus.Morse.Basic
 import TauCeti.LinearAlgebra.Prod.Graph
+public import TauCeti.Geometry.Symplectic.Cotangent.StrongDual
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Intersections of the zero section with differential graphs

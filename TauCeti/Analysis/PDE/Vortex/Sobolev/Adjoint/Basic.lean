@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Index
-public import TauCeti.Analysis.PDE.Vortex.SpectralGap
+import TauCeti.Analysis.PDE.Vortex.Index
+import TauCeti.Analysis.PDE.Vortex.SpectralGap
 public import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
-import TauCeti.Analysis.PDE.Vortex.FieldSpace
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
 import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+import TauCeti.Analysis.PDE.Vortex.Garding
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The adjoint vortex operator on `H¹`: injective, closed range and index `-2m`

@@ -11,6 +11,7 @@ import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.LpSeminorm.DisjointSum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Scalar matrices on finite `Lᵖ` spaces of the second mean space

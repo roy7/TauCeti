@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.EtaleLocallySplit
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Pullback
-public import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.EtaleLocallySplit
+import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Basic
 
 /-!
 # Sheaves of sections of finite étale covers are finite locally constant

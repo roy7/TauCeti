@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Manifold.Inverse
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inverses of elliptic operators between vector bundles on a compact manifold

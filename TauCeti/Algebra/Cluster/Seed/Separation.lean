@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.Laurent.Specialization
+import TauCeti.Algebra.Cluster.Laurent.Specialization
 public import TauCeti.Algebra.Cluster.Seed.Positive
-public import TauCeti.Algebra.Cluster.YSeed.Separation
+import TauCeti.Algebra.Cluster.YSeed.Separation
 public import TauCeti.Algebra.MvPolynomial.Laurent.Sum
-public import TauCeti.RingTheory.Localization.TotalQuotient
+import TauCeti.RingTheory.Localization.TotalQuotient
+public import TauCeti.Algebra.MvPolynomial.Laurent.FractionRing
+public import TauCeti.Algebra.Cluster.YSeed.Principal.Point
+public import TauCeti.Algebra.Cluster.CoefficientSemifield.Subgroup.Basic
 
 /-!
 # Positive embeddings and separation for normalized cluster seeds

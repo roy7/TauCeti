@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
 public import TauCeti.RingTheory.Serial.Basic
-public import TauCeti.RingTheory.Uniserial.Radical
+import TauCeti.RingTheory.Uniserial.Radical
 import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
 import TauCeti.LinearAlgebra.Dual.Opposite.Factorization
 import TauCeti.LinearAlgebra.Dual.Opposite.Indecomposable
@@ -15,6 +15,14 @@ import TauCeti.LinearAlgebra.Pi.Section
 import TauCeti.RingTheory.KrullSchmidt.Projection
 import TauCeti.RingTheory.Uniserial.ProjectiveCover
 import Mathlib.Data.Finset.Max
+import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
+public import TauCeti.RingTheory.Jacobson.Module.Filtration
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import TauCeti.RingTheory.Length
+public import Mathlib.RingTheory.Length
+import TauCeti.Algebra.Module.Submodule.Superfluous
 
 /-!
 # Indecomposables over serial rings

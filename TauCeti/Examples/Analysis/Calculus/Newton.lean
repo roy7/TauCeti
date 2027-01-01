@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Newton.Polynomial
+import TauCeti.Analysis.Calculus.Newton.Polynomial
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.FieldSimp
+public import TauCeti.Analysis.Calculus.Newton
 
 /-!
 # Checks for the Newton map

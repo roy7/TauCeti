@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.HopfAlgebra.Convolution
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
-public import TauCeti.Algebra.Coalgebra.Basic
+import TauCeti.Algebra.Coalgebra.Basic
 public import TauCeti.Algebra.HopfAlgebra.Cointegral.Basic
 public import TauCeti.Algebra.HopfAlgebra.Integral.Basic
 import TauCeti.Algebra.HopfAlgebra.Antipode

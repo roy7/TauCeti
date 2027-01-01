@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.ConditionalProbability
-public import TauCeti.Probability.Renewal.Equation
+import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.Renewal.Equation
+public import TauCeti.Probability.Renewal.Measure
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Removing zero increments from a renewal law

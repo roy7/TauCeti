@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
-public import TauCeti.Analysis.Convex.Intrinsic
+import TauCeti.Analysis.Convex.Intrinsic
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Relative interiors of arrangement cells

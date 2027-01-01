@@ -9,8 +9,9 @@ public import Mathlib.Topology.Compactification.OnePoint.Basic
 public import Mathlib.Topology.MetricSpace.Bounded
 public import Mathlib.Topology.MetricSpace.ProperSpace
 public import Mathlib.Topology.Order.Real
-public import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Topology.Compactness.SigmaCompact
 import Mathlib.Topology.Instances.ENNReal.Lemmas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Approach filters in the one-point compactification

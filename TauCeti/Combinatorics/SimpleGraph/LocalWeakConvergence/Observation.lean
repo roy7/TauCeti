@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.InducedBall
+import TauCeti.Combinatorics.SimpleGraph.InducedBall
 
 import Mathlib.Combinatorics.SimpleGraph.Hasse
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Data.Nat.Cast.Order.Ring
 
 /-!
 # Finite observations of rooted graphs

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Subcomplex
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Subcomplex
 import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TopIndex
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Skeleton
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
+public import TauCeti.Topology.CWComplex.Classical.Subcomplex
 
 /-!
 # Brown's theorem relative to a base

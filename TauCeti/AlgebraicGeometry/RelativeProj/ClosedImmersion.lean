@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Surjective
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Surjective
 public import TauCeti.AlgebraicGeometry.RelativeProj.Map
+public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.DegreeOne
+import TauCeti.RingTheory.GradedAlgebra.Degree.One
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Adjunction
 
 /-!
 # The relative `Proj` of an algebra generated in degree one embeds in `Proj_X(Sym A₁)`

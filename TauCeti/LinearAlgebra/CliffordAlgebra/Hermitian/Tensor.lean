@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Representation
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Representation
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Contraction
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 
 /-!
 # The spinor tensor metric and the exterior metric

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Duality
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Duality
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Rotation
 import TauCeti.CategoryTheory.Monoidal.Rigid.SplitSimpleFamily
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The matrix of the double dual on the fusion spaces

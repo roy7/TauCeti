@@ -9,6 +9,8 @@ public import TauCeti.Probability.Distributions.Uniform.Ball.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Uniform.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Topological support of uniform ball laws

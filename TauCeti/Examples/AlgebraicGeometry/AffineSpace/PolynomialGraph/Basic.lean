@@ -8,7 +8,8 @@ module
 public import Mathlib.AlgebraicGeometry.GammaSpecAdjunction
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.RingTheory.MvPolynomial.PolynomialGraph
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Example: rational lines fail, the Kronecker graph succeeds

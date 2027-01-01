@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Module.UniversalCover.Reduction
+import TauCeti.RingTheory.FormalGroup.Module.UniversalCover.Reduction
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import TauCeti.RingTheory.FormalGroup.Module.UniversalCover.Basic
 
 /-!
 # Lifting points of a formal module along a reduction map

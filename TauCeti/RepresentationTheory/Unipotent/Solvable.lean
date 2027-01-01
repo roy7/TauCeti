@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
-public import TauCeti.LinearAlgebra.End.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
 import Mathlib.RingTheory.Nilpotent.Lemmas
 import TauCeti.LinearAlgebra.ExtensionBasis
 import TauCeti.RepresentationTheory.Unipotent.Quotient
+public import Mathlib.GroupTheory.Nilpotent
+public import TauCeti.LinearAlgebra.Matrix.Triangular
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nilpotence and solvability of faithful unipotent representations

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
-public import TauCeti.SetTheory.Descriptive.InvariantSeparation
+import TauCeti.SetTheory.Descriptive.InvariantSeparation
 import Mathlib.Topology.Compactness.Lindelof
 
 /-!

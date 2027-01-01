@@ -8,9 +8,12 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
-public import TauCeti.Analysis.Calculus.Morse.FlowExistence
-public import TauCeti.Analysis.Calculus.Morse.OneDimensional
+import TauCeti.Analysis.Calculus.Morse.FlowExistence
+import TauCeti.Analysis.Calculus.Morse.OneDimensional
 public import TauCeti.Geometry.Manifold.Flow.Damping
+public import TauCeti.Analysis.Calculus.Morse.GradientFlow
+public import TauCeti.Analysis.Calculus.Morse.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Properness, lower bounds and completeness on the real line

@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
 import TauCeti.Topology.Algebra.Module.BilinearForm.Trace
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # Traces and divergences of bilinear tensors for nondegenerate metrics

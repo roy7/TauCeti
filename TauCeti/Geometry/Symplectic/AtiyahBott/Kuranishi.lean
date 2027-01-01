@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
 public import TauCeti.Geometry.Symplectic.AtiyahBott.StabilizerMoment
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Kuranishi
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kuranishi's thickening and the moment map of the stabilizer

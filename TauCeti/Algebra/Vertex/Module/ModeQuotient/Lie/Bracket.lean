@@ -5,8 +5,12 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Derivative.Right
-import Mathlib.LinearAlgebra.Quotient.Bilinear
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Derivative.Right
+public import Mathlib.LinearAlgebra.Quotient.Bilinear
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Derivative.Left
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.LoopBracket
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The bilinear bracket on the derivative quotient

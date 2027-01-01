@@ -8,8 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.CommRing
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Naturality
-public import TauCeti.Topology.VectorBundle.ContinuousSection.Pullback
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Naturality
+import TauCeti.Topology.VectorBundle.ContinuousSection.Pullback
 public import TauCeti.Topology.VectorBundle.Pushout.Section
 
 /-!

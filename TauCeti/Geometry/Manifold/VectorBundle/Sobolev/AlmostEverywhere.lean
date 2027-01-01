@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Measure.AE
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sections representing the same Sobolev section agree almost everywhere

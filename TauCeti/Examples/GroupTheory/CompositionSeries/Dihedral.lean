@@ -8,6 +8,9 @@ module
 import TauCeti.GroupTheory.CompositionSeries.Refinement
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import Mathlib.GroupTheory.SpecificGroups.Dihedral
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # A composition series need not be a chief series

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Module.Filtration.Splitting
 public import TauCeti.LowDimTopology.Heegaard.Knot.Flavor
 public import TauCeti.LowDimTopology.Heegaard.Knot.Minus
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander filtration of `CF⁻` and its associated graded complex `CFK⁻`

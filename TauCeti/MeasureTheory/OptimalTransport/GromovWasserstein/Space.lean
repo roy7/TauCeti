@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Zero
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Zero
+public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.WeakIsomorphism
 
 /-!
 # The metric space of measured kernels

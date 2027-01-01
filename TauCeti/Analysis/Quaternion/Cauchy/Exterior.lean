@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quaternion.Cauchy
-public import TauCeti.Analysis.Quaternion.Cauchy.Affine
+import TauCeti.Analysis.Quaternion.Cauchy
+import TauCeti.Analysis.Quaternion.Cauchy.Affine
 public import TauCeti.Analysis.Quaternion.Kernel
+public import TauCeti.Analysis.Quaternion.AffineFace
 
 /-!
 # Cauchy–Fueter boundary integrals with exterior poles

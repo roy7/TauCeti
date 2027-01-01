@@ -10,8 +10,11 @@ import TauCeti.CategoryTheory.Equivalence.Trans
 import TauCeti.CategoryTheory.Triangulated.TStructure.Induced
 public import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.GlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.Sections
+import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
+public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-!
 # The derived category of an affine scheme

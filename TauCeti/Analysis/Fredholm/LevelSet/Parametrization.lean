@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Basic
+import TauCeti.Analysis.Fredholm.LevelSet.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
-import Mathlib.Topology.Algebra.Module.Equiv.Submodule
+public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Topology.Algebra.Module.Complement
 import TauCeti.Analysis.Fredholm.LevelSet.Smooth
 import TauCeti.Analysis.Fredholm.LevelSet.Tangent
+public import Mathlib.Topology.Algebra.Module.Complement
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Local parametrizations of regular level sets by a model space

@@ -10,8 +10,8 @@ public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpo
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Compact
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Range
 public import TauCeti.Analysis.CStarAlgebra.Module.Gram
-public import TauCeti.Analysis.CStarAlgebra.Module.Synonym
-public import TauCeti.Analysis.CStarAlgebra.Module.Unitary
+import TauCeti.Analysis.CStarAlgebra.Module.Synonym
+import TauCeti.Analysis.CStarAlgebra.Module.Unitary
 
 /-!
 # Finite Parseval frames in Hilbert C⋆-modules

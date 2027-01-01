@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge.Filtration
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The parabolic subgroup of a Hodge filtration

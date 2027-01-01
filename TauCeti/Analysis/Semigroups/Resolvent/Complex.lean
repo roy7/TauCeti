@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Resolvent.Analytic
+import TauCeti.Analysis.Normed.Operator.Resolvent.Analytic
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.RestrictScalars
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
 public import TauCeti.Analysis.Semigroups.PhaseShift
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
 import TauCeti.Analysis.Semigroups.Resolvent.PowerBounds
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The complex resolvent of a strongly continuous semigroup

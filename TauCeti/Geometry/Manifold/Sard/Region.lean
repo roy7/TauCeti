@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sard.Basic
-public import TauCeti.Geometry.Manifold.Corners.Stratum
+import TauCeti.Geometry.Manifold.Sard.Basic
+import TauCeti.Geometry.Manifold.Corners.Stratum
 import TauCeti.Geometry.Manifold.ChartedSpace
+public import TauCeti.Geometry.Manifold.Measure
+public import TauCeti.Geometry.Manifold.RegularValue
 
 /-!
 # Sard's theorem for manifolds over region models

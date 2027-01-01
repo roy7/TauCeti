@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.Calculus.TangentCone.Basic
 public import Mathlib.Analysis.Complex.ReImTopology
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.NeumannMaximumPrinciple
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.NeumannMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
 import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Calculus.TangentCone.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The maximum principle for `J`-holomorphic curves in a cylindrical end

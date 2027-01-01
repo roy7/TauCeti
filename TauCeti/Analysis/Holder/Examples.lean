@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Basic
+import TauCeti.Analysis.Holder.OpenSet.Basic
 public import TauCeti.Analysis.Holder.LocalSpace
 public import TauCeti.MeasureTheory.Function.Campanato
 public import Mathlib.Basic.Real.Sign
@@ -23,6 +23,7 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Regularity
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Log
 import TauCeti.MeasureTheory.Function.Campanato.BoundedMeanOscillation
 import TauCeti.Topology.Instances.Real.Sign
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Examples of Hölder and Campanato spaces

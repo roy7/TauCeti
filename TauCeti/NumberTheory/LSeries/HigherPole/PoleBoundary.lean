@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Harmonic.ZetaAsymp
-public import TauCeti.Analysis.Complex.ClosedHalfPlane
+import TauCeti.Analysis.Complex.ClosedHalfPlane
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
 
 /-!

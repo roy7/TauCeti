@@ -18,6 +18,8 @@ import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
 import TauCeti.Analysis.Normed.Operator.IntrinsicStar
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Jordan and four-positive decompositions of bounded functionals

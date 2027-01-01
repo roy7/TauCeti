@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung
-public import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
-public import TauCeti.LowDimTopology.Plumbing.DiagonalDominance
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.LowDimTopology.Plumbing.DiagonalDominance
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+public import TauCeti.LowDimTopology.Plumbing.IntersectionForm
+public import Mathlib.Combinatorics.SimpleGraph.Hasse
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # String plumbings

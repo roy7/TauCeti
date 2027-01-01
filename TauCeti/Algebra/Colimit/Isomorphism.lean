@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.FinitePresentation
+import TauCeti.Algebra.Colimit.FinitePresentation
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.DirectLimit
+public import Mathlib.RingTheory.FinitePresentation
+public import Mathlib.Algebra.Colimit.DirectLimit
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # Detecting algebra isomorphisms at a finite stage

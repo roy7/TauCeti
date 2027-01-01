@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Analysis.Convex.SupportFunction.Integrable
+import TauCeti.Analysis.Convex.SupportFunction.Integrable
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Analysis.InnerProductSpace.Projection.DualNorm
 import TauCeti.MeasureTheory.Integral.FiniteExtrema
@@ -14,6 +14,10 @@ import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Projection
 import TauCeti.Probability.Moments.SubGaussian.Maximum
 import TauCeti.Probability.Moments.SubGaussian.Gaussian.Multivariate
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import TauCeti.Analysis.Convex.SupportFunction
+import TauCeti.Analysis.InnerProductSpace.Continuous
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian widths

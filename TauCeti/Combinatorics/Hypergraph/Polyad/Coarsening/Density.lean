@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Density
+import TauCeti.Combinatorics.Hypergraph.Polyad.Density
+public import TauCeti.Combinatorics.Hypergraph.Colored.Density
 
 /-!
 # Relative color densities under polyad coarsening

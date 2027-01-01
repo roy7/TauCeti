@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
 import TauCeti.RingTheory.Coprime.Lemmas
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ZeroLeft
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity
 
 /-!
 # The unit of the Tate cup product

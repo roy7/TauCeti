@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.Hautus
+import TauCeti.LinearAlgebra.Matrix.Control.Hautus
 public import Mathlib.Data.Matrix.Block
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import TauCeti.LinearAlgebra.Matrix.Control.Observability
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Common eigenvalues of a bordered matrix and its leading block

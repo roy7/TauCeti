@@ -14,6 +14,8 @@ import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import TauCeti.FieldTheory.SquareClassGroup.Height.Map
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 
 /-!
 # Heights of rational square classes and of their images in a number field

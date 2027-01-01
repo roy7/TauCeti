@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Relative
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Evaluation of relatively globally generated line bundles

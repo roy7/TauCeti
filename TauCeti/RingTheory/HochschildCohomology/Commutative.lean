@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Derivation.Basic
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.LinearAlgebra.Multilinear.ScalarTower
-public import TauCeti.RingTheory.HochschildCohomology.Bimodule
+import TauCeti.RingTheory.HochschildCohomology.Bimodule
 public import TauCeti.RingTheory.HochschildCohomology.Functoriality
 import TauCeti.Algebra.Homology.HomologicalComplex.MapHomologyFunctorIso
-import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Algebra.NonUnitalHom
 
 /-!
 # Hochschild cochains of a commutative algebra as a complex of modules over the algebra

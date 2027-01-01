@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
-public import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
 import TauCeti.LinearAlgebra.Multilinear.Quotient
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Tensorial forms of type `Ad` on a principal bundle

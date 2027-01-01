@@ -14,6 +14,8 @@ import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
 import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Automorphy sections of odd weight

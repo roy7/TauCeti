@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
 public import TauCeti.AlgebraicGeometry.AbelianScheme.SerreTensor.Basic
-public import TauCeti.CategoryTheory.Preadditive.BalancedHom.Biproduct
+import TauCeti.CategoryTheory.Preadditive.BalancedHom.Biproduct
 public import TauCeti.LinearAlgebra.FreeModule.RegularRightModule
+import TauCeti.CategoryTheory.Preadditive.BalancedHom.Projective
 
 /-!
 # Functoriality of the Serre tensor construction

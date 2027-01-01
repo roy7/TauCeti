@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.HeckeRing.Commensurated
 public import TauCeti.RepresentationTheory.HeckeAlgebra.Level
 import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Testing a character of the spherical Hecke algebra

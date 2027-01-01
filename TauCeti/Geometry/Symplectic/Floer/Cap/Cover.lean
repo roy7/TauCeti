@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.TorusClass
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.AdditiveKer
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.AdditiveKer
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
-public import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup
+import TauCeti.Geometry.Symplectic.Floer.SphericalPeriodGroup
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Torsor
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.SubgroupQuotient
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.PathComponent
 
 /-!
 # The cap cover of the contractible free loops

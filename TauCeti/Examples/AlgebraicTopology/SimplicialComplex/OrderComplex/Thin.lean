@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Thin
+import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Thin
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Powerset
+public import TauCeti.Order.Thin
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Pseudomanifold
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Pure
+public import TauCeti.AlgebraicTopology.SimplicialComplex.OrderComplex.Basic
 
 /-!
 # Thin and nonthin face posets

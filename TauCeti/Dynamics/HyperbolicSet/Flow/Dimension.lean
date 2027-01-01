@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Flow.WeakBundle
+import TauCeti.Dynamics.HyperbolicSet.Flow.WeakBundle
 public import Mathlib.Topology.LocallyConstant.Basic
 import TauCeti.Topology.VectorBundle.Complementary.Projection
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.Dynamics.HyperbolicSet.Flow.Basic
 
 /-!
 # The dimensions of the subspaces of a hyperbolic set of a flow are locally constant

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.AutomaticSequence.Kernel
+import TauCeti.Computability.AutomaticSequence.Kernel
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Data.Set.Finite.Range
 import TauCeti.Data.Nat.Digits
+public import TauCeti.Computability.AutomaticSequence
 
 /-!
 # Cobham's characterisation of automatic sequences by uniform morphisms

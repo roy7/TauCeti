@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
-public import TauCeti.Algebra.Module.Torsion.Snake
-public import TauCeti.LinearAlgebra.FreeModule.ModN
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.LinearAlgebra.FreeModule.ModN
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Division points under complex uniformization

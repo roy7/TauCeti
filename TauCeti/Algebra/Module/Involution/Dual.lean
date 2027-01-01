@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.Involution
 public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # The dual of a module with involution

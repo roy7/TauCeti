@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WordSeries.Basic
-public import TauCeti.Computability.Language
+import TauCeti.Computability.Language
+public import Mathlib.Computability.Language
 
 /-!
 # Supports and characteristic series

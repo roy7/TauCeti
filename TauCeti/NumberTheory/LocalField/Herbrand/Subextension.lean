@@ -8,14 +8,16 @@ module
 public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
-public import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
+import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
 import Mathlib.Data.Nat.Log
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Tower
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import TauCeti.NumberTheory.LocalField.Herbrand.HasseArf.Abelian
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 
 /-!
 # Orbit counts and Artin slopes of a separable subextension

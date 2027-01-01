@@ -12,6 +12,7 @@ public import Mathlib.Analysis.SpecificLimits.Normed
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import Mathlib.Topology.Algebra.Valued.ValuedField
 import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Huber.RingOfDefinition
 
 /-!
 # Bounded and power-bounded elements of normed rings

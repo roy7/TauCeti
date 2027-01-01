@@ -9,8 +9,8 @@ public import Mathlib.Analysis.LocallyConvex.HahnBanach
 public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.GeneralizedInverse
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Topology.Algebra.Module.Complement

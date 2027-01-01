@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Algebra.Hom
-public import TauCeti.Algebra.AlgebraicGroup.Frobenius.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.FixedPoints
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Frobenius
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Frobenius
+public import TauCeti.Algebra.AlgebraicGroup.Frobenius.Points
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The Frobenius on the matrix points of a closed subgroup scheme of `GLₙ`

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.Barrelled
-public import TauCeti.Analysis.LocallyConvex.Bipolar
-public import TauCeti.Analysis.LocallyConvex.SeparatingDual
-public import TauCeti.Analysis.LocallyConvex.Separation
+import TauCeti.Analysis.LocallyConvex.Barrelled
+import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.LocallyConvex.SeparatingDual
+import TauCeti.Analysis.LocallyConvex.Separation
+import TauCeti.Analysis.LocallyConvex.Polar.Basic
+public import Mathlib.Analysis.LocallyConvex.Barrelled
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Canonical evaluation into the strong bidual of a locally convex space

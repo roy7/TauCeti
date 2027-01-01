@@ -8,6 +8,12 @@ module
 public import TauCeti.KnotTheory.Foam.LabelingDatum.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.BaseChange
 public import Mathlib.Data.PNat.Basic
+import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Symmetric-polynomial labelling data

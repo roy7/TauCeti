@@ -8,6 +8,10 @@ module
 public import TauCeti.ModelTheory.RelationalConfiguration.Sentence.Basic
 import TauCeti.ModelTheory.RelationalConfiguration.LopezEscobar
 import TauCeti.Topology.MetricSpace.Polish.Pi
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Borel observables on relational configurations

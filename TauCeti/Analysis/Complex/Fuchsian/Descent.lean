@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
+import TauCeti.Analysis.Complex.RootsOfUnity.Descent
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 /-!
 # Holomorphic descent to the coarse Fuchsian quotient

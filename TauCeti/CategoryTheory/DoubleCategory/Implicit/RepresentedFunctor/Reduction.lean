@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Bicategory
-public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Pseudofunctor
+import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Pseudofunctor
 public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Adjunction
 import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Comparison
 import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Concatenation
 import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 import TauCeti.CategoryTheory.Bicategory.Functor.Lax
 import TauCeti.CategoryTheory.Bicategory.Adjunction.FullyFaithful
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 
 /-!
 # Naturality of recursive path reduction

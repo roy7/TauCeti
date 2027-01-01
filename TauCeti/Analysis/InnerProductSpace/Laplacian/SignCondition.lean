@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Trigonometric
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Trigonometric
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!
 # Necessity of the zeroth-order sign condition in the maximum principle

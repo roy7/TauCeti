@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 
 import TauCeti.Analysis.Normed.Ring.Finsupp
 import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
 
 /-!
 # Evaluating restricted power series at bounded arguments

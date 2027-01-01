@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Isolating
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.DirectionDegree
 import TauCeti.AlgebraicTopology.Sphere.DegreeZero
@@ -13,6 +13,7 @@ import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.Analysis.Normed.Module.Normalize
 import TauCeti.Topology.Homotopy.Extension.Ball
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 
 /-!
 # Removing zeros of total local degree zero

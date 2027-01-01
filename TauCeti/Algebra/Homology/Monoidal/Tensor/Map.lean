@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Braiding
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 public import TauCeti.CategoryTheory.GradedObject.Monoidal
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
@@ -15,6 +15,8 @@ public import Mathlib.CategoryTheory.Monoidal.Preadditive
 public import Mathlib.Algebra.Homology.Additive
 import Mathlib.CategoryTheory.Linear.LinearFunctor
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # Additive monoidal functors and tensor products of cochain complexes

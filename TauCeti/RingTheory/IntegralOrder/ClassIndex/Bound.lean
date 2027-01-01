@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.IntegralOrder.ClassIndex.Minkowski
+import TauCeti.RingTheory.IntegralOrder.ClassIndex.Minkowski
 import TauCeti.RingTheory.IntegralOrder.Discriminant
 import TauCeti.RingTheory.IntegralOrder.LeftOrder
 import TauCeti.RingTheory.IntegralOrder.NormBody.LowerBound
+public import TauCeti.RingTheory.IntegralOrder.ClassIndex.Basic
+public import TauCeti.RingTheory.Discriminant.Regular
+import TauCeti.RingTheory.Semisimple.Trace.Form
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Masser–Wüstholz bound for the class index of an order

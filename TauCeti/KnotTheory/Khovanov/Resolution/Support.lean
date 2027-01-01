@@ -10,6 +10,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Data.Int.Interval
 import TauCeti.KnotTheory.Khovanov.EnhancedState.Parity
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Quantum support of the Khovanov bracket

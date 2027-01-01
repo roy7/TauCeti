@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+import TauCeti.Analysis.Matrix.Eigenvalues.Continuous
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Eigenvalues of random Hermitian matrices

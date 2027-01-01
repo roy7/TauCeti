@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Representation
-public import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Representation
+import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
 public import TauCeti.Probability.Exchangeability.RandomMeasure.Basic
+public import TauCeti.Probability.Process.Array.RowCoding
+public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
+public import Mathlib.Analysis.Convex.Extreme
 
 /-!
 # Extremality of the row mixing law of a dissociated array

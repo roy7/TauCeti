@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
+import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Pairing
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Total.Transition
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The polarized total-lattice embedding of a pairing scheme

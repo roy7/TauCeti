@@ -13,6 +13,7 @@ import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.AdicCompletion.Flat.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.AdicCompletion.Torsion
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Purity and adic completion

@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Fib
-public import TauCeti.Dynamics.Rotation.ThreeGap.ContFract
-public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
+import TauCeti.Data.Nat.Fib
+import TauCeti.Dynamics.Rotation.ThreeGap.ContFract
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
+public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
+import TauCeti.NumberTheory.Real.GoldenRatio
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Tactic.ENatToNat
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The gaps of the golden rotation

@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 public import Mathlib.Analysis.ODE.Gronwall
-public import TauCeti.Analysis.Calculus.TangentCone.Basic
-public import TauCeti.Analysis.Calculus.TangentCone.InnerProductSpace
-public import TauCeti.Analysis.ODE.UniformTime
+import TauCeti.Analysis.Calculus.TangentCone.Basic
+import TauCeti.Analysis.Calculus.TangentCone.InnerProductSpace
+import TauCeti.Analysis.ODE.UniformTime
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Calculus.TangentCone.Deriv
 import TauCeti.Analysis.InnerProductSpace.Projection.MetricProj

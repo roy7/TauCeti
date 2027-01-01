@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteComponent
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
 import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Base change of Hecke characters at a finite place

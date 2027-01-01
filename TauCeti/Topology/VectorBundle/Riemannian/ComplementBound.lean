@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Riemannian
-public import TauCeti.Topology.VectorBundle.Complementary.Projection
+import TauCeti.Topology.VectorBundle.Complementary.Projection
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Uniformly bounded projections onto complementary bundle subspaces

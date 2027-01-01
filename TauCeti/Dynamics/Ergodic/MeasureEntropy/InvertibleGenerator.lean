@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
 import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Invertible systems with a one-sided generator have zero entropy

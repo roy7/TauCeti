@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.LargerCotype
+import TauCeti.Analysis.Normed.Module.TypeCotype.LargerCotype
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.Normed.Module.TypeCotype.Bochner
 import TauCeti.Analysis.Normed.Module.TypeCotype.Coefficients
@@ -14,6 +14,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Function.Lp.CountableFamily
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 import TauCeti.Probability.RandomSums.UnitRandomization
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Logarithmic comparison of symmetric and unit random sums

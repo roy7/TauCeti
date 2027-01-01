@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
-public import TauCeti.Topology.Semicontinuity.CompactInfimum
+import TauCeti.Topology.Semicontinuity.CompactInfimum
 
 /-!
 # The infimal `c`-transform in the compact lower semicontinuous regime

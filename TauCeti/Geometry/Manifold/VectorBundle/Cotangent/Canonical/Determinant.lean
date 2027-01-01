@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Canonical
-public import TauCeti.Geometry.Manifold.VectorBundle.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Determinant
+public import TauCeti.Topology.VectorBundle.Determinant.Dual
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The canonical bundle is the determinant line of the cotangent bundle

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Basic
 import TauCeti.Algebra.Category.FrobeniusModuleCat.Cohomology.Exact
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.LinearAlgebra.Basis.FixedBySemilinear
 import TauCeti.LinearAlgebra.Basis.RangeSpan
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Basic
 
 /-!
 # Fixed vectors of linearized Frobenius modules over a ring of constants

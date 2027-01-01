@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.CompoundPoisson.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.CompoundPoisson.Cdf
+import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of compound Poisson laws

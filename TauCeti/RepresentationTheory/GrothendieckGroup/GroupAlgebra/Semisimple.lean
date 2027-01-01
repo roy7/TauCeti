@@ -9,12 +9,16 @@ public import Mathlib.RepresentationTheory.Character
 public import Mathlib.RepresentationTheory.Intertwining
 public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Hom
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.Hom
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
 import Mathlib.RepresentationTheory.FinGroupCharZero
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SimpleBasis
 import TauCeti.RepresentationTheory.Maschke
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.Algebra.Module.ProjectiveCover.Multiplicity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Intertwiner dimensions and characters over a semisimple group algebra

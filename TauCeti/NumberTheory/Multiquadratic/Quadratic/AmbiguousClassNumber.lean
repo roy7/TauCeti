@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Narrow
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Narrow
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+public import TauCeti.NumberTheory.ClassGroup.Ambiguous
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.ClassGroup
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The ambiguous class number formula for a quadratic field

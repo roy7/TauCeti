@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalDuality
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.FiniteLocallyFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalDuality
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+public import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
 
 /-!
 # Finite locally free sheaves of modules are dualizable

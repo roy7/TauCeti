@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
-public import TauCeti.Algebra.Lie.Weights.Basic
-public import TauCeti.Algebra.Lie.Weights.Borel
+import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
+import TauCeti.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Weights.Borel
+public import Mathlib.LinearAlgebra.RootSystem.Base
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
+public import Mathlib.Algebra.Lie.Weights.RootSystem
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The simple root values of a dominant neutral element lie in `{0, 1, 2}`

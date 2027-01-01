@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenspace
 
 /-!
 # Spectral truncation on `H¹` of a closed manifold

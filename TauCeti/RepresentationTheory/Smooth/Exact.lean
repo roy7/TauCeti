@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 public import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Exactness of smooth representations on underlying modules

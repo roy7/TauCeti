@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
 public import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The degree-zero graded piece and topological abelianization

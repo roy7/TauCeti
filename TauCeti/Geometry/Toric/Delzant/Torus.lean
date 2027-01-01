@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Topology.Instances.AddCircle.Defs
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Sublattice
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 public import TauCeti.Geometry.Toric.Delzant.Basic
 
 import Mathlib.Algebra.Module.LinearMap.DivisionRing

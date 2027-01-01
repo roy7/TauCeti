@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Equivariance
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Equivariance
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Equiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Symmetrization identifies the Lie invariants with the centre

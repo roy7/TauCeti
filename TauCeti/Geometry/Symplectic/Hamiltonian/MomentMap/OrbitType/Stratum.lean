@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Level
+import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Manifold.GroupAction.Quotient
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Level
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Normalizer
-public import TauCeti.Topology.Algebra.GroupAction.Effective
+import TauCeti.Topology.Algebra.GroupAction.Effective
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.FundamentalVectorField.FixedTangentSubspace
 import TauCeti.Geometry.Lie.Subgroup.Differential
@@ -24,6 +24,14 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.ReducedForm
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Algebra.ProperAction.Orbit
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.Basic
+public import TauCeti.GroupTheory.GroupAction.Effective
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-type strata of a moment level as symplectic manifolds

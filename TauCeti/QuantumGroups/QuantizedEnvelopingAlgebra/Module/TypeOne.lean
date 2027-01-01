@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Biproducts
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Biproducts
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.RightRigid
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Dual
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Dual
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Weight
 
 /-!
 # The category of finite-dimensional type-1 weight modules

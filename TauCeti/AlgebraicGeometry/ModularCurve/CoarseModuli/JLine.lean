@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Glue
 import TauCeti.AlgebraicGeometry.ModularCurve.Ell.ChangeOfBase
 import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Invariant.Ext
 import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Weierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.Universal.OverRing
 
 /-!
 # The coarse `j`-line

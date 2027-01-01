@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.CechClass
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.ShortExact
+public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The connecting map of `0 → Λ → Z¹ → Z¹/Λ → 0` on classes of closed two-forms

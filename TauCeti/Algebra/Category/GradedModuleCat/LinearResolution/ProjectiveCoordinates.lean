@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.HomCoordinate
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.HomCoordinate
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.MinimalResolution
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
 
 /-!
 # Projective coordinates of linear resolution terms

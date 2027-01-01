@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Distribution.TestFunction.Mollify
 public import TauCeti.Analysis.PDE.Incompressible.Solenoidal
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Young
+import TauCeti.MeasureTheory.Function.Lp.Young
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.Calculus.FDeriv.Add

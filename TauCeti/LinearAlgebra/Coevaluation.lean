@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Coevaluation
-public import TauCeti.LinearAlgebra.Contraction
+import TauCeti.LinearAlgebra.Contraction
+public import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Coevaluation: dinaturality and the triangle identities

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Polynomial.Taylor
 import Mathlib.Algebra.Polynomial.FieldDivision
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Polynomial.Taylor
 
 /-!
 # Polynomials dividing their semilinear translates

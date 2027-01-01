@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 
 /-!
 # The internal Hom complex of two cochain complexes

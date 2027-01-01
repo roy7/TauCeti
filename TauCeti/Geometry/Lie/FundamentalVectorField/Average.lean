@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 import TauCeti.MeasureTheory.Group.TranslationDeriv
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 
 /-!
 # Averages of derivatives along the orbits of a compact Lie group

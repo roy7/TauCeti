@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.Analysis.Matrix.Resolvent.DilationTrace
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 
 /-!
 # Integrability and signs of Hermitian resolvent traces

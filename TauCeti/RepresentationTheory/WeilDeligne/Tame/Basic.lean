@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Nilpotent.QuasiUnipotent
 import TauCeti.Algebra.Ring.Action.ConjAct
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weil–Deligne data of the tame group

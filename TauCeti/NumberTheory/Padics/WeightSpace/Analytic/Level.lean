@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Character
-public import TauCeti.NumberTheory.Padics.WeightSpace.LocallyAlgebraic
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Character
+import TauCeti.NumberTheory.Padics.WeightSpace.LocallyAlgebraic
 import TauCeti.NumberTheory.Padics.Exp.IntegralSeries
 import TauCeti.NumberTheory.Padics.Exp.Disc
 import TauCeti.RingTheory.PowerSeries.Restricted.ModuleSubst
 import Mathlib.Analysis.Normed.Algebra.Ultra
+public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The analytic level of a weight

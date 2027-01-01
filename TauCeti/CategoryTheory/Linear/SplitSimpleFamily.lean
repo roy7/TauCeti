@@ -10,11 +10,12 @@ public import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.CategoryTheory.Preadditive.HomOrthogonal
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
-public import TauCeti.CategoryTheory.Linear.Biproduct
-public import TauCeti.CategoryTheory.Linear.Endomorphism
-public import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # Split simple families and dual bases of morphisms over a commutative semiring

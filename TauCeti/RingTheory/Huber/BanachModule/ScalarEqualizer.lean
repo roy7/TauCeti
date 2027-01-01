@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Huber.BanachModule.ProductSeminorm
 public import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.FieldTheory.Galois.AxSen
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Scalar equalizer in the uniform tensor completion

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Admissible.Basic
 import TauCeti.GroupTheory.QuotientGroup.Countable
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
 

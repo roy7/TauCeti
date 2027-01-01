@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.LieAlgebra
 public import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Geometry.Lie.Subgroup.Image
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Differential
+import TauCeti.Geometry.Lie.Exponential.Generation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The subalgebra–immersed-subgroup correspondence as an order isomorphism

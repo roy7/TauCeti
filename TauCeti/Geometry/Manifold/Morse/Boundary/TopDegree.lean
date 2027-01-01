@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.Manifold.Morse.Boundary.DegreeZero
 import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Morse cycles and cocycles of top degree on a connected oriented manifold

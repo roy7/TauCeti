@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The finite cover `S¹ × SU(n) → U(n)`

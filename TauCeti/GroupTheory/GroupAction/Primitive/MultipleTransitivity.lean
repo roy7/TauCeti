@@ -16,6 +16,9 @@ import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.GroupAction.Primitive.Socle
 import TauCeti.GroupTheory.GroupAction.Regular.MultipleTransitivity
 import TauCeti.RepresentationTheory.FrobeniusGroup.Basic
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+import TauCeti.GroupTheory.GroupAction.FixingSubgroup
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Normal subgroups of doubly transitive groups

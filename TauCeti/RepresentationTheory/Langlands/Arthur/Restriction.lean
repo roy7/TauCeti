@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Langlands.NormDiagonal
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Prod
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Prod
 
 /-!
 # Restriction along the Arthur diagonal

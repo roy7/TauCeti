@@ -11,6 +11,9 @@ import TauCeti.RingTheory.AdicCompletion.Algebra
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Etale.PowerSeries
 import TauCeti.RingTheory.Valuation.Discrete.Basic
+import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Derivation
+import Mathlib.RingTheory.AdicCompletion.LocalRing
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The generic Taylor map of the completed generic field

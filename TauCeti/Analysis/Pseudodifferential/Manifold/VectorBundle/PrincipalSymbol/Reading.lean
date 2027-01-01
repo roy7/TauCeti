@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 public import TauCeti.Topology.VectorBundle.Trivialization
 public import Mathlib.Analysis.Distribution.TestFunction
 import TauCeti.Topology.VectorBundle.FrameReading
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Readings of families of linear maps of fibres in a chart and frames

@@ -12,6 +12,8 @@ import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenline
 import TauCeti.GroupTheory.Perm.Poincare
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The semisimplicity criterion for the type-A Hecke algebra

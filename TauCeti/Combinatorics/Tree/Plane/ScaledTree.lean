@@ -8,7 +8,8 @@ module
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import TauCeti.Combinatorics.Tree.Plane.Graph.Basic
 public import TauCeti.MeasureTheory.MeasurableSpace.List
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import Mathlib.Probability.Distributions.Uniform
 
 /-!
 # Plane trees as rescaled metric spaces

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.SurfaceParity
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.SurfaceParity
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.Associated.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero.Embedding
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero.StiefelWhitney
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.StiefelWhitney
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral lifts of the second Stiefel–Whitney class are characteristic

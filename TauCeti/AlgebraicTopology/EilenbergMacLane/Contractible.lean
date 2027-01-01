@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
-public import TauCeti.AlgebraicTopology.Homotopy.Whitehead
-public import TauCeti.Topology.CWComplex.Classical.Covering
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Covering
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import TauCeti.Topology.CWComplex.Classical.Covering
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
+public import TauCeti.Topology.CWComplex.Classical.CWType
+public import Mathlib.Topology.Covering.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Simply connected covers of CW type over aspherical spaces are contractible

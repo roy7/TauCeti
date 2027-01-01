@@ -7,7 +7,14 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.GaloisWeight.Basic
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.GaloisWeight.Basic
+public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.GaloisWeight.PairAlg
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.BaseChange
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import TauCeti.NumberTheory.Padics.Complex.Tilt
+import TauCeti.RingTheory.Perfectoid.Padic
+public import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The weight of the Hodge–Tate map under Galois twists

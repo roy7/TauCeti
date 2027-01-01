@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.TwoSidedBoson.System.LatticeFlip
+import TauCeti.QuantumGroups.TwoSidedBoson.System.LatticeFlip
 import Mathlib.Data.Finsupp.WellFounded
 import TauCeti.Data.Finsupp.Single
 import TauCeti.RingTheory.LocalRing.Module
+public import TauCeti.QuantumGroups.TwoSidedBoson.System.Basic
+public import Mathlib.RingTheory.Localization.Submodule
 
 /-!
 # The classes of a two-sided boson system are linearly independent

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Stalk
-public import TauCeti.RingTheory.Henselization.IndEtale
+import TauCeti.RingTheory.Henselization.IndEtale
 public import TauCeti.RingTheory.Henselization.Local
+public import TauCeti.RingTheory.Etale.IndEtale
 
 /-!
 # Henselizations of the local rings of a scheme

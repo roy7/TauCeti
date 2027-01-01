@@ -7,9 +7,9 @@ module
 
 import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
 public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.RelativeExtension
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
+import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.RelativeExtension
+import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 
 /-!
 # Pointwise terminal and initial diagrams

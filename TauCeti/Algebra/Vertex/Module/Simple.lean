@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Module.Quotient
 import Mathlib.Order.Zorn
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Simple weak modules and simple subquotients

@@ -6,12 +6,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Exactness
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-!
 # Pullback of complexes of associated sheaves

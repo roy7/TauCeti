@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Geometry
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Geometry
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
 
 /-!
 # Cancellation of Haar pieces on the line

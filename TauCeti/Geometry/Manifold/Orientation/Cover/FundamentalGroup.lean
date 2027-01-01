@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Cover.Basic
-public import TauCeti.Geometry.Manifold.Topology
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.FundamentalGroup
+import TauCeti.Geometry.Manifold.Orientation.Cover.Basic
+import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Topology.VectorBundle.Orientation.Cover.FundamentalGroup
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Orientability from the fundamental group

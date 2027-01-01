@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Wirtinger.LinearDistortion
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GLPos.Complex
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
 
 /-!
 # The action of `GL⁺(2, ℝ)` on `ℂ` is continuous

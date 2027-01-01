@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors, Claude
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import Mathlib.Probability.Independence.Basic
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.Independence.Matrix
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Poor vectors for the least singular value

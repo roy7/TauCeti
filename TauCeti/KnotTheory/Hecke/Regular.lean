@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Regular
-public import TauCeti.KnotTheory.Burau.Skein
-public import TauCeti.KnotTheory.Hecke.Homfly
+import TauCeti.Algebra.Polynomial.Laurent.Regular
+import TauCeti.KnotTheory.Burau.Skein
+import TauCeti.KnotTheory.Hecke.Homfly
 import TauCeti.RingTheory.Localization.Away.Basic
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.KnotTheory.Homfly.Reduced
+public import TauCeti.KnotTheory.Burau.Normalization
+import TauCeti.KnotTheory.Hecke
+public import TauCeti.KnotTheory.Hecke.Trace
+import TauCeti.KnotTheory.Markov.Skein
+public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
 
 /-!
 # Regularity of the normalized Ocneanu braid trace across zero-factor specializations

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Quotient
 import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Restriction
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hochschild–Serre edge map in degree two

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Biproduct
+import TauCeti.CategoryTheory.Triangulated.Biproduct
 import TauCeti.CategoryTheory.Triangulated.Retract
+public import Mathlib.CategoryTheory.Triangulated.Functor
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The octahedral axiom through a dense triangulated functor

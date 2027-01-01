@@ -12,8 +12,10 @@ public import TauCeti.Algebra.Category.HopfModuleCat.Projective
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 public import TauCeti.Algebra.HopfAlgebra.Module.Integral
 public import TauCeti.CategoryTheory.Exact.Stable.Loop
-public import TauCeti.CategoryTheory.Exact.Stable.ProjectivePresentation
+import TauCeti.CategoryTheory.Exact.Stable.ProjectivePresentation
 public import TauCeti.CategoryTheory.Exact.Stable.Suspension
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
+import TauCeti.Algebra.HopfAlgebra.Frobenius
 
 /-!
 # Suspension and loops in the stable module category of a finite Hopf algebra

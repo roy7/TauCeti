@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Valuation.Discrete.HasExtension
-public import TauCeti.RingTheory.DedekindDomain.Different.FractionalTrace
+import TauCeti.RingTheory.DedekindDomain.Different.FractionalTrace
 public import TauCeti.RingTheory.Valuation.ValuationSubring
 public import TauCeti.RingTheory.Valuation.FiniteExtension
-public import TauCeti.RingTheory.Valuation.Discrete.FractionalIdeal
+import TauCeti.RingTheory.Valuation.Discrete.FractionalIdeal
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Trace preimages for rank-one discrete valuations

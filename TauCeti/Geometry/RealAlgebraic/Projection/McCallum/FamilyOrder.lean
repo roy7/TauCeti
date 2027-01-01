@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Order
-public import TauCeti.Geometry.RealAlgebraic.OrderInvariant
-public import TauCeti.Topology.Algebra.MvPolynomial.OrderAt
+import TauCeti.Geometry.RealAlgebraic.Stack.Order
+import TauCeti.Geometry.RealAlgebraic.OrderInvariant
+import TauCeti.Topology.Algebra.MvPolynomial.OrderAt
+import TauCeti.RingTheory.MvPolynomial.SquarefreeBasis.Basic
+public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ambient order in a McCallum family stack

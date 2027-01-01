@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Measures determined by Paley–Wiener norms

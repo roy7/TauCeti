@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.Perm
-public import TauCeti.Probability.FiniteGroup.ConjInvariant
-public import TauCeti.Probability.FiniteGroup.Convergence
+import TauCeti.Probability.FiniteGroup.ConjInvariant
+import TauCeti.Probability.FiniteGroup.Convergence
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
@@ -17,6 +17,12 @@ import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.RepresentationTheory.CharacterTable.RealClasses
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.MeasureTheory.Group.Convolution.Countable
+public import TauCeti.MeasureTheory.Group.Convolution.Power
+import TauCeti.Algebra.Group.Conj.OddOrder
+public import TauCeti.RepresentationTheory.CharacterTable.Table
+public import Mathlib.Probability.Distributions.Uniform
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Random walks on small finite groups

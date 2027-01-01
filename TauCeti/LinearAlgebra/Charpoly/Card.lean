@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.LinearMap.InjectionCount
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.RingTheory.AdjoinRoot.Charpoly
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # A recursion for the number of matrices with a given characteristic polynomial

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.ContinuumRandomTree
+import TauCeti.Probability.GaltonWatson.ContinuumRandomTree
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
 import TauCeti.Probability.GaltonWatson.PoissonExtinction
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.PlaneTree
+public import TauCeti.Probability.BrownianMotion.Bridge.Standard
+public import TauCeti.Probability.GaltonWatson.ConditionedTree
+public import TauCeti.Topology.ContinuousMap.Vervaat
 
 /-!
 # Examples: large conditioned trees and the Brownian continuum random tree

@@ -13,6 +13,10 @@ import TauCeti.RepresentationTheory.BaseChange.Coinvariants
 import TauCeti.RepresentationTheory.LinearCharacter.BaseChange
 import TauCeti.RepresentationTheory.Quotient
 import TauCeti.RepresentationTheory.Smooth.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Exponents of a Jacquet module

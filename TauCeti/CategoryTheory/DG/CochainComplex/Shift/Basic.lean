@@ -8,7 +8,18 @@ module
 public import TauCeti.CategoryTheory.DG.ShiftClosure.CochainComplex
 public import TauCeti.CategoryTheory.DG.NaturalTransformation
 public import TauCeti.CategoryTheory.DG.CochainComplex.KInjective
-public import TauCeti.AlgebraicTopology.DGNerve.FullSubcategory
+import TauCeti.AlgebraicTopology.DGNerve.FullSubcategory
+public import TauCeti.AlgebraicTopology.DGNerve.Functor
+public import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Shift
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Differential graded shifts of cochain complexes

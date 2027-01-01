@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Connection.Quotient
+import TauCeti.RingTheory.Connection.Quotient
 public import TauCeti.RingTheory.Connection.Submodule
 
 /-!

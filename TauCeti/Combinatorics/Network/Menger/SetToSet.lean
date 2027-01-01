@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.AuxiliaryTerminals.Paths
-public import TauCeti.Combinatorics.Network.Menger.Vertex
+import TauCeti.Combinatorics.Network.AuxiliaryTerminals.Paths
+import TauCeti.Combinatorics.Network.Menger.Vertex
 import TauCeti.Combinatorics.Network.Path.Trimming
 import Mathlib.Basic.Finite.Sum
+import TauCeti.Combinatorics.Network.Path.Family
+public import TauCeti.Combinatorics.Network.Walk
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Menger's theorem for vertex-disjoint directed paths between vertex sets

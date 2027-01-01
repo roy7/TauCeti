@@ -8,13 +8,17 @@ module
 public import Mathlib.RingTheory.KrullDimension.Zero
 public import Mathlib.RingTheory.LocalProperties.Reduced
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.RegularLocalRing.Locus
+import TauCeti.RingTheory.RegularLocalRing.Locus
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 import TauCeti.RingTheory.CohenMacaulay.Localization
 import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
 import TauCeti.RingTheory.KrullDimension.Module
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Serre's conditions `(S_n)` and `(R_n)`

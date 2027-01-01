@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Completion
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.Valuation.Surjective
+public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Laurent-series expansions at rational places

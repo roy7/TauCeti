@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Smooth
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 
 /-!
 # Étale morphisms of algebraic spaces

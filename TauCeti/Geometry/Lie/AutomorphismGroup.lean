@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Lie.Killing
 public import Mathlib.Topology.Algebra.Group.Basic
 public import TauCeti.Algebra.Lie.AdjointAction.AdjointGroup
-public import TauCeti.Algebra.Lie.Derivation.NormedExp
-public import TauCeti.Topology.Algebra.Lie.Automorphism
+import TauCeti.Algebra.Lie.Derivation.NormedExp
+import TauCeti.Topology.Algebra.Lie.Automorphism
 import Mathlib.Algebra.Lie.Derivation.Killing
 import TauCeti.Geometry.Lie.Subgroup.Units
-import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The identity component of the automorphism group of a real Lie algebra

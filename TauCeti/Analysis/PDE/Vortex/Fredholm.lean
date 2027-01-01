@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
 public import TauCeti.Analysis.PDE.Vortex.FieldSpace
 public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
@@ -17,6 +17,10 @@ import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.PDE.Vortex.RightInverse
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fredholm property of the gauge-fixed vortex operator on `H¹`

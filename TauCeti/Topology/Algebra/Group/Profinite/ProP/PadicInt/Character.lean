@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Kernels of finite characters of the additive group of the p-adic integers

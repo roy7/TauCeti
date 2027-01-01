@@ -22,6 +22,7 @@ import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.Idempotents.Refinement
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.RingTheory.Idempotents.BaseChange
 
 /-!
 # Equalizers of finite étale algebras

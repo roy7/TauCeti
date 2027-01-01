@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.IsPerfect
-public import TauCeti.AlgebraicTopology.Homotopy.Whitehead
+import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 public import TauCeti.AlgebraicTopology.Singular.Acyclic.Map
 import TauCeti.AlgebraicTopology.FundamentalGroup.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.ULift
 import TauCeti.Topology.Homotopy.MappingPath.Exact
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import TauCeti.Topology.CWComplex.Classical.CWType
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Acyclic maps on fundamental groups

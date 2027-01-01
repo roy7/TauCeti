@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.LinearAlgebra.Matrix.InvariantBasisNumber
-public import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.LocalRing.Residue
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # The rank condition along ring homomorphisms and for local rings

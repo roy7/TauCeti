@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.Basic
-public import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Analysis.Calculus.Taylor.Basic
+import TauCeti.RingTheory.Polynomial.DegreeLT
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Polynomial approximation by Taylor's theorem

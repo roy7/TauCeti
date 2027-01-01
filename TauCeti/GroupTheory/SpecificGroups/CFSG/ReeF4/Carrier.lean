@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Closure
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The ambient group of the Ree family of type `F₄`

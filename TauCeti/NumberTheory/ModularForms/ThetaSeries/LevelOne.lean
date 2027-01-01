@@ -7,11 +7,19 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.LevelOne.Basic
 public import TauCeti.Algebra.Module.ZLattice.OrthSum
-public import TauCeti.NumberTheory.ModularForms.LevelOne.E4.Discriminant
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.E4.Discriminant
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
+public import Mathlib.NumberTheory.ModularForms.Discriminant
+public import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Theta series of even unimodular lattices

@@ -8,6 +8,9 @@ module
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.NodalProduct
 import TauCeti.NumericalAnalysis.FiniteElement.CellwiseEnergy
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.BoundaryValues
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Overlapping decompositions of Lagrange finite element spaces

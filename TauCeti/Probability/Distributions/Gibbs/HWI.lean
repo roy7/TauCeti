@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.FisherInformation.Score
-public import TauCeti.Probability.Distributions.Gibbs.Talagrand
+import TauCeti.InformationTheory.FisherInformation.Score
+import TauCeti.Probability.Distributions.Gibbs.Talagrand
 import TauCeti.InformationTheory.KullbackLeibler.FirstVariation
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.LogLikelihoodRatio
 import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.Probability.Distributions.Gibbs.Entropy
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.InformationTheory.FisherInformation.Relative
+public import TauCeti.Probability.Distributions.Gibbs.Potential
+public import TauCeti.Analysis.Optimization.LipschitzSmooth
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import TauCeti.InformationTheory.KullbackLeibler.Basic
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The HWI inequality for Gibbs laws

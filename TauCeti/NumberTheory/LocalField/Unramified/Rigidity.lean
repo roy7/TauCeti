@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 import Mathlib.RingTheory.Adjoin.PowerBasis
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.NumberTheory.LocalField.Unramified.Factorization
 import TauCeti.RingTheory.RootsOfUnity.Adjoin
 import TauCeti.RingTheory.RootsOfUnity.Henselian
+import TauCeti.NumberTheory.LocalField.Teichmuller
+public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Rigidity of unramified extensions

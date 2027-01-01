@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Field.LinearFractional
-public import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import TauCeti.Algebra.Field.LinearFractional
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 public import TauCeti.NumberTheory.NumberField.Units.Balanced
 public import Mathlib.NumberTheory.Height.NumberField
 
@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.Height.House
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.NumberTheory.Height.Rat
 import TauCeti.NumberTheory.NumberField.Units.Height
+public import Mathlib.Algebra.Polynomial.Homogenize
 
 /-!
 # Thue equations via unit equations

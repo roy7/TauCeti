@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.PrincipalGenus
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.PrincipalGenus
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.NarrowClassGroup
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.NarrowClassGroup
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+public import TauCeti.RingTheory.ClassGroup.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The ordinary `2`-rank of a real quadratic field

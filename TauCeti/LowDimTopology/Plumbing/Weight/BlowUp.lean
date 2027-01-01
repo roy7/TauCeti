@@ -9,6 +9,8 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Int.MulPred
 public import TauCeti.LowDimTopology.Plumbing.BlowUp
 public import TauCeti.LowDimTopology.Plumbing.Weight.Sublevel
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The plumbing-lattice weight function under a blow-up

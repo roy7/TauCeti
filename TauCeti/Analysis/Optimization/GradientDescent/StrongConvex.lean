@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.Optimization.ConvexSmooth
 import TauCeti.Analysis.Optimization.GradientDescent.PolyakLojasiewicz
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Gradient descent for strongly convex smooth functions

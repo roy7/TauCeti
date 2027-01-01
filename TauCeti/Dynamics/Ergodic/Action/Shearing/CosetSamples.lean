@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Defs.Sequences
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 import Mathlib.Topology.Algebra.MvPolynomial
 import TauCeti.LinearAlgebra.Dual.Interpolation
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # Finite samples for translates of polynomial coordinates

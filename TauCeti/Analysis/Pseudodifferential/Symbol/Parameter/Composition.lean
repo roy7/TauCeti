@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.ProperSupport
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Evaluation
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Evaluation
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.TruncatedParametrix
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 
 /-!
 # Composition of parameter-dependent symbols at a spectral parameter

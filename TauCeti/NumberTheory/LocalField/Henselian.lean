@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.RingTheory.AdicCompletion.Pow
-public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.Valuation.ValuativeRel.Henselian
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Henselianity of nonarchimedean local fields

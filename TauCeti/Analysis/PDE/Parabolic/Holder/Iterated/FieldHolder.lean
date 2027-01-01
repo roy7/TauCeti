@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Basic
 import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Interpolation
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.Calculus.MeanValue
 
 /-!
 # Hölder bounds for the fields of every order

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.DiscriminantCharacter
-public import TauCeti.Algebra.Module.ZLattice.RootLattice
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Reciprocity
+import TauCeti.Algebra.Module.ZLattice.RootLattice
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Reciprocity
 import Mathlib.RingTheory.RootsOfUnity.Complex
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Milgram's formula for a positive definite even lattice

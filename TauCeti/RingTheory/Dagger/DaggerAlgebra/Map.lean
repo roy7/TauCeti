@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.QuotientNorm
+import TauCeti.RingTheory.Affinoid.QuotientNorm
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
-public import TauCeti.RingTheory.Dagger.SupSeminorm
+import TauCeti.RingTheory.Dagger.SupSeminorm
 
 import TauCeti.RingTheory.Dagger.DaggerAlgebra.FaithfullyFlat
 import TauCeti.RingTheory.Dagger.TateLift
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.Analysis.Normed.Group.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Universal property and functoriality of the completion of a dagger algebra

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.DenseLinearOrder
+import TauCeti.ModelTheory.RelationalConfiguration.DenseLinearOrder
 public import TauCeti.ModelTheory.RelationalConfiguration.WellOrder
 public import TauCeti.SetTheory.Descriptive.Tree.Order
+public import TauCeti.ModelTheory.RelationalConfiguration.Theory
+import TauCeti.ModelTheory.Basic
+public import Mathlib.ModelTheory.Order
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The classes of coded linear orders and coded trees

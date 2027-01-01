@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.InfinitelyDivisible.Convergence
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Slope
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Continuity
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
 import TauCeti.Probability.InfinitelyDivisible.ScaledRoot
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # Small-time behaviour of a Lévy process

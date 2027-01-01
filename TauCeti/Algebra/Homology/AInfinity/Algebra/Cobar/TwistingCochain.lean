@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.BarTwistingCochain
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Cobar.BarTwistingCochain
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.TwistingCochain
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
 
 /-!
 # `A∞` morphisms into DG algebras and the universal property of `Ω Tᶜ(sA)`

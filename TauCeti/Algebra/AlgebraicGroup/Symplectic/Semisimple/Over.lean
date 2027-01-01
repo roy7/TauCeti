@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Semisimple.Basic
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The symplectic group is semisimple over a ring

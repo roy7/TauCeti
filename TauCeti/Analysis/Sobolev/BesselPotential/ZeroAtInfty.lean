@@ -7,14 +7,15 @@ module
 
 public import Mathlib.Analysis.Distribution.ContDiffMapSupportedIn
 public import Mathlib.Analysis.Normed.Lp.PiLp
-public import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 public import TauCeti.Analysis.Sobolev.BesselPotential.FourierWeight
 public import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
-public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
+import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.MeasureTheory.Function.ZeroAtInftyRepresentative
 import TauCeti.Analysis.Calculus.ContDiff.OperatorFamily
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # The bounded Sobolev embeddings of `H^s(ℝⁿ)` into `C₀` and `C^k`

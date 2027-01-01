@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Equiv
-public import TauCeti.Topology.Homotopy.Homotopic.PathComponent
+import TauCeti.Topology.Homotopy.Homotopic.PathComponent
+import Mathlib.Topology.Homotopy.Path
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Homotopy equivalences restrict to path components

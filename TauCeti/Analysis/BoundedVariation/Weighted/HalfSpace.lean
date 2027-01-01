@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
-public import TauCeti.Analysis.BoundedVariation.Hyperplane
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
+import TauCeti.Analysis.BoundedVariation.Hyperplane
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Geometry.Euclidean.Volume.Measure
 public import TauCeti.Probability.Distributions.Gaussian.IsoperimetricProfile
-public import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
 import Mathlib.MeasureTheory.Integral.Layercake
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The weighted perimeter of a half-space

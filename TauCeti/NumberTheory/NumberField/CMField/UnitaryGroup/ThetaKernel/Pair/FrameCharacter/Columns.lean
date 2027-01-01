@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FrameCharacter
 import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum.Nondegenerate
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.AdeleMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Data.Matrix.Block
 
 /-!
 # The columns of a point of an orthogonal sum as a moved frame

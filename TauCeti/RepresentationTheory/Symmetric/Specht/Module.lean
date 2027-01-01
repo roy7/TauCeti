@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.ScalarExtension
-public import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.GroupTheory.QuotientGroup.Basic
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Form
-public import TauCeti.RepresentationTheory.Symmetric.Relabel
+import TauCeti.RepresentationTheory.Symmetric.Relabel
 public import TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy
+public import TauCeti.RepresentationTheory.Symmetric.Symmetrizer
+public import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Polytabloids and the Specht module

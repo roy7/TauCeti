@@ -9,14 +9,16 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
-public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
+import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 public import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.SpecialOrthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Polar.Basic
+import TauCeti.LinearAlgebra.Matrix.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real hyperbolic space in coordinates and the group `SO₀(n, 1)`

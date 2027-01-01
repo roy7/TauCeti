@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SourceIsometry
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.SourceIsometry
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Immersions into a Euclidean space under a homothety

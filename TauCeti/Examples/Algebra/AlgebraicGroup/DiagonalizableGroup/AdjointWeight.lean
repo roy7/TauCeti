@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.AdjointWeight
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Classification
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
-import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.AdjointWeight
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Classification
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Connected
 import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Commutative
 import TauCeti.Algebra.MonoidAlgebra.NotReduced
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # The intersection of the kernels of the roots of a torus, `GL₂` and `SL₂`

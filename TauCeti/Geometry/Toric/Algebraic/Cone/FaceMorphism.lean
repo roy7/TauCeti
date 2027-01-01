@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Sublattice
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Map
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
+import TauCeti.Geometry.Toric.Algebraic.Ray.Map
+import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
+public import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Face morphisms of cones with integral structure

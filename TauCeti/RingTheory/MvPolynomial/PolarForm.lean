@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.MvPolynomial.MultiHomogeneous.Basic
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.PDeriv
 import TauCeti.RingTheory.MvPolynomial.Line.TaylorDifference
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Polar forms of a polynomial and its finite differences

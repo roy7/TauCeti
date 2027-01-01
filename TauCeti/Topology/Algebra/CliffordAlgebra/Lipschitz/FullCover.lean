@@ -6,12 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Norm
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.OpenMap
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Norm
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.OpenMap
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Closed
 public import Mathlib.Topology.Covering.Quotient
 import TauCeti.Topology.Algebra.CliffordAlgebra.Pin.Basic
 import Mathlib.Topology.Baire.LocallyCompactRegular
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Action
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Closed
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The normalized Clifford full cover is a covering of the orthogonal group

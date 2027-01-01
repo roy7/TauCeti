@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Probability.RandomSums.Norm.Map
+import TauCeti.Probability.RandomSums.Norm.Map
 
 import TauCeti.Data.ENNReal.Mul
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.Normed.Operator.NormedSpace
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Transport of optimal type and cotype constants

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Primitive
+import TauCeti.Analysis.BoxIntegral.Oriented.Primitive
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Analysis.BoxIntegral.Oriented.SaksHenstock
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
+import TauCeti.Analysis.BoxIntegral.HenstockPartition
 
 /-!
 # Hake’s endpoint theorems for the Henstock integral

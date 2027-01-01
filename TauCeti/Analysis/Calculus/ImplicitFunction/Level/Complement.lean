@@ -6,10 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Level.Sectors
+import TauCeti.Analysis.Calculus.ImplicitFunction.Level.Sectors
 import TauCeti.Topology.Connected.FiniteComponents
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.OpenPartialHomeomorph.PathConnectedCover
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complementary components of regular and transverse levels

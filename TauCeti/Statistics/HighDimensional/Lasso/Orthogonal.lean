@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.DesignCol
 public import TauCeti.Statistics.HighDimensional.Lasso.Basic
 public import TauCeti.Analysis.SpecialFunctions.SoftThreshold
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lasso and ridge regression for an orthogonal design

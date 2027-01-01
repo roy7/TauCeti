@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Probability.RandomSums.Norm.Endpoints
+import TauCeti.Probability.RandomSums.Norm.Endpoints
 import TauCeti.Analysis.Normed.Module.TypeCotype.Length
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Optimal type-one and cotype-infinity constants

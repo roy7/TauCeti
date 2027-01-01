@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.DifferentialSystem.Basic
-public import TauCeti.RingTheory.PowerSeries.HasFPowerSeriesOnBall
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Radius
+import TauCeti.RingTheory.PowerSeries.HasFPowerSeriesOnBall
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Radius
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import TauCeti.RingTheory.PowerSeries.Radius
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Analytic solutions of linear differential systems

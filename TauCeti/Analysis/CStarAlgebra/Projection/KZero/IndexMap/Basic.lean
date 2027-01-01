@@ -18,6 +18,9 @@ import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Topology.Algebra.Star.Unitary
 
 /-!
 # The index map of an extension

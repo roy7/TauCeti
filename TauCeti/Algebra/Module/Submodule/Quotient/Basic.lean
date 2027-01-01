@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.Divisible
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 public import Mathlib.LinearAlgebra.Quotient.Basic
-public import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.GroupTheory.Index.Comap
 import TauCeti.LinearAlgebra.Span.Basic
 

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Action
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Action
 public import TauCeti.Geometry.Symplectic.Groupoid.CoadjointOrbit
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The action of the restricted cotangent groupoid on the preimage of a coadjoint orbit

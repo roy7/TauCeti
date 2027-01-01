@@ -7,8 +7,12 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.Diagonal
 public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
 public import TauCeti.Topology.Grassmannian.StarProjection.Action
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Grassmannians as coadjoint orbits of `U(n)`

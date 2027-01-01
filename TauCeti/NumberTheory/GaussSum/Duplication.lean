@@ -11,6 +11,10 @@ import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.NumberTheory.JacobiSum.QuadraticChar
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.NumberTheory.MulChar.Orthogonality
+import TauCeti.NumberTheory.GaussSum.Basic
+import TauCeti.NumberTheory.MulChar.Duality
+import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 
 /-!
 # The Hasse–Davenport duplication formula

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Bipartite
-public import TauCeti.Combinatorics.SimpleGraph.LineGraph.Induce
+import TauCeti.Combinatorics.SimpleGraph.LineGraph.Induce
+public import Mathlib.Combinatorics.SimpleGraph.LineGraph
 
 /-!
 # Finite line graphs of bipartite graphs

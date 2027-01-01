@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Cycle.Basic
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.Forest
+import TauCeti.Combinatorics.Graph.Serre.Cycle.Forest
 
 /-!
 # Independence of forest incidence columns

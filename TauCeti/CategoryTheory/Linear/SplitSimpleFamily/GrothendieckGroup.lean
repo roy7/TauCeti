@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.GrothendieckGroup.Split
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 import TauCeti.CategoryTheory.GrothendieckGroup.Split.HomFinrank
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The classes of a split simple family are a basis of split `K₀`

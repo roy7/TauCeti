@@ -6,7 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 
 /-! # Closed immersions induced by changing a pullback factor -/
 

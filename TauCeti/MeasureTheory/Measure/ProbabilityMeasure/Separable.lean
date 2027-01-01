@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Separable
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakDensity

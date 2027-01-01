@@ -8,8 +8,13 @@ module
 public import Mathlib.Algebra.Polynomial.Taylor
 public import Mathlib.LinearAlgebra.LinearIndependent.Basic
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
-public import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Kronecker substitution

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Multiplication
+import TauCeti.RingTheory.LaurentSeries.Multiplication
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Orders and leading coefficients of power-sub-self Laurent series

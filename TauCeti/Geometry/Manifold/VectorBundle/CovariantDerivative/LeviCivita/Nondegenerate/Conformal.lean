@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Conform
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Exp
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Levi-Civita connection of a strong metric under conformal change

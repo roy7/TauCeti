@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DisplacementIsotopy.Suspension
+import TauCeti.Analysis.Calculus.DisplacementIsotopy.Suspension
 public import TauCeti.Dynamics.Flow.TimeDependent.FlowBox
 import TauCeti.Analysis.Calculus.DisplacementIsotopy.Bounds
+import TauCeti.Dynamics.Flow.Variational
+public import TauCeti.Analysis.Calculus.DisplacementIsotopy
+public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 /-!
 # Steering a time-dependent flow across a slab

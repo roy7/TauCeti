@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Exact.Koszul
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Line
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 import TauCeti.CategoryTheory.Functor.Whiskering
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # A Koszul criterion for lines

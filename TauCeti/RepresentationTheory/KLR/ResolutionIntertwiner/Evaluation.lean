@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
 public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Scalars
 
 import all TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Scalars
+public import TauCeti.RepresentationTheory.KLR.Scalars
 
 /-!
 # Polynomial evaluation at the first dot

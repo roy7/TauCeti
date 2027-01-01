@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Diffeomorph.Subtype
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Naturality
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Submanifold
+public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: cross-sections of moment maps under diffeomorphisms and products

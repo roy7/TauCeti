@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Staircase
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Highest.Cyclic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.CoefficientPoly
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schur coefficient polynomial of two highest vectors

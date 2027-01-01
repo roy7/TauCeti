@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Holder.Iterated
 public import TauCeti.Analysis.Holder.Two
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 
 /-!
 # The bounded `C^{k,α}` spaces of order at most two

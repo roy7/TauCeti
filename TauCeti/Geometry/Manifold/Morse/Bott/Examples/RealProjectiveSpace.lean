@@ -6,17 +6,28 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Fin.Tuple
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
-public import TauCeti.AlgebraicTopology.Singular.Sublevel
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.AlgebraicTopology.Singular.Sublevel
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family
-public import TauCeti.Geometry.Manifold.Morse.Bott.Index.One
-public import TauCeti.Geometry.Manifold.Morse.Bott.RankDegreeHomology
+import TauCeti.Geometry.Manifold.Morse.Bott.Index.One
+import TauCeti.Geometry.Manifold.Morse.Bott.RankDegreeHomology
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
-public import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Geometry.Manifold.Projectivization.Map
 public import TauCeti.Topology.Order.Sublevel
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Geometry.Manifold.Morse.Bott.Projectivization
 import TauCeti.LinearAlgebra.ExtendByZero
+public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Topology.VectorBundle.Subbundle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Crossing a critical hyperplane of real projective space

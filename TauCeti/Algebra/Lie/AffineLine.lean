@@ -8,6 +8,10 @@ module
 public import Mathlib.Topology.Algebra.Module.Basic
 public import TauCeti.Algebra.Lie.Nilradical
 import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The two-dimensional nonabelian Lie algebra

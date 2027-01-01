@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Deriv
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Deriv
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
 
 import Mathlib.Analysis.Calculus.SmoothSeries
 import TauCeti.Analysis.Complex.BranchLogRoot
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+public import Mathlib.NumberTheory.LSeries.Deriv
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+import TauCeti.Analysis.SpecificLimits.WeightedGeometric
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # Derivatives of ideal Euler factors and logarithmic expansions

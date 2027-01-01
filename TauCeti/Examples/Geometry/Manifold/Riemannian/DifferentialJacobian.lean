@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobian
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.VolumeForm
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.VolumeForm
 import TauCeti.Analysis.Complex.Determinant
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
 
 /-!
 # Examples: Jacobians of maps between oriented Riemannian manifolds

@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.FinitePresentation
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import TauCeti.RingTheory.AdicRing.Basic
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
-public import TauCeti.RingTheory.Valuation.AdicSeparated
+import TauCeti.RingTheory.Valuation.AdicSeparated
 
 import TauCeti.RingTheory.Huber.Restricted.Adic
 import TauCeti.RingTheory.Huber.Restricted.Reduction

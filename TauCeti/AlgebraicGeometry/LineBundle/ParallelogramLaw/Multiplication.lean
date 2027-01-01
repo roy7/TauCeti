@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw
-public import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw
+import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
+public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The class relation for pullbacks along multiplication

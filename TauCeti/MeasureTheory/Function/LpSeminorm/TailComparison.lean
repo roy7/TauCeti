@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import TauCeti.MeasureTheory.Integral.LayerCake.Threshold
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Comparing `Lᵖ` seminorms through tails

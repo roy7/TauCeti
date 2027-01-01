@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Equicontinuous
-public import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Equicontinuous
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 public import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.Dynamics.Ergodic.AddCircleAdd
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Pinsker
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 /-!
 # Worked example: irrational rotations have zero entropy

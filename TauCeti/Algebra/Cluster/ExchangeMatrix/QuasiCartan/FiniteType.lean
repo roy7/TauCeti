@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Orientation
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Orientation
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
 
 import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Acyclic
 import TauCeti.Algebra.Cluster.ExchangeMatrix.Symmetrizer
@@ -15,6 +15,8 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Mutation
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Basic
 
 /-!
 # Finite-type Cartan companions, 2-finiteness, and determinant invariance

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
+import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 public import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
 
 /-!

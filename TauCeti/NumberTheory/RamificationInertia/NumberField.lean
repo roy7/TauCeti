@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Basic
-public import TauCeti.NumberTheory.RamificationInertia.Tower
+import TauCeti.NumberTheory.RamificationInertia.Tower
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.NumberTheory.NumberField.Ideal.Norm
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Ramification indices and inertia degrees in an extension of number fields

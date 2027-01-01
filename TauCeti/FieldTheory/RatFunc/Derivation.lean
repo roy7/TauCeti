@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.RatFunc.Map
-public import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.Derivation.Localization
 public import TauCeti.RingTheory.Derivation.PPow
 public import Mathlib.Algebra.Polynomial.Derivation
 public import Mathlib.Algebra.Polynomial.Splits

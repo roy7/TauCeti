@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.ProConstructible
+import TauCeti.Topology.Spectral.ProConstructible
+public import Mathlib.Topology.Spectral.ConstructibleTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spectral submersions

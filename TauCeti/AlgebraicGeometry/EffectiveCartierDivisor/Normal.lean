@@ -15,6 +15,11 @@ import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.SerreCondition.Localization
 import TauCeti.RingTheory.SerreCondition.Normal
 import TauCeti.RingTheory.SerreCondition.Quotient
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Principal closed subschemes, normality and reducedness

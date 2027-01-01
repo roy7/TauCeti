@@ -12,13 +12,14 @@ public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.Topology.Algebra.Constructions
 public import Mathlib.Topology.Connected.PathConnected
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Topology.Algebra.Matrix.Realify
+import TauCeti.Topology.Algebra.Matrix.Realify
 import Mathlib.Analysis.Normed.Ring.Units
 import TauCeti.Analysis.Matrix.Polar
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Reindex
 
 /-!
 # Path connectedness of the complex general linear group

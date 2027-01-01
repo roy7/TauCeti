@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
+import TauCeti.LinearAlgebra.Exact
 
 import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Dimensions of homology along the Mayer–Vietoris sequence

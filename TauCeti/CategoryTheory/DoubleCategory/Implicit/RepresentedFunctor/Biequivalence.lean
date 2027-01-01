@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Comparis
 public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Postcomposition
 import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Singleton
 import TauCeti.CategoryTheory.DoubleCategory.Implicit.RepresentedFunctor.Reduction
+import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomposition
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictlyUnitary
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 
 /-!
 # Naturality of the represented generator-path biequivalence

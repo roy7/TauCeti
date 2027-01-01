@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.STFT.Basic
-public import TauCeti.Analysis.Fourier.STFT.Covariance
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+import TauCeti.Analysis.Fourier.STFT.Covariance
+import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 public import Mathlib.Analysis.Fourier.LpSpace
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.Continuous
 import Mathlib.MeasureTheory.Integral.Prod
+public import TauCeti.MeasureTheory.Group.Inversion
+import TauCeti.MeasureTheory.Function.Lp.Star
 
 /-!
 # The unit Gaussian window

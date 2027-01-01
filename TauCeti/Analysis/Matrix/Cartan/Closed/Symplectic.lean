@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
 public import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
 public import TauCeti.Topology.Algebra.SymplecticGroup
+public import TauCeti.Topology.Algebra.Matrix.Realify
 
 /-!
 # The real symplectic group and the realified `GL(n, ℂ)` as global matrix-cover models

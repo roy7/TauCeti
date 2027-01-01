@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Ext
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.RestrictScalars
 public import TauCeti.Algebra.Category.ModuleCat.Twist
 public import TauCeti.Algebra.Lie.Derivation.InnerCorrection
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
 import TauCeti.Algebra.Homology.Ext.Realization
+public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Inner
 
 /-!
 # Equivariance of derivation self-extensions

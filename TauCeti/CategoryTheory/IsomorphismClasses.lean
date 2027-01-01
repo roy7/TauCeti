@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.IsomorphismClasses
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Basic
 public import Mathlib.CategoryTheory.Products.Basic
-public import TauCeti.CategoryTheory.Sums.Basic
+import TauCeti.CategoryTheory.Sums.Basic
+public import Mathlib.CategoryTheory.Sums.Basic
 
 /-!
 # Functors on isomorphism classes

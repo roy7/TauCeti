@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.ArrowExtension.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Splitting
 
 /-!
 # Classification of extensions by arrow families

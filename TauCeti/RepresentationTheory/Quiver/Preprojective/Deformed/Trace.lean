@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Deformed.Basic
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The trace identity for modules over a deformed preprojective algebra

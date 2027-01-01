@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.Endpoint
-public import TauCeti.Topology.MetricSpace.RadialLimit
-public import TauCeti.Analysis.Calculus.FDeriv.CircleMap
+import TauCeti.Analysis.Calculus.Deriv.Endpoint
+import TauCeti.Topology.MetricSpace.RadialLimit
+import TauCeti.Analysis.Calculus.FDeriv.CircleMap
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.SpecialFunctions.Integrability.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Continuous extension across a puncture from finite radial length

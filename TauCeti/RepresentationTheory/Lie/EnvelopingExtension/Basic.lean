@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.SemiDirect
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Nilpotent
-public import TauCeti.Algebra.Lie.OfAssociative
+import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Nilpotent
+import TauCeti.Algebra.Lie.OfAssociative
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Basic
 
 /-!
 # Representations of split extensions on enveloping quotients

@@ -6,12 +6,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Pullback
-public import TauCeti.Topology.Covering.Convex
+import TauCeti.Geometry.RicciFlow.ReducedAction.Pullback
+import TauCeti.Topology.Covering.Convex
 import TauCeti.Geometry.Manifold.ContMDiff.Curve
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Topology.Covering.Homeomorph
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # Reduced distance under spatial pullback

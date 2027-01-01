@@ -7,15 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.Pairing
 public import TauCeti.Algebra.Lie.Derivation.Basic
-public import TauCeti.RingTheory.Derivation.Lie
+import TauCeti.RingTheory.Derivation.Lie
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
-public import TauCeti.RingTheory.Kaehler.DualDerivation
+import TauCeti.RingTheory.Kaehler.DualDerivation
 public import TauCeti.RingTheory.Kaehler.LieDeriv
 import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Semilinear.Contraction
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.RingTheory.Kaehler.Basic
 
 /-!
 # Lie derivatives on the algebraic de Rham complex

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Serre
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Free.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Serre
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Presentation
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Closed subgroups of a free pro-`p` group are free pro-`p`

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.MeasureTheory.Varifold.BlowUp
 import TauCeti.Geometry.MeasureTheory.Varifold.Cone
 import TauCeti.Geometry.MeasureTheory.Varifold.Monotonicity.Identity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Varifold tangents in a Euclidean space

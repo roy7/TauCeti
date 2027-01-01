@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Basic
+import TauCeti.Analysis.Normed.Module.Bases.Basic
+public import Mathlib.Analysis.Normed.Module.Bases
 
 /-!
 # Thresholding in an unconditional basis

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Summable
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Summable
 import TauCeti.Analysis.Normed.Module.InfiniteSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Modulus
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.CosetSum
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The series of translates over `G_f/K_A` weighted by coefficients

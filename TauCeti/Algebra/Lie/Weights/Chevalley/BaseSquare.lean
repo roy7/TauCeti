@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basis.Root
-public import TauCeti.Algebra.Lie.Weights.Chevalley.Twist
+import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Weights.Chevalley.Twist
+public import TauCeti.Algebra.Lie.Weights.Chevalley.System
+import TauCeti.Algebra.Lie.Weights.Automorphism
+public import Mathlib.Algebra.Lie.Basis.Base
 
 /-!
 # Constructing Chevalley systems from a Lie-algebra basis

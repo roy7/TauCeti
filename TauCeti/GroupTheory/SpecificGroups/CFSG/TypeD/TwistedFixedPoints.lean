@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.FixedPoints
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.FixedPoints
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeD.Basic
+import TauCeti.FieldTheory.Finite.SepClosedSubfield
 
 /-!
 # Quadratic-field fixed points of twisted type D

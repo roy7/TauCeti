@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.UniquelyDivisible
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.TwoDivisible
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.ModTwo
+import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
+import TauCeti.AlgebraicTopology.EilenbergMacLane.UniquelyDivisible
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.TwoDivisible
+import TauCeti.AlgebraicTopology.Singular.Coefficients.ModTwo
+import TauCeti.AlgebraicTopology.Singular.Coefficients.TwoDivisible
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Homology
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Basic
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mod-two acyclic Eilenberg--Mac Lane spaces

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.CartanChart
-public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.CartanChart
+import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
 import TauCeti.Topology.Algebra.Group.Connected
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The descending chain condition for compact subgroups of a Lie group

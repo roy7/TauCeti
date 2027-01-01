@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Automorphism
+import TauCeti.Algebra.Lie.Weights.Automorphism
 public import TauCeti.Algebra.Lie.Weights.Chevalley.System
-public import TauCeti.Algebra.Lie.Weights.StructureConstant.Opposite
+import TauCeti.Algebra.Lie.Weights.StructureConstant.Opposite
+import TauCeti.Algebra.Lie.Weights.StructureConstant.Symmetry
 
 /-!
 # Rescaling a normalised system against an automorphism inverting the Cartan subalgebra

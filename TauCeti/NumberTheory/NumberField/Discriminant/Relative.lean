@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Different
-public import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 
 /-!
 # Relative discriminants of number fields

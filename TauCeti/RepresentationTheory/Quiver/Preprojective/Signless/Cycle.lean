@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
-public import TauCeti.Data.Fin.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Data.Fin.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # The signless preprojective Koszul complex of a cycle

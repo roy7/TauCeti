@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Lorentzian.Acoustical
 public import TauCeti.Geometry.Manifold.Lorentzian.Pullback
 public import TauCeti.Geometry.Manifold.Lorentzian.Static
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Acoustical metrics of a fluid at rest

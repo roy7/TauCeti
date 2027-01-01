@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.StandardEtale
-public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.Pointwise
+import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.Pointwise
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.RingTheory.Etale.StandardEtale.Quotient
 import TauCeti.RingTheory.LocalRing.ResidueField.Ideal
+public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare
 
 /-!
 # Example: an elementary distinguished square over the affine line

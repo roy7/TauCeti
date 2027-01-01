@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
+import TauCeti.MeasureTheory.Function.AreaFormula.Multiplicity
 import TauCeti.Analysis.Calculus.FDeriv.Measurable
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Real-valued area integration with multiplicity

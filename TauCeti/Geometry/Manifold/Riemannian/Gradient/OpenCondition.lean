@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family.OpenCondition
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Open conditions on the gradient, as the metric varies

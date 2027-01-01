@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The formal adjoint of a real Cauchy–Riemann operator in a chart

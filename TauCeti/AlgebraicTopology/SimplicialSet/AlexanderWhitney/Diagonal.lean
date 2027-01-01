@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Cochain
 public import TauCeti.AlgebraicTopology.SimplicialSet.AlexanderWhitney.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # The Alexander–Whitney diagonal of a simplicial set

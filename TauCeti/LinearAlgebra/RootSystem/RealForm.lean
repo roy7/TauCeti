@@ -7,9 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Hom
 public import TauCeti.LinearAlgebra.RootSystem.Neg
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
-public import TauCeti.RingTheory.Idempotents.SquareRootOne
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.RingTheory.Idempotents.SquareRootOne
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Real-form involution sets and shifted lattices of a root datum

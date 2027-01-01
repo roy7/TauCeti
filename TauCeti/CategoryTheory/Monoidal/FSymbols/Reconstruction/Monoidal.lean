@@ -8,8 +8,9 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reconstruction.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Pentagon
-public import TauCeti.CategoryTheory.Monoidal.Linear
-public import TauCeti.CategoryTheory.Preadditive.IsIso
+import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Preadditive.IsIso
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Monoidal reconstruction from extracted fusion bases

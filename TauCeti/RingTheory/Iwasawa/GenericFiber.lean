@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
-public import TauCeti.RingTheory.Iwasawa.Elementary
+import TauCeti.RingTheory.Iwasawa.Elementary
 public import TauCeti.RingTheory.Iwasawa.LambdaInvariant
 
 import Mathlib.NumberTheory.Padics.PadicIntegers
@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Polynomial.Distinguished
 import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The generic fiber of an Iwasawa module

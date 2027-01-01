@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.Topology.VectorBundle.Orientation.Cover
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Orientation
 import TauCeti.Topology.VectorBundle.Orientation.OrthonormalFrame
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
 
 /-!
 # The bundle orientation induced by a lift of the orthonormal frame bundle

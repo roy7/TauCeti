@@ -7,8 +7,8 @@ module
 
 public import Mathlib.GroupTheory.SemidirectProduct
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
-public import TauCeti.GroupTheory.FreeGroup.Linear
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.GroupTheory.FreeGroup.Linear
 public import TauCeti.GroupTheory.HaagerupProperty.Basic
 public import TauCeti.GroupTheory.PropertyT.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Action
@@ -26,6 +26,18 @@ import TauCeti.GroupTheory.HaagerupProperty.PropertyT
 import TauCeti.GroupTheory.PropertyT.Foelner
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.RepresentationTheory.Continuous.Unitary.SpectralMeasure
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.GroupTheory.Amenable.Int
+import TauCeti.GroupTheory.Amenable.Average
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Relative property (T) for `(ℤ² ⋊ G, ℤ²)` and Burger's criterion

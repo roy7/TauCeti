@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Trianguline.GenericParameter
 import TauCeti.NumberTheory.Padics.AlgebraicCharacter
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ordered-regular parameters of trianguline representations

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Simplex
+import TauCeti.Analysis.BoundedVariation.Simplex
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Assembly
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MixedPoisson
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MixedPoisson
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.Analysis.MvPolynomial.Divergence
 import TauCeti.Analysis.MvPolynomial.RaviartThomas.Commuting
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Lp
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The commuting property of the Raviart–Thomas interpolant

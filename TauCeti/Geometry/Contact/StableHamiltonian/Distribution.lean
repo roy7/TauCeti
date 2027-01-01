@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.StableHamiltonian
-public import TauCeti.Geometry.Symplectic.Manifold.Distribution
+import TauCeti.Geometry.Contact.StableHamiltonian
+import TauCeti.Geometry.Symplectic.Manifold.Distribution
+public import TauCeti.Geometry.Contact.Basic
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The symplectic hyperplane field of a stable Hamiltonian structure

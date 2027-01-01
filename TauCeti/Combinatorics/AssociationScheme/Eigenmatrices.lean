@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-public import TauCeti.Combinatorics.AssociationScheme.Delsarte
+import TauCeti.Combinatorics.AssociationScheme.Delsarte
 public import TauCeti.Combinatorics.AssociationScheme.Idempotents
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Tactic.FieldSimp
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
+public import TauCeti.Analysis.Matrix.Frobenius
 
 /-!
 # The eigenmatrices of an association scheme

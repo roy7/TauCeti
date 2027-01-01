@@ -7,7 +7,9 @@ module
 
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
+import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Spectral
+public import TauCeti.AlgebraicGeometry.AdicSpace.SpvOfIdeal.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.PatchPresentation
 
 /-!
 # The inclusion `Spv (A, I) → Spv A` is not spectral

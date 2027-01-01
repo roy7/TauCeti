@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
-public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
+import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.MeasureTheory.Integral.LayerCake.ExponentialTail
 import TauCeti.MeasureTheory.Integral.Lebesgue.Rpow.LeExp
+import TauCeti.MeasureTheory.Integral.Average
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The John–Nirenberg inequality

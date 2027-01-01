@@ -5,13 +5,15 @@ Authors: Jon Crall, OpenAI GPT-5.6 Thinking, Claude Opus 5, OpenAI GPT-6, OpenAI
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
+import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
 public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Bounds
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Block
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Reflection
 import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The strict quarter-angle branch on real and complex Hilbert spaces

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.HalfLine
-public import TauCeti.Geometry.MeasureTheory.Varifold.Current.Basic
+import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.HalfLine
+import TauCeti.Geometry.MeasureTheory.Varifold.Current.Basic
 public import TauCeti.Geometry.MeasureTheory.Varifold.LineVarifold
 public import TauCeti.Geometry.MeasureTheory.Varifold.Regular
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
@@ -15,6 +15,10 @@ import Mathlib.LinearAlgebra.Ray
 import TauCeti.Analysis.Calculus.Taylor.Basic
 import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.NormedSpace
 import TauCeti.MeasureTheory.Function.AreaFormula.Graph
+import TauCeti.MeasureTheory.Measure.Support
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Checks for the regular and the singular set of a varifold

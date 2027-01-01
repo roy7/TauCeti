@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.UnitaryLift
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
+import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.UnitaryLift
 import TauCeti.Geometry.Lie.AutomaticSmoothness
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.UnitaryLift
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Smoothness of the lift `U(2) → Spinᶜ(4)`

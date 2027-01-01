@@ -9,6 +9,9 @@ public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.Algebra.GroupWithZero.Units.UnitVector
 public import TauCeti.RingTheory.BlochGroup.PreBloch
 public import TauCeti.RingTheory.PolylogLieCoalgebra.WeightThree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The raw weight-four cobracket

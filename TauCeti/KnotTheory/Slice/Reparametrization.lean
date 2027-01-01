@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.CircleLift
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.CircleLift
 public import TauCeti.KnotTheory.Slice.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sliceness does not depend on a parametrization given by a lift

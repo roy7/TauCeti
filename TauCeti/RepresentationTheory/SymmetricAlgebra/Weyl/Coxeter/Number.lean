@@ -5,18 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Conj
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Orbit
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Conj
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Orbit
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.CoprimeExponents
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Coxeter.Element
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Exponents
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.CoprimeExponents
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Coxeter.Element
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Exponents
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import TauCeti.LinearAlgebra.RootSystem.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.BaseChange
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Molien
 import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Regular
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Every
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.FixedPoints
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Invariants
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The Coxeter number and the exponents of a Weyl group

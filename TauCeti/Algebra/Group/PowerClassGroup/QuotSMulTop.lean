@@ -10,6 +10,10 @@ public import Mathlib.RingTheory.QuotSMulTop
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Algebra.Module.Submodule.Pointwise.IdealSpanSingletonPow
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Power classes as reduction modulo `n`

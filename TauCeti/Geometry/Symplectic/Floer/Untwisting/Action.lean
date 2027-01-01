@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Global
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction
-public import TauCeti.Geometry.Symplectic.Floer.Untwisting.Basic
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Global
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+import TauCeti.Geometry.Symplectic.Floer.Untwisting.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+public import TauCeti.Geometry.Manifold.Flow.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Areas, caps and actions under untwisting by the Hamiltonian flow

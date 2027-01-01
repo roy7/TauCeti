@@ -19,6 +19,7 @@ import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Distributions.Relations
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Elementary theory of the exponential distribution

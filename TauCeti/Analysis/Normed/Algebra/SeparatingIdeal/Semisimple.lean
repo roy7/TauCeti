@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Idempotent
-public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Radical
+import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Idempotent
+import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Radical
 public import TauCeti.RingTheory.Jacobson.NonUnital
 import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Analysis.Normed.Algebra.Jacobson
 import TauCeti.RingTheory.Idempotents.Algebraic
+import Mathlib.Analysis.Normed.Operator.Banach
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Automatic continuity of surjective homomorphisms onto semisimple Banach algebras

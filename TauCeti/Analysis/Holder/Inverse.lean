@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.OpenSet.Basic
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.Analysis.Holder.Leibniz
 import TauCeti.Analysis.Holder.FaaDiBruno
 import TauCeti.Analysis.Holder.IsBigO
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
+import TauCeti.Analysis.Holder.Jet.Bounds
+import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Hölder regularity of local inverses

@@ -6,10 +6,11 @@ Authors: jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.Finiteness.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Finite identity contractions of bilinear forms

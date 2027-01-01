@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.LocalDegrees
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.LocalDegrees
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.ContinuousCohomology
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Ideles.DegreeThree
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftingObstruction
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Formation
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+public import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The third cohomology of the multiplicative group of a number field

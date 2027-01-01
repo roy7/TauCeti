@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.Basic
-public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # Algebraic trivialization of a torus family

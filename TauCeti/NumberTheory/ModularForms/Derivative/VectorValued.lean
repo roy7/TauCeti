@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Derivative
-public import TauCeti.Analysis.Calculus.Deriv.Submodule
+import TauCeti.Analysis.Calculus.Deriv.Submodule
 public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.Iterate
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 

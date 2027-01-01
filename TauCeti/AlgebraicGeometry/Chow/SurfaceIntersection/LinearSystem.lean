@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Nef
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Nef
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.BaseIdeal
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProperIntersection
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Self-intersection of linear systems without fixed components on surfaces

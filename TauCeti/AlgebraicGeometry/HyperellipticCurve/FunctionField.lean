@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.HyperellipticCurve.Smooth
 public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.BranchPlaces
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
 -- Proof-only: a polynomial of degree two without roots is irreducible.
 import Mathlib.Algebra.Polynomial.SpecificDegree
 -- Proof-only: a squarefree non-unit is not a square.
@@ -18,6 +18,11 @@ import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.FieldTheory.RatFunc.Transcendental
 -- Proof-only: an extension of degree two is separable away from characteristic two.
 import TauCeti.FieldTheory.Separable.PrimeDegree
+public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Basic
+import Mathlib.RingTheory.Polynomial.IsIntegral
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The function field of a hyperelliptic model

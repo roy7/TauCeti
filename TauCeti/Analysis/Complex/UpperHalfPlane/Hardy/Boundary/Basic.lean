@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Fatou.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.PoissonSlices
@@ -20,6 +20,9 @@ import TauCeti.MeasureTheory.Function.Lp.UniformConvex
 import Mathlib.Basic.Real.ConjExponents
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Vertical traces of upper half-plane Hardy functions

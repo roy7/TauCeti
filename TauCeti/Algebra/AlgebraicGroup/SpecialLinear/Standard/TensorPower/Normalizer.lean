@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Frobenius
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Frobenius
 import Mathlib.Data.Fin.Tuple.Reflection
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Invariants
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.TensorPower.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Invariants of the Frobenius preimages of the normalizer of the torus in `SL₂`

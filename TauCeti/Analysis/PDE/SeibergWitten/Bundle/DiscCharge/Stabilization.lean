@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge.Pullback
-public import TauCeti.Geometry.Manifold.DifferentialForm.DiscFamily
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.DiscFamily
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.VectorBundle.UnitSection.Contractible
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Euclidean
@@ -15,6 +15,15 @@ import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Discrete
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Topology.Circle.FreeLoop
+import TauCeti.Geometry.Manifold.Flow.SpanningFamily
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Degree
+public import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Stabilization of the disc charges of Hermitian lines

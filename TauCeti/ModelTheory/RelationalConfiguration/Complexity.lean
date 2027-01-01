@@ -8,7 +8,12 @@ module
 public import Mathlib.ModelTheory.Complexity
 public import Mathlib.Topology.GDelta.Basic
 public import TauCeti.ModelTheory.RelationalConfiguration.Theory
-public import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.Syntax
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Topological complexity of first-order model classes

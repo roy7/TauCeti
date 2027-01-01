@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
 public import TauCeti.CategoryTheory.Bicategory.Functor.Cat.Monoidal
 
 /-!

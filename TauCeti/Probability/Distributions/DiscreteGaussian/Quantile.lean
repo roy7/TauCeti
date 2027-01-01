@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.DiscreteGaussian.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.DiscreteGaussian.Cdf
+import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.Probability.Distributions.DiscreteGaussian.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of the discrete Gaussian

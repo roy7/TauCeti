@@ -8,13 +8,15 @@ module
 public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.Algebra.Lie.Rank
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.LinearAlgebra.Matrix.Rank.Closed
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.LinearAlgebra.Matrix.Rank.Polynomial
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import Mathlib.RingTheory.Nullstellensatz
 
 /-!
 # Regular elements by minimal centralizer dimension

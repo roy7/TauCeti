@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Kahler
+import TauCeti.LinearAlgebra.CliffordAlgebra.Kahler
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Pairing
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import TauCeti.Geometry.Symplectic.CompatibleMetric
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Clifford multiplication on the canonical line of an almost Hermitian four-space

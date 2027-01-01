@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.BraidPolynomial
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Quiver
-public import TauCeti.Algebra.Ring.Parity
+import TauCeti.Algebra.Ring.Parity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Quiver parameters for quiver Hecke algebras

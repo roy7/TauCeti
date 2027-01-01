@@ -8,7 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Pi
 public import TauCeti.Algebra.Homology.Hypercube.Hom
 public import TauCeti.Algebra.Homology.SquareZero.ShortExact
-public import TauCeti.Data.Finset.SubtypeNe
+import TauCeti.Data.Finset.SubtypeNe
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The total complex of a hypercube as a mapping cone

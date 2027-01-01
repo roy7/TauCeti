@@ -12,7 +12,7 @@ public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 public import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 import Mathlib.Analysis.Calculus.Deriv.Add

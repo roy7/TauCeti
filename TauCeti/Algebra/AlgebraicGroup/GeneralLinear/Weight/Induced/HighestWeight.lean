@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Induced
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.LeadingMinor
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.SmoothConnected
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.SubgroupWeights
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Highest weight vectors of lower Borel induced modules

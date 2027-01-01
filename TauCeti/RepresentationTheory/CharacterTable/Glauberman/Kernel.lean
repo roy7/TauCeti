@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.CharacterTable.Automorphism
-public import TauCeti.RepresentationTheory.CoprimeAction
+import TauCeti.RepresentationTheory.CoprimeAction
+public import Mathlib.GroupTheory.SemidirectProduct
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The kernel in the equality case of Glauberman's restriction formula

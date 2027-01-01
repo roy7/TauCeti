@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import TauCeti.Dynamics.Flow.Generator
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import Mathlib.Topology.VectorBundle.Riemannian
 
 /-!
 # Hyperbolic sets of flows and Anosov flows

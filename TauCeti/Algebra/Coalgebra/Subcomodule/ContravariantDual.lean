@@ -8,11 +8,14 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Cyclic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Dual
+import TauCeti.Algebra.Coalgebra.Subcomodule.Dual
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 import TauCeti.LinearAlgebra.Dual.Annihilator
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.Coalgebra.Comodule.ContravariantDual
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Contravariant duals of comodules with a simple socle and of spaces of functions

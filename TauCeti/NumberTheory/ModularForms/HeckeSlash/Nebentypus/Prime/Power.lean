@@ -4,11 +4,17 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.PrimePower
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Fourier coefficients of the Hecke operators at a prime power on `M_k(N, χ)`

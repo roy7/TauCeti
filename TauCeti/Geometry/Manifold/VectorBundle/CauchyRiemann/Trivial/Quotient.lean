@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # `∂bar` on functions over a quotient `ℂ ⧸ Λ`

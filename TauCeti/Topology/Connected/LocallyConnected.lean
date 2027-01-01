@@ -11,6 +11,8 @@ import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Connected.BoundaryBumping
 import TauCeti.Topology.Connected.FiniteComponents
 import TauCeti.Topology.Sets.VietorisTopology
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Two criteria for local connectedness

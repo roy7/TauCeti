@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Mathieu.TwentyTwo.Basic
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.Algebra.Group.Subgroup.Closure
 
 /-!
 # Simplicity of the canonical permutation model of `M₂₂`

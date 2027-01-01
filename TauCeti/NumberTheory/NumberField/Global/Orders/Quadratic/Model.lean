@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The order of conductor `f` in the model `ℚ(√d)`

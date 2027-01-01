@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Surjective
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Surjective
 
 import TauCeti.Order.Chain
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Realization
 
 /-!
 # Injectivity of the barycentric-subdivision realization map

@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Stokes.Triangle
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CurveIntegral
+import TauCeti.Analysis.Calculus.DifferentialForm.Stokes.Triangle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CurveIntegral
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+public import TauCeti.Analysis.Green.Polygonal.Geometry
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stokes' theorem for path integrals on a triangle

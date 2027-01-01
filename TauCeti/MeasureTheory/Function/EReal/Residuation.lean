@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.EReal.Quantale
+import TauCeti.Data.EReal.Quantale
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 
 /-!

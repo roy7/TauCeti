@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
+import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
 public import TauCeti.RingTheory.PowerSeries.Cartier
 import TauCeti.RingTheory.PowerSeries.Expand
+public import TauCeti.RingTheory.FormalGroup.Hom.Basic
 
 /-!
 # Frobenius factorization of formal group homomorphisms

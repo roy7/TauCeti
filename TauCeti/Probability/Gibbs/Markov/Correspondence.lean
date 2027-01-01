@@ -11,6 +11,7 @@ public import TauCeti.Probability.Gibbs.Potential.Homogeneous
 import TauCeti.Data.Int.Interval
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
 import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Markov specifications, stationary chains and homogeneous potentials on `ℤ`

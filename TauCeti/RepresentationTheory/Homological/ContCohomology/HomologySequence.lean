@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Zero
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Iso
+import TauCeti.Algebra.Category.ModuleCat.Topology.Zero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopHomologySequence
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The long exact sequence of continuous cohomology in every degree

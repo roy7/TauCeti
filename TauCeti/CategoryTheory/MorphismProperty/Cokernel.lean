@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.ArrowIso
+import TauCeti.CategoryTheory.ObjectProperty.ArrowIso
+public import Mathlib.CategoryTheory.Limits.Shapes.Kernels
 
 /-!
 # Monomorphisms whose cokernel satisfies a property

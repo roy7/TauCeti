@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Cusp.ObstructionPair
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.GeneratingPair
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.GeneratingPair
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.ZMod.Two
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 
 /-!
 # Cusp invariants of odd dihedral groups

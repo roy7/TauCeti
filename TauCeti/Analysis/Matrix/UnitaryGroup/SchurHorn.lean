@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
-public import TauCeti.Analysis.InnerProductSpace.SchurHorn
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.SchurHorn
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Convex.PermutationOrbit
+public import Mathlib.Analysis.Convex.DoublyStochasticMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Diagonals of unitary orbits: the Schur–Horn theorem for matrices

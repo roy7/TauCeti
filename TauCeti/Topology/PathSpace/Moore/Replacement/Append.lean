@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PathSpace.Moore.Between.Append
+import TauCeti.Topology.PathSpace.Moore.Between.Append
 public import TauCeti.Topology.PathSpace.Moore.From
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
+public import TauCeti.Topology.PathSpace.Moore.Between.Equiv
 
 /-!
 # Moving the fibres of the Moore-path replacement along a path

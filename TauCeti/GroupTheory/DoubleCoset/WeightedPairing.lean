@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.Algebra.Module.LinearMap.Defs
 public import Mathlib.Algebra.Module.Pi
 public import Mathlib.GroupTheory.GroupAction.ConjAct
-public import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.DoubleCoset.Fiber
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.LinearAlgebra.Matrix.Dual
@@ -19,6 +19,8 @@ import Mathlib.Tactic.Ring
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.Coset.Basic
+public import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Stabiliser-weighted pairings, level traces and Hecke adjoints on orbit spaces

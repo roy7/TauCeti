@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Jacobson.Semiprimary
-public import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 import TauCeti.RingTheory.Idempotents.Hom
+public import Mathlib.RingTheory.Idempotents
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Semisimple corners

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.RingTheory.Flat.CategoryTheory
 import Mathlib.Algebra.Category.ModuleCat.AB
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
 
 /-!
 # Unbounded K-flat resolutions of module complexes

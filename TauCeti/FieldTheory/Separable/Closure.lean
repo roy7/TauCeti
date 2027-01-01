@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.SeparableClosure
-public import TauCeti.FieldTheory.Separable.AlgHom
+import TauCeti.FieldTheory.Separable.AlgHom
 
 /-!
 # The relative separable closure

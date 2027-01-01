@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.SplitHecke
 public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Parahoric
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # The edges of a split Hecke operator are determined at their origin

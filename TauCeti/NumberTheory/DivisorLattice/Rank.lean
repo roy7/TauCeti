@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Polynomial.Basic
 public import Mathlib.Data.Nat.Choose.Basic
-public import TauCeti.Data.Nat.Factorization.Divisors
+import TauCeti.Data.Nat.Factorization.Divisors
 
 import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Data.Nat.Choose.Sum
 import TauCeti.Order.SymmetricChainDecomposition.CentralLevel
+import TauCeti.Order.SymmetricChainDecomposition.ProductOfChains
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The rank numbers of the lattice of divisors

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.GradedComm
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.GradedComm
 public import TauCeti.RepresentationTheory.Rep.Trivial.Basic
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Associativity
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Linear
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate cohomology ring of an algebra with trivial action

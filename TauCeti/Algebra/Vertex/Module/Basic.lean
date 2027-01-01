@@ -6,8 +6,10 @@ Authors: Fedor K. Popov, jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.Algebra.Vertex.Borcherds.Basic
+import TauCeti.Algebra.Vertex.Borcherds.Basic
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Algebra.Vertex.Axioms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Weak modules of formal vertex algebras

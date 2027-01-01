@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 public import TauCeti.RepresentationTheory.SU2.LieGroup
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The maximal torus of the Lie group `SU(2)`

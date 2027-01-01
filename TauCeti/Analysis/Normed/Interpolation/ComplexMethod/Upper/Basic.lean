@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Upper.StripFunction
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # Calderón's upper complex interpolation space

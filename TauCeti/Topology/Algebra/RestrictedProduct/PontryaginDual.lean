@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.RestrictedProduct.CharacterFactorization
-public import TauCeti.Topology.Algebra.RestrictedProduct.Box
+import TauCeti.Topology.Algebra.RestrictedProduct.Box
 import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
 import TauCeti.Topology.Circle.Arc
 

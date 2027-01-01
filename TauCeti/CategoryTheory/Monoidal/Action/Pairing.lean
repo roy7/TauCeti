@@ -5,11 +5,13 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Action.Coherence
+import TauCeti.CategoryTheory.Monoidal.Action.Coherence
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 public import Mathlib.CategoryTheory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Preadditive.Projective.Preserves
+public import Mathlib.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Dual pairs acting by adjoint functors

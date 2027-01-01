@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.CoordinateSimplex
-public import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
 public import TauCeti.Topology.PL.Orthant.HalfSpace
 public import TauCeti.Geometry.Manifold.Instances.HalfSpace
 public import TauCeti.Geometry.Manifold.PLGroupoid.Basic

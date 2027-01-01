@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Free
 public import TauCeti.Data.Set.PowersetCard
-public import TauCeti.RingTheory.KoszulComplex.Basis
+import TauCeti.RingTheory.KoszulComplex.Basis
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # Graded free terms of the Koszul complex

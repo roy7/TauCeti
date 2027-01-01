@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.Lower.Grading
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.GluedLevel
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.GluedLevel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RowLevel
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.SmallPrimeDisjointness
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.GluedLattice
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 
 /-!
 # The glued lattice and level compatibility of the lower theta chain

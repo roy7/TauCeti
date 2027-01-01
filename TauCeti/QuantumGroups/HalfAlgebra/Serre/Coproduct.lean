@@ -7,7 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Grading
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Primitive
 

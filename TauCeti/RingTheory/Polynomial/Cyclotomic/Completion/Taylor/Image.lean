@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.AdicCompletion.Basic
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Taylor maps of the full cyclotomic completion have proper image

@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Map
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Map
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
-public import TauCeti.Geometry.Lie.Tangent.Differential
-public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
+import TauCeti.Geometry.Lie.Tangent.Differential
+import TauCeti.Geometry.Manifold.Instances.Unitary.Special
 public import TauCeti.Geometry.Lie.Subgroup.PeriodLattice
-public import TauCeti.RepresentationTheory.SU2.Adjoint
+import TauCeti.RepresentationTheory.SU2.Adjoint
 public import TauCeti.RepresentationTheory.SU2.RotationTorus
 
 import TauCeti.Geometry.Lie.AutomaticSmoothness
 import TauCeti.Geometry.Lie.Covering
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The differential of the double cover `SU(2) → SO(3)` and coadjoint stabilizers

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Chevalley.Basis
-public import TauCeti.Algebra.Lie.Presentation.Serre.Injective
+import TauCeti.Algebra.Lie.Presentation.Serre.Injective
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.Chevalley.Frame.Components
 import TauCeti.Algebra.Lie.Killing.Basic
+import TauCeti.Algebra.Lie.Chevalley.Frame.Basic
+public import TauCeti.Algebra.Lie.Presentation.Serre
 
 /-!
 # Serre's relations in a Chevalley Lie algebra

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
-public import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.LinearAlgebra.LinearMap.RestrictScalars
 import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.RingTheory.AdicCompletion.Algebra
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # The completion action on ideal-power-torsion modules

@@ -8,12 +8,15 @@ module
 public import Mathlib.Probability.Kernel.CondDistrib
 public import Mathlib.Probability.Kernel.Posterior
 public import TauCeti.Probability.ScoreBasedDiffusion.Denoiser.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Conditional.BayesUpdate
+import TauCeti.Probability.Distributions.Gaussian.Conditional.BayesUpdate
 
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.MeasureTheory.Function.RankOne
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Distributions.Gaussian.HeatKernel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tweedie's formula as a conditional expectation

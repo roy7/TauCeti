@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Wedge
+import TauCeti.Analysis.Normed.Module.Alternating.Wedge
 import TauCeti.GroupTheory.Perm.Inversion
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 /-!
 # Bracket wedges of continuous alternating maps

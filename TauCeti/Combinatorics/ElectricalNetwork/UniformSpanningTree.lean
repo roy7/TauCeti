@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
-public import TauCeti.Combinatorics.SimpleGraph.Unicyclic
-public import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.SimpleGraph.Unicyclic
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
 import TauCeti.Probability.Concentration.SubsetSelection
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
+public import TauCeti.MeasureTheory.Measure.Dirac
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The weighted uniform spanning tree

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 import Mathlib.Algebra.FiveLemma
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.AlgebraicGeometry.Scheme.Induction
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The flat base change map on cohomology is an isomorphism

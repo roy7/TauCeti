@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coordinate discs on a Riemann surface

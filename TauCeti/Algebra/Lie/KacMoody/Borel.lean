@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Triangular
-public import TauCeti.Algebra.Lie.Subalgebra.Complement
-public import TauCeti.Algebra.Lie.Subalgebra.Character
+import TauCeti.Algebra.Lie.Subalgebra.Complement
+import TauCeti.Algebra.Lie.Subalgebra.Character
 import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.Character
 
 /-!
 # The positive Borel subalgebra of a Kac–Moody presentation

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.GNS.Basic
+import TauCeti.Analysis.CStarAlgebra.GNS.Basic
 public import TauCeti.Analysis.CStarAlgebra.GNS.RightRepresentation
 public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
-public import TauCeti.Analysis.VonNeumannAlgebra.Basic
+import TauCeti.Analysis.VonNeumannAlgebra.Basic
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 import TauCeti.Analysis.VonNeumannAlgebra.Density

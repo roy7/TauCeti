@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.MultiplicativeTheta
-public import TauCeti.LinearAlgebra.Matrix.PrimaryFunction.JordanChevalley
+import TauCeti.LinearAlgebra.Matrix.PrimaryFunction.JordanChevalley
 public import TauCeti.RingTheory.Nilpotent.Log
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Group.Hom.Defs
@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.Matrix.Exponential.Kronecker
 import TauCeti.LinearAlgebra.Matrix.Exponential.Transpose
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
+public import TauCeti.LinearAlgebra.JordanChevalley.Matrix
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Meromorphic fundamental solutions of constant q-difference systems

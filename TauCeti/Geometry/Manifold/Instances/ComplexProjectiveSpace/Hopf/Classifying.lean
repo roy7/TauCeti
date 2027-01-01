@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Principal
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Principal
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 
 /-!
 # Circle bundles over a compact manifold are pulled back from Hopf bundles

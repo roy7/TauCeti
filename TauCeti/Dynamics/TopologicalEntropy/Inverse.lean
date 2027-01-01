@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 public import Mathlib.Topology.Homeomorph.Defs
-public import TauCeti.Logic.Function.Iterate
+import TauCeti.Logic.Function.Iterate
 
 /-!
 # Topological entropy of the inverse of a bijection

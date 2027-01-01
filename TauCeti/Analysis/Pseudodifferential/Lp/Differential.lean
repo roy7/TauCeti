@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Distribution.TemperedDistribution.MulLeft
-public import TauCeti.Analysis.Pseudodifferential.Lp.GlobalEllipticRegularity
+import TauCeti.Analysis.Distribution.TemperedDistribution.MulLeft
+import TauCeti.Analysis.Pseudodifferential.Lp.GlobalEllipticRegularity
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 import TauCeti.Analysis.Distribution.TemperedDistribution.Deriv
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 
 /-!
 # Differential operators with bounded coefficients on `H^{s,p}(ℝⁿ)`

@@ -6,7 +6,7 @@ Authors: Codex, Claude Code
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.IntegralAffine
-public import TauCeti.LinearAlgebra.Determinant.Prod
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # The integral coordinate swap on the plane

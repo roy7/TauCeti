@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Checks for the congruence groups of the `GL₂` components

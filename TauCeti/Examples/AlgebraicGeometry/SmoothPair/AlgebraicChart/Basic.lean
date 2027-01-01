@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Basic
+import TauCeti.RingTheory.MvPolynomial.Squarefree
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 
 /-!
 # Checks for relative algebraic normal crossings charts

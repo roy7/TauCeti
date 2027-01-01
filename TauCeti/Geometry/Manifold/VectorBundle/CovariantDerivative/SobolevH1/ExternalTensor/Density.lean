@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.Variational.TensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.ExternalTensor
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
 import TauCeti.Analysis.InnerProductSpace.LaxMilgram
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1.Multiplication
 import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Frame
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Density of pure tensors in `H¹` of an external tensor product

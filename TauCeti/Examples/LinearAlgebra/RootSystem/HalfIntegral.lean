@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.TestNode
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Half-integral points detected only by the test weights: examples

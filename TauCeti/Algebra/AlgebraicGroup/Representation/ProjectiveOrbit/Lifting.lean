@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Flat
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Lifting
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Flat
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Lifting
 import Mathlib.AlgebraicGeometry.Group.Affine
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fppf-local lifts of projective orbit points

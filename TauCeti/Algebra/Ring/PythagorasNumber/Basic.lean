@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.SumsOfSquares
-public import TauCeti.Data.ENat.LeastBound
+import TauCeti.Data.ENat.LeastBound
 import TauCeti.Algebra.Ring.SumsOfSquares
+public import Mathlib.Data.ENat.Lattice
 
 /-!
 # The Pythagoras number of a ring

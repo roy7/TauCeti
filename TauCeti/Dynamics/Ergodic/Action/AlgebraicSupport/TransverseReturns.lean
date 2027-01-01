@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Transverse
-public import TauCeti.Dynamics.Ergodic.OrbitChart.Visits
-public import TauCeti.Geometry.Lie.Subgroup.AnalyticNull
-public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Returns
+import TauCeti.Geometry.Lie.Subgroup.Transverse
+import TauCeti.Dynamics.Ergodic.OrbitChart.Visits
+import TauCeti.Geometry.Lie.Subgroup.AnalyticNull
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Returns
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Transverse returns outside an algebraic set

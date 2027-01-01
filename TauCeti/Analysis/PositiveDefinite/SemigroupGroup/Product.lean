@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Basic
 public import Mathlib.Basic.NNReal.Star
 public import Mathlib.Topology.Constructions.SumProd
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+import Mathlib.Analysis.Matrix.Order
 
 /-!
 # Product constructions for semigroup-group positive-definite functions

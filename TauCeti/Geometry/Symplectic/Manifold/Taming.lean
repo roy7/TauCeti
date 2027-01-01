@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Symplectic.Manifold.Flat
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Riemannian.Comparison
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Uniform estimates for a taming two-form

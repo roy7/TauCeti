@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
 public import Mathlib.Topology.Semicontinuity.Defs
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
 public import Mathlib.Topology.IsLocalHomeomorph
 import Mathlib.Topology.Semicontinuity.Basic
 import TauCeti.Dynamics.Flow.OmegaLimit
 import TauCeti.Topology.IsLocalHomeomorph.Basic
 import TauCeti.Topology.Instances.ENNReal
+public import Mathlib.Dynamics.Flow
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Exit times of a flow from a closed set

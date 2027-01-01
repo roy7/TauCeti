@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Numerical intersection numbers and extension of the ground field

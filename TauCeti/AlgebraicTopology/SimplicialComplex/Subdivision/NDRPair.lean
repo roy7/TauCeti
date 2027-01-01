@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.NDRPair
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Neighborhood
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
 
 /-!
 # Subcomplexes are NDR pairs

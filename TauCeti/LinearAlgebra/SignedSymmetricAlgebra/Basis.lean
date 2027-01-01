@@ -14,6 +14,7 @@ import Mathlib.SetTheory.Cardinal.Order
 import TauCeti.Data.Multiset.Sort
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.RingTheory.GradedAlgebra.Coarsen
 
 /-!
 # The normal-ordered monomial basis of the signed symmetric algebra

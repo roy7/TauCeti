@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.FirmlyNonexpansive
-public import TauCeti.Analysis.InnerProductSpace.Minty
+import TauCeti.Analysis.InnerProductSpace.FirmlyNonexpansive
+import TauCeti.Analysis.InnerProductSpace.Minty
+public import TauCeti.Analysis.Convex.MonotoneSet
+public import TauCeti.Analysis.Normed.Group.FirmlyNonexpansive
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Resolvents of monotone sets

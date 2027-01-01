@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.BoltzmannWeight
 public import TauCeti.Combinatorics.CombinatorialMap.Quadrangulation
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.Bipartite
+import TauCeti.Examples.Combinatorics.CombinatorialMap.Bipartite
+public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of Boltzmann weights of combinatorial maps

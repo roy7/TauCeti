@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 public import TauCeti.NumberTheory.ModularForms.Fricke.OrbitSpace
 import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Fricke and the two degeneracy maps on Γ₁ orbit spaces

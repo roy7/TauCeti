@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Analysis.Convex.Between
 import TauCeti.LinearAlgebra.AffineSpace.Independent
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
 
 /-!
 # Turning at Schwarz--Christoffel vertices

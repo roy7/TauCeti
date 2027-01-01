@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Tensor.Induction.Algebra.Discrete
+import TauCeti.RepresentationTheory.Tensor.Induction.Algebra.Discrete
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 import TauCeti.RepresentationTheory.Tensor.Induction.ChangeTransversal.Resolution
 import TauCeti.RepresentationTheory.Tensor.Induction.Cochain
 import TauCeti.RepresentationTheory.Tensor.Induction.Cup.DiagonalClass
+public import TauCeti.RepresentationTheory.Tensor.Induction.Ring.Discrete
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Algebra
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Evens norm with coefficients in a discrete commutative ring of characteristic two

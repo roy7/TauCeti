@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.InfiniteUnits
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real coordinates and the infinite ideles

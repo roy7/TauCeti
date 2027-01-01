@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Lattice.Full
-public import TauCeti.Algebra.Lie.Basis.Cartan
+import TauCeti.Algebra.Lie.Basis.Cartan
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
-public import TauCeti.Algebra.Lie.Weights.Basis
+import TauCeti.Algebra.Lie.Weights.Basis
 import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.Algebra.Module.Submodule.Finite
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Comparing integral and rational weight spaces

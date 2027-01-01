@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Ergodic
-public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Group
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Ergodic
+import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Group
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.LeftInvariant
+public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
+public import TauCeti.Topology.Algebra.Group.Generation.Flows
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import TauCeti.Analysis.Polynomial.Path
 
 /-!
 # A minimal algebraic support is a coset

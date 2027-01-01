@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Restrict
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.LaurentCover.Topology
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Restrict
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.LaurentCover.Topology
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.GlobalSections
 import TauCeti.RingTheory.Huber.LocalizationTopology.StronglyNoetherian
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
+import TauCeti.RingTheory.Huber.OpenIdeal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The topology on sections of a Laurent cover

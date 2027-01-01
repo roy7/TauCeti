@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Trace
-public import TauCeti.Probability.Moments.HansonWright
+import TauCeti.Analysis.InnerProductSpace.Projection.Trace
+import TauCeti.Probability.Moments.HansonWright
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Analysis.Convex.Cone.InfDist
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
 import TauCeti.Probability.Independence.Integration
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Probability.Moments.SubGaussian.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Concentration of distances to subspaces

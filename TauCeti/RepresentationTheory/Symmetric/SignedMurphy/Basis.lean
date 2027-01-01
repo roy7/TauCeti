@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Basis
 public import TauCeti.RepresentationTheory.Symmetric.SignedMurphy.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Murphy's signed basis of the symmetric group algebra

@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
 import TauCeti.Probability.RandomMatrices.Ginibre.LowerTail
 import TauCeti.Statistics.HighDimensional.SparseRecovery.Concentration
+import TauCeti.Probability.RandomMatrices.Ginibre.UpperTail
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The restricted isometry property of Gaussian matrices

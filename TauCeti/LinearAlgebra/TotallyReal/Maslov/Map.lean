@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.NormalizedDeterminant
+import TauCeti.Analysis.Complex.NormalizedDeterminant
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Maslov index of a loop moved by a loop of automorphisms

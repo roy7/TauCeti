@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Probability.ProbabilityMassFunction.Basic
-public import TauCeti.Analysis.RCLike.Basic
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.RCLike.Basic
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
 
 /-!
 # The Poonen–Rains distribution

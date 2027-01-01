@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Sequence
-public import TauCeti.CategoryTheory.AlmostSplit.Equivalence
+import TauCeti.CategoryTheory.AlmostSplit.Equivalence
 import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
 public import TauCeti.RepresentationTheory.Quiver.Representation.Translate
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # Almost-split sequences realizing the quiver translate

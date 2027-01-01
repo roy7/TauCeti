@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
-public import TauCeti.RingTheory.CohenMacaulay.Basic
+import TauCeti.RingTheory.CohenMacaulay.Basic
 public import TauCeti.RingTheory.CohenMacaulay.Ring
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
@@ -20,6 +20,7 @@ import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.KrullDimension.Module
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Cohen–Macaulay rings along flat homomorphisms

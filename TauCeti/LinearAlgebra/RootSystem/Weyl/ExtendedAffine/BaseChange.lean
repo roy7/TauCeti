@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
 import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The action of the extended affine Weyl group after extension of scalars

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGNerve.Boundary
+import TauCeti.AlgebraicTopology.DGNerve.Boundary
 public import TauCeti.AlgebraicTopology.Quasicategory.InitialVertex
+public import TauCeti.AlgebraicTopology.DGNerve.Basic
 
 /-!
 # Initial vertices of the differential graded nerve

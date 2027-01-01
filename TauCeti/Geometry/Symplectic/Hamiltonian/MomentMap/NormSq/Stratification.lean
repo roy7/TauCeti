@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.GradientFlow
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Critical
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.GradientFlow
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The norm-square stratification of a torus moment map

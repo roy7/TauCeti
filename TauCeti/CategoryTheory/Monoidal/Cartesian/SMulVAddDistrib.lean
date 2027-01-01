@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
 
 /-!
 # Additive actions compatible with a scalar action

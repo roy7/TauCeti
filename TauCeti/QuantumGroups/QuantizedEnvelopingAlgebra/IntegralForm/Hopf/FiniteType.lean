@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Hopf
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Projective
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The specialized integral form is a Hopf algebra in finite type

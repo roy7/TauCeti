@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.LocallyConvex.Montel
-public import TauCeti.Analysis.LocallyConvex.Bipolar
-public import TauCeti.Analysis.LocallyConvex.Bounded
+import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.LocallyConvex.Bounded
 public import TauCeti.Analysis.LocallyConvex.DoubleDual
+import TauCeti.Analysis.LocallyConvex.Separation
+public import Mathlib.Analysis.LocallyConvex.AbsConvex
+public import Mathlib.Analysis.LocallyConvex.Polar
 
 /-!
 # Montel spaces are reflexive

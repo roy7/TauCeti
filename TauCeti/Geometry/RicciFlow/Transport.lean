@@ -5,7 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.MetricTransport
+import TauCeti.Analysis.ODE.MetricTransport
+import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
 public import
   TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Endomorphism
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap

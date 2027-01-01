@@ -13,6 +13,10 @@ import TauCeti.Algebra.MvPolynomial.ConstantCoeff
 import TauCeti.Algebra.MvPolynomial.Variables
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Ramified.PTypical
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Joyal operations of a `δ`-ring

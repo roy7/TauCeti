@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.BigOperators.Multiset.PowSum
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.PsumScale.Basic
+public import TauCeti.RepresentationTheory.Symmetric.ClassSize
+public import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Algebra.Rat
 
 /-!
 # Deformations of the Hall inner product by power-sum weights

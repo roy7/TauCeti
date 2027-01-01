@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.AppellHumbert.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Topology.Algebra.Module.Equiv.Pi
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The standard Hermitian form on `ℂ^X`

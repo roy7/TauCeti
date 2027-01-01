@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
 public import TauCeti.CategoryTheory.GrothendieckGroup.BoundedComplex
 public import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Basic
 public import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+public import TauCeti.CategoryTheory.ObjectProperty.Small
+public import TauCeti.Algebra.Homology.EssentiallySmall
 
 /-!
 # Split `K₀` and the bounded homotopy category

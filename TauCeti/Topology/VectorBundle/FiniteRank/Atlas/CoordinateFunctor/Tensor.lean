@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Coordinate functors and tensor products of variable-rank bundle atlases

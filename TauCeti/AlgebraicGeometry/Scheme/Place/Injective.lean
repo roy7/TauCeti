@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
 
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # A place determines its center on a separated scheme

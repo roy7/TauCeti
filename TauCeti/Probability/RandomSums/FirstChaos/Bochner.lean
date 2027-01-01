@@ -9,6 +9,7 @@ public import TauCeti.Probability.RandomSums.FirstChaos.Basic
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.FiniteSum
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Interchanging completed coefficient spaces with Bochner spaces

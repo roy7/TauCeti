@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.StrongUnitary.Borel
 public import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
-public import TauCeti.Topology.Algebra.Group.Baire
+import TauCeti.Topology.Algebra.Group.Baire
 
 /-!
 # Borel unitary representations and automatic strong continuity

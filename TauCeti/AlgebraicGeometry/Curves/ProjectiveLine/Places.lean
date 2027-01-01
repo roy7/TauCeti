@@ -5,10 +5,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ZeroLocus
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The zero place of the projective line

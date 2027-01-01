@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import Mathlib.NumberTheory.Bernoulli
-public import TauCeti.Analysis.Asymptotics.Sum.AbelPlana.Basic
+import TauCeti.Analysis.Asymptotics.Sum.AbelPlana.Basic
 
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Complex.VerticalStrip.Basic
 import TauCeti.Analysis.Complex.VerticalStrip.Growth
 import TauCeti.Analysis.SpecialFunctions.Integrals.BoseEinstein
+public import Mathlib.Analysis.Complex.Hadamard
 
 /-!
 # Bernoulli Expansion and Remainder Bound for the Abel–Plana Formula

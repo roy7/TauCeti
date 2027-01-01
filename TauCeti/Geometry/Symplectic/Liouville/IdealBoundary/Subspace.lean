@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Conic
-public import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.Normed.Module.Ball
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Cylindrical
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Dilation
+import TauCeti.Geometry.Manifold.Flow.NormedSpace
+public import Mathlib.Analysis.Normed.Group.BallSphere
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ends of linear subspaces under positive dilation

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.PrimePower
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Symmetric.Standard
-public import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.PrimePower
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Symmetric.Standard
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Permutation classes of `S₃` in characteristic two

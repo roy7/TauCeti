@@ -11,6 +11,8 @@ public import TauCeti.RepresentationTheory.RestrictScalars
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.Topology.MetricSpace.Annulus
 import TauCeti.NumberTheory.Padics.AddChar.Sum
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Kirillov functions of infinite slope

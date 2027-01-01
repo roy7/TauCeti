@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Analysis.SpecialFunctions.PolarCoord
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Local diffeomorphisms in polar coordinates

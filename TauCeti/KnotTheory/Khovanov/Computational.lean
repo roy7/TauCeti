@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Complex
 public import Mathlib.LinearAlgebra.StdBasis
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Enhanced-state coordinates for the Khovanov complex

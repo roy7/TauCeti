@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.PullbackGroupoid
 public import TauCeti.Geometry.Manifold.RegularValue
 public import TauCeti.RepresentationTheory.SU2.Basic
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
@@ -25,6 +25,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
 import TauCeti.RepresentationTheory.SU2.Adjoint
 import TauCeti.Topology.Algebra.Group.Preconnected
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The coprime twisted relation set is a smooth manifold

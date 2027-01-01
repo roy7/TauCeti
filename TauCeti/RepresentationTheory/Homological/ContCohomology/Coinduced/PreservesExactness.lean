@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Exact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Exact
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Functor
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.MonoEpi
+import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.MonoEpi
 
 import all TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Functor
+import TauCeti.RepresentationTheory.Continuous.TopRep.KernelCokernel
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Exactness of the smooth discrete coinduction functor

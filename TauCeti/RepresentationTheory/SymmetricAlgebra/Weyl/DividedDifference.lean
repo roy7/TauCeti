@@ -9,6 +9,37 @@ public import TauCeti.GroupTheory.Coxeter.NilCoxeter
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.DividedDifference
 public import TauCeti.RepresentationTheory.Weyl.Reflections
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.DividedDifference
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.LinearAlgebra.Dimension.FixedSubmodule
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.Dual.Basic
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.Algebra.Algebra.Operations
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Divided-difference operators of a root pairing

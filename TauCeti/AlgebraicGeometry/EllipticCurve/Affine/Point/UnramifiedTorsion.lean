@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.LocalField
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Unramified
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.LocalField
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Unramified
 public import TauCeti.NumberTheory.LocalField.Unramified.Existence
 import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 import TauCeti.NumberTheory.LocalField.Unramified.Reduction
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import Mathlib.GroupTheory.Perm.Cycle.Type
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FinitePoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Unramified torsion at multiplicative reduction

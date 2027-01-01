@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.ZeroFree
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.TrivialZeros.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Conjugate
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 /-!
 # Reflection of the zeros of Dirichlet L-functions

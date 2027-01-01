@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Polynomial
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Polynomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Binary monomials, substitution and the symmetric-power dictionary in small degree

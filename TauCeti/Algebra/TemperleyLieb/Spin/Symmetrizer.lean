@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
 public import TauCeti.Algebra.TemperleyLieb.MarkovTrace
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.FactorPermutation
+import TauCeti.LinearAlgebra.Matrix.Kronecker.FactorPermutation
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 import TauCeti.Data.Nat.Factorial.NatCast
 import TauCeti.Logic.Function.Swap

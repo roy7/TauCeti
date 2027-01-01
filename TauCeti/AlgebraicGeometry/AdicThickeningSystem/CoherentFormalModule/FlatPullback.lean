@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Abelian
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 import Mathlib.CategoryTheory.Abelian.Exact
 import TauCeti.Algebra.Category.ModuleCat.Tower.ArtinRees
 import TauCeti.AlgebraicGeometry.Modules.Pullback.KernelSections
 import TauCeti.RingTheory.RingHom.Quotient
+public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Spf
 
 /-!
 # Monomorphisms of coherent formal modules on `spf I` and exactness of flat base change

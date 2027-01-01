@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
-public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Nilpotent
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
+import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Nilpotent
 import TauCeti.RepresentationTheory.Unipotent.Solvable
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
+public import Mathlib.GroupTheory.Nilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nilpotence of the rational points of a unipotent group

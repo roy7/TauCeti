@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.FirstChernClass
-public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.CartierDivisor.Pullback
 import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.Chow.Tame.Reciprocity
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Commutativity of the intersection of two divisors on a normal scheme

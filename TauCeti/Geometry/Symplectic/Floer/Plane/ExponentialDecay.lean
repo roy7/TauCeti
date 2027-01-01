@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Basic
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay
+import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Basic
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Calculus.ContDiff.Prod
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.Complex.RealChart
 
 /-!
 # Exponential convergence at the end of a PSS plane

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.Fractional.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Translation
-public import TauCeti.MeasureTheory.Integral.Average.ScaleIntegral
+import TauCeti.MeasureTheory.Integral.Average.ScaleIntegral
+import TauCeti.MeasureTheory.Integral.Average
+public import TauCeti.MeasureTheory.Measure.Haar.MultHaar
 
 /-!
 # Ball-average translation moduli and fractional Sobolev energy

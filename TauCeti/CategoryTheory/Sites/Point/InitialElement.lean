@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Point.Basic
-public import TauCeti.CategoryTheory.Elements
+import TauCeti.CategoryTheory.Elements
 
 /-!
 # Fibres at an initial element of a point of a site

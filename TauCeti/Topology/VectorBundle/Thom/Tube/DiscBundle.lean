@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
-public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
+import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
 import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Disjoint
 import TauCeti.Topology.VectorBundle.DiscSphere
 import TauCeti.Topology.VectorBundle.Radius
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+import TauCeti.AlgebraicTopology.Cohomology.Excision
 
 /-!
 # Classes supported on the core of a tube and on a closed disc bundle about it

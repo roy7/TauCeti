@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Plumbing.ChainComplex
 public import TauCeti.LowDimTopology.Plumbing.Cube.Level
 public import TauCeti.LowDimTopology.Plumbing.Filtration.Lift
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Lattice complexes related by forgetting one coordinate

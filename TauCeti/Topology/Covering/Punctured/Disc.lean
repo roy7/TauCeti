@@ -8,23 +8,27 @@ module
 public import Mathlib.Analysis.Complex.CoveringMap
 public import Mathlib.GroupTheory.Perm.Cycle.Basic
 public import Mathlib.RingTheory.RootsOfUnity.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Cyclic
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Cyclic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
 public import TauCeti.Analysis.Normed.Ring.Basic
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
-import Mathlib.RingTheory.RootsOfUnity.Complex
+public import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.PermCongr
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
-import TauCeti.RingTheory.RootsOfUnity.PowFiber
+public import TauCeti.RingTheory.RootsOfUnity.PowFiber
 import TauCeti.Topology.Covering.Clopen
 import TauCeti.Topology.Homotopy.Monodromy.PreimageComponents
 import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 import TauCeti.Analysis.Normed.Module.Connected
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+public import Mathlib.Topology.Covering.Deck
+public import Mathlib.Topology.Homotopy.Lifting
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # The finite connected covers of the punctured disc

@@ -12,8 +12,10 @@ public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.Algebra.Homology.DG.Ungraded
 public import TauCeti.Algebra.Matrix.Grading
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.LinearAlgebra.Multilinear.Span
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of algebras graded by groups with distinguished elements

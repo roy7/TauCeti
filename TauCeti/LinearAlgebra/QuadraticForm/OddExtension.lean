@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.PurelyTranscendental
+import TauCeti.LinearAlgebra.QuadraticForm.PurelyTranscendental
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Springer's theorem: anisotropic quadratic forms over extensions of odd degree

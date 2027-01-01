@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Ext.Stalk
-public import TauCeti.Algebra.Category.FGModuleCat.Stalk.Generation
+import TauCeti.Algebra.Category.FGModuleCat.Ext.Stalk
+import TauCeti.Algebra.Category.FGModuleCat.Stalk.Generation
 public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
 import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle
+import TauCeti.CategoryTheory.Triangulated.Resolution
+public import Mathlib.CategoryTheory.Triangulated.Generators
 
 /-!
 # Generation by a classical tilting stalk

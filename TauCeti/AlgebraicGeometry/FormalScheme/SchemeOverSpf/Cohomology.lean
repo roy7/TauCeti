@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.SchemeOverSpf.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.Length
 import TauCeti.AlgebraicGeometry.Cohomology.QuasiSeparated
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.Artinian.Quotient
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coherent cohomology of schemes over a formal spectrum

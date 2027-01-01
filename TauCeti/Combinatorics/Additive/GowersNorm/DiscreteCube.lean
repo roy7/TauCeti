@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Data.Set.Piecewise
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.InformationTheory.Hamming
 import TauCeti.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.Ring.BooleanRing
+public import Mathlib.InformationTheory.Hamming
 
 /-!
 # The discrete cube

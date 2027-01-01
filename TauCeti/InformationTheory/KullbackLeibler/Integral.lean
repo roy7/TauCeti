@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.MeasureTheory.Measure.LogLikelihoodRatio
 import TauCeti.MeasureTheory.Measure.WithDensity.Lintegral
 import TauCeti.Probability.ConditionalProbability
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Kullback–Leibler integral and its duality with expected logarithms

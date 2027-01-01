@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
-public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.IrreducibleDimension
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.IrreducibleDimension
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Basic
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Irreducible symplectic representations of `W_ℝ` are two-dimensional

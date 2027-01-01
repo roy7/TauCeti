@@ -9,6 +9,14 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.RootM
 import TauCeti.Algebra.BigOperators.Multiset.Count
 import TauCeti.Analysis.Complex.RiemannSurface.Multisection.Unbranched
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Difference
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Compact
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Operator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normal multisections in nonpositive degree are unbranched

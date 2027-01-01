@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.Algebra.Group.Action.TransferInstance
 public import Mathlib.NumberTheory.RamificationInertia.Galois
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 public import TauCeti.RingTheory.Ideal.PrimesOver
-import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.RingTheory.Unramified.AlgEquiv
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 

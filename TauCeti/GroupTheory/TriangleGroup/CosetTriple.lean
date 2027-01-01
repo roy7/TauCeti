@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Conjugates
+import TauCeti.Algebra.Group.Subgroup.Conjugates
 public import TauCeti.Algebra.GroupAction.CosetRepresentation
 public import TauCeti.Combinatorics.PermutationTriple.AutomorphismOrder
 public import TauCeti.Combinatorics.PermutationTriple.Mirror
 public import TauCeti.Combinatorics.PermutationTriple.Orders.IsoClass
-public import TauCeti.GroupTheory.TriangleGroup.Regular
+import TauCeti.GroupTheory.TriangleGroup.Regular
+public import TauCeti.GroupTheory.TriangleGroup.PermutationRepresentation
+import TauCeti.GroupTheory.Coset.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Millington's dictionary and subgroup counts at fixed index for triangle groups

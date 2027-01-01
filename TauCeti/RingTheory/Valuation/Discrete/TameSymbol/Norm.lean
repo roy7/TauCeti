@@ -11,6 +11,7 @@ import TauCeti.RingTheory.Norm.Basic
 import TauCeti.RingTheory.Valuation.Discrete.Basic
 import TauCeti.RingTheory.Valuation.Discrete.HasExtension
 import TauCeti.RingTheory.Valuation.Discrete.Norm
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The tame symbol of a norm

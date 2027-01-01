@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Cauchy.Basic
+import TauCeti.Probability.Distributions.Cauchy.Basic
 import TauCeti.Probability.Distributions.Affine
+public import Mathlib.Probability.Distributions.Cauchy
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Probability.HasLaw
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Affine transport of Cauchy laws

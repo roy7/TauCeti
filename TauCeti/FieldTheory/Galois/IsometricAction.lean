@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.FieldTheory.KrullTopology
+import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.FieldTheory.KrullTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.MetricSpace.IsometricSMul
 
 /-!
 # Galois groups acting by isometries

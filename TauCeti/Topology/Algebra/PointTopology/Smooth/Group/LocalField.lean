@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Smooth.Group.Basic
+import TauCeti.Topology.Algebra.PointTopology.Smooth.Group.Basic
 import TauCeti.NumberTheory.LocalField.NormedField
+public import Mathlib.RingTheory.RingHom.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Smooth maps on convolution points over a local field

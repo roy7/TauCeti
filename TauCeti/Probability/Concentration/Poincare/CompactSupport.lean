@@ -12,6 +12,10 @@ import TauCeti.Analysis.Distribution.TestFunction.Approximation
 import TauCeti.Analysis.Sobolev.SmoothCutoff
 import TauCeti.MeasureTheory.Integral.Entropy.Convergence
 import TauCeti.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactly supported tests for Poincaré and logarithmic Sobolev inequalities

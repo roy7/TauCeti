@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CentralSimple.Subfield
+import TauCeti.Algebra.CentralSimple.Subfield
 import TauCeti.Algebra.Algebra.Subalgebra.Separable
 import TauCeti.Algebra.CentralSimple.Centralizer.Simple
 import TauCeti.FieldTheory.Separable.Tower
 import Mathlib.FieldTheory.JacobsonNoether
+import TauCeti.Algebra.CentralSimple.Centralizer.Basic
+public import TauCeti.Algebra.CentralSimple.Splitting
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Separable maximal subfields of central division algebras

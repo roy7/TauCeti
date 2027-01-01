@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
-public import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Basic
+import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Basic
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.SingularSupport
-public import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
-public import TauCeti.Analysis.Pseudodifferential.MicrolocalCutoff
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+import TauCeti.Analysis.Pseudodifferential.MicrolocalCutoff
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
@@ -27,6 +27,9 @@ import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
 import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Basic
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Integral.SchurTest
+public import TauCeti.Analysis.Pseudodifferential.Symbol.CutoffInverse
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocal Sobolev mapping and elliptic regularity of pseudodifferential operators

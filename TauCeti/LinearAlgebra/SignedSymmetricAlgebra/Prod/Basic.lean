@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.GradedModule.Prod
-public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
+import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Supercommutativity
 public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Grading
 
 /-!
 # The signed symmetric algebra of a product

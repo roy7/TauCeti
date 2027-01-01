@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Perpendicular
-public import TauCeti.CategoryTheory.Preadditive.Projectivization.Presentation
+import TauCeti.Algebra.Category.FGModuleCat.Tilting.Perpendicular
+import TauCeti.CategoryTheory.Preadditive.Projectivization.Presentation
+public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
+public import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
 
 /-!
 # Projectivization on the tilting perpendicular

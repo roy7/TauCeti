@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment
 public import TauCeti.NumberTheory.Modular.CycleGroup.BoundaryWord
 public import TauCeti.NumberTheory.Modular.CycleGroup.Polygon
 import TauCeti.Algebra.Order.BigOperators.Group.List
 import TauCeti.NumberTheory.Modular.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary arc of a quadratic cycle group, cut along its Ford polygon

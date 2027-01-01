@@ -11,6 +11,8 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Coordinates on the unit flat torus

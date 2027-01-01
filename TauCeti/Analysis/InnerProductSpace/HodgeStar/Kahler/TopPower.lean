@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Power
-public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.HermitianForm
-public import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Power
+import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.HermitianForm
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
+public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Basic
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The top power of a (1,1)-form

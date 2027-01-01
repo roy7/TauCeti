@@ -12,6 +12,7 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.GradientEnergy
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `L²` norm of the Hessian is the `L²` norm of the Laplacian

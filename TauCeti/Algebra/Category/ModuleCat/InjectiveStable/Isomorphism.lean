@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Stable.Injective
-public import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Isomorphism
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Isomorphism
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Recovering isomorphisms from the injective stable category

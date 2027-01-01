@@ -11,6 +11,7 @@ import TauCeti.Data.ENNReal.Inv
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Topology.UnitInterval.NNReal
 import TauCeti.Topology.UnitInterval.OrderIso
+public import TauCeti.Probability.Process.SkorokhodSpace.StepPath
 
 /-!
 # Billingsley's J1 metric on the unit interval is not complete

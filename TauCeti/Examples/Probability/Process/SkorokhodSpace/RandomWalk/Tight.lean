@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.RandomWalk.Tight
+import TauCeti.Probability.Process.SkorokhodSpace.RandomWalk.Tight
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Tight
 import TauCeti.MeasureTheory.Measure.Tight.Basic

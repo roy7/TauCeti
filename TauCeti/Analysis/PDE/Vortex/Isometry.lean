@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
-public import TauCeti.Analysis.PDE.Vortex.Multiplier
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
+import TauCeti.Analysis.PDE.Vortex.Multiplier
 public import TauCeti.Analysis.PDE.Vortex.Symmetry
 import Mathlib.Analysis.Complex.Isometry
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.Sobolev.BesselPotential.ChangeOfVariables
+public import TauCeti.Analysis.PDE.Vortex.FieldSpace
 
 /-!
 # Isometries of the plane acting on the affine field space of framed vortices

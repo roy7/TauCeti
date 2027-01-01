@@ -12,6 +12,7 @@ public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Roots
 import TauCeti.Analysis.Polynomial.InterpolationError
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Nodal
 import TauCeti.LinearAlgebra.Lagrange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Interpolation at the Chebyshev points

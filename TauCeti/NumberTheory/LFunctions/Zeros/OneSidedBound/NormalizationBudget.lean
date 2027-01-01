@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.GainFactor
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AllowedLoss
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SmallNonsplitPrimes
+import TauCeti.NumberTheory.Chebyshev.FinitePrimeSums
 
 /-!
 # The logarithmic budget for prime-gain normalization

@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.PermutationTriple.BranchPoints
 public import TauCeti.Combinatorics.PermutationTriple.Passport.OfTriple
 import Mathlib.SetTheory.Cardinal.NatCard
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Branch-point action on ordered passports

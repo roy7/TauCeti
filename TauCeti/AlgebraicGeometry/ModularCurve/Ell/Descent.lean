@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.Ell
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Descent
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.ReflectsIsomorphisms
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fpqc descent in the category `Ell/B`

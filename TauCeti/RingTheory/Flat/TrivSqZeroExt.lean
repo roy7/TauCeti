@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.TrivSqZeroExt
+import TauCeti.RingTheory.TrivSqZeroExt
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
 import Mathlib.RingTheory.Filtration
 import Mathlib.RingTheory.Ideal.Pure
 import TauCeti.RingTheory.Ideal.Pure
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
 
 /-!
 # Nonflatness of trivial square-zero extensions

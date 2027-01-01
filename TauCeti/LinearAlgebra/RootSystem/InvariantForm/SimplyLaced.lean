@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
 import TauCeti.LinearAlgebra.RootSystem.IsValuedIn
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Invariant forms on simply laced root systems

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.GroupTheory.GroupExtension.ZModFour
 public import TauCeti.Topology.Algebra.GroupExtension.CohomFp
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The class of the extension `ℤ/4` in `H²(ℤ/2, 𝔽₂)`

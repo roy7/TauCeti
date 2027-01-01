@@ -8,11 +8,13 @@ module
 public import Mathlib.Algebra.Lie.Weights.RootSystem
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 public import TauCeti.Algebra.Lie.Presentation.Serre
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Basic
 import TauCeti.Algebra.Lie.Presentation.Serre.Killing
 import TauCeti.Algebra.Lie.Sl2.RootProfile
 import TauCeti.Algebra.Lie.Weights.Eigenspace
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.ExtraneousPoints
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
 
 /-!
 # Extraneous points of exceptional nilpotent orbits and the adjoint representation

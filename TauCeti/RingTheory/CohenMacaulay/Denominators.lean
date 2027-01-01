@@ -11,6 +11,7 @@ import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RingTheory.Ideal.CompatibleRoots
 import TauCeti.RingTheory.Ideal.Maps
 import Mathlib.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Perfection
 
 /-!
 # Denominators in Hochster's algebra modifications

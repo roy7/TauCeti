@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Prime
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Dixon prime data for the small dihedral groups

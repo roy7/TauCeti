@@ -10,6 +10,9 @@ public import TauCeti.GroupTheory.Coxeter.Geometric.Sign
 public import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
 public import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.Data.Finsupp.Order
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral forms of the geometric representation

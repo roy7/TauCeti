@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Iso
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Iso
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.CategoryTheory.AInfinity.Functor.Comp
 public import TauCeti.CategoryTheory.AInfinity.Functor.HomotopyCategory
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Cohomology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-equivalences of A-infinity categories

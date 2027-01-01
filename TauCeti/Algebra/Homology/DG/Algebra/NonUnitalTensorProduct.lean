@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.AddChar.Int
-public import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 
 /-!
 # Tensor products of nonunital differential graded algebras

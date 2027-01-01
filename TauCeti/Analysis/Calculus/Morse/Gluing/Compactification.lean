@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Gluing.Basic
+import TauCeti.Analysis.Calculus.Morse.Gluing.Basic
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.Order.DenselyOrdered
+public import TauCeti.Analysis.Calculus.Morse.Passage
 
 /-!
 # Compactifying local glued Morse trajectories

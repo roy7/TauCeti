@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Support
-public import TauCeti.Dynamics.Ergodic.Conservative
+import TauCeti.Dynamics.Ergodic.Conservative
 import TauCeti.Dynamics.ForwardOrbit
+public import Mathlib.Dynamics.Ergodic.Ergodic
+public import Mathlib.Dynamics.Ergodic.Conservative
 
 /-!
 # Returns to the support of a restricted measure

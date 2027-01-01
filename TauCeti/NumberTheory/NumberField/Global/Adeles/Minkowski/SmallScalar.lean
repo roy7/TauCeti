@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody
 import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteNorm
 import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Small scalars in a number field

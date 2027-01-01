@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
-public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Root
+import TauCeti.FieldTheory.GaloisGroups.Resolvent.Root
 
 import TauCeti.FieldTheory.GaloisGroups.Label
+import TauCeti.FieldTheory.GaloisGroups.Degree
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Solvability of a quintic from its resolvent sextic

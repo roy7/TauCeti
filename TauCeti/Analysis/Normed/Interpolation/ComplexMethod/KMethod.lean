@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.Normed.Interpolation.Rescale
 import TauCeti.Topology.Algebra.InfiniteSum.NatInt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The complex method between the real methods of exponents `1` and `∞`

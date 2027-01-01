@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
-public import TauCeti.Analysis.Fredholm.Spectral.Neg
+import TauCeti.Analysis.Fredholm.Spectral.Neg
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The spectral flow of the negated path on a common domain

@@ -16,6 +16,10 @@ import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.RingTheory.FiniteType.Tensor.PointSeparation
 import TauCeti.RingTheory.Idempotents.Connected.Pi
 import Mathlib.RingTheory.TotallySplit
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Finite étale normal subgroups are central

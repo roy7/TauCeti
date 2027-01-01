@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
+import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
+public import Mathlib.Geometry.Manifold.Instances.Real
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interior of a manifold with compact boundary is homotopy equivalent to the manifold

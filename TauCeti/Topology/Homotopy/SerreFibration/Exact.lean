@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.Fiber
-public import TauCeti.Topology.ContinuousMap.Glue.Halves
-public import TauCeti.Topology.Homotopy.Cube.Basic
-public import TauCeti.Topology.Homotopy.GenLoop.Homotopic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Category.TopCat.Fiber
+import TauCeti.Topology.ContinuousMap.Glue.Halves
+import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import TauCeti.Topology.Homotopy.HomotopyGroup.Map
 public import TauCeti.Topology.Homotopy.Lifting.Monodromy
-public import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import TauCeti.Topology.PiCurry
 
 /-!
 # The exact homotopy sequence of a Serre fibration

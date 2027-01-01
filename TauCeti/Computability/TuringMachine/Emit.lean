@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.TuringMachine.Scan
+import TauCeti.Computability.TuringMachine.Scan
+public import TauCeti.Computability.TuringMachine.StructuredProgram
 
 /-!
 # Emitting data from a preserved stack

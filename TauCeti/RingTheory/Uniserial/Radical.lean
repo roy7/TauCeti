@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Jacobson.Semiprimary
-public import TauCeti.RingTheory.Length
-public import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Uniserial.Basic
+public import TauCeti.RingTheory.SimpleModule.Socle
+public import TauCeti.RingTheory.Jacobson.Module.Filtration
+public import TauCeti.RingTheory.Jacobson.Semilocal
+public import Mathlib.RingTheory.Length
 
 /-!
 # The descending radical filtration of a uniserial module

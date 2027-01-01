@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.Different.Completion
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.RamificationGroup
-public import TauCeti.NumberTheory.LocalField.Different.Hilbert
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Multiplicity
+import TauCeti.RingTheory.DedekindDomain.Different.Completion
+import TauCeti.NumberTheory.NumberField.LocalGlobal.RamificationGroup
+import TauCeti.NumberTheory.LocalField.Different.Hilbert
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Multiplicity
 import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.Ideal.RamificationGroup
+public import TauCeti.NumberTheory.LocalField.Different.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The global different exponent

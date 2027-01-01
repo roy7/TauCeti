@@ -13,6 +13,7 @@ import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 import TauCeti.MeasureTheory.Function.L2Space.MeanZero
 import TauCeti.MeasureTheory.Function.Lp.Const
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wiener chaos and the chaos projections

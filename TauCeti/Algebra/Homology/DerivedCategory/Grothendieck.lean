@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
-public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
+import TauCeti.Algebra.Homology.ModelCategory.KInjective.Resolution
 public import Mathlib.CategoryTheory.Localization.LocallySmall
+public import Mathlib.Algebra.Homology.DerivedCategory.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.Basic
 
 /-!
 # Unbounded derived categories of Grothendieck abelian categories

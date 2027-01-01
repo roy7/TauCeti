@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.Eigenvalue
-public import TauCeti.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
-public import TauCeti.Combinatorics.ElectricalNetwork.SpectralGap
+import TauCeti.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.SpectralGap
+public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The principal Dirichlet eigenvalue and mean exit times

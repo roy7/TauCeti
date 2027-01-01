@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
-public import TauCeti.AlgebraicGeometry.Birational.FunctionField.BaseAlgebra
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Birational.FunctionField.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
 public import Mathlib.FieldTheory.FinTrdeg
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # Finiteness of the topological degree and agreement with the rank

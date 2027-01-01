@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.VerticalStrip.Growth
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.StripGrowth
 import TauCeti.NumberTheory.LSeries.DirichletEulerLog
 import TauCeti.NumberTheory.PrimeFactors.Bounds
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Growth
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Growth of the pole-cleared Dirichlet L-function on strips

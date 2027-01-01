@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.BaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.LinearAlgebra.TensorProduct.Range
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Extension of Lie submodules and descent of bracket equations

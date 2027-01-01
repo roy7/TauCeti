@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.TraceForm
+import TauCeti.Algebra.Lie.TraceForm
 public import TauCeti.Algebra.Lie.Weights.InvariantForm
-public import TauCeti.Algebra.Lie.Weights.Killing
+import TauCeti.Algebra.Lie.Weights.Killing
 public import TauCeti.Algebra.Lie.Weights.StructureConstant.Basic
+public import TauCeti.Algebra.Lie.Weights.Basic
 
 /-!
 # The four-term relation among root-vector structure constants

@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian
 public import TauCeti.Topology.Algebra.GroupExtension.TopologicalExtension
 
 import TauCeti.Topology.Algebra.GroupExtension.DifferenceCocycle
+public import TauCeti.GroupTheory.GroupExtension.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Classes with a central restriction do not depend on the extension

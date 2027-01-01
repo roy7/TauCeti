@@ -8,7 +8,11 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.AbelianImages
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
-public import TauCeti.LinearAlgebra.FiniteDimensional.Semilinear
+import TauCeti.LinearAlgebra.FiniteDimensional.Semilinear
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The abelian category of finite isocrystals

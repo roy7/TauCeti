@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Compactoid
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Compactoid subsets of the model spaces `C₀(I, K)`

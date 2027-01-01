@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Analysis.RCLike.NormSMul
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential and resolvent bounds by the logarithmic norm

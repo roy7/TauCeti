@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import TauCeti.Algebra.DirectSum.DegreeTail
 public import TauCeti.RingTheory.FilteredAlgebra.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.RingTheory.GradedAlgebra.Basic
 
 /-!
 # The decreasing filtration defined by an integral degree

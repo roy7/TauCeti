@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.PolynomialOperator
+import TauCeti.Algebra.MvPolynomial.PolynomialOperator
 import TauCeti.RingTheory.MvPolynomial.PolynomialOperator
+public import Mathlib.Algebra.MvPolynomial.PDeriv
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Shifted Euler operators on multivariate polynomials

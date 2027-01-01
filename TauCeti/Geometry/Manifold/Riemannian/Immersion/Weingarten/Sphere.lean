@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.TangentBundle
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Gauss
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Weingarten equation for maps into the unit sphere, in ambient coordinates

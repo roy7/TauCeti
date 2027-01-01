@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Spec
+import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Spec
 public import TauCeti.Examples.AlgebraicGeometry.Modules.LocallyFreeQuotient.Cusp.Basic
-public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+import TauCeti.RingTheory.Derivation.TrivSqZeroExt
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Locally free quotients of the differentials of the cusp

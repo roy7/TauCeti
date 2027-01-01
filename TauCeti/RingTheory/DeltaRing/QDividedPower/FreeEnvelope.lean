@@ -19,6 +19,7 @@ import TauCeti.RingTheory.DeltaRing.Frobenius.Preimage
 import TauCeti.RingTheory.Polynomial.QInteger
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.RingHom.Pure
+import Mathlib.RingTheory.WittVector.IsPoly
 
 /-!
 # The `q`-divided power envelope of the variables of a free `δ`-algebra

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 public import TauCeti.Probability.Distributions.Hypergeometric.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # The real hypergeometric cumulative distribution function

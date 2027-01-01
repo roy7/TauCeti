@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.UniformOn
-public import TauCeti.Analysis.Calculus.Morse.ExponentialDichotomy
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.ClosedBall
-public import TauCeti.Analysis.ODE.LyapunovPerron.Embedding
+import TauCeti.Analysis.Calculus.ContDiff.UniformOn
+import TauCeti.Analysis.Calculus.Morse.ExponentialDichotomy
+import TauCeti.Analysis.InnerProductSpace.Euclidean.ClosedBall
+import TauCeti.Analysis.ODE.LyapunovPerron.Embedding
 import Mathlib.Analysis.ODE.Transform
+public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local invariant sets at a Morse critical point

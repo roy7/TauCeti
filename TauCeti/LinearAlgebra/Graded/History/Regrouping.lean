@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.Graded.History.Expansion
+import TauCeti.LinearAlgebra.Graded.History.Expansion
 import Mathlib.RingTheory.Finiteness.Basic
+public import TauCeti.LinearAlgebra.Graded.History.Basic
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Uniform regrouping along paths of graded modules

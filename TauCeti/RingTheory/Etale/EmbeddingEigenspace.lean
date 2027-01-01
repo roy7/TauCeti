@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Eigenspace
+import TauCeti.RingTheory.Idempotents.Eigenspace
 public import TauCeti.RingTheory.TotallySplit
+public import TauCeti.LinearAlgebra.Eigenspace.JointEigenspace
 
 /-!
 # Embedding eigenspaces over a splitting field

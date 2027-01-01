@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowerAlgebra.DirectSum
-public import TauCeti.RingTheory.DividedPowerAlgebra.Shuffle
+import TauCeti.RingTheory.DividedPowerAlgebra.Shuffle
+public import TauCeti.RingTheory.DividedPowerAlgebra.SymmetricTensor
+public import TauCeti.LinearAlgebra.TensorPower.Shuffle
 
 /-!
 # Multigrading of symmetric tensors

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Length
-public import TauCeti.RingTheory.Norm.FiniteAlgebra
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Length
+import TauCeti.RingTheory.Norm.FiniteAlgebra
 public import TauCeti.RingTheory.Norm.Projective
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Specialization of norms in affine fibres

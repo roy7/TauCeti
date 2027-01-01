@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.ZMod.Standard
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import TauCeti.LinearAlgebra.FiniteBilinearModule.ZMod.Standard
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Dynkin
 
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The glue alphabet of a simply-laced Dynkin type

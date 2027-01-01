@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
-public import TauCeti.Topology.Algebra.Module.Spaces.UniformConvergenceCLM
+import TauCeti.Topology.Algebra.Module.Spaces.UniformConvergenceCLM
 import Mathlib.Topology.Algebra.Module.UniformConvergence
 
 /-!

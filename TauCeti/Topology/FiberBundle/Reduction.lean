@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Defs
 public import Mathlib.Topology.Algebra.Group.Defs
 public import TauCeti.Topology.FiberBundle.MapFiber
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
 
 /-!
 # Local triviality of reductions of structure group

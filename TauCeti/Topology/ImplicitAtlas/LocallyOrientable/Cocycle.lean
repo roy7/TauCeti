@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Slice.Iterated
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Slice.Iterated
 public import TauCeti.Topology.Algebra.Module.Equiv.Finset.Sdiff
 public import TauCeti.Topology.ImplicitAtlas.LocallyOrientable.OrientationLine
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Assoc
 
 /-!
 # The cocycle condition for the coordinate changes of orientation lines

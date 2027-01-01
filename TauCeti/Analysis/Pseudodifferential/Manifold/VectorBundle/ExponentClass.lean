@@ -14,6 +14,7 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.SymbolQuantization
 import TauCeti.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
 import TauCeti.Topology.Circle.AddCircle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponent classes of pseudodifferential operators between bundles

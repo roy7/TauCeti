@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Fourier.ZMod
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
-public import TauCeti.Analysis.PSeries
+import TauCeti.Analysis.PSeries
 public import TauCeti.NumberTheory.ArithmeticFunction.TwistedDivisorSum
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Character
-public import TauCeti.NumberTheory.TsumDivisorsAntidiagonal
+import TauCeti.NumberTheory.TsumDivisorsAntidiagonal
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
 

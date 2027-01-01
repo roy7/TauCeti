@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.RingTheory.Valuation.ExtendOfPowMulMem
+import TauCeti.RingTheory.Valuation.ExtendOfPowMulMem
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Extending a valuation from a ring of definition to the whole Huber ring

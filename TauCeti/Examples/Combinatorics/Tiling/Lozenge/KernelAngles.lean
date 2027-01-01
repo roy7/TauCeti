@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.Tiling.Lozenge.KernelAngles
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
 import TauCeti.Examples.Combinatorics.Tiling.Lozenge.CharacteristicFunction
+import TauCeti.Combinatorics.Tiling.Lozenge.InverseKernel
+import TauCeti.Combinatorics.Tiling.Lozenge.Integrable
 
 /-!
 # Checks: the angles of the lozenge kernel for uniform weights

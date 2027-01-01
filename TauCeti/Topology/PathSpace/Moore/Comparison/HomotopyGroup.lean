@@ -7,9 +7,11 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
 import TauCeti.Topology.PathSpace.Moore.Between.Equiv
+public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 /-!
 # The homotopy-group shift for Moore loops

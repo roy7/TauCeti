@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Normed.Operator.RowCompact
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Normed.Operator.RingOpNorm.OpenMapping
+import TauCeti.Topology.MetricSpace.Algebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complete continuity implies row compactness

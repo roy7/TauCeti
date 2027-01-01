@@ -6,13 +6,16 @@ Authors: Codex
 module
 
 public import Mathlib.Basic.Real.Sign
-public import TauCeti.Probability.Distributions.Gaussian.Bivariate.Basic
+import TauCeti.Probability.Distributions.Gaussian.Bivariate.Basic
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Matrix.DiagonalScaling
 import TauCeti.Basic.Real.Sign
 import TauCeti.MeasureTheory.Function.Sign
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian sign correlation and Kendall's tau

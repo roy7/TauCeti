@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PlusComparison
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PlusComparison
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PresentationIndependence
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Points on completed rational localizations

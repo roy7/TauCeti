@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 import Mathlib.RingTheory.ZMod
 import TauCeti.AlgebraicTopology.Cohomology.BaseChange.Bockstein
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integral classes with the same reduction modulo `m`

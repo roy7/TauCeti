@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Conti
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
 import TauCeti.Topology.VectorBundle.Tendsto
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized Floer operator through the covariant derivative along the map

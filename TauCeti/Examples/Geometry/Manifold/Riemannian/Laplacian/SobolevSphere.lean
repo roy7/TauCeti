@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Sobolev
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 
 import TauCeti.Geometry.Sphere.Connected
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the Laplacian on Sobolev functions on the round two-sphere

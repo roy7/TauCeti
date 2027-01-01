@@ -9,9 +9,13 @@ public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.HomotopyPre
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory.Homotopy
 import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder
+public import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.PushoutProduct
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 
 /-!
 # Transport of cone spaces along natural transformations

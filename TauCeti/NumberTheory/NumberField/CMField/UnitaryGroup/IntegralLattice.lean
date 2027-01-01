@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Determinant
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TraceCoordinates
+import TauCeti.Algebra.Module.ZLattice.Determinant
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TraceCoordinates
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Trace
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ArchimedeanCoordinates
+public import TauCeti.Algebra.Module.ZLattice.Integral
 
 /-!
 # Integral lattices in unscaled archimedean coordinates

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.AdPairing
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.OneFormHodgeStar
-public import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.AdPairing
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.OneFormHodgeStar
+import TauCeti.Geometry.Symplectic.AtiyahBott.DeformationCohomology
 import TauCeti.Geometry.Lie.Tangent.Bracket
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.OneFormHodgeStar
+public import TauCeti.Geometry.Symplectic.AtiyahBott.PrincipalBundle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Atiyah–Bott form in the Coulomb slice

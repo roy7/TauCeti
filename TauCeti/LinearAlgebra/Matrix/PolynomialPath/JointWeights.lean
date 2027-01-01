@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PolynomialPath.Restriction
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.LinearAlgebra.Matrix.PolynomialPath.Restriction
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import Mathlib.LinearAlgebra.Matrix.ToLin
+public import TauCeti.Analysis.Polynomial.Tail
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Common weights of the positive factors

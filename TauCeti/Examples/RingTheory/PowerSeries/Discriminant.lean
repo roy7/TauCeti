@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Discriminant
+import TauCeti.RingTheory.PowerSeries.Discriminant
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # The discriminant criterion on `Y ^ 2 - (1 + t)` and `Y ^ 2 - t`

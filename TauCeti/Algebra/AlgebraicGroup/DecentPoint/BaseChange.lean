@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.InnerTwist
 import TauCeti.Algebra.Algebra.Equiv
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
 
 /-!
 # Decent points under extension of coefficients

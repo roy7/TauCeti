@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Constructions.DoubleAlong.ConjExtend
 public import TauCeti.Topology.VectorBundle.FiniteRank.Conjugate
+import TauCeti.Topology.VectorBundle.Hom
 
 /-!
 # Doubling a complex bundle core along a subset

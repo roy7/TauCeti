@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
+import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
 public import TauCeti.Topology.Algebra.ConstMulAction
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
 import TauCeti.GroupTheory.GroupAction.Hom
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The free locus of a proper smooth action

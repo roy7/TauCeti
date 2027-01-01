@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.Topology.Algebra.Module.Compact
 import TauCeti.Algebra.Group.TypeTags.Hom
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The second `p`-adic Tate twist

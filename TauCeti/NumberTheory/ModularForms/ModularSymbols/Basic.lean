@@ -8,11 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices
 public import Mathlib.RepresentationTheory.Coinvariants
 public import TauCeti.NumberTheory.ModularForms.BinaryForms
-public import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
-public import TauCeti.RepresentationTheory.Augmentation.Basic
-public import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
+import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.RingTheory.MvPolynomial.Finrank
 -- The simp lemma `Matrix.SpecialLinearGroup.mapGL_neg` proves `degreeZeroRep_neg_one`.
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # The module of modular symbols

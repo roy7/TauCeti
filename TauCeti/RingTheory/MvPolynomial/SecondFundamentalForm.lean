@@ -20,6 +20,9 @@ import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The second fundamental form of the zero set of a polynomial

@@ -10,6 +10,10 @@ public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 public import Mathlib.LinearAlgebra.Dimension.Basic
 
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cyclic permutation-word module of the type-A Hecke algebra

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.Module.Range
-public import TauCeti.NumberTheory.Padics.Distribution.Polynomial
+import TauCeti.Algebra.Colimit.Module.Range
+import TauCeti.NumberTheory.Padics.Distribution.Polynomial
+public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Colimit.Module
 
 /-!
 # The algebraic direct limit of analytic stages

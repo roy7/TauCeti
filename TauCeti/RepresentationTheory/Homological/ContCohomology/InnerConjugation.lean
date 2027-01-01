@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.Homotopy
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Inner automorphisms act trivially on continuous cohomology

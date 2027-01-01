@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Model
-public import TauCeti.Geometry.Manifold.Instances.HalfSpace
+import TauCeti.Geometry.Manifold.Instances.HalfSpace
 
 /-!
 # The product half-space and the Euclidean half-space

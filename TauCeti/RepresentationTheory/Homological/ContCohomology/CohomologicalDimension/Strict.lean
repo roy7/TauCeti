@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import TauCeti.GroupTheory.Torsion.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The strict cohomological dimension exceeds the ordinary one by at most one

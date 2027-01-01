@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Lipschitz.Slope
+import TauCeti.Topology.MetricSpace.Lipschitz.Slope
 import Mathlib.Analysis.Normed.Affine.Convex
 import TauCeti.Topology.Order.Interval.Gap
+public import Mathlib.LinearAlgebra.AffineSpace.Slope
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Lipschitz interpolation across gaps

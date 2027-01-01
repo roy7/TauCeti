@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.WeakSolution
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The strong energy inequality for the Navier–Stokes equations

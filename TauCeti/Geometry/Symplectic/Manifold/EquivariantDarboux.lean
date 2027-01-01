@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Geometry.Symplectic.Darboux.Basic
 import TauCeti.Logic.Equiv.PartialEquiv
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The equivariant Darboux theorem on manifolds

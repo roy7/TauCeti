@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.DepthFirstWalk
+import TauCeti.Combinatorics.Tree.Plane.DepthFirstWalk
 import Mathlib.Algebra.Order.Ring.Abs
 import TauCeti.Combinatorics.Tree.Plane.Mirror
+public import TauCeti.Combinatorics.Tree.Plane.Basic
 
 /-!
 # Examples of depth-first walks on plane trees

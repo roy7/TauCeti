@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
-public import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The nonautonomous trajectory operator over a common domain

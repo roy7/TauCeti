@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.RingTheory.RingHom.Etale
 import TauCeti.RingTheory.RingHom.Quotient
+import TauCeti.RingTheory.Etale.Weakly.Basic
+public import TauCeti.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The linearization of the completed étale Frobenius

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.CoefficientGame
-public import TauCeti.Combinatorics.SimpleGraph.IntegralNullVector
-public import TauCeti.LinearAlgebra.Matrix.ZMatrix
+import TauCeti.Combinatorics.SimpleGraph.IntegralNullVector
+import TauCeti.LinearAlgebra.Matrix.ZMatrix
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 public import Mathlib.Algebra.Order.Star.Int
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular positive semidefinite graph Cartan matrices

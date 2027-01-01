@@ -7,9 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinC.StabilizedAxisLift
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
-public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Basic
+import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Pullback
 public import TauCeti.Topology.VectorBundle.SpinStructure.Stabilization
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The stabilized `Spinᶜ` structure of a plane field is the canonical one

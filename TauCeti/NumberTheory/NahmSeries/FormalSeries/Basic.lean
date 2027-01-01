@@ -8,11 +8,12 @@ module
 public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Exponent
 public import TauCeti.RingTheory.MvPowerSeries.TorusScale
 public import TauCeti.RingTheory.QCalculus.Series
-public import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Equiv
 public import Mathlib.RingTheory.MvPowerSeries.Rename
 import TauCeti.Data.Nat.Triangle
 import TauCeti.LinearAlgebra.Matrix.Block.Diag
 import TauCeti.RingTheory.MvPowerSeries.Rename
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # The formal Nahm series and its `q`-difference system

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.SingularCohomology
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents.SecondPage
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The row `t = 0` of the cohomological Serre spectral sequence with local coefficients

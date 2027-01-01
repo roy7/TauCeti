@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.Basic
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
-public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
+import TauCeti.Algebra.MvPolynomial.Laurent.Basic
 
 import Mathlib.Algebra.EuclideanDomain.Int
 import Mathlib.Algebra.Module.Torsion.Free
@@ -17,6 +17,7 @@ import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+public import Mathlib.Algebra.MonoidAlgebra.Defs
 
 /-!
 # Factoriality of free abelian group algebras and decomposition in the torsion-free case

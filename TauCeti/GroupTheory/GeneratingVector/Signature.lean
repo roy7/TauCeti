@@ -10,6 +10,9 @@ import TauCeti.Algebra.Order.Field.OrbifoldDeficit
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.Sort
 import Mathlib.Tactic.Linarith
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Signatures of finite group actions on surfaces and the Riemann–Hurwitz quantity

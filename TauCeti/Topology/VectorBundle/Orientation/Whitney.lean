@@ -8,8 +8,12 @@ module
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 public import TauCeti.Topology.VectorBundle.Orientation.Prod
 public import TauCeti.Topology.VectorBundle.Thom.Prod
-public import TauCeti.AlgebraicTopology.Cohomology.Local.OrientedProduct
+import TauCeti.AlgebraicTopology.Cohomology.Local.OrientedProduct
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Combinatorics.Matroid.Init
+public import TauCeti.LinearAlgebra.Dimension.Prod
 
 /-!
 # Thom and Euler classes of direct sums of oriented bundles

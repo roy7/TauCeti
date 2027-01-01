@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.UniformCompletion
+import TauCeti.RingTheory.AdicCompletion.UniformCompletion
 public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 import TauCeti.RingTheory.Huber.Completion.Noetherian
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Completed tensor products of adic rings

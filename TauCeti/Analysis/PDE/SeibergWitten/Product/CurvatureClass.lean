@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.RestrictScalars
-public import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
-public import TauCeti.Geometry.Manifold.SmoothSingular.AddCircleProd
+import TauCeti.Analysis.PDE.SeibergWitten.Product.Label
+import TauCeti.Geometry.Manifold.SmoothSingular.AddCircleProd
+public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Labels on `(ℝ / pℤ) × Y` whose real class has a representative without circle component

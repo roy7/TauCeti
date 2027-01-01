@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.EichlerSelberg
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.EichlerSelberg
 
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
 import TauCeti.NumberTheory.ModularForms.LevelOne.DimensionFormula
+import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
+public import TauCeti.NumberTheory.ModularForms.LevelOne.Hecke
+public import TauCeti.NumberTheory.ModularForms.SturmBound
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The characteristic polynomial of `T₂` on `S₆₀(SL(2, ℤ))`

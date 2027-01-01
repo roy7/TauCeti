@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Bauer.RationalPrimes
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.RationalPrimeSplitting
-public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.IndexEquation
+import TauCeti.NumberTheory.Chebotarev.Bauer.RationalPrimes
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.RationalPrimeSplitting
+import TauCeti.NumberTheory.ComplexMultiplication.Ideal.IndexEquation
 public import TauCeti.NumberTheory.ComplexMultiplication.IdealClass.Picard
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Kronecker
-public import TauCeti.NumberTheory.NumberField.GeneratedField.Splitting
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Kronecker
+import TauCeti.NumberTheory.NumberField.GeneratedField.Splitting
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.QuadraticGalois
+import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Period
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
+import TauCeti.NumberTheory.NumberField.GeneratedField.Basic
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.NumberTheory.RamificationInertia.Splitting
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.RingTheory.Ideal.LiesOver
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Ideal class invariants in the embedded ring class field

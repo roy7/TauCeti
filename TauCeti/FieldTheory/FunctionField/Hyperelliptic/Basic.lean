@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Gonality.Basic
-public import TauCeti.FieldTheory.Separable.PrimeDegree
+import TauCeti.FieldTheory.Separable.PrimeDegree
 -- Proof-only: `[k(x) : k(x ^ 2)] = 2` for the rational function field in genus zero.
 import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hyperelliptic function fields

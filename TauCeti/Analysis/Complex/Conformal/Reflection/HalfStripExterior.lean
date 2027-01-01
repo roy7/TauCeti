@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Infinity
+import TauCeti.Analysis.Complex.Conformal.Reflection.Infinity
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
@@ -15,6 +15,11 @@ import TauCeti.Logic.Function.Update
 import TauCeti.Topology.MetricSpace.CoboundedImage
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.Analysis.Calculus.LogDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The pre-Schwarzian at an end of opening `2 * π`

@@ -8,7 +8,7 @@ module
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Implicit
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.Path.Basic
 public import TauCeti.CategoryTheory.Bicategory.Path.Adjunction.Basic
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.FullyFaithful
+import TauCeti.CategoryTheory.Bicategory.Adjunction.FullyFaithful
 import TauCeti.CategoryTheory.Bicategory.Adjunction.Pseudofunctor
 
 /-!

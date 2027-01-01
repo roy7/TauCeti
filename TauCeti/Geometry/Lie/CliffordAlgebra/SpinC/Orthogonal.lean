@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Orthogonal
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Projection
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
 
 /-!
 # The Lie projection of compact `Spinᶜ` onto `O(n) × U(1)`

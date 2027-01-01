@@ -9,6 +9,9 @@ public import TauCeti.Probability.Distributions.Stable.Approximation.Basic
 public import TauCeti.Probability.Distributions.Stable.Tails
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.CompoundPoisson.Tail
+import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Tail constants of stable large-jump components

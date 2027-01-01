@@ -7,7 +7,8 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.Gauge
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Commutant
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Splitting
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Splitting
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Neutral gauges for the Clifford extension

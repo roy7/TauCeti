@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Function.Gluing
 import TauCeti.MeasureTheory.Function.LpSeminorm.AeEq
 import TauCeti.Topology.Compactness.SigmaCompact
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Subsequences converging in `Lᵖ` on compact subsets

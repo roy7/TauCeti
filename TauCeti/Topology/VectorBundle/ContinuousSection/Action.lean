@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.GFiniteDensity
-public import TauCeti.Topology.VectorBundle.ContinuousSection.Span
+import TauCeti.RepresentationTheory.Compact.GFiniteDensity
+import TauCeti.Topology.VectorBundle.ContinuousSection.Span
 public import TauCeti.Topology.VectorBundle.IsometricAction
+public import TauCeti.Topology.VectorBundle.ContinuousSection
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import TauCeti.RepresentationTheory.GFinite
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The representation of a group on the continuous sections of a vector bundle

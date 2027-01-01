@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.RegularValue.Rank
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Null.Hyperplane
 import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normally hyperbolic operators and their characteristic hypersurfaces

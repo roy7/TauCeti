@@ -9,14 +9,17 @@ public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.MeasureTheory.Function.Lp.Subtype
-public import TauCeti.MeasureTheory.Group.Arithmetic
-public import TauCeti.MeasureTheory.Group.Measure
-public import TauCeti.MeasureTheory.Group.ModularCharacter
-public import TauCeti.MeasureTheory.Group.SigmaCompactSupport
-public import TauCeti.MeasureTheory.Integral.PeakFunction
-public import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.MeasureTheory.Group.Arithmetic
+import TauCeti.MeasureTheory.Group.Measure
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.SigmaCompactSupport
+import TauCeti.MeasureTheory.Integral.PeakFunction
+import TauCeti.MeasureTheory.Measure.Subtype
 public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pullback Haar measures, coset integrals, and kernels on open subgroups

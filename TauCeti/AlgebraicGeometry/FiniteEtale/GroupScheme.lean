@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Grp
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
 
 /-!
 # Finite étale group schemes

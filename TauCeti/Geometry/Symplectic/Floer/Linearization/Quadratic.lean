@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Adjoint
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator of quadratic Hamiltonians along the origin

@@ -8,13 +8,16 @@ module
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import TauCeti.CategoryTheory.Exact.Projective
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
-public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
+import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.FullSubcategory
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import TauCeti.CategoryTheory.Exact.Graded.FullSubcategory
+public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 /-!
 # The graded Cartan map

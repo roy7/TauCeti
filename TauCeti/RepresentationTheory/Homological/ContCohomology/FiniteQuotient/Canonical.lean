@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # The canonical continuous-cohomology system over the open normal subgroups

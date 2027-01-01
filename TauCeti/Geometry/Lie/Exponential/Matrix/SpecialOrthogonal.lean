@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import Mathlib.Basic.Real.Star
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
-public import TauCeti.Geometry.Lie.Exponential.Unitary
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Geometry.Lie.Exponential.Unitary
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
 

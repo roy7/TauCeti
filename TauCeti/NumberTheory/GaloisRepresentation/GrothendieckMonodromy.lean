@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.Padics.SmallHom
 import TauCeti.RepresentationTheory.Exp.PadicInt
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Grothendieck's `ℓ`-adic monodromy theorem

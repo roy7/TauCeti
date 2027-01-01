@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Immersion
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Immersion
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Finite
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Closed immersions to projective space defined by sections

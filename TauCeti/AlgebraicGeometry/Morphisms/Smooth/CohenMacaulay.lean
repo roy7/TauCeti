@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import TauCeti.AlgebraicGeometry.Scheme.CohenMacaulay
-public import TauCeti.RingTheory.CohenMacaulay.Smooth
+import TauCeti.RingTheory.CohenMacaulay.Smooth
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smooth schemes over Cohen–Macaulay schemes are Cohen–Macaulay

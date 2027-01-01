@@ -6,6 +6,8 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Combinatorics.Young.Frobenius.Sets
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Order.Lattice.Nat
 
 /-!
 # The symmetric Young diagram with given diagonal arms

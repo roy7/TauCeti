@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Window
-public import TauCeti.RepresentationTheory.Quiver.GradedPair.BlockCoordinates
-public import TauCeti.RepresentationTheory.Quiver.GradedPair.Reconstruction
+import TauCeti.RepresentationTheory.Quiver.GradedPair.BlockCoordinates
+import TauCeti.RepresentationTheory.Quiver.GradedPair.Reconstruction
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Transpose
-public import TauCeti.RepresentationTheory.Quiver.TypeA.Classification
-public import TauCeti.RepresentationTheory.Quiver.Representation.KrullSchmidt
+import TauCeti.RepresentationTheory.Quiver.TypeA.Classification
+import TauCeti.RepresentationTheory.Quiver.Representation.KrullSchmidt
+public import TauCeti.RepresentationTheory.Quiver.GradedPair.PathRank
+public import TauCeti.RepresentationTheory.Quiver.TypeA.Interval
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The interval type of a raising or lowering pair

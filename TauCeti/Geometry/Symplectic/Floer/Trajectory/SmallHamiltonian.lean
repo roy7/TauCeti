@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory
+import TauCeti.Geometry.Symplectic.Floer.Trajectory
 import TauCeti.Geometry.Symplectic.Hamiltonian.SmallPeriodicOrbit
+public import TauCeti.Geometry.Symplectic.Floer.Action
 
 /-!
 # The energy of Floer trajectories of small autonomous Hamiltonians

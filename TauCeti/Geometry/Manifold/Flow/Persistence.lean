@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Parametric
+import TauCeti.Geometry.Manifold.Flow.Parametric
 public import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Geometry.Manifold.Flow.RestPoint
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.ZeroSectionCompl
+import TauCeti.Geometry.Manifold.Flow.Return.FixedPoint
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegeneracy of closed orbits is an open condition in families of vector fields

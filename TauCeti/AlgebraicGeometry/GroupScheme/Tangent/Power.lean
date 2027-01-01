@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.TangentSpace.SplitSquareZero
 import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Derivation
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Integer powers on first-order points of group schemes

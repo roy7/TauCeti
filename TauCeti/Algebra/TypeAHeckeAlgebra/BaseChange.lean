@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
+import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Basis
 import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.Algebra.Algebra.Tower
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Change of coefficients for the type-A Hecke algebra

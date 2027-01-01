@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.Basic
+import TauCeti.LinearAlgebra.RootSystem.HalfIntegral.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Minuscule
 import Mathlib.Algebra.Ring.Int.Parity
 import Mathlib.RingTheory.Int.Basic
 import TauCeti.Algebra.Module.Submodule.Lattice
 import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
 import TauCeti.LinearAlgebra.Matrix.RowLattice
+public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The test nodes of a Dynkin type

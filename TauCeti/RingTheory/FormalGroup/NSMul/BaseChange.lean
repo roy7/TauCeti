@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.BaseChange
 public import TauCeti.RingTheory.FormalGroup.NSMul.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Base change for multiplication series of formal groups

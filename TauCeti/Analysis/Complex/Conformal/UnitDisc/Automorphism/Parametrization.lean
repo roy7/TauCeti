@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Group
 public import Mathlib.GroupTheory.Perm.Subgroup
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The standard parametrisation of `Aut(𝔻)` is a bijection

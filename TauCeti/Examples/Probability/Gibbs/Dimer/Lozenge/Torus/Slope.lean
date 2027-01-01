@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Torus.Slope
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Torus.Slope
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
+public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for the slopes of the torus measures

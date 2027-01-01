@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.MatlisDuality.Basic
 public import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
 import Mathlib.RingTheory.Ideal.Quotient.PowTransition
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+public import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The coefficient rings `O ⧸ (a)` are Matlis self-dual

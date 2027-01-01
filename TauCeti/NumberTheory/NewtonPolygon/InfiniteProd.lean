@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
 public import TauCeti.RingTheory.PowerSeries.Entire.Topology
 import Mathlib.Order.Northcott
 import TauCeti.NumberTheory.NewtonPolygon.ZeroCount
+import TauCeti.RingTheory.PowerSeries.Entire.Product
+import TauCeti.NumberTheory.NewtonPolygon.Entire
+import TauCeti.NumberTheory.NewtonPolygon.ActiveFace
 
 /-!
 # Newton polygons of entire Weierstrass products

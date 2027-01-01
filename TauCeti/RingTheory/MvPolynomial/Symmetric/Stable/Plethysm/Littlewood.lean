@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Littlewood
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Specialization
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Littlewood
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Specialization
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+public import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Littlewood's identities as plethysms

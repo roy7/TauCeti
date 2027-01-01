@@ -7,14 +7,18 @@ module
 
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.WaveFrontSet
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
+import TauCeti.Geometry.Manifold.DifferentialOperator.WaveFrontSet
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalHolder
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.DistributionalRegularity.DifferentialOperator
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Local elliptic regularity for differential operators on bundles

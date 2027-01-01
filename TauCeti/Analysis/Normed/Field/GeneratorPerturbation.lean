@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Field.AlgebraicRadius
-public import TauCeti.Analysis.Normed.Field.IntermediateField
+import TauCeti.Analysis.Normed.Field.IntermediateField
 
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import Mathlib.RingTheory.AlgebraicIndependent.Adjoin

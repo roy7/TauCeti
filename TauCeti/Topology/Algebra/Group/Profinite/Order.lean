@@ -8,9 +8,11 @@ module
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Basic
 public import Mathlib.GroupTheory.Index
-public import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.QuotientGroup.Index
 public import TauCeti.NumberTheory.Supernatural
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # The supernatural order of a profinite group

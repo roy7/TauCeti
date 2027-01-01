@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.NumberTheory.LocalField.Haar.Module
+import TauCeti.NumberTheory.LocalField.Haar.Module
 import TauCeti.LinearAlgebra.Matrix.Kronecker.MulLeftMulRight
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Haar change of variables on square matrices over a local field

@@ -8,6 +8,13 @@ module
 public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.UnitFiber
 public import TauCeti.RingTheory.MvPolynomial.Subalgebra.Symbol
 import TauCeti.RingTheory.TensorProduct.BaseChange.Eval
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Fibres of the subalgebra weight Rees algebra

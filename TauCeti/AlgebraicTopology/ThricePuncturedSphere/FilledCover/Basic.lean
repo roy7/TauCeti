@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.CompactCore
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.CompactCore
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Points
 public import TauCeti.Topology.Covering.Punctured.Disc
 public import TauCeti.Topology.PunctureFilling
@@ -16,6 +16,7 @@ import TauCeti.Topology.IsLocalHomeomorph.Basic
 import TauCeti.Topology.SeparatedMap
 
 import TauCeti.Analysis.Normed.Module.Connected
+import TauCeti.Topology.Covering.Finite.Basic
 
 /-!
 # Filling the punctures of a finite cover of the thrice-punctured sphere

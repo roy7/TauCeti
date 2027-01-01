@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
 public import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
@@ -15,6 +15,8 @@ import TauCeti.Analysis.BoundedVariation.ReducedBoundary.LowDimension
 import TauCeti.Analysis.Convex.Cone.InfDist
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Measure.Vague
+import TauCeti.Analysis.BoundedVariation.BlowUp
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
 
 /-!
 # The approximate tangent of the reduced boundary

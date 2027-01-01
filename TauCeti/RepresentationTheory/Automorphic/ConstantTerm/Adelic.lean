@@ -7,6 +7,12 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.UnipotentRadical
 public import TauCeti.RepresentationTheory.Automorphic.ConstantTerm.Basic
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Discrete
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Algebra.PointTopology.Separation
+public import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Constant terms along closed subgroups of an adelic group

@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Length
 
 import Mathlib.AlgebraicGeometry.OpenImmersion
 import TauCeti.Algebra.Module.Equiv.Length
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 
 /-!
 # Local lengths of scheme-theoretic fibres

@@ -7,11 +7,14 @@ module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.MeasureTheory.Function.MemLpLoc
-public import TauCeti.MeasureTheory.OptimalTransport.Aleksandrov
+import TauCeti.MeasureTheory.OptimalTransport.Aleksandrov
 import TauCeti.Analysis.Convex.MongeAmpere.GradientHolder
 import TauCeti.Analysis.Convex.MongeAmpere.SobolevRegularity
 import TauCeti.Analysis.Convex.MongeAmpere.StrictConvexity
 import TauCeti.Analysis.Convex.Subgradient.Image
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+public import TauCeti.Analysis.Convex.MongeAmpere.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 
 /-!
 # Caffarelli's regularity of optimal transport maps with a convex target

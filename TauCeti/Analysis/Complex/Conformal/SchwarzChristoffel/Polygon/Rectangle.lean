@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Mapping
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SideLength
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Mapping
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SideLength
 import Mathlib.Analysis.Complex.Convex
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Schwarz--Christoffel map onto a rectangle

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.ProdLp
-public import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Analysis.Normed.Lp.ProdLp
+import TauCeti.Geometry.Euclidean.Inversion
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
 import TauCeti.Analysis.InnerProductSpace.ProdL2.LinearIsometry
+public import Mathlib.Geometry.Euclidean.Inversion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The isometry group of the upper half-space model

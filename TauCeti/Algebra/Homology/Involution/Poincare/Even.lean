@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.Involution.QuadraticStructure
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 import TauCeti.GroupTheory.Congruence.Submonoid
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # Even symmetric Poincaré complexes and their L-groups

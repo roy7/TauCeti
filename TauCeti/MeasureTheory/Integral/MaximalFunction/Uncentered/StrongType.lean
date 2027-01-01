@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.Marcinkiewicz.Quantitative
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # From weak type `(1, 1)` to strong type `(p, p)` for the uncentred maximal function

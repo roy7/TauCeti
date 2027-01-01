@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram.MetricComparison
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parametric area under a change of metric

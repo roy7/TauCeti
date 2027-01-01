@@ -5,14 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Geometry.Manifold.Morse.Cell.Adjunction
-public import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Geometry.Manifold.Morse.Cell.Adjunction
+import TauCeti.Topology.CWComplex.Classical.AdjunctionModel
 public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
 public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellMap
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.Morse.Generic.Basic
 import TauCeti.Topology.Homotopy.Extension.Pushout
+public import TauCeti.Geometry.Manifold.Morse.Cell.Map
+import TauCeti.Geometry.Manifold.Morse.Deformation
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import TauCeti.Topology.CWComplex.Classical.Trans
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The CW model of a manifold with a Morse function

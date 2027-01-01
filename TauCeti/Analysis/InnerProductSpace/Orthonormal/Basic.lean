@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.Bases
+import TauCeti.Topology.Bases
 import TauCeti.Topology.Algebra.Module.Span
 
 /-!

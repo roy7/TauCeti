@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Pure
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Manifold
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Pure
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Manifold
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
 
 /-!
 # Stellar subdivision of top-dimensional manifold faces

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Discrete.LocallyBijective
+import TauCeti.CategoryTheory.Sites.Descent.Discrete.LocallyBijective
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor.Universal
+public import TauCeti.CategoryTheory.Sites.Descent.Discrete
 
 /-!
 # The associated stack of the discrete pseudofunctor of a presheaf

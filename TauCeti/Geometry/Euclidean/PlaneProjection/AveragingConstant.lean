@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
-public import TauCeti.Geometry.Euclidean.PlaneProjection.Energy
+import TauCeti.Geometry.Euclidean.PlaneProjection.Energy
 import TauCeti.Analysis.SpecialFunctions.Beta.Trigonometric
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 

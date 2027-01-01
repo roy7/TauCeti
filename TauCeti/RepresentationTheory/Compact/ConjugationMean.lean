@@ -11,6 +11,8 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Group.Conjugation
+import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Conjugation means on compact groups

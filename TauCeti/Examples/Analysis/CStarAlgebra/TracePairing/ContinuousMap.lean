@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Star
-public import TauCeti.Examples.Analysis.CStarAlgebra.TracePairing.Basic
+import TauCeti.Examples.Analysis.CStarAlgebra.TracePairing.Basic
 import TauCeti.LinearAlgebra.Trace.Idempotent
+public import TauCeti.Analysis.CStarAlgebra.TracePairing.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Check: the trace pairing on `C(X)` is the rank at a point

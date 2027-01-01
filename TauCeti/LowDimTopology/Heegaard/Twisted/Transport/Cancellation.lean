@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.BlockElimination
-public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
+import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Transport
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cancelling the new generators in the twisted hat complex after a move

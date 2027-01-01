@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.AdjointModule
+import TauCeti.Geometry.Lie.FundamentalVectorField.AdjointModule
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.AdjointBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.HomExtension
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.HomExtension
 import TauCeti.Geometry.Lie.FundamentalVectorField.Adjoint
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
 

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
-public import TauCeti.Order.Fin.Induction
+import TauCeti.Order.Fin.Induction
 
 /-!
 # Strings of composable arrows of an action category

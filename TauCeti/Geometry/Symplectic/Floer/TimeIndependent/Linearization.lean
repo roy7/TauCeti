@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
+import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
 import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 import Mathlib.Analysis.Normed.Operator.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
@@ -14,6 +14,12 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.IntervalIntegral.Slice
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.Calculus.Deriv.Shift
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized Floer operator along a time-independent cylinder

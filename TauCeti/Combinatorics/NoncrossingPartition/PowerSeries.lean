@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Substitution
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
 
 /-!
 # Noncrossing partitions weighted by their part sizes

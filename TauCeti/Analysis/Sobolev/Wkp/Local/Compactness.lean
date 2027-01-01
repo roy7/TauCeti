@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
-public import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
-public import TauCeti.Analysis.Sobolev.Wkp.Compactness
+import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
+import TauCeti.Analysis.Sobolev.Wkp.Compactness
+import TauCeti.Analysis.Sobolev.W1p.LocalCompactness
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local Rellich compactness at every Sobolev order

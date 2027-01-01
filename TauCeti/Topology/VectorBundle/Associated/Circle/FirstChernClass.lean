@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Associated.Circle
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import TauCeti.Topology.VectorBundle.Associated.Circle
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
 import TauCeti.Topology.VectorBundle.Associated.Equiv
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.Topology.FiberBundle.Principal.Tensor
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Topology.VectorBundle.Associated.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern classes of inverses, tensor products and sections of circle bundles

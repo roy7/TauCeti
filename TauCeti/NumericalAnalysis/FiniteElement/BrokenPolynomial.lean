@@ -9,6 +9,9 @@ public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Basic
 public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
 public import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
 import TauCeti.LinearAlgebra.BilinearForm.Prod
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Broken polynomials on a simplicial mesh

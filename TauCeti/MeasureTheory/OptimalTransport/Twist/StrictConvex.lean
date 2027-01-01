@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Differentiability
-public import TauCeti.Analysis.Convex.Extrema
-public import TauCeti.MeasureTheory.OptimalTransport.MeasurableSelection
-public import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
+import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Extrema
+import TauCeti.MeasureTheory.OptimalTransport.MeasurableSelection
+import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Disintegration
+public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Contact partners for strictly convex displacement costs

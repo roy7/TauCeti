@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Cayley
-public import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 public import Mathlib.MeasureTheory.Measure.WithDensity
 public import Mathlib.Topology.Algebra.Group.Units
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
+import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import TauCeti.MeasureTheory.Measure.Haar.ZeroLocus
 import TauCeti.LinearAlgebra.Matrix.Determinant.Pencil
 import Mathlib.MeasureTheory.Group.LIntegral
+import TauCeti.Analysis.Matrix.SkewAdjoint
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The Cayley measure is a Haar measure on the unitary group of a Hermitian form

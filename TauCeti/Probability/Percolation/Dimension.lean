@@ -9,6 +9,7 @@ public import TauCeti.Probability.Percolation.Basic
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.MeasureTheory.MeasurableSpace.SimpleGraph
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Comparison of dimensions in bond percolation

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.BruhatTits.LatticeClass.ElementaryDivisors
+import TauCeti.GroupTheory.BruhatTits.LatticeClass.ElementaryDivisors
+public import TauCeti.GroupTheory.BruhatTits.LatticeClass
+public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral coordinates in an apartment of lattice classes

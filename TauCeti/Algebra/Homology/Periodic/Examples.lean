@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.DualNumber.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Homology.Periodic.DifferentialModule.Basic
 public import TauCeti.Algebra.Homology.Periodic.ProjectiveFlag
+public import Mathlib.Algebra.DualNumber
 
 /-!
 # Acyclic differential modules need not be contractible

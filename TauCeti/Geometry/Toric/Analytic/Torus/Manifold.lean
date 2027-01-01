@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Analysis.Calculus.ContDiffZPow
+import TauCeti.Analysis.Calculus.ContDiffZPow
 public import TauCeti.Geometry.Toric.Analytic.Torus.Topology
 
 /-!

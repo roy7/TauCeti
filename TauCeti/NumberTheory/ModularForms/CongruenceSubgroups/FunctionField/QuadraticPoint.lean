@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.QuadraticPoint
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.QuadraticPoint
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
 import TauCeti.NumberTheory.BinaryQuadraticForm.Root
+public import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Quotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.Quadratic
+import TauCeti.Algebra.QuadraticAlgebra.Discriminant
 
 /-!
 # Unit multiplication matrices and values of level-`N` functions at quadratic points

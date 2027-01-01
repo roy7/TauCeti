@@ -19,6 +19,8 @@ import TauCeti.RingTheory.Ideal.CountingOver
 import TauCeti.RingTheory.IsTensorProduct.Pushout
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Length
 import TauCeti.RingTheory.TensorProduct.BaseChange.ResidueDegree
+import TauCeti.RingTheory.MilnorK.Transfer.BaseChange
+import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 
 /-!
 # Base change of tower transfers along an arbitrary field extension

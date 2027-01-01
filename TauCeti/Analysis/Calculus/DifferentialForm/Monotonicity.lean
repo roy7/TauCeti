@@ -10,8 +10,8 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Wedge
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Wedge
 public import TauCeti.Geometry.Symplectic.CompatibleMetric
 public import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
@@ -22,6 +22,10 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Integral
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 import TauCeti.Analysis.Normed.Group.CompactSupport
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.Uncurry
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The monotonicity identity for closed two-forms on a Hermitian four-space

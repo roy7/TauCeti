@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Cyclotomic
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Cyclotomic
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 import TauCeti.Data.ZMod.Pow
 import TauCeti.Data.ZMod.Units
@@ -21,6 +21,9 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.RootsOfUnity.Endomorphism
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+public import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
 
 /-!
 # The cyclotomic character of the local Artin symbols of `ℚ_p`

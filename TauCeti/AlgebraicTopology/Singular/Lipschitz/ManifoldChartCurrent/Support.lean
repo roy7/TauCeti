@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Support of chart-local simplex currents

@@ -8,8 +8,10 @@ module
 public import Mathlib.RingTheory.Congruence.Basic
 public import Mathlib.RingTheory.FilteredAlgebra.Basic
 public import Mathlib.RingTheory.TwoSidedIdeal.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.Parametrix
 import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 
 /-!
 # The filtered algebra of classical pseudodifferential operators on a manifold

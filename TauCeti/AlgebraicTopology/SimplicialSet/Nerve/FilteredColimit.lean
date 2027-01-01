@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.Coskeletal
 public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.EssImage
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
+public import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
 
 /-!
 # The nerve commutes with filtered colimits of categories

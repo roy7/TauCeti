@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Counting.BoundedRank
-public import TauCeti.ModelTheory.Counting.EquivalenceRelation
-public import TauCeti.ModelTheory.Scott.EquivalenceRelation
+import TauCeti.ModelTheory.Counting.BoundedRank
+import TauCeti.ModelTheory.Counting.EquivalenceRelation
+import TauCeti.ModelTheory.Scott.EquivalenceRelation
 import TauCeti.Data.Set.Infinite
 import TauCeti.Data.Setoid.Nat
+public import TauCeti.ModelTheory.Scott.Rank
+public import TauCeti.ModelTheory.Counting.Classes
+public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Countably many equivalence relations with infinite classes

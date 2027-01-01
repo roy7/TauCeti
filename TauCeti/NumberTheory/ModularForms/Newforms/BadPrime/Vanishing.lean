@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.CuspForm
-public import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
-public import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Basic
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Vanishing of the bad-prime eigenvalue when `p² ∣ N` and `χ` is defined modulo `N / p`

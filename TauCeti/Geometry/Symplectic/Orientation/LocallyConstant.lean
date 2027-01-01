@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Orientation
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.ExistsCompatible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex orientation is locally constant

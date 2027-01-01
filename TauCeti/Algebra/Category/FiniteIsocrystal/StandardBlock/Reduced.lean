@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Multiple
-public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Tensor
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Multiple
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Tensor
 import TauCeti.Data.Rat.NumDenDvd
 import TauCeti.LinearAlgebra.Vandermonde
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Monoidal
+public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock
 
 /-!
 # Standard blocks and their tensor products in terms of blocks with coprime parameters

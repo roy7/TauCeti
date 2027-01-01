@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Basic
+public import Mathlib.GroupTheory.Coxeter.Basic
 
 /-!
 # Artin-Tits groups

@@ -8,6 +8,10 @@ module
 public import TauCeti.Combinatorics.Young.HookLength.Macdonald
 public import TauCeti.RepresentationTheory.Symmetric.Stable.Macdonald.Basis
 import Mathlib.LinearAlgebra.Basis.SMul
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Stable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral-form normalization of Macdonald symmetric functions

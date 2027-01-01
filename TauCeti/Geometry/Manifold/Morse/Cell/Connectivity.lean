@@ -5,13 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.CellDimension
-public import TauCeti.Geometry.Manifold.Morse.Cell.Band
-public import TauCeti.Geometry.Manifold.Morse.OpenEmbedding
+import TauCeti.AlgebraicTopology.Homotopy.Relative.CellDimension
+import TauCeti.Geometry.Manifold.Morse.Cell.Band
+import TauCeti.Geometry.Manifold.Morse.OpenEmbedding
 
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.Homotopy.HomotopyGroup.Sublevel
+import TauCeti.Geometry.Manifold.Morse.Exhaustion
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Low-degree connectivity across Morse bands and compactified pairs

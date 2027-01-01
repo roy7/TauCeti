@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.Order.Directed
+import TauCeti.Order.Directed
 
 /-!
 # An Artinian submodule meets a filtered intersection at a finite stage

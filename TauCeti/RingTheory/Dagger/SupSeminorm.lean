@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.MaximumModulus
-public import TauCeti.RingTheory.Dagger.MaximalSpectrum
+import TauCeti.RingTheory.Affinoid.MaximumModulus
+import TauCeti.RingTheory.Dagger.MaximalSpectrum
+import TauCeti.RingTheory.Dagger.NoetherNormalization
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra
+public import TauCeti.RingTheory.Dagger.GaussNorm
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The supremum seminorm of Monsky–Washnitzer and dagger algebras

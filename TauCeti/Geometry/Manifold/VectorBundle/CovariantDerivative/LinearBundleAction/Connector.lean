@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Connector
-public import TauCeti.Geometry.Manifold.VectorBundle.LinearAction
+import TauCeti.Geometry.Manifold.VectorBundle.LinearAction
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+public import TauCeti.Topology.VectorBundle.LinearAction
 
 /-!
 # The connector of an invariant connection is equivariant

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Khovanov.Resolution.Face
-public import TauCeti.KnotTheory.Khovanov.Transport
+import TauCeti.KnotTheory.Khovanov.Resolution.Face
+import TauCeti.KnotTheory.Khovanov.Transport
+public import TauCeti.KnotTheory.Khovanov.Resolution.Split
+public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Transport
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Edge maps of the cube of resolutions

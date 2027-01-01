@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.IsManifold.Basic
 public import TauCeti.Topology.VectorBundle.Section.Turaev
 import TauCeti.Geometry.Manifold.CoordinateBall
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 
 /-!
 # Turaev's homology relation over a three-manifold

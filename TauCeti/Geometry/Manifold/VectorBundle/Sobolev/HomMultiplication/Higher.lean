@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HomMultiplication.Basic
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Higher
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
+import TauCeti.Analysis.Sobolev.Local.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplication by higher-order Sobolev coefficients on a surface without boundary

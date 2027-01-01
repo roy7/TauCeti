@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Order.Field.Rat
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import Mathlib.RingTheory.Coprime.Lemmas
-public import TauCeti.Data.Rat.Lemmas
+import TauCeti.Data.Rat.Lemmas
 import TauCeti.Data.List.Finite
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Data.Fintype.Fin
@@ -20,6 +20,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+public import Mathlib.Data.Nat.Cast.Order.Ring
 
 /-!
 # Farey symbols

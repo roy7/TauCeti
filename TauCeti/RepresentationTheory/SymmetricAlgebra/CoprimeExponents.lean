@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularEigenvector
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Exponents
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularEigenvector
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Exponents
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Coprime invariant exponents from a rational characteristic polynomial

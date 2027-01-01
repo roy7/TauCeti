@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Sign
-public import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.LinearAlgebra.Finsupp.SignReversal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse boundary

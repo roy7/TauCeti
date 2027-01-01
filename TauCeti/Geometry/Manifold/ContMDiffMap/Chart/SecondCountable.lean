@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CountableSeminorms
+import TauCeti.Analysis.Normed.Module.Multilinear.SecondCountable
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CountableSeminorms
 public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Second countability of spaces of `C^n` maps

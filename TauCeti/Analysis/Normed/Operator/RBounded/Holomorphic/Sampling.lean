@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Analysis.Normed.Operator.RBounded.BoundedWeight
 import TauCeti.Probability.RandomSums.Norm.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Sampling estimates for holomorphic operator ranges

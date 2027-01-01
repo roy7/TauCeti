@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Basic
-public import TauCeti.Algebra.Algebra.DividedCommutator
+import TauCeti.Algebra.Algebra.DividedCommutator
 
 /-!
 # The divided commutator of the PBW Rees algebra

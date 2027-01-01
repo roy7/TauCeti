@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.ComplementaryIdeals
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Filtration
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Filtration
+public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # PBW filtrations and the enveloping algebra of complementary ideals

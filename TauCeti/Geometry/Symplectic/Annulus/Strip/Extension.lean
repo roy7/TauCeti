@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.ContDiff.PeriodicExtension
 import TauCeti.Topology.MetricSpace.Thickening
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Periodic extensions of densities from the annulus strip

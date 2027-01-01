@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.ContinuousRadius
-public import TauCeti.Topology.UnitInterval
+import TauCeti.Topology.MetricSpace.ContinuousRadius
+import TauCeti.Topology.UnitInterval
+public import Mathlib.Topology.Compactness.Paracompact
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Locally terminating subdivisions of a cylinder

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.JointEigenvalueSearch.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+public import TauCeti.LinearAlgebra.Matrix.EigenvalueSearch
 
 /-!
 # Successive refinement of common eigenspaces

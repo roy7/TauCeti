@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.MeasureTheory.Measure.Bool
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
-public import TauCeti.Probability.Kernel.Invariance
+import TauCeti.MeasureTheory.Measure.Bool
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
+import TauCeti.Probability.Kernel.Invariance
 public import TauCeti.Probability.Kernel.Matrix.AcceptReject
 public import TauCeti.Probability.MarkovChain.Examples.Absorbing
-public import TauCeti.Probability.MarkovChain.Invariant
+import TauCeti.Probability.MarkovChain.Invariant
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.Probability.MarkovChain.Dobrushin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The general two-state chain

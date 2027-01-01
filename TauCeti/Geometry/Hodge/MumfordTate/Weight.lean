@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Laurent.Roots
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Kernel
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarTorus
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Kernel
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarTorus
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 public import TauCeti.Geometry.Hodge.MumfordTate.Basic
+public import TauCeti.Algebra.Polynomial.Laurent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 
 /-!
 # The weight cocharacter in the Mumford–Tate group

@@ -5,12 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.AbsoluteGaloisGroup
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Integral
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.IntegralCriterion
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.AbsoluteGaloisGroup
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.FiniteModule
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Integral
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.IntegralCriterion
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Strict
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ContinuousMulEquiv
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.Data.ZMod.TrivialAction
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The strict cohomological dimension of the absolute Galois group of a local field

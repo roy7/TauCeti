@@ -7,7 +7,11 @@ module
 
 import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Graph
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Gluing lattices with opposite discriminant forms

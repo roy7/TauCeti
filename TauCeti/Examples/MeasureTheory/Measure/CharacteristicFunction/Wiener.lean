@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
+import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
 import TauCeti.Probability.Distributions.Uniform.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # Checks for Wiener's lemma on the line

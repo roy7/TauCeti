@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GTree.Axis
+import TauCeti.GroupTheory.GTree.Axis
 public import TauCeti.GroupTheory.GTree.Cayley
 public import TauCeti.GroupTheory.LambdaTree.Chiswell
 public import TauCeti.GroupTheory.LambdaTree.SerreGraph
 public import TauCeti.GroupTheory.LyndonLength.FreeGroup
+import TauCeti.GroupTheory.LambdaTree.GromovProduct
 
 /-!
 # Simplicial `G`-trees and isometric actions on `ℤ`-trees

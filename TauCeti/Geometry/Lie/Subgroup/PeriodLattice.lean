@@ -11,6 +11,7 @@ public import Mathlib.GroupTheory.Index
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import TauCeti.Geometry.Lie.Subgroup.Differential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Period lattices of commutative subgroups and their index under isogenies

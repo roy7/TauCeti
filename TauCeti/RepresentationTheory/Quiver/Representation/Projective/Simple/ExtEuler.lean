@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 public import TauCeti.RepresentationTheory.Quiver.Representation.VertexSimpleModule
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.ExtEuler
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.ExtEuler
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Ext-Euler characteristic of a vertex simple

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Iterated
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
-public import TauCeti.MeasureTheory.Group.Arithmetic
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Algebra.BigOperators.GroupWithZero.Action
 import TauCeti.Data.Fin.Extend
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.LpSeminorm.DisjointSum
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Function.LpSeminorm.SMul
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Randomized Lᵖ seminorms of finite families

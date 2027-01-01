@@ -11,7 +11,7 @@ public import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
-public import TauCeti.Analysis.ODE.Gluing
+import TauCeti.Analysis.ODE.Gluing
 
 /-!
 # The parameter field of a continuation of `δ cos (2 (θ - r))` on the circle

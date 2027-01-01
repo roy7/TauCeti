@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.CartanCompanion
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Blocks
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Blocks
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Support
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Support
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
 
 /-!
 # Connected components of the diagram under matrix mutation

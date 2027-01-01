@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.NhdsBasis
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.NhdsBasis
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
 
 /-!
 # Conjugates of principal congruence levels in `GL_n(𝔸_f)`

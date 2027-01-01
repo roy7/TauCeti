@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Tail.InfinitePi
-public import TauCeti.Probability.Process.Tail.ProperAction
+import TauCeti.Probability.Process.Tail.InfinitePi
+import TauCeti.Probability.Process.Tail.ProperAction
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 import TauCeti.Algebra.Group.Action.End
 import TauCeti.Probability.Ergodic.Bernoulli.Mixing.Basic
 import TauCeti.Probability.ProductMeasure
+public import Mathlib.Probability.ProductMeasure
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Ergodicity of Bernoulli product measures under group actions

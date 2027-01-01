@@ -5,8 +5,9 @@ Authors: Leonardo Rastelli, Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.Hom
+import TauCeti.Algebra.Vertex.Module.Hom
 public import TauCeti.Algebra.Vertex.Module.Restrict
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Vacuum generation of the adjoint weak module

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RepresentationSpace.Stabilizer
+import TauCeti.Geometry.Lie.RepresentationSpace.Stabilizer
 public import TauCeti.Geometry.Lie.RepresentationSpace.SurfaceGroup
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Homeomorph
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Homeomorph
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Residual
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Flat
 import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Topology
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import TauCeti.GroupTheory.GroupAction.ConjAct.ToConjugacyClass
 
 /-!
 # The regular loci of the moduli spaces of flat connections

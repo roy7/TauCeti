@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Algebra.Star.Unitary.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Star
 import TauCeti.Analysis.Matrix.Polar.Deformation
 import TauCeti.Analysis.Normed.Algebra.Exponential
+import TauCeti.Analysis.Matrix.Cartan.Basic
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth Cartan decomposition of a matrix group stable under conjugate transpose

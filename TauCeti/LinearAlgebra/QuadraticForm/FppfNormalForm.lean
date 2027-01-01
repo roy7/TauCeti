@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.EtaleNormalForm
+import TauCeti.LinearAlgebra.QuadraticForm.EtaleNormalForm
 public import TauCeti.LinearAlgebra.QuadraticForm.FlatLocallySplit
 import Mathlib.RingTheory.Etale.Pi
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
@@ -16,6 +16,11 @@ import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.RepresentationTheory.Spin.Polarization.Split.Nondegenerate
 import TauCeti.RingTheory.AdjoinRoot.FaithfullyFlat
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Nondegenerate quadratic forms are split fppf-locally, in every rank

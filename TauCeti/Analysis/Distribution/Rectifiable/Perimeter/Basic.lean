@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.BoundedVariation.Perimeter
 public import TauCeti.Analysis.BoundedVariation.VariationMeasure
-public import TauCeti.Analysis.Distribution.Rectifiable.Restriction
-public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
+import TauCeti.Analysis.Distribution.Rectifiable.Restriction
+import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Distribution.Mass.Extension
+public import TauCeti.Analysis.InnerProductSpace.Orientation
 
 /-!
 # Perimeter as the boundary mass of the integration current

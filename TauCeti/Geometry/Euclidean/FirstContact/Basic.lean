@@ -5,7 +5,11 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.FirstContact.Translate
+import TauCeti.Geometry.Euclidean.FirstContact.Translate
+public import TauCeti.Geometry.Euclidean.FirstContact.Graph
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The first-contact lemma for translated graphs

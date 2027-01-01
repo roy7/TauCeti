@@ -9,6 +9,7 @@ public import TauCeti.Probability.CurieWeiss.Law
 
 import TauCeti.Probability.CurieWeiss.MeanFieldEquation
 import TauCeti.Probability.CurieWeiss.ThermodynamicLimit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Concentration of the magnetisation of the Curie-Weiss model

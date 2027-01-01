@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.AsModule
 public import TauCeti.RepresentationTheory.Irreducible.Absolute
-public import TauCeti.RingTheory.Semisimple.Wedderburn.Split
+import TauCeti.RingTheory.Semisimple.Wedderburn.Split
 public import Mathlib.RepresentationTheory.Irreducible
 import TauCeti.RingTheory.Semisimple.CentralCharacter
 import TauCeti.RepresentationTheory.Simple.OfModule
 import Mathlib.RepresentationTheory.Maschke
+public import TauCeti.RingTheory.Semisimple.Wedderburn.Presentation
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Split group algebras and scalar Schur

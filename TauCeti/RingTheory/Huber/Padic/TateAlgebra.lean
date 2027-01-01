@@ -7,6 +7,43 @@ module
 
 public import TauCeti.RingTheory.Huber.Padic.Field
 public import TauCeti.RingTheory.Huber.Restricted.Noetherian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Notation
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Restricted.OneVariable
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Ideal
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.GaussNorm.NearOne
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.MvPowerSeries.Rescale
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # The p-adic Tate algebra `ℚ_p⟨T₁, …, Tₙ⟩`

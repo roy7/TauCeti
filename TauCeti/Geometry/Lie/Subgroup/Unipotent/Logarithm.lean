@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
+import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+public import TauCeti.RingTheory.Nilpotent.Log
 
 /-!
 # Exponential coordinates for a unipotent subgroup

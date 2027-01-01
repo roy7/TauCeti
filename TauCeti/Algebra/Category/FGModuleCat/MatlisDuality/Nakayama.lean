@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Injective
+import TauCeti.Algebra.Category.FGModuleCat.Injective
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Basic
 public import TauCeti.Algebra.Category.ModuleCat.RegularDual
-public import TauCeti.RingTheory.MatlisDuality.Nakayama.Basic
+import TauCeti.RingTheory.MatlisDuality.Nakayama.Basic
 
 import TauCeti.Algebra.Category.FGModuleCat.Projective
 import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Nakayama equivalence for Artin algebras

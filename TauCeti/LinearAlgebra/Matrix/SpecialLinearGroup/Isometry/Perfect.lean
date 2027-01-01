@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Iwasawa
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Iwasawa
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Group.Hom.Defs
@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Matrix.Nondegenerate
 import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.IsotropicPoints
 import TauCeti.Logic.Function.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Siegel
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
 
 /-!
 # Perfectness of special unitary groups

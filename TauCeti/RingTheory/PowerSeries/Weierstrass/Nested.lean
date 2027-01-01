@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
 public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.RootBound
-public import TauCeti.RingTheory.PowerSeries.MulDistinguished
-public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.RingTheory.PowerSeries.RootBound
+import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 public import Mathlib.Analysis.Normed.Algebra.Ultra
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.Algebra.Order.Ring.IsPowMul
 
 /-!
 # Weierstrass polynomials at nested radii

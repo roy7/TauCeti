@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GTree.FixedPoint
+import TauCeti.GroupTheory.GTree.FixedPoint
 public import TauCeti.GroupTheory.GTree.Line
-public import TauCeti.Combinatorics.Graph.Serre.GeodesicLine
-public import TauCeti.Algebra.Group.Action.Pow
+import TauCeti.Combinatorics.Graph.Serre.GeodesicLine
+import TauCeti.Algebra.Group.Action.Pow
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # The axis of a hyperbolic automorphism of a tree

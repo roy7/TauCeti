@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
 import Mathlib.Algebra.Order.Round
 import TauCeti.Algebra.BigOperators.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # A covering bound for the spinor glue lattices `Dₙ⁺`

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Boundary
+import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Boundary
+public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Basic
 
 /-!
 # Checks: boundary heights

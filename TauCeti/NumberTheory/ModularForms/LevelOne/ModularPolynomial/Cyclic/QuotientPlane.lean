@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.GeometricCyclicQuotient
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.GeometricCyclicQuotient
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Projection
 public import TauCeti.AlgebraicGeometry.ModularCurve.JLine
-public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Quotient
+import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Quotient
 import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.FieldPointInvariants
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.CyclicSubgroup.Quotient.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.SubgroupQuotient.EllipticCurve
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The modular equation in families

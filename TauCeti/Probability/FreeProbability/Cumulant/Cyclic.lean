@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Group.End
 public import TauCeti.Combinatorics.NoncrossingPartition.Rotate
-public import TauCeti.Data.List.Rotate
+import TauCeti.Data.List.Rotate
 public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+import TauCeti.Data.Finset.Sort
 
 /-!
 # Cyclic invariance of free cumulants under a trace

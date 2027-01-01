@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Nat
-public import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
+import TauCeti.MeasureTheory.Group.Convolution.Nat
+import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
 public import TauCeti.Probability.GaltonWatson.Extinction
-public import TauCeti.Probability.GaltonWatson.Process
-public import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.GaltonWatson.Process
+import TauCeti.Probability.MarkovChain.MarkovProperty
 public import Mathlib.Topology.Instances.ENat
 public import Mathlib.Topology.Order.MonotoneConvergence
 import TauCeti.MeasureTheory.Constructions.BorelSpace.ENat
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.Probability.MarkovChain.Reachability
+public import Mathlib.Probability.Distributions.Poisson.Basic
+import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The law of the total progeny of a Galton–Watson process

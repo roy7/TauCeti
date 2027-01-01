@@ -5,8 +5,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.CupDuality
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.CupDuality
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.CupProduct
+public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.DualCohomology
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The residue cup pairing for line bundles

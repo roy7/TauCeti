@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Cardinality
 public import Mathlib.RingTheory.Jacobson.Semiprimary
-public import TauCeti.Algebra.Module.Submodule.Superfluous
+import TauCeti.Algebra.Module.Submodule.Superfluous
 
 import TauCeti.RingTheory.Jacobson.TNilpotent
+public import TauCeti.Order.Superfluous
 
 /-!
 # Projective covers

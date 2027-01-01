@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.LogCyclotomic.Basic
 public import TauCeti.RepresentationTheory.Continuous.BanachRep.CharacterExtension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The `log χ` extension of `ℚ_p` by `ℚ_p`

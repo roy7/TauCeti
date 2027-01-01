@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curve.FrameCoordinates.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The oriented unit normal in an orthonormal frame

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.Basic
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # The integral ordered span of the positive type-B₂ algebra

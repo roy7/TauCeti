@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Pi
+import TauCeti.Analysis.Calculus.Morse.Pi
 public import TauCeti.Analysis.Calculus.WittenLaplacian.Quadratic
 
 /-!

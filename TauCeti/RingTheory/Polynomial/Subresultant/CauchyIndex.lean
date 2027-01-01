@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Sequence
+import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Sequence
 public import TauCeti.Data.List.PermanencesMinusVariations
-public import TauCeti.RingTheory.Polynomial.Subresultant.Euclidean
+import TauCeti.RingTheory.Polynomial.Subresultant.Euclidean
 import TauCeti.Data.List.Range
 import TauCeti.Data.SignType.Basic
+public import TauCeti.Algebra.Polynomial.Sturm.CauchyIndex.Basic
+public import TauCeti.RingTheory.Polynomial.Subresultant.Signed
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Cauchy indices from signed subresultant coefficients
 

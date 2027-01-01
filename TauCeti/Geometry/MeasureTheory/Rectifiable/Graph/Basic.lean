@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.TangentCone.Graph
+import TauCeti.Analysis.Calculus.TangentCone.Graph
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 import TauCeti.Geometry.Euclidean.Volume.Density
+import TauCeti.Analysis.Calculus.FDeriv.WithLp
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 /-!
 # Approximate tangency of differentiable normal graphs

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.DeterminantVector
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.PolynomialVector
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine.PolynomialVector
 import TauCeti.Algebra.Lie.Orthogonal.Basic
 import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.DeterminantVector.Frames
 import TauCeti.LinearAlgebra.Matrix.Vec
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.RealLine
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real terms along a line on determinant vectors

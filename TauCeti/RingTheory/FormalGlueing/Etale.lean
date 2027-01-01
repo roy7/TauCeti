@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Finiteness
+import TauCeti.RingTheory.FormalGlueing.Finiteness
 public import Mathlib.RingTheory.Etale.Basic
 import Mathlib.RingTheory.Extension.Cotangent.BaseChange
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Kaehler.TensorProduct
 import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.RingTheory.FormalGlueing.Detection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.Localization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Detecting finite étaleness on formal-glueing pieces

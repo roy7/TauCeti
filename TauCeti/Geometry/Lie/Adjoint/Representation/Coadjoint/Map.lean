@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Invariance
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Invariance
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 public import TauCeti.Geometry.Lie.Functor
-public import TauCeti.GroupTheory.QuotientGroup.Congr
+import TauCeti.GroupTheory.QuotientGroup.Congr
 public import TauCeti.RepresentationTheory.Stabilizer
+public import TauCeti.Geometry.Symplectic.Coadjoint
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 
 /-!
 # Coadjoint orbits along homomorphisms and through central covers

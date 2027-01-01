@@ -8,6 +8,9 @@ module
 public import Mathlib.Topology.Sheaves.Functors
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Hom.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Sheaf
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Global sections determine maps into affinoid spectra

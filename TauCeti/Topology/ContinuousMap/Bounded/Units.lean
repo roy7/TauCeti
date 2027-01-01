@@ -9,6 +9,7 @@ public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 import Mathlib.Topology.Order.LiminfLimsup
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Topology.ContinuousMap.Bounded.Normed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Units of rings of bounded continuous functions

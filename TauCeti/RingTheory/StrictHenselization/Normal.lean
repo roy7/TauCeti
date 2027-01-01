@@ -9,6 +9,23 @@ public import TauCeti.RingTheory.Etale.IndEtale.Normal
 public import TauCeti.RingTheory.StrictHenselization.IndEtale
 public import TauCeti.RingTheory.StrictHenselization.Local
 import TauCeti.RingTheory.Localization.Normal
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import TauCeti.RingTheory.StrictHenselization.Filtered
+import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
+import TauCeti.CategoryTheory.Limits.ConcreteCategory.Basic
+import TauCeti.RingTheory.Etale.Normal
+import TauCeti.RingTheory.Flat.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
+import TauCeti.RingTheory.Localization.LocalizationLocalization
+import TauCeti.RingTheory.Smooth.IntegralClosure
+import TauCeti.RingTheory.Unramified.Field
+import TauCeti.RingTheory.Etale.Field
+import TauCeti.RingTheory.Unramified.Diagonal
+import TauCeti.Algebra.Category.CommAlgCat.Basic
+import TauCeti.RingTheory.Flat.NonZeroDivisors
 
 /-!
 # Strict henselizations of normal domains

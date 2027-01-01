@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.FrobeniusNumber
+import TauCeti.NumberTheory.FrobeniusNumber
 public import Mathlib.Data.Set.Card
 public import Mathlib.Order.Lattice.Nat
 public import Mathlib.Order.Filter.Cofinite
 import Mathlib.Order.Interval.Set.Nat
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum
+public import Mathlib.NumberTheory.FrobeniusNumber
 
 /-!
 # Numerical semigroups and their finite-gap invariants

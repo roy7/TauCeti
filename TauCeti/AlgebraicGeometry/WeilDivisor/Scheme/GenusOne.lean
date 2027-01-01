@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.HighDegree
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.HighDegree
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PicZero
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
-public import TauCeti.FieldTheory.FunctionField.Elliptic.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
+import TauCeti.FieldTheory.FunctionField.Elliptic.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisors and `Pic⁰` of a curve of genus one

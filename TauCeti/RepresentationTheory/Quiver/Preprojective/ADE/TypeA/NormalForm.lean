@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Corner
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Corner
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.Algebra.Ring.LadderValley
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Corner normal forms for the type-`A` preprojective algebra

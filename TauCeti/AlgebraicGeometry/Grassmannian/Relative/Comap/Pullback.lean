@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
 
 import TauCeti.AlgebraicGeometry.Scheme.Sections.Tower
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
 
 /-!
 # The relative Grassmannian of a quotient of a pulled back sheaf

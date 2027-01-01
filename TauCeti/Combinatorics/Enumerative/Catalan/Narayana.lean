@@ -8,10 +8,12 @@ module
 public import Mathlib.Combinatorics.Enumerative.DyckWord
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.NoncrossingPartition.Narayana
+import TauCeti.Combinatorics.NoncrossingPartition.Narayana
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Combinatorics.Enumerative.DyckWord
 import TauCeti.Combinatorics.Enumerative.TransitionCount
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
 
 /-!
 # Narayana numbers count the peaks of Dyck words

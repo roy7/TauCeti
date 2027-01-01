@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Basic
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Moments.Basic
+public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev facet moments for averaged Lagrange interpolation

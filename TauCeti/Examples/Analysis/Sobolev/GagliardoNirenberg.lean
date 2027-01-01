@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.Sobolev.Local.LogLogExample
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponents of the `L²`-based Gagliardo–Nirenberg inequality

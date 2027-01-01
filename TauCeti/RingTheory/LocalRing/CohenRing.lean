@@ -20,6 +20,9 @@ import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.AdicCompletion.Pi
 import TauCeti.RingTheory.AdicCompletion.Principal
 import TauCeti.RingTheory.LocalRing.CoefficientField
+import TauCeti.RingTheory.Smooth.Field
+import TauCeti.RingTheory.Coherent.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Cohen subrings of complete local rings of mixed characteristic

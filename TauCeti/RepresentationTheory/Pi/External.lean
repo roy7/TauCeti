@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Group.Equiv.Pi
 public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Pi.Basic
+import TauCeti.Data.Finset.Pi
 
 /-!
 # External products of families of representations

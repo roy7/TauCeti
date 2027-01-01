@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.ContinuousW1p.Basic
 import TauCeti.Analysis.Calculus.ContinuousMap.Basic
 import TauCeti.Analysis.Calculus.ContinuousMap.Local
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Quasilinear first-order operators depending on a parameter

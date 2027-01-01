@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.WittVector.FractionRing
 public import TauCeti.RingTheory.WittVector.PadicConstants
 import TauCeti.RingTheory.Localization.FractionRing
 import TauCeti.RingTheory.Perfect.Localization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Frobenius-fixed subfield of `K(p, k)` is `ℚ_[p]`

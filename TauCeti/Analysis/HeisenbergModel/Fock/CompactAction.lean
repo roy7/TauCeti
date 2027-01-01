@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Matrix.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # The sign-block action on polynomial Fock vectors

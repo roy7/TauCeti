@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.Nonspecial
-public import TauCeti.FieldTheory.FunctionField.Consequences.RiemannInequality
-public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.AlmostEverywhere
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Kummer
+import TauCeti.FieldTheory.FunctionField.Consequences.Nonspecial
+import TauCeti.FieldTheory.FunctionField.Consequences.RiemannInequality
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.AlmostEverywhere
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Kummer
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Basic
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
+import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
 import Mathlib.FieldTheory.Normal.Basic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
@@ -20,6 +20,19 @@ import TauCeti.FieldTheory.FunctionField.Different.Separating
 import TauCeti.FieldTheory.FunctionField.Different.Tame
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Conorm
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import TauCeti.RingTheory.Kaehler.Separable
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Castelnuovo's inequality

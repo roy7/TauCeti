@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.ContMDiffMap
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The argument of a nonzero complex number, modulo `2π`, is smooth

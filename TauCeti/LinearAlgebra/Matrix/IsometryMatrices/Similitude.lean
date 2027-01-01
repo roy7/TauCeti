@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
-public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.FiniteField
+import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.FiniteField
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
 import Mathlib.GroupTheory.Index
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
@@ -16,6 +16,10 @@ import TauCeti.LinearAlgebra.BilinearForm.Henselian
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.Congruence
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
+public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+public import Mathlib.LinearAlgebra.Matrix.Rank
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Orthogonal similitudes and the stabilizers of quadrics

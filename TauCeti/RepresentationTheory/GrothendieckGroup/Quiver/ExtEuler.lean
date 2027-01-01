@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.FiniteLength
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.FiniteLength
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.DimensionVector
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.ExtEuler
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.SimpleBasis
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.ExtEuler
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Ext-Euler pairing of a finite acyclic quiver is the Ringel form

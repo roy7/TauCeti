@@ -11,6 +11,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Probability.Cdf
 import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Plackett's identity for the bivariate normal distribution function

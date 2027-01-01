@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
+import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.Probability.Distributions.Rademacher.Moment
+import TauCeti.Probability.Distributions.Rademacher.Moment
 public import Mathlib.Probability.UniformOn
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import TauCeti.MeasureTheory.Group.Arithmetic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Embedding finite supremum spaces by randomization

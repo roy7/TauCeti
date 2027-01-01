@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Operators
-public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.WholeSpace
-public import TauCeti.Analysis.Calculus.BumpFunction.DiscreteSubgroupPartition
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.WholeSpace
+import TauCeti.Analysis.Calculus.BumpFunction.DiscreteSubgroupPartition
 import TauCeti.Algebra.BigOperators.MultiIndexChoose
 import TauCeti.Analysis.Normed.Group.ENorm
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Invariant
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Unfolding
 import TauCeti.Topology.Algebra.InfiniteSum.Subgroup.Translate
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Restrict
+public import TauCeti.Analysis.InnerProductSpace.Projection.DiscreteSubgroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Localisation of partially periodic Sobolev functions

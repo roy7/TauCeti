@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.
 public import TauCeti.LinearAlgebra.JordanChevalley.Matrix
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.BasePoints
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Algebraic representations of `GLₙ` and `∏ᵢ GLₙᵢ` preserve the Jordan decomposition

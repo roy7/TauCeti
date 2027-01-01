@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.Pi
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.SaturatedReduction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Saturated modules of classes with product coefficients, cut out by relations

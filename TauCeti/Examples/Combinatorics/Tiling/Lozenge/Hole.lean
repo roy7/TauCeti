@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.HexGraph
-public import TauCeti.Combinatorics.Tiling.Lozenge.Hole
-public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Cochain
+import TauCeti.Combinatorics.Tiling.Lozenge.HexGraph
+import TauCeti.Combinatorics.Tiling.Lozenge.Hole
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Cochain
+public import TauCeti.Combinatorics.Tiling.Lozenge.Cochain
 
 /-!
 # Checks: holes obstruct simple connectivity

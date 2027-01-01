@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.RingTheory.FormalGroup.LubinTate.Interpolation
-public import TauCeti.RingTheory.FormalGroup.LubinTate.Polynomial
-public import TauCeti.RingTheory.FormalGroup.Module.Basic
+import TauCeti.RingTheory.FormalGroup.LubinTate.Polynomial
+import TauCeti.RingTheory.FormalGroup.Module.Basic
 public import TauCeti.RingTheory.FormalGroup.Module.Height.Basic
 import TauCeti.RingTheory.MvPowerSeries.Equiv
 import TauCeti.RingTheory.PowerSeries.Basic

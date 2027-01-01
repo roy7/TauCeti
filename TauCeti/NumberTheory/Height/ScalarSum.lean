@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.ProjectiveTuple
-public import TauCeti.NumberTheory.Height.FiniteOrder
+import TauCeti.NumberTheory.Height.FiniteOrder
 import TauCeti.NumberTheory.NumberField.AdjoinPair
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # The sum of the scalar heights of a tuple

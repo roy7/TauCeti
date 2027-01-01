@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.EilenbergSteenrod
+import TauCeti.AlgebraicTopology.EilenbergSteenrod
 import Mathlib.CategoryTheory.Abelian.DiagramLemmas.Four
+public import Mathlib.AlgebraicTopology.EilenbergSteenrod
 
 /-!
 # Comparing homology pretheories on pairs

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.AdjoinTower
-public import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.AdjoinTower
+import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.FieldTheory.IntermediateField.ExtendRight
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
 
 /-!
 # Power subfields of the function field of a Weierstrass curve

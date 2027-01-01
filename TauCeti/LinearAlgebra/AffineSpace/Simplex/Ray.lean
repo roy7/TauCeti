@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Ordered
+import TauCeti.LinearAlgebra.AffineSpace.Ordered
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 

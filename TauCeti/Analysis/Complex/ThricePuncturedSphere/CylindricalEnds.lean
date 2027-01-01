@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UnitDisc.Cylinder
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.CompactCore
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.CompactCore
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Cylindrical ends of the thrice-punctured sphere

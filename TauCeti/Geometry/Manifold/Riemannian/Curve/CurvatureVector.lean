@@ -5,12 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.Speed
+import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Curve.Speed
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.Module
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Curvature vectors of regular curves

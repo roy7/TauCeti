@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 
 /-!
 # Functoriality of the cohomology algebra

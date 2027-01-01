@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LyndonSequence
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.LyndonSequence
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Principal
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.SArithmetic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import Mathlib.FieldTheory.Finite.Basic
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Amalgam
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PushoutI.Lyndon
 
 /-!
 # Ihara's lemma at principal level, modulo congruence classes

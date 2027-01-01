@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Nil.Connection
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Nil.Connection
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 import Mathlib.LinearAlgebra.Basis.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 -- Nil inherits the model-space charts; use them to check regularity of its explicit frame.
 import all TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
 
 /-!
 # Curvature and the central direction of Nil

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LevyProcesses.HeightProcess.Approximation
-public import TauCeti.Probability.LevyProcesses.Reversal
+import TauCeti.Probability.LevyProcesses.Reversal
 public import TauCeti.Probability.LevyProcesses.SupremumLocalTime.Approximation
-public import TauCeti.Probability.Process.SkorokhodSpace.ReversedSupremum
+import TauCeti.Probability.Process.SkorokhodSpace.ReversedSupremum
 import Mathlib.Algebra.Order.Interval.Set.Group
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Probability.IdentDistrib.Basic
+public import TauCeti.Probability.Process.SkorokhodSpace.Reversal
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # Height occupation under time reversal

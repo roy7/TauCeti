@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Projection
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Projection
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
 public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
@@ -17,6 +17,12 @@ import TauCeti.Analysis.InnerProductSpace.OrthonormalSplitting
 import TauCeti.Geometry.Manifold.ContMDiff.InnerProductSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orthogonal complement of a nowhere-zero section or an orthonormal family

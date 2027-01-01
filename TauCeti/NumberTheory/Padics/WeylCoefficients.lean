@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 import Mathlib.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.Padics.Factorial
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Norm bounds for Weyl normal-ordering coefficients

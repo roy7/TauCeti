@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.Ideal
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol.Ideal
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Raised
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Grothendieck's symbol with raised coefficients

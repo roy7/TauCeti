@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.SelfInjective
 public import Mathlib.RingTheory.Artinian.Module
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Noetherian self-injective commutative rings are artinian

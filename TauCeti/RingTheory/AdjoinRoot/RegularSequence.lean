@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.Regular.RegularSequence
 
 import Mathlib.Algebra.Polynomial.Basis
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.RingTheory.Regular.Flat
 import TauCeti.Algebra.Regular.NatCast
+public import Mathlib.RingTheory.Regular.RegularSequence
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Regular elements and regular sequences in `AdjoinRoot`

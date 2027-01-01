@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Ribbon
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Word
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Word
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Elementary
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Skew
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Ribbon Schur polynomials

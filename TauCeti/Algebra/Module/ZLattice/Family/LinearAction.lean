@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.Algebra.Module.ZLattice.Family.Basic
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Linear equivariant actions on families of tori

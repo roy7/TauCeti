@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Uniqueness
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Uniqueness
 import TauCeti.Topology.MetricSpace.Isometry.ClosedBall
+public import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Basic
 
 /-!
 # Uniqueness of proper marked limits

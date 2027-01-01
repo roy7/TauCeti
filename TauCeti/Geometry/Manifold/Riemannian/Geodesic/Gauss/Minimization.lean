@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
+import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.RadialLength
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.PiecewisePath
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Radial minimization inside a normal neighbourhood

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.JamesReducedProduct.Colimit
+import TauCeti.AlgebraicTopology.JamesReducedProduct.Colimit
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.Homology.Basic
-public import TauCeti.CategoryTheory.GradedObject.MonObj
+import TauCeti.CategoryTheory.GradedObject.MonObj
 public import TauCeti.CategoryTheory.Monoidal.TensorAlgebra.Basic
 import TauCeti.Algebra.Homology.ShortComplex.Splitting
 import TauCeti.CategoryTheory.Limits.Constructions.Countable
 import TauCeti.CategoryTheory.Limits.Pi
+import TauCeti.AlgebraicTopology.Singular.HomologyPretheory
+public import TauCeti.AlgebraicTopology.Singular.Kunneth.Basic
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homology of the James reduced product is a tensor algebra

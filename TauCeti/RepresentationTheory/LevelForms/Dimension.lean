@@ -13,6 +13,8 @@ import Mathlib.RingTheory.IntegralDomain
 import TauCeti.GroupTheory.DoubleCoset.Finite
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.LevelForms.Free
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Dimensions of spaces of level forms

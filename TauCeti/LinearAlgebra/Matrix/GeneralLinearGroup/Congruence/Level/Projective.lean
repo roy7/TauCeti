@@ -8,12 +8,15 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Even
 public import Mathlib.NumberTheory.ModularForms.ArithmeticSubgroups
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.GroupTheory.Index.Sup.Disjoint
 import TauCeti.RingTheory.FractionalIdeal.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The determinant quotient of a component group

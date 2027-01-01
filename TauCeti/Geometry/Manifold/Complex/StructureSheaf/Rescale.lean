@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.Rescale
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.RegularEval
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.RegularEval
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.MeromorphicGerm
 
 /-!
 # Rescaling holomorphic germs at zero

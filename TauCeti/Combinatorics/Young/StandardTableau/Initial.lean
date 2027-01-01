@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Young.StandardTableau.Order
 public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Initial diagrams of column-reading tableaux

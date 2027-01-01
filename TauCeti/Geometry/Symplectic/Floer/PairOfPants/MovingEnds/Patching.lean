@@ -18,6 +18,7 @@ import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Adjoint
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
 import TauCeti.Topology.Compactness.Normed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Patching the semi-Fredholm estimates on spheres with moving input ends

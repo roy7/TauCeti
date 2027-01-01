@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
 import TauCeti.Analysis.Calculus.BumpFunction.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Cutoff
 import TauCeti.LinearAlgebra.Pi.Finsum
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Seeley extension in fixed local frames

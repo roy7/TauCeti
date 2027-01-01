@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Coordinates
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Coordinates
 import TauCeti.Examples.AlgebraicGeometry.EllipticCurve.Montgomery.Basic
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Data.Set.Card
 import TauCeti.Data.Int.Round
 import TauCeti.Examples.AlgebraicGeometry.EllipticCurve.Montgomery.CurveX3AddX
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of coordinate pairs and of the image and fibres of the projective `x`-coordinate

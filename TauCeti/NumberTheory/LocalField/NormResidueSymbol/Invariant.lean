@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Symbol
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
 public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.SymbolGroup
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CharacterFormula
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.CyclicClass
@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Tame.Basic
 import TauCeti.RingTheory.RootsOfUnity.ZMod
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.Kummer.Cyclic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The norm-residue symbol and the local invariant of the Kummer cup

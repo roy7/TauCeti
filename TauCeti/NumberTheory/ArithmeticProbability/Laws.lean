@@ -8,8 +8,10 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 public import Mathlib.Probability.CDF
-public import TauCeti.NumberTheory.ArithmeticProbability.RepeatedFactors
+import TauCeti.NumberTheory.ArithmeticProbability.RepeatedFactors
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
+public import TauCeti.Probability.Process.EmpiricalMeasure
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Laws of arithmetic observations and the passage from `ω` to `Ω`

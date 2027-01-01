@@ -5,10 +5,14 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Summatory.Mellin
+import TauCeti.NumberTheory.LSeries.Summatory.Mellin
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.LaplaceTransform.Elementary
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Mellin transform after subtraction of a summatory main term

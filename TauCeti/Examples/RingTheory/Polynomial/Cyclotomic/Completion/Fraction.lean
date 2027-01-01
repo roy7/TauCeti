@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Fraction
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import TauCeti.RingTheory.Localization.AsSubring
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Checks for the cyclotomic fractions of the Habiro ring

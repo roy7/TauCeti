@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-public import TauCeti.Analysis.SierpinskiGasket.CellSeparation
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
+public import TauCeti.Analysis.SierpinskiGasket.Basic
 
 /-!
 # The level graphs of the Sierpiński gasket

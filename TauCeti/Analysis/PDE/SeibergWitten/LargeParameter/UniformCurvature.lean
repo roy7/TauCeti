@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.AntiSelfDual
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.AntiSelfDual
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.SkewEndomorphism
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.CliffordTwoForm
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hermitian part of the curvature from its anti-self-dual part

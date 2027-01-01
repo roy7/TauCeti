@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Lie.Derivation.Gauge.Coordinate
 public import TauCeti.Algebra.Lie.Oper.Slice
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Schwarzian
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Changes of coordinate for opers

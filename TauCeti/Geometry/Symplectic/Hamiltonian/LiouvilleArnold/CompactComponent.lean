@@ -5,9 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.RegularFiber
+import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.RegularFiber
 
 import TauCeti.Topology.Connected.Level.Set
+public import TauCeti.Geometry.Manifold.RegularValue.Component
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Neighborhood
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Pi
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Algebra.Module.Submodule
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The flow action on a compact component of a level

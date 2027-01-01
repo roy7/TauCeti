@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Relations
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Transforms
-public import TauCeti.Probability.Distributions.Gumbel.Transforms
+import TauCeti.Probability.Distributions.GeneralizedGamma.Relations
+import TauCeti.Probability.Distributions.GeneralizedGamma.Transforms
+import TauCeti.Probability.Distributions.Gumbel.Transforms
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Exponential integrability of generalized extreme-value laws

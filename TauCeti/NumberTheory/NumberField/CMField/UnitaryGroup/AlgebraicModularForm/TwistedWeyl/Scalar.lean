@@ -12,6 +12,10 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicMod
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.Algebra.BigOperators.ZPow
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The twisted Weyl representation on unitary and on scalar matrices

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Count
-public import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.SetTheory.Cardinal.Finite
 import Mathlib.Logic.Equiv.Basic
 import TauCeti.Data.Set.Card
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal

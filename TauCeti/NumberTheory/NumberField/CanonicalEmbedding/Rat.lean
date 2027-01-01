@@ -9,6 +9,10 @@ public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.PoissonSummation.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Identification of the Euclidean Minkowski space of `ℚ` with `ℝ`

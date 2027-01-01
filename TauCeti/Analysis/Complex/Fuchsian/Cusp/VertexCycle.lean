@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Polygon
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Ideal
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.ParabolicCycle
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
 
 /-!
 # Cusp orbits extracted from a fundamental polygon

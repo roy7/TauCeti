@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Complement
-public import TauCeti.GroupTheory.Coxeter.Hecke.GroupAlgebra
-public import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.GroupTheory.Coxeter.Hecke.GroupAlgebra
+import TauCeti.RepresentationTheory.Character.Basic
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Group-algebra specializations of the type-A Hecke algebra

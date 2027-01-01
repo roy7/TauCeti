@@ -22,6 +22,9 @@ import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Reproducing
 import TauCeti.Probability.RandomMatrices.CircularUnitary.OrbitalIntegral.Reproducing
 import TauCeti.Probability.RandomMatrices.Ginibre.Eigenvalues
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Harish-Chandra–Itzykson–Zuber integral

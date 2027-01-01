@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.ContinuousLog.Basic
 public import TauCeti.Dynamics.Annulus.InvariantRegion.Verticals
 import TauCeti.Topology.Order.OrderEmbedding
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # A logarithm criterion for separating verticals

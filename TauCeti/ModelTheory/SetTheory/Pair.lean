@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.SetTheory.Class
 import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.Semantics
 
 /-!
 # Formulas for singletons, pairs and ordered pairs, and their absoluteness

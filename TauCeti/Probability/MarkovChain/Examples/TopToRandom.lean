@@ -19,6 +19,10 @@ import TauCeti.Probability.MarkovChain.CoverTime
 import TauCeti.Probability.MarkovChain.Filtered.Path
 import TauCeti.Probability.MarkovChain.Separation.CouponCollector
 import TauCeti.Probability.MarkovChain.StrongStationaryTime.Duality
+import TauCeti.Probability.MarkovChain.Filtered.Randomized
+public import TauCeti.Probability.MarkovChain.Simulation
+import TauCeti.Probability.Kernel.Randomization
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The top-to-random shuffle

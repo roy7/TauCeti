@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
 import TauCeti.Algebra.Module.Torsion.Finite
 import TauCeti.AlgebraicGeometry.Cohomology.Localization
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Torsion in finite cohomology

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Length
 import Mathlib.Algebra.Algebra.Bilinear
 import Mathlib.RingTheory.KrullDimension.PID
 import TauCeti.LinearAlgebra.Dimension.Localization
 import TauCeti.LinearAlgebra.Matrix.Diagonal.Length
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-!
 # Cokernel lengths of endomorphisms

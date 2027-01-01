@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Convex.Cone.Dual
 public import Mathlib.Analysis.LocallyConvex.Separation
-public import TauCeti.Analysis.Convex.ClosedProperConvex
+import TauCeti.Analysis.Convex.ClosedProperConvex
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
-public import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.Order.OrderClosed
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 import TauCeti.Topology.Algebra.Module.AddSMul
 

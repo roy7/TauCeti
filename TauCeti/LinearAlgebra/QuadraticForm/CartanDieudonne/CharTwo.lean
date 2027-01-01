@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
+import TauCeti.LinearAlgebra.QuadraticForm.CharTwo
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Reflection
 import Mathlib.Algebra.CharP.CharAndCard
 import TauCeti.Algebra.CharP.Two
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Restrict
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
 
 /-!
 # Dieudonné's theorem: orthogonal transvections in characteristic two

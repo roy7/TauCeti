@@ -16,6 +16,7 @@ import TauCeti.Algebra.Lie.BaseChange.Perfect
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.HahnSeries.Addition
 import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Formal currents and their order filtration

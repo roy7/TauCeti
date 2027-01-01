@@ -8,13 +8,14 @@ module
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import Mathlib.CategoryTheory.Sites.Descent.IsStack
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
-public import TauCeti.CategoryTheory.Sites.Descent.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
 
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Affine
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Zariski
 import TauCeti.AlgebraicGeometry.Sites.StackQuasiCompact
 import TauCeti.CategoryTheory.Sites.Descent.Pair
 import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fpqc descent of quasi-coherent modules

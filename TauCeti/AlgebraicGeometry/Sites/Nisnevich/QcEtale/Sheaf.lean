@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.QcEtale
+public import Mathlib.CategoryTheory.Sites.DenseSubsite.OneHypercoverDense
+import Mathlib.CategoryTheory.Sites.Subcanonical
 
 /-!
 # Sheaves on the quasi-compact small Nisnevich site

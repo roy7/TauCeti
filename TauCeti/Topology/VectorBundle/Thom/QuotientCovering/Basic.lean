@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Covering.Quotient
-public import TauCeti.Topology.FiberBundle.Pullback
+import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.FiberBundle.Pullback
 public import TauCeti.Topology.VectorBundle.EulerClass
+public import Mathlib.Topology.Covering.Quotient
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Thom pair of a bundle pulled back along a quotient covering map

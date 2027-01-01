@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InitialData
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Flow
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Reparametrization
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Realizing Jacobi fields by geodesic variations

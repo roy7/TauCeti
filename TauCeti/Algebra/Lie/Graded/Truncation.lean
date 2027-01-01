@@ -12,6 +12,11 @@ public import TauCeti.Algebra.Lie.Quotient
 public import TauCeti.Algebra.PositiveDegrees.Scale.Grading
 public import Mathlib.Algebra.Lie.Nilpotent
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Supported
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degree ideals and nilpotent truncations

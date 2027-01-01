@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Harmonic.ZetaAsymp
-public import TauCeti.Analysis.Calculus.LogDeriv
+import TauCeti.Analysis.Calculus.LogDeriv
 public import TauCeti.Analysis.Meromorphic.LogDeriv
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.Analysis.Calculus.LogDeriv.Symmetry
 import TauCeti.Analysis.Meromorphic.Conj
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Rat
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
 
 /-!
 # The Euler–Kronecker constant

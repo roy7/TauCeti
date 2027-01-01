@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Dualizable quasicoherent sheaves on an affine scheme

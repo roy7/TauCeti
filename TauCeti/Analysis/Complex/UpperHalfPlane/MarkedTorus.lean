@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Torus.Complex
+import TauCeti.AlgebraicTopology.Singular.Torus.Complex
 public import TauCeti.AlgebraicTopology.Singular.Torus.PeriodLoop
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Change
+import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Change
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Dilation
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Change
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Analysis.Convex.Contractible
+public import TauCeti.Topology.Algebra.Module.Submodule
 
 /-!
 # Complex tori with ordered periods

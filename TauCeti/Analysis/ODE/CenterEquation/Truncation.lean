@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.Deriv.Const
 import TauCeti.Analysis.InnerProductSpace.Projection.Asymptotics
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Asymptotics
+import TauCeti.Analysis.ODE.CenterEquation.Longitudinal.Projection
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Smooth sections of the weighted space of a degenerate end

@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
 import Mathlib.Analysis.Complex.Conformal
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.NormalCoordinate
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of a torus in a holomorphic family of curves

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Frobenius.Factorization
+import TauCeti.RingTheory.FormalGroup.Frobenius.Factorization
 public import TauCeti.RingTheory.FormalGroup.Lie.PDivisible
-public import TauCeti.RingTheory.FormalGroup.Lie.ZSMul
+import TauCeti.RingTheory.FormalGroup.Lie.ZSMul
 import TauCeti.RingTheory.MvPowerSeries.Equiv
 import TauCeti.RingTheory.PowerSeries.Cartier
+public import TauCeti.RingTheory.FormalGroup.Height.Basic
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # `p`-divisibility and height of one-dimensional formal Lie groups

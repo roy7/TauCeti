@@ -13,6 +13,8 @@ import TauCeti.RingTheory.AdicCompletion.UniformCompletion
 import TauCeti.RingTheory.Huber.Completion.Noetherian
 import TauCeti.RingTheory.Huber.LocalizationTopology.Adic
 import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.RingTheory.Huber.Adic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # The completed localisation as a rational localisation

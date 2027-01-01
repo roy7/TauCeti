@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.CrossedCocycle.DualAction
 public import TauCeti.LinearAlgebra.RootSystem.DualAction.Weyl
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.Lattice
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The twisted Weyl action on the dual torus

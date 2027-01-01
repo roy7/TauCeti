@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.RationalPoint
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.RationalPoint
 public import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.AlgebraicGeometry.Curves.Genus.SeparablePoint
 import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Splitting
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Full `ℓ`-torsion of the Picard group after a finite separable extension

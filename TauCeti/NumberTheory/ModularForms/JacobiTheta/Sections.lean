@@ -7,10 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.NumberTheory.ModularForms.JacobiTheta.TwoVariable
-public import TauCeti.Analysis.Complex.Theta.Fourier
+import TauCeti.Analysis.Complex.Theta.Fourier
 import TauCeti.Analysis.Complex.Theta.Vanishing
 import TauCeti.Basic.Complex.Basic
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.TwoVariable
+public import TauCeti.Analysis.Complex.Theta.Sections
+public import TauCeti.Analysis.Complex.QuasiPeriodic.Fourier
 
 /-!
 # Characteristic theta basis and finite-dimensionality of level-`k` theta sections

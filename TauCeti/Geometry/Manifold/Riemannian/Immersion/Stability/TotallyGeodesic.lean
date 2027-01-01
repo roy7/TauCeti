@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Ambient
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Euclidean
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Euclidean
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Reduction
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ambient stability of totally geodesic maps into Euclidean space

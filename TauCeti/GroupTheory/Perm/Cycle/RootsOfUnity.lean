@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!
 # Root-of-unity weights on a periodic permutation cycle

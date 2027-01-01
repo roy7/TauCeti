@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.RationalSubspace.PolynomialPath
-public import TauCeti.MeasureTheory.Polynomial.Norm
+import TauCeti.NumberTheory.Height.RationalSubspace.PolynomialPath
+import TauCeti.MeasureTheory.Polynomial.Norm
 import TauCeti.NumberTheory.Height.RationalSubspace.Marked
+public import TauCeti.NumberTheory.Height.RationalSubspace.Basic
+public import TauCeti.Analysis.Polynomial.Path
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Short integer vectors along polynomial paths

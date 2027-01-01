@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Tensor.PolynomialVector
+import TauCeti.Analysis.HeisenbergModel.Fock.Tensor.PolynomialVector
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.MixedModel
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.RealMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Slices of positive polynomial vectors

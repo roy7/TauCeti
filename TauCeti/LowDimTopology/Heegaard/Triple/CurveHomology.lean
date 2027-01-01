@@ -8,6 +8,7 @@ module
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import TauCeti.LowDimTopology.Heegaard.Triple.Basic
 import Mathlib.Tactic.Abel
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The class `ε(x, y, w)` of a triple of generators

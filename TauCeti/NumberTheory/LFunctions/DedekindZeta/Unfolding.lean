@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.UnitQuotient
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.UnitQuotient
 public import TauCeti.NumberTheory.LFunctions.Theta.Mellin.Pair
-public import TauCeti.NumberTheory.LFunctions.Theta.UnitCone
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
+import TauCeti.NumberTheory.LFunctions.Theta.UnitCone
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
 import Mathlib.LinearAlgebra.Countable
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.PartialZeta.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FundamentalCone
+public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Cone
+import TauCeti.NumberTheory.LFunctions.Theta.GammaIntegral
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
 
 /-!
 # Hecke's unfolding of the theta integral over a unit cone

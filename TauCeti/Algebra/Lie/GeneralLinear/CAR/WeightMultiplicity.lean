@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.CAR.HighestWeight
+import TauCeti.Algebra.Lie.GeneralLinear.CAR.HighestWeight
 import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
 import TauCeti.Algebra.Lie.GeneralLinear.CAR.Occupation
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 import TauCeti.LinearAlgebra.Dimension.FixedSubmodule
 import TauCeti.RingTheory.Idempotents.Eigenvalue
+public import TauCeti.Algebra.Lie.GeneralLinear.Fock
+public import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # The top-weight multiplicity of the CAR module

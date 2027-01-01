@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.DehnSurgery.Distance
+import TauCeti.LowDimTopology.DehnSurgery.Distance
 public import TauCeti.LowDimTopology.DehnSurgery.Framing
+public import TauCeti.LinearAlgebra.Orientation.IntersectionForm
 
 /-!
 # Intersection numbers on the boundary torus of the solid torus

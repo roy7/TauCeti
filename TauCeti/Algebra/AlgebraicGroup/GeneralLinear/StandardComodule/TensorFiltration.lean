@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.TensorFiltration
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Filtration
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Filtration
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.TensorFiltration
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tensor filtrations of the general linear group

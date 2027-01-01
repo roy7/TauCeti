@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Disjoint
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Disjoint
 public import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
+public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Overlap orientations in the grid-commutation homotopy equation

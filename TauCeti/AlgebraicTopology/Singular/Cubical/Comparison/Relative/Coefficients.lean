@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Coefficients
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Change of coefficients in relative cubical homology

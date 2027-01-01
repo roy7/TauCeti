@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Relative classes with local coefficients, computed on chains of the ambient space

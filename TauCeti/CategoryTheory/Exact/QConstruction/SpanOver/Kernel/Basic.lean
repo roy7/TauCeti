@@ -10,6 +10,8 @@ public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import TauCeti.CategoryTheory.Exact.QConstruction.SpanOver.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.CategoryTheory.ObjectProperty.KernelMap
+public import TauCeti.CategoryTheory.Exact.Abelian
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # The kernel functor on morphisms to a fixed object

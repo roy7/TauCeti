@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.PathCoefficient
-public import TauCeti.Analysis.Green.Comparison.Regularity
-public import TauCeti.Analysis.Green.Comparison.PullbackExteriorDerivative
-public import TauCeti.Analysis.Green.Comparison.Area.Image
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+import TauCeti.Analysis.Green.Comparison.PathCoefficient
+import TauCeti.Analysis.Green.Comparison.Regularity
+import TauCeti.Analysis.Green.Comparison.PullbackExteriorDerivative
+import TauCeti.Analysis.Green.Comparison.Area.Image
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Stokes
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Analysis.Green.Comparison.Area.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+import TauCeti.Geometry.Manifold.Boundary.Restriction
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green on finitely many actual boundary components

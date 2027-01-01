@@ -5,11 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirichlet.Moments
+import TauCeti.Probability.Distributions.Dirichlet.Moments
 public import TauCeti.Probability.Distributions.Categorical.Basic
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Concentration
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Concentration
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import Mathlib.Topology.Order.AtTopBotIxx
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
 
 /-!
 # Dirichlet concentration at a fixed probability vector

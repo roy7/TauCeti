@@ -10,11 +10,15 @@ public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.Jacobson.Ideal
 public import TauCeti.RingTheory.AdicCompletion.Algebra
 public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
-public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Localization.Away.Basic
 public import TauCeti.NumberTheory.Padics.FractionField
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Colmez's period rings `A_max` and `B⁺_max`

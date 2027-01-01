@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ChargePositivity
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ChargePositivity
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ClosedCurve
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Regularity
-public import TauCeti.Geometry.Symplectic.Manifold.PositiveCohomologyAssignment
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Regularity
+import TauCeti.Geometry.Symplectic.Manifold.PositiveCohomologyAssignment
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.RingTheory.Polynomial.Vieta
+public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # The positive cohomology assignment of the root multigraph

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic
-public import TauCeti.Geometry.Manifold.DeRham.Map
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
+import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Isometries and harmonic forms

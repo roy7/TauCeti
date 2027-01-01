@@ -9,6 +9,7 @@ import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 public import TauCeti.RepresentationTheory.Induction.TrivialSubgroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dimension-shifting sequences

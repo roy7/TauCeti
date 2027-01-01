@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 public import TauCeti.AlgebraicTopology.Singular.Torus.Family.Basic
-public import TauCeti.Topology.Homotopy.Lifting.Basic
+import TauCeti.Topology.Homotopy.Lifting.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # Monodromy of a family of tori descended through a free action

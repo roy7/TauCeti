@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Pullback
-public import TauCeti.Geometry.Manifold.ContMDiff.Pi
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.ContMDiff.Pi
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Topology.Covering.Prod
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Topology.Covering.Homeomorph
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth families of tori with finitely many varying positive periods

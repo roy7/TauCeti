@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
-public import TauCeti.MeasureTheory.Measure.Atom
+import TauCeti.MeasureTheory.Measure.Atom
 import TauCeti.MeasureTheory.Function.Lp.Multiplication.Commutant
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # The multiplication von Neumann algebra `L∞(X, μ)` on `L²(X, μ)`

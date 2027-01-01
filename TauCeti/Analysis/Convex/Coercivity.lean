@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Measure
 public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 
 import Mathlib.Analysis.Convex.Continuous

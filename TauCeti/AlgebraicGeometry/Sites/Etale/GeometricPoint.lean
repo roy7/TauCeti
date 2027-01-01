@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.CategoryTheory.Sites.Point.Category
+import TauCeti.CategoryTheory.Sites.Point.Category
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 
 /-!

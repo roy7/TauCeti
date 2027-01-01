@@ -5,11 +5,18 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.MultiplicationTable
+import TauCeti.NumberTheory.HeckeRing.GL2.MultiplicationTable
 
 import TauCeti.Algebra.LinearRecurrence.OrderTwo
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+public import TauCeti.NumberTheory.HeckeRing.GL2.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.TransposeAntiInvolution
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The `GL₂` multiplication table: the prime-power recurrence

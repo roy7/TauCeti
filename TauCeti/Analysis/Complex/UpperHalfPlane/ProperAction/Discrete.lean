@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ProjGenLinGroup
 import Mathlib.FieldTheory.IsRealClosed.Real
 import Mathlib.Topology.Algebra.Group.DiscontinuousSubgroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.SignDet
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Proper discontinuity of discrete projective subgroups

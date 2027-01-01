@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.VertexConnectivity
 public import TauCeti.Combinatorics.Graph.Connectivity.Separator
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
-public import TauCeti.Combinatorics.Network.Menger.Vertex
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
+import TauCeti.Combinatorics.Network.Menger.Vertex
 public import Mathlib.Data.Set.Card
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Menger's theorem for vertex-disjoint paths in multigraphs

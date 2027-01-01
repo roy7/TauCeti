@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TrivialBaseCh
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.HeckeSum.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hecke sum under extension of the field

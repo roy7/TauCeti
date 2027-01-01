@@ -6,9 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.KrullDimension.Intersection
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Ideal
+import TauCeti.RingTheory.KrullDimension.Intersection
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Ideal
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import Mathlib.RingTheory.KrullDimension.Polynomial
+import TauCeti.RingTheory.KrullDimension.Quotient
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.HopkinsLevitzki
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Intersecting an affine cone with a diagonal

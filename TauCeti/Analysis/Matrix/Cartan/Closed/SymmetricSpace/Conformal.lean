@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Matrix.Cartan.Closed.SymmetricSpace
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The quotient of a matrix-cover model by `K` and the positive scalars

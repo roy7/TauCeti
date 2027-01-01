@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.FourierType.Dimension
+import TauCeti.Analysis.Fourier.FourierType.Dimension
 public import TauCeti.Analysis.Fourier.FourierType.Torus
 import TauCeti.Analysis.Fourier.FourierType.Duality
 import TauCeti.Analysis.Fourier.FourierType.Interpolation

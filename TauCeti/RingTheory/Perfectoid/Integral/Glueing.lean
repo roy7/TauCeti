@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Quotient.Pullback
-public import TauCeti.RingTheory.Perfectoid.Integral.Pullback
-public import TauCeti.RingTheory.Perfectoid.Integral.Reduced
+import TauCeti.RingTheory.Ideal.Quotient.Pullback
+import TauCeti.RingTheory.Perfectoid.Integral.Pullback
+import TauCeti.RingTheory.Perfectoid.Integral.Reduced
 
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Perfectoid.Integral.RadicalQuotient
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+public import Mathlib.RingTheory.LocalRing.Pullback
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Glueing an integral perfectoid ring along a reduced quotient

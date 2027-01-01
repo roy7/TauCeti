@@ -9,6 +9,7 @@ public import TauCeti.Probability.BrownianMotion.Integral.Wiener
 public import TauCeti.Probability.Malliavin.Isonormal
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Completion
 import TauCeti.Probability.Malliavin.Exponential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Wiener integral is an isonormal process

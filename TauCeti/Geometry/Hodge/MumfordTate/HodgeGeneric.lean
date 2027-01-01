@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.GeneralLinear
-public import TauCeti.Geometry.Hodge.MumfordTate.ComplexPoints
-public import TauCeti.Geometry.Hodge.Polarization
+import TauCeti.Geometry.Hodge.MumfordTate.ComplexPoints
+import TauCeti.Geometry.Hodge.Polarization
 public import TauCeti.Geometry.Hodge.Prod
 import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.Alternating
+public import TauCeti.Geometry.Hodge.MumfordTate.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Hodge-generic polarized Hodge structures

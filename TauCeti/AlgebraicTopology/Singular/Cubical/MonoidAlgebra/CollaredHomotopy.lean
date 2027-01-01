@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Homotopy
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Uniqueness of representing chain systems on spaces with collared boundaries

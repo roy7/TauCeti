@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Subsystem.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Flat
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Flat
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # Flatness of torus and root-subsystem carriers

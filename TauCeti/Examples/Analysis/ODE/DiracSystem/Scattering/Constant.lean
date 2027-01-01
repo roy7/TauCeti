@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Constant
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Constant
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Riccati
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks: the reflection coefficient of a constant potential on `[0, T]`

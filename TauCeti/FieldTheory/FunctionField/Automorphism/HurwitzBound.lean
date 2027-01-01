@@ -7,7 +7,7 @@ module
 
 -- `TauCeti.IsFunctionField` and `IntermediateField.fixedField` occur in the statements below, with
 -- `TauCeti.IsFunctionField.fixedField` making the fixed field a function field over `k`.
-public import TauCeti.FieldTheory.FunctionField.Automorphism.FixedField
+import TauCeti.FieldTheory.FunctionField.Automorphism.FixedField
 -- `TauCeti.Place.IsTame` occurs in the statements below.
 public import TauCeti.FieldTheory.FunctionField.Different.Tame
 -- `TauCeti.genus` occurs in the statements below.
@@ -23,6 +23,9 @@ import TauCeti.Algebra.Order.Field.OrbifoldDeficit
 import TauCeti.FieldTheory.FunctionField.Automorphism.Tame
 import TauCeti.FieldTheory.FunctionField.Different.Galois
 import TauCeti.FieldTheory.Galois.IsGaloisGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hurwitz bound on a tame automorphism group

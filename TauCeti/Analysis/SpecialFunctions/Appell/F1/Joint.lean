@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Appell.F1.Contiguous
+import TauCeti.Analysis.SpecialFunctions.Appell.F1.Contiguous
+public import TauCeti.Analysis.SpecialFunctions.Appell.F1.PrincipalBranch
+import TauCeti.Analysis.SpecialFunctions.Appell.F1.Continuation
 
 /-!
 # Joint holomorphy of the principal branch of Appell's regularized `F₁`

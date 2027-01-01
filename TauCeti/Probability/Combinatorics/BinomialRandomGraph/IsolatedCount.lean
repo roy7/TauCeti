@@ -8,9 +8,17 @@ module
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Probability.ConditionalProbability
 public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ExtensionWitness
 import Mathlib.MeasureTheory.Integral.Bochner.Set
+import TauCeti.Combinatorics.SimpleGraph.DeleteEdges
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Independence.DisjointBlocks
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Combinatorics.SimpleGraph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Isolated vertices of the binomial random graph and their size-bias coupling

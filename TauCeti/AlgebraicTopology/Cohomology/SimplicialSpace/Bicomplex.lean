@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.ColumnSubmoduleFiltration
-public import TauCeti.Algebra.Homology.TotalComplex.Product
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.Algebra.Homology.TotalComplex.Product
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 public import TauCeti.AlgebraicTopology.Cohomology.Opposite
 public import TauCeti.AlgebraicTopology.Cohomology.SimplicialSpace.Basic
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.AlgebraicTopology.SimplicialObject.TotalComplex
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bicomplex of singular cochains of a simplicial space

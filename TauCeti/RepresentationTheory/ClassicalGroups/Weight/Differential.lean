@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
-public import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
 public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
 
 /-!
 # Differentiating weight vectors of a rational representation of `GL n`

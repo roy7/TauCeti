@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IsAlgClosed.Automorphism
+import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 import Mathlib.FieldTheory.AlgebraicClosure
 import TauCeti.Algebra.Ring.Subring.Countable
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.RingTheory.AlgebraicIndependent.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Embeddings into an algebraically closed field of large transcendence degree

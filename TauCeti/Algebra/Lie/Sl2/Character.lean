@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Inversion
 public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
-public import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import TauCeti.Algebra.Lie.Submodule.Finrank
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # An `sl₂`-module is determined by the eigenspaces of `h`

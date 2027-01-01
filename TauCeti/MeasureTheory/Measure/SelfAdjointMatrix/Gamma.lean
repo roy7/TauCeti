@@ -7,6 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.CoordVolume
 import TauCeti.Analysis.Matrix.PosDef.Measurable
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Matrix Gamma measures on the positive definite cone

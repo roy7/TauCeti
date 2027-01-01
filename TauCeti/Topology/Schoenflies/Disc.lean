@@ -12,6 +12,160 @@ import TauCeti.Topology.CellularSet.InverseSet.Sphere
 import TauCeti.Topology.Circle.Schoenflies
 import TauCeti.Topology.Schoenflies.Collapse
 import TauCeti.Topology.Schoenflies.Hemisphere
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+import TauCeti.AlgebraicTopology.Sphere.Zero
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
+import TauCeti.Topology.Instances.Real.IcoScale
+import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
+import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+import TauCeti.Topology.Sets.Compacts
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
+import TauCeti.Order.CompleteLattice.MulticoequalizerDiagram
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
+import TauCeti.Analysis.Normed.Affine.Centroid
+import TauCeti.LinearAlgebra.AffineSpace.Centroid
+import TauCeti.Geometry.Convex.ConvexSpace.Dist
+import TauCeti.Geometry.Convex.ConvexSpace.Barycenter
+import TauCeti.AlgebraicTopology.Singular.Subspace
+import TauCeti.Topology.Sets.FinTwo
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Basic
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.HomologySequenceBiprod
+import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.Cube.OpenBox
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.AlgebraicTopology.TopologicalSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+import TauCeti.Topology.Algebra.NormalizeWeights
+import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
+import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.AlgebraicTopology.Sphere.Puncture
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Algebra.SeparationQuotient.Basic
+import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.Normed.Module.RCLike.Real
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Analysis.Convex.Segment.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
+import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Topology.Sets.Opens
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.Topology.Category.TopCat.Opens
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.LinearAlgebra.Dimension.FinrankOne
+import TauCeti.GroupTheory.Perm.Fin
+import TauCeti.Data.Set.Lattice
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
+public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Brown
+public import TauCeti.Topology.Instances.Real.IcoScale
+public import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
+public import TauCeti.AlgebraicTopology.Singular.DirectedUnion
+public import TauCeti.Topology.Sets.Compacts
+public import TauCeti.AlgebraicTopology.Singular.Sphere
+public import TauCeti.CategoryTheory.Abelian.CommSq.ShortExact
+public import TauCeti.Order.CompleteLattice.MulticoequalizerDiagram
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Equiv
+public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Basic
+public import TauCeti.Analysis.Normed.Affine.Centroid
+public import TauCeti.LinearAlgebra.AffineSpace.Centroid
+public import TauCeti.Geometry.Convex.ConvexSpace.Dist
+public import TauCeti.Geometry.Convex.ConvexSpace.Barycenter
+public import TauCeti.AlgebraicTopology.Singular.Subspace
+public import TauCeti.Topology.Sets.FinTwo
+public import TauCeti.AlgebraicTopology.Sphere.Zero
+public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+public import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
+public import TauCeti.AlgebraicTopology.Singular.Homotopy.Basic
+public import TauCeti.AlgebraicTopology.Singular.Contractible
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
+public import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.Algebra.Homology.HomologySequenceBiprod
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+public import TauCeti.Topology.Homotopy.Cube.OpenBox
+public import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+public import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+public import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+public import TauCeti.Topology.Algebra.NormalizeWeights
+public import TauCeti.Topology.Homotopy.Extension.Ball
+public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import TauCeti.Algebra.Homology.ModuleCat.Biprod
+public import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+public import TauCeti.CategoryTheory.Monoidal.Closed.Cartesian
+public import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+public import TauCeti.CategoryTheory.Limits.Shapes.Products
+public import TauCeti.Analysis.InnerProductSpace.Reflection
+public import TauCeti.Analysis.Normed.Module.Ball.Action
+public import TauCeti.AlgebraicTopology.Sphere.Puncture
+public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import TauCeti.Topology.Algebra.SeparationQuotient.Basic
+public import TauCeti.Analysis.Normed.Module.Ball
+public import TauCeti.Analysis.Normed.Module.RCLike.Real
+public import TauCeti.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Convex.Segment.Basic
+public import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+public import TauCeti.CategoryTheory.Subfunctor.Basic
+public import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
+public import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+public import TauCeti.Topology.Sets.Opens
+public import TauCeti.CategoryTheory.Linear.Endomorphism
+public import TauCeti.Topology.Category.TopCat.Opens
+public import TauCeti.Algebra.Category.ModuleCat.AB
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.CategoryTheory.Functor.RingEquivEnd
+public import TauCeti.CategoryTheory.Endomorphism
+public import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+public import TauCeti.LinearAlgebra.Dimension.FinrankOne
+public import TauCeti.GroupTheory.Perm.Fin
+public import TauCeti.Data.Set.Lattice
+public import TauCeti.Topology.PathComponent
+public import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.GroupTheory.Perm.Basic
+public import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # Brown's generalized Schoenflies theorem

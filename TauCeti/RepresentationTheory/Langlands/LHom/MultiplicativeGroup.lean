@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CrossedCocycle
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CrossedCocycle
 public import TauCeti.RepresentationTheory.Langlands.LHom.Basic
 import TauCeti.RepresentationTheory.Langlands.LHom.Diagonalizable
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Inv
 
 /-!
 # L-homomorphisms into `GL₁`

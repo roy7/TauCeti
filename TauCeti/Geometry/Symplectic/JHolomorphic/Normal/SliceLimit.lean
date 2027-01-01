@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Limit
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.RootMultigraph
+import TauCeti.Analysis.Calculus.DifferentialForm.Newton.Limit
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.RootMultigraph
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
+public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+public import TauCeti.Analysis.Calculus.DifferentialForm.SliceMoment
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Limits of slices of closed two-forms lie on a `J_N`-holomorphic curve

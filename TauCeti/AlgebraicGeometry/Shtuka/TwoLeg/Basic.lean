@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.BaseChangeSection
-public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Basic
+import TauCeti.AlgebraicGeometry.BaseChangeSection
+import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FrobeniusTwist
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Two-leg shtukas

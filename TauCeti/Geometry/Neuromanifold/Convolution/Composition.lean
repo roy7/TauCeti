@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Neuromanifold.Convolution.Chain
-public import TauCeti.Geometry.Neuromanifold.MLP.Composition
+import TauCeti.Geometry.Neuromanifold.MLP.Composition
+public import TauCeti.Geometry.Neuromanifold.Activation
+public import TauCeti.Geometry.Neuromanifold.Chain.Basic
+public import TauCeti.Geometry.Neuromanifold.Dense
+import TauCeti.Geometry.Neuromanifold.Reparametrization
 
 /-!
 # Convolutional networks as iterated layer compositions

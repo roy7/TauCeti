@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.MellinTransform.Basic
 import Mathlib.Analysis.MellinInversion
 import TauCeti.Analysis.Fourier.IntegrableUniqueness
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # Uniqueness on a vertical Mellin line

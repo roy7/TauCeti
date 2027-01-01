@@ -16,6 +16,8 @@ import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Periodicity
 import TauCeti.Analysis.SpecialFunctions.JacobiTripleProduct
 import TauCeti.Data.Int.MulPred
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+import TauCeti.Analysis.Normed.Ring.Basic
+import TauCeti.Algebra.Ring.Parity
 
 /-!
 # The product formula and the zeros of Jacobi's theta functions

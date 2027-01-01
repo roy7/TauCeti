@@ -7,6 +7,58 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.FiniteDimensional
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.FiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import TauCeti.Geometry.Manifold.Sheaf.ContMDiff
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import TauCeti.Analysis.Complex.Conformal.Rouche
+import TauCeti.Analysis.Analytic.ZeroCount
+import TauCeti.Analysis.Contour.Argument.Divisor
+import TauCeti.Analysis.Contour.Argument.Cycle
+import TauCeti.Analysis.Contour.Residue.LogDeriv
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Complex.IsolatedZero
+import TauCeti.Topology.Sheaves.Cech.Basic
+import TauCeti.AlgebraicTopology.CechNerve.Basic
+import TauCeti.AlgebraicTopology.CosimplicialObject.Homotopy
+import TauCeti.CategoryTheory.Limits.FormalCoproducts.Cech
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.CategoryTheory.Sites.IsSheafFor
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Analysis.Contour.Residue.Cycle
+import TauCeti.Analysis.Contour.HomologyCauchy
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.Analysis.Contour.LogDerivFTC
+import TauCeti.Analysis.Calculus.LogDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Topology.PartialHomeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.Calculus.ContDiff.Pi
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Algebra.Category.Grp.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.LinearAlgebra.FreeModule.Filtration
+import TauCeti.LinearAlgebra.DirectSum.Filtration
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.Topology.Sets.OpenCover
+import TauCeti.CategoryTheory.Thin
+import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Finite determination on native compact complex curves

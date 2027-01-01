@@ -7,13 +7,19 @@ module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.Algebra.Jordan.PowerAssoc
+import TauCeti.Algebra.Jordan.PowerAssoc
 public import TauCeti.Algebra.Polynomial.Smeval.Spectral
 import Mathlib.Algebra.Module.Torsion.Field
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Algebra.Group.Action.Basic
 import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.LinearAlgebra.Lagrange
+import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Ring.IsFormallyReal
+public import Mathlib.Algebra.Jordan.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Spectral resolution of one element

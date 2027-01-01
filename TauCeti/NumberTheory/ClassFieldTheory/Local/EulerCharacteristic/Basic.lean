@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Subring.Units
-public import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
+import TauCeti.NumberTheory.ClassFieldTheory.FiniteCohomology.DegreeTwo
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.FieldTheory.GaloisCohomology.DiscreteGalRep
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The local Euler characteristic

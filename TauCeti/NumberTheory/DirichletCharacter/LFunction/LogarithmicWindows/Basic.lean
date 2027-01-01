@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 import TauCeti.NumberTheory.LSeries.GaussianCutoff.Outer
 import TauCeti.NumberTheory.LSeries.GaussianWindow
 import TauCeti.NumberTheory.LSeries.PrimeWindow.Basic
 import TauCeti.NumberTheory.LSeries.ResidueClassTail
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.VonMangoldt
+import TauCeti.NumberTheory.LSeries.GaussianCutoff.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # Primes in logarithmic windows from bounds near one

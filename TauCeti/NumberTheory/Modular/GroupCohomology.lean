@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
-public import TauCeti.NumberTheory.Modular.Amalgam
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+import TauCeti.NumberTheory.Modular.Amalgam
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.PushoutI.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sah
+public import TauCeti.NumberTheory.Modular.Generators
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # The first cohomology of `SL(2, ℤ)`

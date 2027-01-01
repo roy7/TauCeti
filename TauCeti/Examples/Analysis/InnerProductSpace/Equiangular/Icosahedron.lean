@@ -17,6 +17,7 @@ import TauCeti.Analysis.InnerProductSpace.Equiangular.RelativeBound
 import TauCeti.Combinatorics.SimpleGraph.SeidelMatrix.TwoGraph
 import TauCeti.LinearAlgebra.Eigenspace.Quadratic
 import TauCeti.NumberTheory.Real.GoldenRatio
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The six diagonals of the icosahedron

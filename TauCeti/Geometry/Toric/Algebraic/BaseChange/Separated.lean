@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Fan
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 
 /-!

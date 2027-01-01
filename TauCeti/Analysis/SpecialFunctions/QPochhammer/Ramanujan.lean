@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.QPochhammer.Ramanujan
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer.Binomial
+import TauCeti.Analysis.SpecialFunctions.QPochhammer.Binomial
 import TauCeti.Analysis.SpecificLimits.Normed
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import TauCeti.Analysis.Normed.Ring.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Convergence of Ramanujan's bilateral series

@@ -5,10 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.IdentityComponent
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Reduction
+import TauCeti.Algebra.AlgebraicGroup.Borel.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.Borel.Reduction
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
+import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Reducing Borel conjugacy to smooth connected affine groups

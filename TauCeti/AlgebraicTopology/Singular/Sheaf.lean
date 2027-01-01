@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Sheafification
 public import Mathlib.Topology.Sheaves.Sheaf
-public import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.Functor.AsFunctor
 public import TauCeti.AlgebraicTopology.Singular.Relative
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Chains
 import TauCeti.Algebra.Homology.Adjunction

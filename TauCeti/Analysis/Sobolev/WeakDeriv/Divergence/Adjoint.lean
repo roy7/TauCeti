@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Lifting
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Lifting
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 
 /-!
 # The adjoint of weak divergence

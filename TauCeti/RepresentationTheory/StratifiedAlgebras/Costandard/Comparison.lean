@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Endpoints
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Endpoints
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Flag
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Hom
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Hom
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+public import TauCeti.CategoryTheory.Injective.Envelope
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Recovering costandards from costandard flags

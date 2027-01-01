@@ -6,14 +6,20 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
 import TauCeti.LinearAlgebra.Eigenspace.AlgHom
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Tangent matrices of representations

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Covering
-public import TauCeti.Topology.Covering.Countable
+import TauCeti.AlgebraicTopology.UniversalCover.Covering
+import TauCeti.Topology.Covering.Countable
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
 
 /-!
 # Countability of universal covers and fundamental groups

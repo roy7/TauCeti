@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.GroupTheory.CoprimeAction.FixedPoints
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.GroupTheory.CoprimeAction.FixedPoints
 import TauCeti.GroupTheory.SemidirectProduct
+public import Mathlib.GroupTheory.SemidirectProduct
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.GroupTheory.Solvable
 
 /-!
 # Irreducible restriction to the fixed subgroup

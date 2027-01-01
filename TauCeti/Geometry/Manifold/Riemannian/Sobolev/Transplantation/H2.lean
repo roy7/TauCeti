@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Reducing
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Transplantation
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Reducing
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Transplantation
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Deck
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Invariants.H2
+import TauCeti.RepresentationTheory.Continuous.Unitary.Reducing
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
+public import TauCeti.LinearAlgebra.LinearPMap.Shift
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Transplantation of the `H²` realization of the Laplacian along finite coverings

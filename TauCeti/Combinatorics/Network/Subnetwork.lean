@@ -9,9 +9,12 @@ public import Mathlib.Basic.Finite.Prod
 public import Mathlib.Basic.Finite.Sigma
 public import Mathlib.Data.Fintype.Powerset
 public import Mathlib.Data.Set.Lattice.Bounded
-public import TauCeti.Combinatorics.Network.Basic
+import TauCeti.Combinatorics.Network.Basic
 public import TauCeti.Combinatorics.Network.Walk
-public import TauCeti.Combinatorics.Quiver.Reachable
+import TauCeti.Combinatorics.Quiver.Reachable
+public import Mathlib.Combinatorics.Quiver.ConnectedComponent
+import TauCeti.Combinatorics.Quiver.Prefunctor
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
 
 /-!
 # Subnetworks

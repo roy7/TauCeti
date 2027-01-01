@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
 public import TauCeti.Geometry.Manifold.Orientation.Atlas
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Geometry.Manifold.Orientation.Prod
-public import TauCeti.Geometry.Manifold.Orientation.TopForm
+import TauCeti.Geometry.Manifold.Orientation.TopForm
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
 
 /-!
 # The positive orientation of the circle `AddCircle p`

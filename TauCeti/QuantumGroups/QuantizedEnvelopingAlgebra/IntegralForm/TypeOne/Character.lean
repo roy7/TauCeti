@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.FormalCharacter
 public import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Weyl
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Dual
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Weyl
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Dual
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.TensorProduct
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TensorProduct
+public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.Basic
+public import TauCeti.Algebra.HopfAlgebra.Module.LeftDual
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Invariant
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Characters of type-1 modules

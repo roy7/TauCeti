@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.IsoInserter
+import Mathlib.Tactic.SetLike
 
 /-!
 # Chains of objects with isomorphisms between their images

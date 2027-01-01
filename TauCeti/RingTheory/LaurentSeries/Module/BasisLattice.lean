@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.RingTheory.LaurentSeries.Lattice
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Lattices in vector spaces over the field of Laurent series

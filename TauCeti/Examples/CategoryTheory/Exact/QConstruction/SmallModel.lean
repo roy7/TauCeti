@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.SmallModel
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.SmallModel
 public import TauCeti.CategoryTheory.GrothendieckGroup.FiniteDimensionalVectorSpace
+public import TauCeti.CategoryTheory.Exact.QConstruction.FundamentalGroup
+public import TauCeti.CategoryTheory.Exact.SmallModel
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Checks for small exact models

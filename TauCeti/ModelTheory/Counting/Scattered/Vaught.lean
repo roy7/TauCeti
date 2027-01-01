@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Counting.Vaught
-public import TauCeti.ModelTheory.Counting.Scattered.Thin
+import TauCeti.ModelTheory.Counting.Scattered.Thin
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Scattered and rank forms of Vaught's conjecture

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.InfiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.InfiniteCyclic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
 import TauCeti.RingTheory.Localization.Int
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
 
 /-!
 # Group homology of `ℤ[1/m]`

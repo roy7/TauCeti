@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import TauCeti.CategoryTheory.ObjectProperty.BiproductRetractClosure
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Tensor products of retracts of finite biproducts

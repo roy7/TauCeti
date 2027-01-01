@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.Simple
-public import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
+import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.Simple
+import TauCeti.RingTheory.Isocrystal.DecentBasis.LocalField
+public import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.Basic
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Simple
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # Finite isocrystals over the completed maximal unramified extension

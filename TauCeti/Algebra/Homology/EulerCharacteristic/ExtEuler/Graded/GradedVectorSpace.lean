@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Algebra.Category.GradedVectorSpace.Basic
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ForgetGrading.Basic
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Shift
+import TauCeti.Algebra.DirectSum.FiniteSupport
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The q-Euler form of graded vector spaces

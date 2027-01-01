@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Polynomial.Derivative
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.PowerBasis
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Ideal.Operations
 import Mathlib.Algebra.Polynomial.Identities
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.FieldTheory.PrimitiveElement

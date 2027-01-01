@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Basic
 public import TauCeti.CategoryTheory.Monoidal.Mod.OfMap
+public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
 
 /-!
 # Actions of monoid objects along faithful monoidal functors

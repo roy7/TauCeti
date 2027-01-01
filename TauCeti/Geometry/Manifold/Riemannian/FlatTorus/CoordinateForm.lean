@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.VolumeForm
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.DifferentialForm
+import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
+import TauCeti.Analysis.InnerProductSpace.Euclidean.VolumeForm
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.DifferentialForm
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Orientation
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
 
 import TauCeti.Analysis.Calculus.PeriodicDeriv
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Forms depending on one coordinate on the flat torus

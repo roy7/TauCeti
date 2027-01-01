@@ -10,6 +10,7 @@ import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkh
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Correspondence
 import TauCeti.Topology.UnitInterval.Isometry
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Rooted intervals with a point mass

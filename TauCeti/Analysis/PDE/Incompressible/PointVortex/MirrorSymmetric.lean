@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.PointVortex.Maximal
+import TauCeti.Analysis.PDE.Incompressible.PointVortex.Maximal
 import Mathlib.Analysis.Calculus.Deriv.Star
+public import TauCeti.Analysis.PDE.Incompressible.PointVortex.Basic
 
 /-!
 # Mirror-symmetric motions of point vortices

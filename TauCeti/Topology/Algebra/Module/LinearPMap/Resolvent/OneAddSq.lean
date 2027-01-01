@@ -8,7 +8,14 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.DomainPow
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.DomainPow
+public import TauCeti.LinearAlgebra.LinearPMap.DomainPow
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bounded inverse of `1 + A²`

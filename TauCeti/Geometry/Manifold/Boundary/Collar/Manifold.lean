@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Chart
 import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The manifold structure of collar coordinates

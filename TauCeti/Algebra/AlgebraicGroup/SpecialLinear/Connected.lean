@@ -12,6 +12,7 @@ import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalPath
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # Geometric connectedness of the special linear group

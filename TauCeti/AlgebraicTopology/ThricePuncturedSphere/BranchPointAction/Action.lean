@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.BranchPointAction.Basic
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.BranchPointAction.Basic
 import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pullback
+public import TauCeti.Combinatorics.PermutationTriple.BranchPoints
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Classification
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Anharmonic
 
 /-!
 # The anharmonic action on cover classes

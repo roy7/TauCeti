@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Martingale.Difference.Conditional
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Partition
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Conditional differences as scalar matrices

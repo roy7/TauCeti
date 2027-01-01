@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Count
-public import TauCeti.Probability.Determinantal.PolynomialEnsemble
+import TauCeti.Probability.Determinantal.Count
+import TauCeti.Probability.Determinantal.PolynomialEnsemble
 public import TauCeti.Analysis.SpecialFunctions.Jacobi.Orthogonality
 public import TauCeti.Analysis.OrthogonalPolynomials.ChristoffelDarboux
 import TauCeti.Analysis.OrthogonalPolynomials.Jacobi
 import TauCeti.Analysis.SpecialFunctions.Jacobi.HilbertBasis
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Probability.Determinantal.Ensemble
 
 /-!
 # The kernel of the Jacobi unitary ensemble

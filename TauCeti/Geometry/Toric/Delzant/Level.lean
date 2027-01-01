@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Manifold
+import TauCeti.Analysis.Fredholm.LevelSet.Manifold
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Reindex
 public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
 public import TauCeti.Geometry.Toric.Delzant.Torus
@@ -14,6 +14,12 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Fredholm.LevelSet.Inclusion
 import TauCeti.LinearAlgebra.LinearIndependent.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # The level set of the Delzant construction

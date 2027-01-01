@@ -8,6 +8,9 @@ module
 public import TauCeti.Combinatorics.Enumerative.Composition.Complement
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.HopfAlgebra
 import Mathlib.RingTheory.HopfAlgebra.Convolution
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The antipode of the quasisymmetric functions on the monomial and fundamental bases

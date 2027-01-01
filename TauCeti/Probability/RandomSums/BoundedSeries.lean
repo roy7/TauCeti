@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.BoundedPartialSums
-public import TauCeti.Probability.IndependentSeries.MomentConvergence
-public import TauCeti.Probability.RandomSums.CopyOfC0
+import TauCeti.Probability.IndependentSeries.BoundedPartialSums
+import TauCeti.Probability.IndependentSeries.MomentConvergence
+import TauCeti.Probability.RandomSums.CopyOfC0
 import Mathlib.Order.SuccPred.IntervalSucc
 import Mathlib.Probability.IdentDistribIndep
 import Mathlib.Probability.Independence.InfinitePi
@@ -18,6 +18,10 @@ import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.Sign
 import TauCeti.Probability.IndependentSeries.LevyEquivalence
+public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.InProbability
+public import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Bounded symmetric series in spaces without a copy of `c₀`

@@ -20,6 +20,9 @@ import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.Support.BaseChange
 import TauCeti.RingTheory.Support.Fiber
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coinvariants of positive rank and the characteristic ideal

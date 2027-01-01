@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-public import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Integral
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Integral
+import TauCeti.MeasureTheory.Measure.WithDensity
 public import TauCeti.Probability.Distributions.Wishart.Nonsingular
 
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The scale of the nonsingular Wishart law

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Zero
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Zero
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The homotopy axiom for the Conley–Zehnder index

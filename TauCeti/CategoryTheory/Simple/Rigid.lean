@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Simple
 public import TauCeti.CategoryTheory.Simple.Classes
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Duality on simple classes

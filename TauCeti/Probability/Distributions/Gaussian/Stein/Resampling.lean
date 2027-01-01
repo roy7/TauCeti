@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
+import TauCeti.Probability.Distributions.Gaussian.Stein.Wasserstein
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import Mathlib.Probability.HasLaw
 import TauCeti.Algebra.BigOperators.Group.Finset.Piecewise
@@ -19,6 +19,8 @@ import TauCeti.Probability.Independence.Prod
 import TauCeti.Probability.Moments.AbsThird
 import TauCeti.Probability.Moments.Covariance.Sum
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Normal approximation of independent sums by resampling one summand

@@ -15,6 +15,7 @@ public import TauCeti.Topology.Instances.AddCircle.Cover
 import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # The circle `AddCircle p` as the unit circle of `ℂ`

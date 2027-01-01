@@ -8,6 +8,12 @@ module
 public import TauCeti.GroupTheory.Coxeter.Geometric.Gram
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.DynkinType
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The geometric Gram matrix of a generalized Cartan matrix

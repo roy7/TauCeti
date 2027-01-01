@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Process.Filtration
-public import TauCeti.MeasureTheory.MeasurableSpace.Atom
+import TauCeti.MeasureTheory.MeasurableSpace.Atom
+public import Mathlib.Order.Setoid.Partition
 
 /-!
 # Atom partitions of finite filtration levels

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.LocalCohomology.BaseChange
-public import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.RingTheory.FormalGlueing.Torsion
 import TauCeti.Algebra.Homology.LocalCohomology.Basic
 
 /-!

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The simple roots of the pinned F₄ root datum as characters of the torus

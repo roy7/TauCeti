@@ -11,10 +11,10 @@ public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import Mathlib.CategoryTheory.Sites.Point.IsMonoidalW
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Sheafify
-public import TauCeti.CategoryTheory.Sites.LocallyConstant.Tensor
-public import TauCeti.CategoryTheory.Sites.Monoidal
-public import TauCeti.CategoryTheory.Sites.Point.Flat
+import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Sheafify
+import TauCeti.CategoryTheory.Sites.LocallyConstant.Tensor
+import TauCeti.CategoryTheory.Sites.Monoidal
+import TauCeti.CategoryTheory.Sites.Point.Flat
 
 /-!
 # The tensor product of étale sheaves of modules and its stalks

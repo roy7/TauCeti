@@ -9,6 +9,11 @@ public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal.Product
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.Basic
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.IteratedTensorProduct
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Root groups of a product of split reductive groups

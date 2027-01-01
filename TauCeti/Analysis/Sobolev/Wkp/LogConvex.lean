@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.MeanValue.SecondDerivative
 import TauCeti.Analysis.Convex.Sequence.LogConvex
 import TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication
 import TauCeti.Analysis.Sobolev.Wkp.Mollification
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Interpolation and product estimates in `W^{k,∞}(E)`

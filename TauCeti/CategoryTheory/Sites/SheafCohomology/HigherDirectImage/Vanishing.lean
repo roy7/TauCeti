@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.HigherDirectImage
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.FreeSheafSections
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution.FreeSheafSections
 
 import TauCeti.CategoryTheory.Sites.ExactImageSieve
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeSheafSections
+import TauCeti.Algebra.Homology.Single.Kernel
 
 /-!
 # Vanishing of higher direct images from local vanishing of classes

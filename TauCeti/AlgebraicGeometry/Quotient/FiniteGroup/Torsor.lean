@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Free
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Free
 public import TauCeti.RingTheory.Etale.Torsor.Basic
+public import TauCeti.AlgebraicGeometry.Quotient.Affine
 
 /-!
 # The torsor square of a free finite-group quotient

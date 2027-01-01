@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Mass.Support
+import TauCeti.Analysis.Distribution.Mass.Support
 public import TauCeti.Analysis.Distribution.TestFunction.Lp
-public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.Distribution.TestFunction.Approximation
 import TauCeti.Topology.Instances.ENNReal
 import TauCeti.MeasureTheory.Measure.Regular
+public import TauCeti.Analysis.Distribution.Mass.Measure
+public import Mathlib.Analysis.Distribution.Support
 
 /-!
 # Evaluation of a current of locally finite mass on integrable forms

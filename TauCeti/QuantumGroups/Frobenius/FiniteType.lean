@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Symmetrizable
-public import TauCeti.QuantumGroups.Frobenius.ModifiedDatum
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Symmetrizable
+import TauCeti.QuantumGroups.Frobenius.ModifiedDatum
 
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+public import TauCeti.QuantumGroups.Frobenius.OrderData
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Indecomposable
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # Finite-type modified Cartan data and the same-vs-dual dichotomy

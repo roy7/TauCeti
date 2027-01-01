@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.FormalComposition
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Homogeneous
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Resolvent
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Resolvent
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
 

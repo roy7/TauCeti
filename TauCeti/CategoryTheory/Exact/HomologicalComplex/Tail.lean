@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.CategoryTheory.Exact.Acyclic
 public import TauCeti.CategoryTheory.Exact.Injective
 public import TauCeti.Algebra.Homology.HomotopyCategory.EventuallyNullHomotopic

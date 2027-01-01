@@ -16,6 +16,7 @@ import TauCeti.Data.Fintype.BigOperators
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # The Krawtchouk kernel on Hamming space

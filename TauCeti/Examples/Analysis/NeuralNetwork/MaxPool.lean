@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.MaxPool.Deriv
+import TauCeti.Analysis.NeuralNetwork.MaxPool.Deriv
 public import TauCeti.Analysis.NeuralNetwork.MaxPool.Strided
 import TauCeti.Examples.Analysis.Matrix.SpectralGradient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Worked examples: max pooling at a tie, and the overlap of strided windows

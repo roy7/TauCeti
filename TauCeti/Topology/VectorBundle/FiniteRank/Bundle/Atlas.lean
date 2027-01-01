@@ -13,6 +13,8 @@ public import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.Topology.FiberBundle.TotalSpace
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Genuine variable-rank bundles are equivalent to their small atlases

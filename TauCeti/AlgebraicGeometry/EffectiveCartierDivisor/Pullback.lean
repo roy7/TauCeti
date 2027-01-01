@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.LineBundle.LocalBasis
+import TauCeti.AlgebraicGeometry.LineBundle.LocalBasis
 
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
 
 /-!
 # Pullback of the ideal sheaf of an effective Cartier divisor

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Geometric.Gram
+import TauCeti.GroupTheory.Coxeter.Geometric.Gram
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # Comparison of Coxeter forms

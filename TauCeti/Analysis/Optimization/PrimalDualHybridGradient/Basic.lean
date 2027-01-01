@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Order.SaddlePoint
-public import TauCeti.Analysis.Convex.Conjugate.Basic
+import TauCeti.Analysis.Convex.Conjugate.Basic
 public import TauCeti.Analysis.Optimization.ProximalMap.Basic
 import Mathlib.Analysis.Convex.Jensen
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic

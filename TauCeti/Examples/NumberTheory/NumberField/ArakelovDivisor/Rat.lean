@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.HermitianLine
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Rat
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.HermitianLine
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Rat
+public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Basic
 
 /-!
 # Checks for hermitian `ℚ`-lines over `ℚ`

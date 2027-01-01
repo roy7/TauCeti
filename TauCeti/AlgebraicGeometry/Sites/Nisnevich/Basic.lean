@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.Proetale
-public import TauCeti.AlgebraicGeometry.ResidueField
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
+import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
 
 /-!
 # Nisnevich coverings and the Nisnevich topology

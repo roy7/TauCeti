@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
-public import TauCeti.Topology.VectorBundle.Projectivization.WhitneySum
+import TauCeti.Topology.VectorBundle.Projectivization.Isomorphism
+import TauCeti.Topology.VectorBundle.Projectivization.WhitneySum
 import TauCeti.Algebra.BigOperators.Ring.Finset
 import TauCeti.Topology.VectorBundle.Projectivization.ModelChange
+public import TauCeti.Topology.VectorBundle.Projectivization.StiefelWhitney
+public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The total Stiefel–Whitney class

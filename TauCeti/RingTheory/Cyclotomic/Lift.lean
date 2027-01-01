@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Vandermonde
-public import TauCeti.Data.ZMod.ValMinAbs
+import TauCeti.Data.ZMod.ValMinAbs
 public import TauCeti.RingTheory.Cyclotomic.Basic
+public import Mathlib.Data.ZMod.ValMinAbs
 
 /-!
 # Lifting an exact cyclotomic integer out of its residues at the conjugate roots

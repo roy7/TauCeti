@@ -11,6 +11,11 @@ public import TauCeti.CategoryTheory.VonNeumannRegular
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
 import TauCeti.RingTheory.Semisimple.Regular
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.RingTheory.FiniteLength
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite semisimplicity from endomorphism rings

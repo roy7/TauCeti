@@ -12,6 +12,7 @@ import Mathlib.Data.Fintype.Order
 import Mathlib.Data.Set.List
 import TauCeti.Analysis.Polynomial.Exp.Growth
 import TauCeti.Geometry.Group.WordMetric.Coarse
+import TauCeti.Geometry.Group.WordMetric.Basic
 
 /-!
 # Quasi-isometries of word metrics

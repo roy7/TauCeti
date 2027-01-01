@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
-public import TauCeti.Geometry.Manifold.LocallyContractible
-public import TauCeti.Topology.Circle.Punctured
+import TauCeti.Geometry.Manifold.LocallyContractible
+import TauCeti.Topology.Circle.Punctured
 public import TauCeti.Topology.WedgeSum
 import TauCeti.Topology.Homotopy.Path
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Wedge sums of semilocally simply connected spaces

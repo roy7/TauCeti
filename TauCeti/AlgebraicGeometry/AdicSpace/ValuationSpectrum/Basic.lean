@@ -5,8 +5,8 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Comap
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Localization
+import TauCeti.RingTheory.Valuation.ValuativeRel.Comap
+import TauCeti.RingTheory.Valuation.ValuativeRel.Localization
 public import TauCeti.RingTheory.Valuation.Trivial
 public import Mathlib.RingTheory.Valuation.Quotient
 public import Mathlib.RingTheory.Valuation.ExtendToLocalization
@@ -14,6 +14,9 @@ public import Mathlib.Topology.Order
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import Mathlib.RingTheory.Valuation.ValuativeRel.Basic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # The valuation spectrum of a ring

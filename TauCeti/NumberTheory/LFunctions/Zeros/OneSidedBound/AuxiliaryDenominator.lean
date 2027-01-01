@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.RatioProducts
+import TauCeti.NumberTheory.Height.RatioProducts
+public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 
 /-!
 # The denominator budget for auxiliary theta-lift forms

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.Combinatorics.Brauer.Generator
+public import TauCeti.Combinatorics.Brauer.LoopCount
 
 /-!
 # The Brauer diagrams on at most two strands

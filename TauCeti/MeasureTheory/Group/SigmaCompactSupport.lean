@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.OpenPos
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.SigmaCompact
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.SigmaCompact
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.SigmaCompact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.SigmaCompact
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # σ-compact open subgroups containing sets of σ-finite restriction and integrable functions

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
+import TauCeti.RepresentationTheory.Symmetric.FrobeniusCharacteristic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Cauchy.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Basic
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.RepresentationTheory.Symmetric.Specht.Extremes
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HopfAlgebra
+public import TauCeti.RepresentationTheory.Symmetric.ClassSize
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The power sums and the Hall inner product on the symmetric functions

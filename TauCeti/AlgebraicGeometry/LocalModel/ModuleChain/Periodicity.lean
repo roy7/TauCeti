@@ -8,8 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Datum
 public import TauCeti.RingTheory.IntegralOrder.Uniformizer
 import Mathlib.Order.Int.LeastGreatest
-import TauCeti.Algebra.Module.Lattice.LengthIndex
-import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+public import TauCeti.Algebra.Module.Lattice.LengthIndex
+public import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # The lattices of an EL datum modulo periodicity

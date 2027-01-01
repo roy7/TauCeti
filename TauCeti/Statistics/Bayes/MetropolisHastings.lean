@@ -6,7 +6,7 @@ Authors: Bastiaan Braams, Claude
 module
 
 public import TauCeti.Probability.Kernel.Matrix.AcceptReject
-public import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.Kernel.Matrix.Invariance
 import TauCeti.Basic.ENNReal.Real
 import TauCeti.Probability.Kernel.Matrix.Transition
 

@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.RingHom.StandardSyntomic
 import Mathlib.RingTheory.Finiteness.FinitePresentationLocal
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.BaseChange
+import TauCeti.RingTheory.Syntomic.Localization
 
 /-!
 # Syntomic algebras

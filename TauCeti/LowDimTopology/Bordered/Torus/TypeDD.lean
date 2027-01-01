@@ -8,6 +8,9 @@ module
 public import TauCeti.LowDimTopology.Bordered.PointedMatchedCircle
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Occupancy
 public import TauCeti.LowDimTopology.Bordered.TypeDD
+import Mathlib.LinearAlgebra.PiTensorProduct.Dual
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The identity type `DD` bimodule of the torus algebra

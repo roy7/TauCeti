@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Linear.FlatToFirstOrder
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 import Mathlib.CategoryTheory.Abelian.ShortExact
 import TauCeti.Algebra.Homology.Ext.Realization
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # First-order families of modules and their extension classes

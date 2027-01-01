@@ -16,6 +16,7 @@ import TauCeti.Data.Nat.Cast.Field
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.Finite.RootsOfUnity
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 
 /-!
 # Cliques and independent sets of the Paley graph

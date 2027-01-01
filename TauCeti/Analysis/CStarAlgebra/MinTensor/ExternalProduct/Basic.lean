@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.KTheory
+import TauCeti.Analysis.CStarAlgebra.MinTensor.KTheory
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Unital
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Unital
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.ProjectionClass
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.TensorProduct
 import TauCeti.Algebra.Star.StarAlgHom
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Exact
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
+public import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
+public import TauCeti.Analysis.CStarAlgebra.TensorProduct.Unital
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The external product in operator `K₀`

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.SignedCheckedR.L2
 public import TauCeti.Data.Finset.Inversions
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 
 /-!
 # Inversion gauge on Hilbert word spaces

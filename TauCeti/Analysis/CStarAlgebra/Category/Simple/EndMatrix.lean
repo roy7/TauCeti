@@ -10,6 +10,7 @@ public import TauCeti.Analysis.CStarAlgebra.Category.Hom.Inner
 public import TauCeti.CategoryTheory.Dagger.Biproduct.EndMatrix
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix.Scalar
 import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.Analysis.CStarAlgebra.Category.Simple
 
 /-!
 # Endomorphism algebras in C*-categories as products of matrix algebras

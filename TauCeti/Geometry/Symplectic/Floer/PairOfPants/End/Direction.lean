@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
 public import TauCeti.Topology.Circle.Normalize
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Center
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Directions along the ends of the pair of pants

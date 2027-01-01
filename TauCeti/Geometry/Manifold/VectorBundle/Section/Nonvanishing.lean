@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
 public import Mathlib.Topology.VectorBundle.Riemannian
 import Mathlib.Analysis.Normed.Module.HahnBanach

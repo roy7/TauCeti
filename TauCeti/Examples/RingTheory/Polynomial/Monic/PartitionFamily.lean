@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.RingTheory.Polynomial.Monic.PartitionFamily
+import TauCeti.RingTheory.Polynomial.Monic.PartitionFamily
 import TauCeti.Combinatorics.Enumerative.Partition.Small
+public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 
 /-!
 # Examples: families of partitions indexed by monic irreducible polynomials

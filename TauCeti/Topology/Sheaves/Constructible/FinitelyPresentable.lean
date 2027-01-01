@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Ind
-public import TauCeti.Topology.Sheaves.Constructible.Colimits
+import TauCeti.Topology.Sheaves.Constructible.Colimits
 public import TauCeti.Topology.Sheaves.FreeOnOpen
 import TauCeti.Data.Set.Lattice
+public import TauCeti.Topology.Sheaves.Constructible.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
 
 /-!
 # Every sheaf of modules is a filtered colimit of constructible sheaves

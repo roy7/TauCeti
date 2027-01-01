@@ -5,9 +5,13 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Classification
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
 import Mathlib.Tactic.Ring
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.Cyclic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The small-exponent dyadic relations

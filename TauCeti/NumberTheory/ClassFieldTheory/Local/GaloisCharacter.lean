@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.ArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.GeometricArtinMap
-public import TauCeti.NumberTheory.LocalField.Unramified.Character
+import TauCeti.NumberTheory.LocalField.Unramified.Character
 public import TauCeti.NumberTheory.Padics.UnitsCharacter
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 
 /-!
 # Characters of `Kˣ` as Galois characters

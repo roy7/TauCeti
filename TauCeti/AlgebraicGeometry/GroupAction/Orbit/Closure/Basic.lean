@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.ClosedOrbit
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import TauCeti.AlgebraicGeometry.GroupAction.ClosedOrbit
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.AlgebraicGeometry.Noetherian
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Scheme-theoretic orbit closures and closed orbit schemes

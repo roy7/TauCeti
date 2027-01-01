@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Analytic.TaylorSeries
 
 import TauCeti.Analysis.Analytic.Inverse
 import TauCeti.RingTheory.PowerSeries.Lagrange.Burmann
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The Lagrange–Bürmann formula for analytic functions

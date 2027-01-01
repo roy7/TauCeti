@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
+import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Halves
 import TauCeti.Algebra.Order.Group.End
 import TauCeti.Dynamics.FixedPoints.Topology
+public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Basic
 
 /-!
 # The action of Thompson's group `F` on the open unit interval

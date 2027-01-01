@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Matrix.CrossProduct
+import TauCeti.LinearAlgebra.Matrix.CrossProduct
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.LinearAlgebra.CrossProduct
 
 /-!
 # Rotations of `R³` as oriented orthonormal frames

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.TwoDim
 public import TauCeti.Analysis.Distribution.TestFunction.Divergence
-public import TauCeti.Analysis.Distribution.TestFunction.Gradient
+import TauCeti.Analysis.Distribution.TestFunction.Gradient
 import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 
 /-!
 # Curls of test functions

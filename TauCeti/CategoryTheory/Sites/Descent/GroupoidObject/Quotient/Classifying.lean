@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.LocalEquivalence
-public import TauCeti.CategoryTheory.Sites.GroupoidObject.ActionHom
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.LocalEquivalence
+import TauCeti.CategoryTheory.Sites.GroupoidObject.ActionHom
+public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Gerbe
 
 /-!
 # The classifying stack of a sheaf of groups

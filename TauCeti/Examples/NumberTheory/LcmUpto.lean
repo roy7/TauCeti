@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LcmUpto
+import TauCeti.NumberTheory.LcmUpto
 
 /-!
 # Examples of `Nat.lcmUpto` and powersmoothness

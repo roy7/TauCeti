@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.LocalUniqueness
+import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.LocalUniqueness
 
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
@@ -13,6 +13,13 @@ import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.LocallyConstant.Lindelof
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
+import TauCeti.Geometry.Manifold.Distribution.FlatChart
+public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Basic
+public import TauCeti.Geometry.Manifold.Distribution
+public import TauCeti.Geometry.Manifold.Distribution.Horizontal
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak embeddedness of integral manifolds

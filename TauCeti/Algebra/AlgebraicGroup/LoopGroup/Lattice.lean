@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 public import TauCeti.CategoryTheory.CosetPresheaf
-public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Orbit
+import TauCeti.RingTheory.AffineGrassmannian.Lattice.Orbit
+public import TauCeti.RingTheory.AffineGrassmannian.Lattice.Bounded.BaseChange
 
 /-!
 # The lattices of the loops of `GL_n`

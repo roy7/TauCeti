@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Dimension
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Extremal
 import TauCeti.CategoryTheory.Limits.MorphismProperty
 import TauCeti.GroupTheory.FreeGroup.Basic
+import Mathlib.AlgebraicGeometry.Artinian
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Homomorphisms from compatible families of tuples

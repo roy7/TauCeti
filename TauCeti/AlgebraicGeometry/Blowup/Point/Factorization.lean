@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
-public import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
+import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
+import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
 import TauCeti.AlgebraicGeometry.Blowup.Cohomology
 import TauCeti.AlgebraicGeometry.Blowup.Pullback
 import TauCeti.AlgebraicGeometry.Blowup.Regular
@@ -16,6 +16,14 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import TauCeti.RingTheory.Ideal.AffineBlowup.Presentation
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affine charts and descent through regular surface point blowups

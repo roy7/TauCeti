@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Monomial.CompletedHomology
-public import TauCeti.LowDimTopology.Plumbing.Covector.Completed.Grading
+import TauCeti.Algebra.Module.GradedModule.Monomial.CompletedHomology
+import TauCeti.LowDimTopology.Plumbing.Covector.Completed.Grading
 import TauCeti.RingTheory.PowerSeries.Basic
+public import TauCeti.LowDimTopology.Plumbing.Covector.Grading
+public import TauCeti.LowDimTopology.Plumbing.Covector.Completed
+public import TauCeti.Algebra.Module.GradedModule.Monomial.PowerSeries
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Completed lattice homology from the finitely supported complex

@@ -10,6 +10,9 @@ public import TauCeti.Probability.MarkovChain.Harmonic
 public import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.MeasureTheory.Integral.Bochner.Markov
 import TauCeti.Probability.MarkovChain.TailInvariants
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.Process.Tail.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Tail events of a random walk are invariant events

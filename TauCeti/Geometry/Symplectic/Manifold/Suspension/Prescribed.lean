@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Extension
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Extension
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Family
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Seam-compatible families with prescribed values on closed regions

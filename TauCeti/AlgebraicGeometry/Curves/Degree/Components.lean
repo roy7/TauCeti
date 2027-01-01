@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 /- Copyright (c) 2026 The QPainleve contributors. All rights reserved. -/
 module
 
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Ample
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Ample
 import TauCeti.AlgebraicGeometry.Cohomology.ClosedCover
 import TauCeti.AlgebraicGeometry.Curves.Degree.Criterion
 import TauCeti.AlgebraicGeometry.Curves.Projectivity
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The degree criterion on proper schemes of dimension at most one

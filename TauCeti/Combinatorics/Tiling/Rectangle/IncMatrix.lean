@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
 public import TauCeti.Combinatorics.Graph.Orientation.Cochains
 public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
 import TauCeti.Combinatorics.Tiling.Rectangle.Connected
@@ -13,6 +13,9 @@ import TauCeti.Combinatorics.Tiling.Rectangle.Kirchhoff
 import TauCeti.Combinatorics.Tiling.Rectangle.Resistance
 import TauCeti.LinearAlgebra.Matrix.Minor
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Counting spanning trees of a Smith network tile by tile

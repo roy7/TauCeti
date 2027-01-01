@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.BaseChange.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.DegreeFiltration
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Basic
 public import TauCeti.RepresentationTheory.KLR.Parameters.Rees
 public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
 import Mathlib.RingTheory.Localization.BaseChange
@@ -15,8 +15,9 @@ import Mathlib.RingTheory.Polynomial.Ideal
 import TauCeti.Algebra.GradedFunLike
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
 import TauCeti.Algebra.Module.Projective.Regular
-import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Grading
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Projective
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Rees algebra and associated graded of a cyclotomic quiver Hecke algebra

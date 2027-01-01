@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Binomial.Socle
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Binomial.StringQuotient
 import Mathlib.RingTheory.Ideal.Quotient.PowTransition
+public import Mathlib.Algebra.NoZeroSMulDivisors.Basic
 
 /-!
 # Reduction to a string algebra

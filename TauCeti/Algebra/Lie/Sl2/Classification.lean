@@ -13,6 +13,8 @@ import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.Algebra.Lie.Sl2.BaseChange
 import TauCeti.LinearAlgebra.Eigenspace.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.Algebra.Lie.Subalgebra.Top
+import Mathlib.Algebra.Lie.Semisimple.Basic
 
 /-!
 # The classification of the finite-dimensional irreducible `sl₂`-modules

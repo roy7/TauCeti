@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.TensorFiltration.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.MonoidalComp
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Surjective
+import Mathlib.CategoryTheory.EffectiveEpi.Basic
 
 /-!
 # Induced tensor filtrations

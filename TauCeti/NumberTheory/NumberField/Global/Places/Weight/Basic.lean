@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
 /-!
 # Global weights and the product formula

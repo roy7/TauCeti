@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Grassmannian.Interval.Basic
 
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.RingTheory.Spectrum.Prime.Rank.BaseChange
+import TauCeti.LinearAlgebra.Submodule.Quotient
 
 /-!
 # Intervals of a flag under a change of chart

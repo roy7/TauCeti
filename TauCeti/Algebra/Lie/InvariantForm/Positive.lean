@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Lie.InvariantForm
 public import Mathlib.Algebra.Lie.TraceForm
-public import TauCeti.LinearAlgebra.BilinearForm.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.SkewAdjoint
-public import TauCeti.LinearAlgebra.QuadraticForm.PosDef
-public import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.SkewAdjoint
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.Algebra.Lie.InvariantForm.Basic
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Reductive.AdjointClosed
 import TauCeti.Algebra.Lie.SkewAdjoint
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # Invariant forms, centre/derived splitting and Killing-form signs

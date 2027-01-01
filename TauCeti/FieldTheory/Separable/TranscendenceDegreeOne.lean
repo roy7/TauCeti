@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Separable.FixedField
-public import TauCeti.FieldTheory.Separable.GeometricallyReduced
+import TauCeti.FieldTheory.Separable.FixedField
+import TauCeti.FieldTheory.Separable.GeometricallyReduced
 import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
 import TauCeti.FieldTheory.RatFunc.Transcendental
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Separating elements in transcendence degree one

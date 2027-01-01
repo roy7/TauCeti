@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.Presentation
+import TauCeti.RingTheory.KrullDimension.Presentation
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.Data.ENat.Lattice
 import TauCeti.RingTheory.Ideal.GoingUp
@@ -15,6 +15,10 @@ import TauCeti.RingTheory.TensorProduct.IsDomain
 import TauCeti.RingTheory.TensorProduct.Quotient
 import TauCeti.Topology.Irreducible
 import TauCeti.Topology.KrullDimension.ClosedCover
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.KrullDimension.Quotient
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # The affine dimension theorem for intersections

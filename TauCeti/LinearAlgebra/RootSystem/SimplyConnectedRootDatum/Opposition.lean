@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Opposition
+import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Opposition
 public import TauCeti.LinearAlgebra.RootSystem.Opposition.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.NonSimplyLaced
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.SimplyLaced
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 
 /-!
 # The opposition involution of a Bourbaki-numbered Dynkin diagram

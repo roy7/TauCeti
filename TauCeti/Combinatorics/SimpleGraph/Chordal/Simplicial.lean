@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Chordal.Separator
+import TauCeti.Combinatorics.SimpleGraph.Chordal.Separator
 
 import Mathlib.SetTheory.Cardinal.NatCard
+public import TauCeti.Combinatorics.SimpleGraph.Chordal.Basic
 
 /-!
 # Simplicial vertices of chordal graphs

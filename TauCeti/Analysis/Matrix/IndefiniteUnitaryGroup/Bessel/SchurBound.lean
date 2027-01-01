@@ -8,10 +8,15 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Topology.ContinuousMap.Basic
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.BesselFunction
-public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.QuotientSchurBound
+import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.QuotientSchurBound
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Group.Convolution.RightRegularIntegral
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Basic
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Schur bounds for Bessel functions

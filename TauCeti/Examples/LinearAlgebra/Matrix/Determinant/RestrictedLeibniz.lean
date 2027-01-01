@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Determinant.RestrictedLeibniz
-import Mathlib.LinearAlgebra.Matrix.Notation
+import TauCeti.LinearAlgebra.Matrix.Determinant.RestrictedLeibniz
+public import Mathlib.LinearAlgebra.Matrix.Notation
 
 /-!
 # Checks: a restricted Leibniz sum of a `3 × 3` matrix

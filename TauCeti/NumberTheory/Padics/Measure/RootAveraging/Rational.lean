@@ -8,6 +8,22 @@ module
 public import TauCeti.NumberTheory.Padics.Measure.RootAveraging.Integral
 public import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.Analysis.Normed.Ring.Finite
+public import TauCeti.NumberTheory.Padics.Measure.RootTranslation
+public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+public import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
+import TauCeti.NumberTheory.Padics.Measure.RootAveraging.Polynomial
+import TauCeti.NumberTheory.Padics.Measure.Moments
+import TauCeti.NumberTheory.Padics.Measure.Clopen.Topology
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
+import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Root averaging for integral rational series

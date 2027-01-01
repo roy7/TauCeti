@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Embedding
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Embedding
 public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # One-forms small in `H^s` are uniformly small

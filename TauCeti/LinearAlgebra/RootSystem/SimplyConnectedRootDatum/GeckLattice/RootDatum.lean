@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.GroupScheme
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The conjugation equations of the Geck carrier, against its named root datum

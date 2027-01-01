@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.PermutationTriple.Orders.Basic
 public import TauCeti.Combinatorics.PermutationTriple.ComputedInvariants
 public import TauCeti.Combinatorics.PermutationTriple.Enumeration
 import TauCeti.Combinatorics.PermutationTriple.Examples
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Enumerating connected triples with exact orders

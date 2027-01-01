@@ -9,6 +9,11 @@ public import Mathlib.RingTheory.PowerSeries.Exp
 public import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedHallInner
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.RingTheory.PowerSeries.OneSubPow
+import TauCeti.RingTheory.PowerSeries.Rescale
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Macdonald's `(q, t)`-scalar product degenerates to the `α`-scalar product

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Criterion
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.Free.SuccessiveApproximation.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.Free.BasisModification.Range
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
 
 /-!
 # Labute's normal form at an odd prime with `q = p`

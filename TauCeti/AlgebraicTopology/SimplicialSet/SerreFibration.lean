@@ -7,11 +7,13 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.CategoryWithFibrations
 public import Mathlib.AlgebraicTopology.SingularSet
-public import TauCeti.Topology.Homotopy.SerreFibration.Simplex
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.SerreFibration.Simplex
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 import TauCeti.Geometry.Convex.ConvexSpace.HornCylinder
 import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Geometry.Convex.ConvexSpace.SimplexHorn
 
 /-!
 # The singular complex detects Serre fibrations

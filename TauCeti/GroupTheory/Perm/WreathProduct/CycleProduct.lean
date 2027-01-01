@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.Cycle.Product
-public import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.GroupTheory.Perm.Partition
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit

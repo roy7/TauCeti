@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
 
 /-!
 # The linear Hom complex into a mapping cocone

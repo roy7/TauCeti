@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.PathLaw.FiniteMarginals
-public import TauCeti.MeasureTheory.Measure.ProductKernel
+import TauCeti.MeasureTheory.Measure.ProductKernel
 import TauCeti.MeasureTheory.Measure.Measurability
+public import Mathlib.MeasureTheory.Measure.FiniteMeasurePi
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Mixtures of i.i.d. path laws with a retained parameter

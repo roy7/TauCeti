@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving
-public import TauCeti.AlgebraicTopology.SimplexCategory.MorphismProperty
+import TauCeti.AlgebraicTopology.SimplexCategory.MorphismProperty
 
 /-!
 # Generation of endpoint-preserving simplex maps

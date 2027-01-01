@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Quaternion.Kernel
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Quaternion.Regularity
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Fueter regular functions are harmonic

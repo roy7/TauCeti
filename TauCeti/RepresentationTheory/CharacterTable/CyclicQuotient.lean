@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Gallagher
+import TauCeti.RepresentationTheory.CharacterTable.Gallagher
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import TauCeti.RepresentationTheory.CharacterTable.Table
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # Character twists across a cyclic quotient

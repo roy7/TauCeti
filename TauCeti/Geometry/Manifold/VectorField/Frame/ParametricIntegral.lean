@@ -13,6 +13,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorField.Frame.Bound
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Differentiation under the integral sign along a frame

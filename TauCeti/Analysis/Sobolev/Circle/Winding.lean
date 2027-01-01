@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ContinuousLog.AddCircle
-public import TauCeti.Analysis.Sobolev.Circle.Exp
+import TauCeti.Analysis.Complex.ContinuousLog.AddCircle
+import TauCeti.Analysis.Sobolev.Circle.Exp
 public import Mathlib.Topology.IsLocalHomeomorph
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Sobolev.Circle.Spectrum
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+public import TauCeti.Analysis.Sobolev.Circle.Nemytskii
+public import TauCeti.Analysis.Complex.ContinuousLog.Basic
 
 /-!
 # Nonvanishing boundary loops of winding number `d` in `H^s`, `s > 1/2`

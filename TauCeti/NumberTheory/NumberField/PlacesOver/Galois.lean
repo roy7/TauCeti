@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.AbsoluteValue.Action
-public import TauCeti.NumberTheory.NumberField.PlacesOver.Basic
+import TauCeti.NumberTheory.NumberField.PlacesOver.Basic
 public import TauCeti.NumberTheory.NumberField.PlacesOver.Relative
 
 import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import Mathlib.NumberTheory.RamificationInertia.Galois
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Action
+import TauCeti.NumberTheory.NumberField.PlacesOver.FinitePlace
+import TauCeti.NumberTheory.NumberField.FinitePlace.InfinitePlace
+import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Conjugate absolute values over a place

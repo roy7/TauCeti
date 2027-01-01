@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
-public import TauCeti.Geometry.Manifold.DeRham.OrientationCover
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
+import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
+import TauCeti.Geometry.Manifold.DeRham.OrientationCover
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Duality
 
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 import TauCeti.Geometry.Manifold.SmoothGoodCover.DeRham
+public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Compactly supported classes with support in a compact set

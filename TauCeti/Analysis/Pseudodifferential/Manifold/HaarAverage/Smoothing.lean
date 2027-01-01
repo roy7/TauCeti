@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.HaarAverage
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.HaarAverage
+import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
+import TauCeti.Geometry.Diffeomorphism.HaarAverage
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Averaging operators of order `-∞` over a compact group of diffeomorphisms

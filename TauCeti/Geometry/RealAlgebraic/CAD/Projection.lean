@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.CAD.Partition
+import TauCeti.Geometry.RealAlgebraic.CAD.Partition
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
 
 /-!
 # Projections of cylindrical algebraic decompositions to every lower dimension

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Comparison
-public import TauCeti.CategoryTheory.Triangulated.ThickTensor.GradedCentralRing
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.GradedCentralRing
 public import TauCeti.RingTheory.Spectrum.Homogeneous.DegreeZero
 import TauCeti.CategoryTheory.Triangulated.ThickTensor.InvertibleCone
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Spectral
+import TauCeti.CategoryTheory.Triangulated.ThickPower
+public import TauCeti.CategoryTheory.Monoidal.GradedCentralRing.Basic
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import TauCeti.Topology.Spectral.SpectralMap
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # The comparison map from the Balmer spectrum to a homogeneous spectrum

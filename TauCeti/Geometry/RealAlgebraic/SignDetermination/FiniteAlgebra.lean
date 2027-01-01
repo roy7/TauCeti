@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sparse
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sparse
 public import TauCeti.RingTheory.Trace.WeightedHermiteQuery
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Adapted
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Sample
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+import TauCeti.RingTheory.MvPolynomial.ZeroLocus
 
 /-! # Sign determination on finite algebras and zero-dimensional systems
 

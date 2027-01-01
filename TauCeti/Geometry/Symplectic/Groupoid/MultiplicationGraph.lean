@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Groupoid.Action
+import TauCeti.Geometry.Symplectic.Groupoid.Action
+public import TauCeti.Geometry.Symplectic.Groupoid
+public import TauCeti.Geometry.Manifold.Groupoid.Action
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The graph of multiplication of a symplectic groupoid

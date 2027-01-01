@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
-public import TauCeti.Analysis.Calculus.BumpFunction.UnitDisc
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Analysis.Calculus.BumpFunction.UnitDisc
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Examples and non-examples of finite-regularity almost complex structures

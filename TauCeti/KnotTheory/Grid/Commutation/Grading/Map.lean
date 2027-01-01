@@ -8,6 +8,8 @@ module
 public import TauCeti.KnotTheory.Grid.Commutation.FullyBlocked
 public import TauCeti.KnotTheory.Grid.Commutation.Grading.Basic
 public import TauCeti.KnotTheory.Grid.Grading.Unblocked.Collapsed
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bidegree of the grid commutation map

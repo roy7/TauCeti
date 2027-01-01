@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
+import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
 public import TauCeti.Geometry.Toric.Delzant.Quotient.CohomologyRing
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Integral
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Vertex
+import TauCeti.Geometry.Toric.Delzant.Quotient.Integral
+import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
+import TauCeti.Geometry.Toric.Delzant.Quotient.Vertex
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.TopHomology
 import TauCeti.Geometry.Toric.Delzant.Quotient.Topology
+import TauCeti.Geometry.Toric.Delzant.Quotient.Betti
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Top-degree classes of a Delzant toric manifold and the facet monomials of a vertex

@@ -9,6 +9,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Spec
 public import TauCeti.QuantumGroups.QuantumInteger.QuantumOrder
 import TauCeti.Algebra.Group.Action.Pow
 import TauCeti.QuantumGroups.QuantumInteger.Torsion
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Modules with short strings

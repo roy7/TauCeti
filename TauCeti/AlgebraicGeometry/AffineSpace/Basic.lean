@@ -9,10 +9,11 @@ public import Mathlib.AlgebraicGeometry.AffineSpace
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
-public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Algebra evaluation morphisms into affine space

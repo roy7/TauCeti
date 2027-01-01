@@ -6,7 +6,9 @@ Authors: Jin-Cheng Guu
 module
 /- AI assistance: aided by Muse Spark, Codex, Claude -/
 public import TauCeti.CategoryTheory.Monoidal.Action.Product.Commute.Basic
-public import TauCeti.CategoryTheory.Monoidal.End
+import TauCeti.CategoryTheory.Monoidal.End
+import TauCeti.CategoryTheory.Monoidal.Action.Coherence
+public import Mathlib.CategoryTheory.Monoidal.Action.End
 /-!
 # Tensor coherence of commuting product actions
 

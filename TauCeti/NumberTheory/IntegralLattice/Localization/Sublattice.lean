@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localizing a sublattice of index prime to `p`

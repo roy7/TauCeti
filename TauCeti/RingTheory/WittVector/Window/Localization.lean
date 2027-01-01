@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Huber.Adic
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Plus
 public import TauCeti.RingTheory.WittVector.Window.Subring
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.RingTheory.Huber.LocalizationTopology.UniversalProperty
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The rational localisation of `𝕎 O` at a window is the interval ring `B^I`

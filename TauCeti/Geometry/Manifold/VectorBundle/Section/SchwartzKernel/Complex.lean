@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExternalTensor.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
-import TauCeti.Topology.Algebra.Module.Spaces.UniformConvergenceCLM
+public import TauCeti.Topology.Algebra.Module.Spaces.UniformConvergenceCLM
 
 /-!
 # The Schwartz kernel theorem for complex vector bundles

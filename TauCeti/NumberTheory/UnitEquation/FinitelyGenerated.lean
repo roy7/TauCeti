@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.House
-public import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.NumberTheory.NumberField.Global.Places.Height
 import TauCeti.Analysis.SpecialFunctions.Log.AddMulLog
 import TauCeti.NumberTheory.NumberField.SUnits.Height
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # An explicit exponent bound for unit equations in finitely generated groups

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Matrix.IterativeMethods.CoarseGridBound
+import TauCeti.Analysis.Matrix.IterativeMethods.CoarseGridBound
 public import TauCeti.Analysis.Matrix.IterativeMethods.Multigrid
 public import TauCeti.Analysis.Matrix.IterativeMethods.SmoothingProperty
 import TauCeti.Analysis.Matrix.L2OpNorm

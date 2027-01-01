@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.QExpansion.FunctionField
-public import TauCeti.RingTheory.LaurentSeries.LinearDisjoint
+import TauCeti.RingTheory.LaurentSeries.LinearDisjoint
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+public import Mathlib.FieldTheory.LinearDisjoint
 
 /-!
 # Descent of linear relations to the coefficient field

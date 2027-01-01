@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.DennisStein.Relative
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Quotient
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Quotient
 import Mathlib.Algebra.Pointwise.Stabilizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Monomial
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol.NormalClosure

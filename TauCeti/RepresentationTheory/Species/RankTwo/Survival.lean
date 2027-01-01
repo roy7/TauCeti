@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Species.RankTwo.CyclicReflection
 public import TauCeti.RepresentationTheory.Species.RankTwo.ReflectionHom
+import TauCeti.CategoryTheory.Comma.Adjunction.Preadditive
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Survival under sink reflection

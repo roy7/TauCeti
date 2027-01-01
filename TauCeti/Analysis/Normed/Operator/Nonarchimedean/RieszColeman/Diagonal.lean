@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.FiniteSlope
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.FiniteSlope
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Diagonal
 import TauCeti.Algebra.Polynomial.Degree.Operations
 import TauCeti.Analysis.Normed.Group.NullFamily
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.UnitRoot
@@ -14,6 +14,16 @@ import TauCeti.Analysis.Normed.Operator.RowCompact.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 import TauCeti.NumberTheory.NewtonPolygon.Factorization
 import TauCeti.RingTheory.Valuation.NormNormalization
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.PrModule
+import TauCeti.NumberTheory.NewtonPolygon.Preparation
+public import TauCeti.RingTheory.PowerSeries.Entire.Preparation
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+import TauCeti.NumberTheory.NewtonPolygon.Mul
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite-slope summands of diagonal operators

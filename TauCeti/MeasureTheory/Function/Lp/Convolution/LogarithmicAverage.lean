@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Convolution.DilationAverage
-public import TauCeti.MeasureTheory.Function.Lp.Convolution.Decay
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Geometric
+import TauCeti.MeasureTheory.Function.Lp.Convolution.DilationAverage
+import TauCeti.MeasureTheory.Function.Lp.Convolution.Decay
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Geometric
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
+public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Logarithmic averages of dyadic convolutions

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Map.NatTrans
+import TauCeti.Algebra.Homology.Ext.Map.NatTrans
 public import TauCeti.Algebra.Homology.LocalCohomology.BaseChange
 public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology.UnderlyingAbelian
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.Pullback
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.ToSheaf
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback.Relative
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback.Relative
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The local-to-geometric comparison and extension of scalars

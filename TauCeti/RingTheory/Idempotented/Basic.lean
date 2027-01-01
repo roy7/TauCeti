@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Algebra.Unitization
 public import Mathlib.Data.Finsupp.Pointwise
 public import Mathlib.RingTheory.Idempotents
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.Algebra.Unitization
+import TauCeti.Algebra.Algebra.Unitization
 
 /-!
 # Idempotented algebras and their nondegenerate modules

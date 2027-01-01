@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Reduction
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Reduction
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.RepresentationTheory.Character.Basic
@@ -17,6 +17,9 @@ import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
 import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentCoefficients
 import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.RepresentationTheory.Maschke
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Brauer's theorem on heights

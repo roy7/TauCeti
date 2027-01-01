@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.Finite.Etale
-public import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.WeaklyFiniteType
 import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.RationalLocalization
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StablySheafy
 import TauCeti.RingTheory.Huber.ModuleTopology.EtaleCancellation
 import TauCeti.RingTheory.Huber.ModuleTopology.FiniteEtale
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.Affinoid
+import TauCeti.AlgebraicGeometry.AdicSpace.Pullback.OpenImmersion
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.OpenIdeal
 
 /-!
 # Base change of finite étale morphisms of adic spaces

@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Linear.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.Orthogonal
 public import Mathlib.CategoryTheory.ObjectProperty.Shift
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-public import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.CategoryTheory.ObjectProperty.Shift
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 
 /-!

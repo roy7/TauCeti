@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Internal.Types.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Preservation.Monoidal
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Preservation.Monoidal
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Monoidal
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Basic
 
 /-!
 # Non-normal lax double functors need not preserve companions or conjoints

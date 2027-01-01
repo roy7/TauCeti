@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
 import Mathlib.Topology.Algebra.Field
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Affine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Affine reparameterization of metric curves

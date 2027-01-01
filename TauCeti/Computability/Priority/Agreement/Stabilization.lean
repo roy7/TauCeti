@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Priority.Agreement.Basic
-public import TauCeti.Computability.SingleOracle.Limit
+import TauCeti.Computability.Priority.Agreement.Basic
+import TauCeti.Computability.SingleOracle.Limit
 import Mathlib.Order.Filter.Finite
+public import TauCeti.Computability.SingleOracle.Agreement
+import TauCeti.Computability.Enumeration.Converges
+public import TauCeti.Computability.Priority.Injury.Basic
 
 /-!
 # Stabilization of the length of agreement and its restraint

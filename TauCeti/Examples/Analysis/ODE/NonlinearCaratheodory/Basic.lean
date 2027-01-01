@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.NonlinearCaratheodory.Basic
-public import TauCeti.Analysis.ODE.VariationOfConstants
+import TauCeti.Analysis.ODE.NonlinearCaratheodory.Basic
+import TauCeti.Analysis.ODE.VariationOfConstants
 import TauCeti.Analysis.Normed.Operator.Basic
+public import TauCeti.Analysis.ODE.Propagator
+import TauCeti.Analysis.ODE.Caratheodory
+public import Mathlib.Analysis.ODE.PicardLindelof
 
 /-!
 # Checks for the nonlinear Carathéodory theorem

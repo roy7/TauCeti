@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.EmbeddingProblem
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.EmbeddingProblem
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cohomological dimension of the free pro-`p` group on a pointed space is at most one

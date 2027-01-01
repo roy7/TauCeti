@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Lambda
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.LocallyConstantRank
-public import TauCeti.RingTheory.LambdaRing.Gamma.ZerothQuotient
+import TauCeti.RingTheory.LambdaRing.Gamma.ZerothQuotient
+public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
 
 /-!
 # The γ-filtration of projective `K₀`

@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Cover
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Free
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Free
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
 import TauCeti.CategoryTheory.Monoidal.Limits
 import Mathlib.Topology.Sheaves.Abelian
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Skyscraper
 import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+public import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-!
 # Pullback of K-flat complexes of sheaves of modules

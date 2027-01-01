@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Related
+import TauCeti.Geometry.Manifold.Flow.Related
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.VectorField
 public import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
 import TauCeti.Geometry.Manifold.Flow.Parametric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flows of horizontal lifts and the transport of fibres

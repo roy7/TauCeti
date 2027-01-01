@@ -7,14 +7,19 @@ module
 
 -- Public: the array symmetry and the inherited invariance of the row mixing law are the
 -- hypothesis and the conclusion of the representation.
-public import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
+import TauCeti.Probability.Exchangeability.Arrays.DeFinetti
 -- Public: the coding map and the barycenter identity it satisfies appear in every statement.
-public import TauCeti.Probability.DeFinetti.Coding
+import TauCeti.Probability.DeFinetti.Coding
 -- Non-public: coded-entry measurability and row-sampling identities are used only in proofs.
 import TauCeti.Probability.Process.Array.RowCoding
 -- Non-public: the mixture form of a row path law is used only inside proofs.
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+import TauCeti.Probability.Process.IIDMixture.Coding
+import TauCeti.Probability.DeFinetti.Barycenter
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+import TauCeti.Probability.Process.PathLaw.Array
+public import TauCeti.Probability.Kernel.Randomization
 
 /-!
 # The coding representation of a separately exchangeable array

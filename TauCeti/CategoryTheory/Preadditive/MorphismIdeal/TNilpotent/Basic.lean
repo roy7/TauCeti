@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Functor.OfSequence
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.OneSided
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Mul
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Mul
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # T-nilpotent left morphism ideals

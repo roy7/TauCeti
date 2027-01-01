@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Monoidal
-public import TauCeti.CategoryTheory.Semisimple.DualBasis
+import TauCeti.CategoryTheory.Semisimple.DualBasis
 public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
 
 /-!

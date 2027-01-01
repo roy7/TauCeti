@@ -11,6 +11,8 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
 import TauCeti.Topology.Homotopy.Extension.Square
 import TauCeti.Topology.VectorBundle.Complex.RectangleTrans
 import TauCeti.Topology.VectorBundle.FiberCast
+import TauCeti.Topology.VectorBundle.Contractible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of the sphere bounded by two caps

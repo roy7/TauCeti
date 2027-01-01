@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.KerrNewman.KerrStar
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Kerr–Newman–(anti-)de Sitter metric in Boyer–Lindquist coordinates

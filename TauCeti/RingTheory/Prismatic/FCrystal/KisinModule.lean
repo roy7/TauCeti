@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.KisinModule.Basic
 public import TauCeti.RingTheory.Prismatic.FCrystal.OverPrism
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Range
 
 /-!
 # Kisin modules are effective F-crystals

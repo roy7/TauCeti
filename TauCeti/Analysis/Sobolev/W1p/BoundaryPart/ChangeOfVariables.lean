@@ -15,6 +15,10 @@ import TauCeti.Dynamics.Ergodic.MeasurePreserving
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Topology.Algebra.Support
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 /-!
 # Changes of variables in the spaces `W^{1,p}_Γ(Ω)`

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.BaseChange.Complex
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 public import TauCeti.Geometry.Symplectic.Transport
+import TauCeti.Algebra.Lie.BaseChange.Basic
 
 /-!
 # Transported complex structures and Lie brackets

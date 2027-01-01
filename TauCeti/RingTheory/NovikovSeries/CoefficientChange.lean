@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
-public import TauCeti.RingTheory.Localization.Defs
-public import TauCeti.RingTheory.NovikovSeries.TotalQuotient
+import TauCeti.RingTheory.Localization.Defs
+import TauCeti.RingTheory.NovikovSeries.TotalQuotient
 import Mathlib.Algebra.Ring.Hom.InjSurj
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 import TauCeti.Algebra.MonoidAlgebra.Localization
 import TauCeti.RingTheory.KrullDimension.Zero
 import TauCeti.RingTheory.Norm.NonZeroDivisors
 import TauCeti.RingTheory.NovikovSeries.MinimalPrimes
+public import TauCeti.RingTheory.NovikovSeries.Functoriality
 
 /-!
 # Changing the coefficients of Novikov series

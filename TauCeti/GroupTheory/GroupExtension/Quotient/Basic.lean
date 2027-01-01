@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Splitting
+import TauCeti.GroupTheory.GroupExtension.Splitting
 public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 import TauCeti.GroupTheory.Complement.Basic
+public import Mathlib.GroupTheory.GroupExtension.Basic
 
 /-!
 # The quotient extension and subgroup complements

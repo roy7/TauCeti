@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.SelectedFactor
 import TauCeti.RingTheory.Etale.Trace
 import TauCeti.RingTheory.Unramified.TraceRepresentation
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Representations with the type trace

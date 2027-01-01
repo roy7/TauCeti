@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import TauCeti.Data.Fintype.Fiber.Basic
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # Monomials in the entries of a lower-triangular Gram matrix

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Polynomial.Laurent
 public import Mathlib.Algebra.Ring.NegOnePow
-public import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
+import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
 public import TauCeti.LowDimTopology.Heegaard.Grading
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Knot gradings and the graded Euler characteristic of a doubly pointed diagram

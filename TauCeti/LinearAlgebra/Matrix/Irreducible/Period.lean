@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
-public import TauCeti.Data.Matrix.Mul
-public import TauCeti.NumberTheory.FrobeniusNumber
+import TauCeti.Data.Matrix.Mul
+import TauCeti.NumberTheory.FrobeniusNumber
 
 import TauCeti.Combinatorics.Quiver.Path.LoopErasure
+public import Mathlib.NumberTheory.FrobeniusNumber
 
 /-!
 # The period of an index of a square matrix

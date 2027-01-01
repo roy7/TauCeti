@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TrivialIntersection
-public import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction from a trivial-intersection subgroup

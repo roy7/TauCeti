@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Action
+import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Action
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Map
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Assoc
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Assoc
 
 /-!
 # Morphisms of covers intertwine the actions on étale cohomology

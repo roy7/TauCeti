@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Geometry.Toric.Analytic.Examples.AffinePlane.Basic
 public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Subdivision
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Subdivision
 
 /-!
 # Explicit affine charts of the toric blow-up of the plane

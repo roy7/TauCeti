@@ -8,6 +8,21 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
 import TauCeti.Topology.Homotopy.MappingPath.Lift
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.Topology.CWComplex.Classical.Subcomplex
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fibres of Serre fibrations over a simply connected base

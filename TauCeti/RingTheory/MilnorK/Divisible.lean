@@ -7,12 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Polynomial.Splits
-public import TauCeti.LinearAlgebra.Multilinear.Bilinear
-public import TauCeti.LinearAlgebra.PiTensorProduct.Divisible
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.Algebra.Polynomial.Splits
+import TauCeti.LinearAlgebra.Multilinear.Bilinear
+import TauCeti.LinearAlgebra.PiTensorProduct.Divisible
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.RingTheory.MilnorK.Homogeneous
-public import TauCeti.RingTheory.Regular.IsSMulRegular
+import TauCeti.RingTheory.Regular.IsSMulRegular
 
 /-!
 # Unique divisibility of Milnor K-groups

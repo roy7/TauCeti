@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
-public import TauCeti.MeasureTheory.Measure.NullMeasurable
+import TauCeti.MeasureTheory.Measure.NullMeasurable
 
 /-!
 # Mod-zero isomorphisms of completed measures

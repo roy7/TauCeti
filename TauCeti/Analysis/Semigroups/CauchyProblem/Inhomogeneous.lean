@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
-public import TauCeti.Analysis.Semigroups.GrowthBound
+import TauCeti.Analysis.Semigroups.CauchyProblem.Uniqueness
+import TauCeti.Analysis.Semigroups.GrowthBound
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Analysis.Semigroups.CauchyProblem.Basic
 
 /-!
 # The inhomogeneous abstract Cauchy problem

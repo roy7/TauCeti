@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
-public import TauCeti.Analysis.SpecialFunctions.Jacobi.Trigonometric
+import TauCeti.Analysis.SpecialFunctions.Jacobi.Trigonometric
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.RingTheory.Polynomial.Jacobi.Derivative
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # Jacobi and Legendre forms of Wigner's small `d`-functions

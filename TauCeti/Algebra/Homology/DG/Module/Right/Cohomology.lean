@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Homology.DG.Algebra.Cohomology
 public import TauCeti.Algebra.Homology.DG.Module.Right.Defs
 public import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.Algebra.GradedFunLike
+public import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # The cohomology of a differential graded right module

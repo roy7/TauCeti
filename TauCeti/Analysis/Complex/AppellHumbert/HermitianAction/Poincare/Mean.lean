@@ -16,6 +16,8 @@ import TauCeti.Analysis.SpecialFunctions.Gaussian.Accretive.Integrable
 import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum.QuadraticExp
 import TauCeti.MeasureTheory.Integral.AddChar
 import TauCeti.MeasureTheory.Measure.Haar.Quotient
+import TauCeti.Analysis.SpecialFunctions.Gaussian.Accretive.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Evaluation of the Poincaré-kernel torus mean

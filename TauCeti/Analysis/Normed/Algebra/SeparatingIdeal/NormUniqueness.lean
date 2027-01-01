@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Unbundled.AlgebraNorm
-public import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Semisimple
+import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Semisimple
+public import TauCeti.RingTheory.Jacobson.NonUnital
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.Normed.Operator.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Uniqueness of the complete norm on a semisimple Banach algebra

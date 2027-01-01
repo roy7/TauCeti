@@ -10,6 +10,14 @@ public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Places
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Trace
 public import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Trace.MayerVietoris
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.ProjectiveLine
+import TauCeti.FieldTheory.FunctionField.Differential.Residue
+public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Residue normalization on the projective line

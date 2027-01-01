@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Matrix
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
+import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Matrix
+import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
 import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
 import TauCeti.Algebra.Lie.CartanInvolution.Matrix
@@ -19,6 +19,10 @@ import TauCeti.LinearAlgebra.Matrix.Trace.Positive
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # Self-adjoint linear groups

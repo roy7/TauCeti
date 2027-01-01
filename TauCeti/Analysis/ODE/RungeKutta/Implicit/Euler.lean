@@ -9,11 +9,13 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Analysis.ODE.Basic
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Analysis.ODE.OneStep.Basic
-public import TauCeti.Analysis.ODE.RungeKutta.Solvability
+import TauCeti.Analysis.ODE.RungeKutta.Solvability
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
 import TauCeti.Analysis.ODE.Gronwall.Discrete
 import Mathlib.Tactic.Module
+public import TauCeti.Analysis.ODE.RungeKutta.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # The implicit Euler method

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.ApplyProdMk
+import TauCeti.Topology.ContinuousMap.ApplyProdMk
 public import TauCeti.Topology.Homotopy.Lifting.Basic
 
 /-!

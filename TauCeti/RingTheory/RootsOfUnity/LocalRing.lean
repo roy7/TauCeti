@@ -8,9 +8,9 @@ module
 public import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.GroupTheory.OrderOfElement
-import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 import TauCeti.RingTheory.LocalRing.ResidueField.Polynomial
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 

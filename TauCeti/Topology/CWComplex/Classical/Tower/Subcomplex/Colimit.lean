@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
-public import TauCeti.Topology.CWComplex.Classical.Normal
-public import TauCeti.Topology.CWComplex.Classical.Quotient
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.Topology.CWComplex.Classical.Normal
+import TauCeti.Topology.CWComplex.Classical.Quotient
 public import TauCeti.Topology.CWComplex.Classical.RelativeCWComplex
 public import TauCeti.Topology.CWComplex.Classical.Tower.Subcomplex.Basic
 import TauCeti.Topology.CWComplex.Classical.Image

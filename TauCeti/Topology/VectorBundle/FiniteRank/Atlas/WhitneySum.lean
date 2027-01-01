@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
 public import Mathlib.Topology.FiberBundle.Constructions
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Whitney sums of variable-rank bundle atlases as fibrewise products

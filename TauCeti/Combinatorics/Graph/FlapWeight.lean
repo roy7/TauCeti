@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Delete
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Flap
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Combinatorics.SimpleGraph.BalancedSeparator.Separation
+public import Mathlib.Combinatorics.Graph.Delete
+public import Mathlib.Combinatorics.Graph.Simple
 
 /-!
 # Weights of the components left by a vertex set of a multigraph

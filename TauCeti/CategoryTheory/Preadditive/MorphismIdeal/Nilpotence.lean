@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Generator.Preadditive
 public import Mathlib.RingTheory.Artinian.Defs
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Mul
 import Mathlib.RingTheory.Artinian.Module
 

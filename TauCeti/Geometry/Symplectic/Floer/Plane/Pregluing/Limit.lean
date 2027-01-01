@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Convergence
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Surjectivity
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Surjectivity
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.ThinNeck
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # PSS planes converging to a broken PSS plane are glued solutions

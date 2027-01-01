@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.RingHom.StandardSmooth
-public import TauCeti.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.Unramified.Section.Basic
+import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.Unramified.Section.Basic
 
 import TauCeti.RingTheory.Etale.Coordinates
 import TauCeti.RingTheory.Flat.NonZeroDivisors
@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.RingTheory.RingHom.Etale
+public import Mathlib.RingTheory.MvPolynomial.Ideal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sections of smooth algebras

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Jacobi.Recurrence
+import TauCeti.RingTheory.Polynomial.Jacobi.Recurrence
 public import TauCeti.RingTheory.Polynomial.ThreeTermRecurrence
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # The monic three-term recurrence of the Jacobi polynomials

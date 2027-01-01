@@ -7,10 +7,10 @@ module
 
 -- The classification of the conjugacy classes of `GL₂` by trace and determinant is what every
 -- normal form below is checked against.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Classes
 -- `Matrix.GeneralLinearGroup.diagonal` is the split semisimple normal form and occurs in the
 -- statements below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.jordanGL` is the non-semisimple normal form and occurs in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 -- `TauCeti.GL2NonSplitTorusHom` is the elliptic normal form and occurs in the statements below.

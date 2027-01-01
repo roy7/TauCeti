@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.ComplexManifold
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
-public import TauCeti.Geometry.Lie.RestrictScalars
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
+import TauCeti.Geometry.Lie.RestrictScalars
 public import TauCeti.Geometry.Manifold.Algebra.TypeTags
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.AdditionLaw.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Complex elliptic curves are complex Lie groups

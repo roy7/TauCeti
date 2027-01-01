@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.ExchangeData.CentralCoefficients
-public import TauCeti.Algebra.Cluster.BasedChart.CentralCoefficients
+import TauCeti.Algebra.Cluster.BasedChart.CentralCoefficients
 public import TauCeti.Algebra.Cluster.Seed.Exchange
 
 /-!

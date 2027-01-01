@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.MovingEnds
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Plumbing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Plumbing
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Segment
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The almost complex structures of the associativity family in a manifold

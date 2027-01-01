@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import Mathlib.LinearAlgebra.Dimension.Basic
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.Ideal.Operations
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The pairing filtration of a bilinear form

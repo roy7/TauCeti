@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Cone.FaceLocalization
-public import TauCeti.Geometry.Toric.Algebraic.Regular
+import TauCeti.Geometry.Toric.Algebraic.Regular
 import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
 public import Mathlib.CategoryTheory.LocallyDirected
 import Mathlib.Topology.Category.TopCat.Basic

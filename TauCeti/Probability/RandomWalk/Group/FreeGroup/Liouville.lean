@@ -11,6 +11,7 @@ public import TauCeti.Probability.MarkovChain.RandomWalk
 public import TauCeti.Probability.RandomWalk.Group.FreeGroup.Speed
 import TauCeti.Probability.RandomWalk.Group.Irreducible
 import TauCeti.Probability.RandomWalk.Group.KarlssonLedrappier
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The simple random walk on a free group has nonconstant bounded harmonic functions

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Graded.Resolution
+import TauCeti.CategoryTheory.Exact.Graded.Resolution
 public import TauCeti.CategoryTheory.Exact.Resolution.Comparison
 public import TauCeti.CategoryTheory.Exact.Resolution.Horseshoe
+public import TauCeti.CategoryTheory.Exact.Graded.Basic
 
 /-!
 # Projectives and projective resolutions in a graded exact category

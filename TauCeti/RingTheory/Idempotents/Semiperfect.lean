@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Corner.Local
-public import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
 public import TauCeti.RingTheory.Jacobson.Semiperfect
-public import TauCeti.RingTheory.Idempotents.Projective
-public import TauCeti.Algebra.Module.Projective.Local
-public import TauCeti.RingTheory.Idempotents.Conjugate
-public import TauCeti.Algebra.Group.Idempotent
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Algebra.Module.Projective.Local
+import TauCeti.RingTheory.Idempotents.Conjugate
+import TauCeti.Algebra.Group.Idempotent
 
 import TauCeti.RingTheory.Idempotents.Product
+import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Semiperfect rings and local idempotents

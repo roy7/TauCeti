@@ -10,6 +10,7 @@ public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
 import TauCeti.AlgebraicTopology.Homotopy.Freudenthal
 import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
 import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Suspension
 
 /-!
 # The Freudenthal suspension theorem for spheres

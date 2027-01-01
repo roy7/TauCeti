@@ -14,6 +14,8 @@ import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.LpSeminorm.IntervalIndicator
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Duhamel
 import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Quadratic Duhamel equations in `L^q` in time

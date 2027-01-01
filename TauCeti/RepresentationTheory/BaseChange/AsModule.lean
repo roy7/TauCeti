@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
 public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import TauCeti.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The action of the group algebra under base change

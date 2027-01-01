@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Projection
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.L2
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The identity of `L²([0, 1])` is not Hilbert–Schmidt

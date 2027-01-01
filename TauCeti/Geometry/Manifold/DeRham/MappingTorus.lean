@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.AddCircle
-public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Iterate
+import TauCeti.Geometry.Manifold.DeRham.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Iterate
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
 import TauCeti.Dynamics.PeriodicPts.Finite
+public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The time period homomorphism of a mapping torus

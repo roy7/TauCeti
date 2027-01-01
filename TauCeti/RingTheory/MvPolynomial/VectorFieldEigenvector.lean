@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Eigenvectors of linear vector fields and their zeros

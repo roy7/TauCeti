@@ -12,8 +12,8 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.ExteriorPower.HodgeStar
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
-public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
-public import TauCeti.LinearAlgebra.Trace.Idempotent
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.LinearAlgebra.Trace.Idempotent
 -- Private: `stdOrthonormalBasis`, `InnerProductSpace.ext_inner_right_basis`,
 -- `Module.Basis.topVector_eq_ιMulti` and the exterior-algebra contraction lemmas in
 -- `TauCeti.ExteriorAlgebra` are used only inside proofs.

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.NaturalExtension.HistoryLaw
+import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
 
 /-!
 # The universal property of the natural extension

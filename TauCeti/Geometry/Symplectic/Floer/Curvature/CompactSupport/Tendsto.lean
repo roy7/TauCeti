@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
+import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
 
 /-!
 # Convergence of the integrated curvature of Hamiltonian data

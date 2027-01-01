@@ -7,10 +7,20 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import Mathlib.LinearAlgebra.Quotient.Basic
-public import TauCeti.AlgebraicGeometry.IntersectionNumber.Weight.Matrix
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Picard
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Weight.Matrix
+import TauCeti.AlgebraicGeometry.SpecialFiber.Picard
 import Mathlib.Algebra.Order.Field.Rat
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Matrix
+import TauCeti.AlgebraicGeometry.SpecialFiber.LinearEquivalence
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Vertical
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+public import TauCeti.AlgebraicGeometry.SpecialFiber.Weight
+import TauCeti.AlgebraicGeometry.IntersectionNumber.FieldTower
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line-bundle specialization on regular models

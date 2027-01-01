@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 
 /-!
 # Pullback of finitely presented sheaves

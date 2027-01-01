@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Product
 public import TauCeti.Algebra.Coalgebra.Comodule.TwistedCharacter
 public import Mathlib.LinearAlgebra.Trace
 import TauCeti.LinearAlgebra.Charpoly.Dual
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import TauCeti.Algebra.Coalgebra.Comodule.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
 
 /-!
 # Characters and characteristic polynomials of comodules

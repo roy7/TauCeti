@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Joint
+import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Joint
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.DefectCochain.Basic
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Obstruction
-public import TauCeti.Geometry.ScatteringDiagram.Path.Pairing
+import TauCeti.Geometry.ScatteringDiagram.Path.Pairing
 import TauCeti.Combinatorics.Quiver.Path.Weight
 import TauCeti.Combinatorics.Quiver.Vertices
 import TauCeti.Geometry.Convex.PolyhedralCochain.Complex
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.SingleCrossing
 import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Coboundary
 
 /-!
 # The coboundary of the chamber-defect cochain

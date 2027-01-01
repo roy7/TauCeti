@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
 
 /-!
 # Evaluations of central sections are determined locally

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PerfectPairing.GradedTrilinearProduct
+import TauCeti.LinearAlgebra.PerfectPairing.GradedTrilinearProduct
 public import TauCeti.RingTheory.NovikovSeries.Convolution
 public import TauCeti.RingTheory.NovikovSeries.Grading
+public import TauCeti.LinearAlgebra.PerfectPairing.TrilinearProduct
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The product of a Novikov series of trilinear forms

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.STFT.PhaseSpace
-public import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.LpSpace
 public import TauCeti.Geometry.Symplectic.Standard.L2
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+public import Mathlib.Analysis.Fourier.LpSpace
 
 /-!
 # The symplectic Fourier transform

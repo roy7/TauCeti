@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Tactic.TypeStar
 import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local biholomorphisms of Riemann surfaces

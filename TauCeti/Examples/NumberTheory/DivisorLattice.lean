@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DivisorLattice.Maximal
+import TauCeti.NumberTheory.DivisorLattice.Maximal
 
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Simproc.Factors

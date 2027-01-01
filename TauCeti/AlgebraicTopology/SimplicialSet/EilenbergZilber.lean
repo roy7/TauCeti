@@ -8,6 +8,11 @@ module
 public import Mathlib.Algebra.Homology.Homotopy
 public import TauCeti.AlgebraicTopology.SimplicialSet.AlexanderWhitney.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Shuffle
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Pairing
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 
 /-!
 # The Eilenberg–Zilber theorem

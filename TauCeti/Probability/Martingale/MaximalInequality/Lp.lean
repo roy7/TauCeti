@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.PartialSups
-public import TauCeti.Probability.Martingale.MaximalInequality.Event
+import TauCeti.Probability.Martingale.MaximalInequality.Event
 import Mathlib.Analysis.Normed.Order.Lattice
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
@@ -14,6 +14,11 @@ import TauCeti.MeasureTheory.Function.Lp.Order
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.Lebesgue.Superlevel
 import TauCeti.Order.Filter.PosPart
+import TauCeti.Probability.Martingale.MaximalInequality.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
+import TauCeti.Probability.Martingale.Basic
+import TauCeti.Basic.ENNReal.Real
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Doob's event-refined `Lᵖ` and strong `Lᵖ` maximal inequalities

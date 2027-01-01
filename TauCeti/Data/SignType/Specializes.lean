@@ -10,7 +10,8 @@ public import Mathlib.Algebra.Notation.Support
 public import Mathlib.Data.Finset.Piecewise
 public import Mathlib.Data.Fintype.Defs
 public import Mathlib.Order.Preorder.Chain
-public import TauCeti.Data.Finset.Chain
+import TauCeti.Data.Finset.Chain
+public import Mathlib.Data.Finset.Card
 
 /-!
 # Specialization of sign vectors

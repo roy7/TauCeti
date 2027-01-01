@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Data.Fintype.Sets
 public import Mathlib.Data.Set.Card
-public import TauCeti.Combinatorics.Graph.Connectivity.Component
+import TauCeti.Combinatorics.Graph.Connectivity.Component
 public import TauCeti.Combinatorics.Graph.Connectivity.ConnectedFamily
-public import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
+import TauCeti.Combinatorics.Graph.Connectivity.EdgeCut.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import TauCeti.Combinatorics.Graph.Incidence.Basic
+public import Mathlib.Combinatorics.Graph.Connected.EdgeCut
 
 /-!
 # Labelled partitions of a multigraph

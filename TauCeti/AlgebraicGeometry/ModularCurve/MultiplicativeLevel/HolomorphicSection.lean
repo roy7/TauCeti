@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.ScalarExtension
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.AuxiliaryLevel
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.ScalarExtension
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.AuxiliaryLevel
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.FormComparison
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.Data.Nat.Cast.IsUnit
 import TauCeti.LinearAlgebra.LinearEquiv.Range
+public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.Basic
 
 /-!
 # Arithmetic modular forms as sections over `Y_μ(N)`

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Complex
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Glue
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Subcomplex
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Complex
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Glue
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Subcomplex
 
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Rectification
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
 
 /-!
 # Making an embedded complex rectilinear in a chart of a manifold

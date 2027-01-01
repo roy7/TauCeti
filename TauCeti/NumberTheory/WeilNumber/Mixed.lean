@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Charpoly.Inverse
 import TauCeti.LinearAlgebra.Charpoly.Pi
 import TauCeti.LinearAlgebra.Charpoly.Quotient
 import TauCeti.Data.Multiset.Bind
+import TauCeti.LinearAlgebra.Charpoly.TensorProduct
+import TauCeti.LinearAlgebra.Charpoly.Roots
 
 /-!
 # Mixed endomorphisms and their weight multisets

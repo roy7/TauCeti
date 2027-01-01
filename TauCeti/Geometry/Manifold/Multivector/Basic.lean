@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Alternating
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.DoubleDual
+import TauCeti.Geometry.Manifold.VectorBundle.Section.DoubleDual
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree

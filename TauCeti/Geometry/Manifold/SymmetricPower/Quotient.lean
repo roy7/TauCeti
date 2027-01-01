@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.IsManifold.Pi
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 public import TauCeti.Topology.Sym.Incidence
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Analytic
@@ -21,6 +21,8 @@ import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Topology.Sym.Basic
 import TauCeti.Topology.Constructions.Pi
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The quotient map onto the symmetric power of a complex curve

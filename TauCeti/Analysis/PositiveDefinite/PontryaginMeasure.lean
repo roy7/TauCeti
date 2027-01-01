@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.AdditiveCharacter
+import TauCeti.Analysis.PositiveDefinite.AdditiveCharacter
 public import TauCeti.Analysis.Fourier.Pontryagin.Measure
+import TauCeti.Analysis.Fourier.Pontryagin.DualEval
+public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Positive-definite transforms of measures on a Pontryagin dual

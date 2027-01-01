@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unipotent.MaxDimension
-public import TauCeti.Geometry.Lie.Subgroup.Unipotent.ConjugateLimit
+import TauCeti.Geometry.Lie.Subgroup.Unipotent.ConjugateLimit
 public import TauCeti.Topology.Algebra.Group.Generation.Flows
 import TauCeti.Geometry.Lie.Subgroup.Unipotent.Containment
 import TauCeti.GroupTheory.Subgroup.OneParameterRange
 import TauCeti.RingTheory.Nilpotent.Units
+import TauCeti.Topology.Algebra.Algebra.Nilpotent
+public import TauCeti.Topology.Algebra.Group.Subgroup.InnerLimit
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Conjugates of unipotent subgroups of maximum Lie dimension

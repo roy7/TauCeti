@@ -8,8 +8,9 @@ module
 public import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Basic
 public import TauCeti.CategoryTheory.Semisimple.EndRing
-public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Monoid
+import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Monoid
+public import TauCeti.CategoryTheory.Simple.Classes
 
 /-!
 # The model category of F-symbols over a field is abelian

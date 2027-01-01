@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Pinning.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Base change of the standard general-linear pinning

@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
-public import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
+import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
 import TauCeti.LinearAlgebra.Contraction
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import TauCeti.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Dual comodules and point representations

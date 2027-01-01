@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
 public import TauCeti.Algebra.TypeAHeckeAlgebra.BaseChange
+import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Word reversal and the Hecke involution

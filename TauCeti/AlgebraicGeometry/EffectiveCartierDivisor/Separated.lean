@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.Diagonal
+import TauCeti.AlgebraicGeometry.Morphisms.Separated.Representable
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
 
 /-!
 # Closed diagonals of relative divisor functors

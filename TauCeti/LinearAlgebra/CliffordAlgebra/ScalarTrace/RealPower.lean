@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.LeftMulMatrixRpow
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Adjoint
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Adjoint
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Real powers of the positive-form norm `g† g`

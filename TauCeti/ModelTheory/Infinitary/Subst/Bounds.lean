@@ -8,6 +8,7 @@ module
 public import TauCeti.ModelTheory.Infinitary.Symbols
 public import TauCeti.ModelTheory.Term.Substitution
 import TauCeti.ModelTheory.Semantics
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Substitution for bound positions of infinitary formulas

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Involution
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
 import TauCeti.Data.ZMod.Two
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The even and the odd part of a representation of `SL₂`

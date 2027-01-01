@@ -8,11 +8,11 @@ module
 public import Mathlib.RingTheory.Flat.Rank
 public import Mathlib.RingTheory.PicardGroup
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.ScalarChange
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RingTheory.Idempotents.Product
-public import TauCeti.RingTheory.Idempotents.Projective
-public import TauCeti.Topology.LocallyConstant.ClopenRingHom
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Idempotents.Product
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Topology.LocallyConstant.ClopenRingHom
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
 import TauCeti.RingTheory.Idempotents.BalancedExtension
 import TauCeti.RingTheory.PicardGroup.RankOne
@@ -20,6 +20,9 @@ import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 import TauCeti.RingTheory.Spectrum.Prime.Idempotent
 import TauCeti.Topology.LocallyConstant.Algebra
 import TauCeti.Topology.LocallyConstant.CharFn
+import TauCeti.RingTheory.Idempotents.Quotient.Principal
+public import TauCeti.Topology.LocallyConstant.Fiber
+public import Mathlib.Topology.LocallyConstant.Algebra
 
 /-!
 # The locally constant rank on projective `K₀` and its section

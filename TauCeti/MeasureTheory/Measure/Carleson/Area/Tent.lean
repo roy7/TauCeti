@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.Carleson.Area.Functional
 public import TauCeti.MeasureTheory.Measure.Carleson.Tent
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Functions supported in a tent

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 import TauCeti.Geometry.Lie.InvariantVectorField.Deriv
 import TauCeti.Geometry.Lie.InvariantVectorField.Frame
 import TauCeti.Geometry.Manifold.VectorField.Frame.ParametricIntegral
+public import Mathlib.Geometry.Manifold.GroupLieAlgebra
 
 /-!
 # Invariant differentiation under the integral sign

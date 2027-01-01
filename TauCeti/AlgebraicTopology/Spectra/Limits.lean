@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Spectra.SymmetricSpectrum
-public import TauCeti.CategoryTheory.Monoidal.Mod.Limits
+import TauCeti.CategoryTheory.Monoidal.Mod.Limits
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Limits of symmetric spectra

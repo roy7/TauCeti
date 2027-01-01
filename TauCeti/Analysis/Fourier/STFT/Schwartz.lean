@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.STFT.Wigner
-public import TauCeti.Analysis.Distribution.SchwartzSpace.PartialFourier
+import TauCeti.Analysis.Distribution.SchwartzSpace.PartialFourier
 import TauCeti.Analysis.Distribution.SchwartzSpace.Prod
 import TauCeti.Topology.Algebra.Module.Equiv.Prod
 import Mathlib.Tactic.Module
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Schwartz time-frequency distributions

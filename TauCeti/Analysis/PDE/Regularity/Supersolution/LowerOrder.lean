@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Caccioppoli.Power
+import TauCeti.Analysis.PDE.Caccioppoli.Power
 import TauCeti.Analysis.PDE.Regularity.ReverseHolder
 import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.MeasureTheory.Function.Lp.TendstoExponentTop
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import Mathlib.Analysis.SpecificLimits.Normed
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moser's lower bound for positive supersolutions with lower-order terms

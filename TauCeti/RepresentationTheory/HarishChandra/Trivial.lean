@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
+import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
 public import TauCeti.RepresentationTheory.HarishChandra.Basic
+public import TauCeti.GroupTheory.AlmostConjugate
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Harish-Chandra induction of the trivial representation

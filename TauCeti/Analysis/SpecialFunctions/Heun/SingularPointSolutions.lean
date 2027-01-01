@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Heun.LocalSolution
-public import TauCeti.Analysis.SpecialFunctions.Heun.Moebius
+import TauCeti.Analysis.SpecialFunctions.Heun.Moebius
 import TauCeti.Analysis.SpecialFunctions.Heun.FHomotopic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # Local solutions of Heun's equation at its singular points

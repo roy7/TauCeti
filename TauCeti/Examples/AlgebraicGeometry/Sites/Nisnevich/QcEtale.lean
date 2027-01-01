@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.QcEtale.Sheaf
-public import TauCeti.RingTheory.Etale.Field
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.Sites.Nisnevich.QcEtale.Sheaf
+import TauCeti.RingTheory.Etale.Field
 
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.QcEtale
+import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # Checks for the quasi-compact small Nisnevich site

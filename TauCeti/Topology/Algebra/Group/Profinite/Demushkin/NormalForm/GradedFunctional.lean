@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Span
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Kernel.Span
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Prescription
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Prescription
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ExponentSumKernel
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.GradedClass
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The graded functionals of the orientation cut out the image of `δ` in `gr(X)`

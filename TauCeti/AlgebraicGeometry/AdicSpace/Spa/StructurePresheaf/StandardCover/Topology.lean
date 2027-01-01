@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.FiniteTopology
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.OpenEmbedding
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Units
 import TauCeti.RingTheory.Huber.LocalizationTopology.Basic
 import TauCeti.Topology.Homeomorph.Inducing
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.IsSheafFor
+import TauCeti.Topology.Category.TopCommRingCat.Sheaf
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuous gluing for standard rational covers

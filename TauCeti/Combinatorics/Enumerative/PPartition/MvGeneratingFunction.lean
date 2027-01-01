@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.MvPowerSeries.Inverse
 public import TauCeti.Combinatorics.Enumerative.LinearExtension.Basic
 public import TauCeti.Combinatorics.Enumerative.PPartition
-public import TauCeti.RingTheory.MvPowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.Combinatorics.Enumerative.PPartition.Cone
 import TauCeti.RingTheory.MvPowerSeries.Inverse
 

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.UnitaryModel
-public import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
-public import TauCeti.Topology.VectorBundle.ContinuousSection.Action
-public import TauCeti.Topology.VectorBundle.Riemannian.Adjoint
+import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.Topology.VectorBundle.ContinuousSection.Action
+import TauCeti.Topology.VectorBundle.Riemannian.Adjoint
 import Mathlib.Topology.VectorBundle.FiniteDimensional
+public import TauCeti.Topology.VectorBundle.IsometricAction
+public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Equivariant embeddings of vector bundles into trivial bundles

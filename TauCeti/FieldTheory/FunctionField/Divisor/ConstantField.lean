@@ -8,6 +8,7 @@ module
 public import TauCeti.FieldTheory.FunctionField.Divisor.Basic
 -- Proof-only: the degree of a place is divisible by the degree of the constant field.
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantField
 
 /-!
 # Divisors of degree one and the constant field

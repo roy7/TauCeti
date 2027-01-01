@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
-public import TauCeti.Geometry.Symplectic.Hamiltonian.OrbitRotation
+import TauCeti.Geometry.Symplectic.Hamiltonian.OrbitRotation
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Translation
 import TauCeti.MeasureTheory.Integral.Lebesgue.ReProdIm
 

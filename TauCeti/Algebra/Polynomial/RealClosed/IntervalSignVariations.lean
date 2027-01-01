@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Coeff.IntervalSignVariations
-public import TauCeti.Algebra.Polynomial.RealClosed.RuleOfSigns
+import TauCeti.Algebra.Polynomial.RealClosed.RuleOfSigns
 import TauCeti.Data.Multiset.Filter
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # Descartes' rule of signs on an interval over a real closed field
 

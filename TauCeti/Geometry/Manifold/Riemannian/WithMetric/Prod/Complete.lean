@@ -5,11 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.InnerProductSpace
 import Mathlib.Topology.MetricSpace.Antilipschitz
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completeness of Riemannian products

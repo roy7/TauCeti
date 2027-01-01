@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.GaussNorm
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+import TauCeti.RingTheory.MvPowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
+public import Mathlib.RingTheory.MvPowerSeries.GaussNorm
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integrality of the exponential of a multivariate power series

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Int.ModEq
-public import TauCeti.NumberTheory.NumberField.Index.DedekindCriterion
-public import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.DedekindCriterion
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
 import TauCeti.NumberTheory.NumberField.Minpoly
 import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import TauCeti.NumberTheory.NumberField.Index.Basic
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 
 /-!
 # Rings of integers of pure cubic fields

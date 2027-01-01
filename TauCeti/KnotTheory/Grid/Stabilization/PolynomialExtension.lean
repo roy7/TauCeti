@@ -10,6 +10,9 @@ public import Mathlib.LinearAlgebra.DirectSum.Finsupp
 public import TauCeti.Algebra.Homology.PolynomialExtension
 public import TauCeti.Algebra.MvPolynomial.Equiv
 public import TauCeti.KnotTheory.Grid.Stabilization.Cone
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The center complex of a stabilized grid is a polynomial extension

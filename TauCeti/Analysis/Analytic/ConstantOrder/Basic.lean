@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Calculus.FDeriv.Analytic
-public import TauCeti.Analysis.Analytic.Constructions
-public import TauCeti.Analysis.Analytic.IntervalIntegral
+import TauCeti.Analysis.Analytic.Constructions
+import TauCeti.Analysis.Analytic.IntervalIntegral
 import TauCeti.Analysis.Analytic.Hadamard
 import TauCeti.Analysis.Analytic.Order
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Constant order of vanishing in a distinguished variable

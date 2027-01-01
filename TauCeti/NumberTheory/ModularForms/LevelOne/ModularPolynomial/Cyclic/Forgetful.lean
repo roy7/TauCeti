@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Data
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Data
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.GeneratorForget
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Coarse
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Coarse
 public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.AlgebraicGeometry.Morphisms.Epi
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.OpenProjection
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Families
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 
 /-!
 # Forgetting a cyclic subgroup over the j-line

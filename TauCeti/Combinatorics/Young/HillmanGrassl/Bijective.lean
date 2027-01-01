@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Young.HillmanGrassl.Inverse
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.ReversePlanePartition
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Hillman–Grassl correspondence

@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.Graded.Hom
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Lie.Graded.Hom
+import TauCeti.Algebra.DirectSum.Internal
+public import Mathlib.Algebra.Lie.Graded
 
 /-!
 # Gradings on homogeneous Lie subalgebras

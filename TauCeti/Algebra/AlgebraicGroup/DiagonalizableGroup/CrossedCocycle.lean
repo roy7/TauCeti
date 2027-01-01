@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Automorphism
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Topology
-public import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.GroupTheory.CrossedCocycle.Continuous
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
 
 /-!
 # Continuous crossed cocycles with values in a diagonalizable group

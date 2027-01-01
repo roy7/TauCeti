@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
 import TauCeti.Analysis.Matrix.Eigenvalues.Kernel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Energy minimization for the Laplacian of a graph

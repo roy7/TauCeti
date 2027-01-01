@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.MaximalOrbit
+import TauCeti.Dynamics.Billiard.ConvexTable.MaximalOrbit
 import Mathlib.Algebra.AddConstMap.Basic
 import Mathlib.Analysis.Convex.SpecificFunctions.Deriv
 import TauCeti.Examples.Dynamics.Billiard.ConvexTable.ChordLength
+public import TauCeti.Dynamics.Billiard.ConvexTable.Perimeter
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periodic configurations: checks

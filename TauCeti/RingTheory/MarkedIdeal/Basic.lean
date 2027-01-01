@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Basic
 public import TauCeti.RingTheory.Ideal.Order.Basic
-public import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
+import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Marked ideals on a commutative ring

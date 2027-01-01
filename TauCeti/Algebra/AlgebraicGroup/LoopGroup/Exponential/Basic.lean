@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Nilpotent
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Nilpotent
 public import TauCeti.RingTheory.PowerSeries.Ideal
 import TauCeti.Algebra.Coalgebra.Convolution.PowerSeries
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Congruence
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+import TauCeti.Algebra.Coalgebra.Convolution.Scalar
+import TauCeti.Algebra.Coalgebra.Convolution.Ideal
+public import TauCeti.RingTheory.Nilpotent.Log
 
 /-!
 # The exponential of the congruence subgroups of the positive loop group

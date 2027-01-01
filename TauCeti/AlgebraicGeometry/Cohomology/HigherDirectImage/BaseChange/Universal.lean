@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Comp
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Zero
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Higher direct images whose formation commutes with every base change

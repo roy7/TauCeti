@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Skeleton
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Skeleton
 public import TauCeti.Topology.CWComplex.Classical.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Skeleton
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
 
 /-!
 # Simplicial realizations are cellular

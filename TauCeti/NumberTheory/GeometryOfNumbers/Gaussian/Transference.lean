@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.QuadraticBound
 import TauCeti.NumberTheory.GeometryOfNumbers.Gaussian.Characteristic
 import TauCeti.NumberTheory.GeometryOfNumbers.PlanarTransference
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Banaszczyk's transference theorem

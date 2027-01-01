@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
+import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.Global.RayClass.ClassNumber
 import Mathlib.RingTheory.IntegralDomain
 import TauCeti.NumberTheory.NumberField.Embeddings
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Relative Galois groups, degrees, and norms in ray class field towers

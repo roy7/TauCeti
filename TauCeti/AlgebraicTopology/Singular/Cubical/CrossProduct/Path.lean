@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
+public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
 
 /-!
 # The boundary of the cubical cross product with a path

@@ -10,6 +10,11 @@ public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Trivializa
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translates of the locus of effective classes to degree zero

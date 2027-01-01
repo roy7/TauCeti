@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Count
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Independence
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Count
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Independence
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Normalized
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
-import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Subspace
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The weight-one Eisenstein subspace with fixed nebentypus

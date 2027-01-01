@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint
 public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Diagram
 public import TauCeti.LowDimTopology.Heegaard.Stabilization
-public import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The stable hat invariant of a multipointed Heegaard diagram

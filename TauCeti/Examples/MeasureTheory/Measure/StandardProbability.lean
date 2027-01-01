@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.UniformOn
 public import TauCeti.MeasureTheory.Measure.AtomMixture
 public import TauCeti.MeasureTheory.Measure.StandardProbability
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Worked examples: standard probability spaces

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveDimension
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ForgetGrading
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ForgetGrading
 import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Specialization
 import TauCeti.RepresentationTheory.Quiver.PathAlgebra.StandardResolution
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ForgetGrading
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolving
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Cartan maps of a path algebra and forgetting grading on projective `K₀`

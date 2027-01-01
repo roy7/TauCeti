@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
 import TauCeti.RingTheory.NovikovSeries.OrbitZeta.FixedPoint
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+public import Mathlib.RingTheory.PowerSeries.Exp
 
 /-!
 # The orbit zeta function of a mapping torus as a sum over fixed points

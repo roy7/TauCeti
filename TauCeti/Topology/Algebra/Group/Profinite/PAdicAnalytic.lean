@@ -8,6 +8,24 @@ module
 public import TauCeti.Topology.Algebra.Group.Profinite.Frattini
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.MaximalSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentral.Powerful
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Topology.NoetherianSpace
 
 /-!
 # Compact `p`-adic analytic groups

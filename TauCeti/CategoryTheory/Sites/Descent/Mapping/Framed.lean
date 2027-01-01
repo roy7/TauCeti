@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Aut.Torsor
-public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
+import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
+import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.Point
 public import TauCeti.CategoryTheory.Sites.Descent.Mapping.Basic
 import TauCeti.CategoryTheory.Aut.Conjugation

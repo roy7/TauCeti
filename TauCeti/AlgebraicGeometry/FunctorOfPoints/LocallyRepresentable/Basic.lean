@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Subfunctor
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.Subcanonical
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.Subcanonical
 import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Subfunctor.Image
+public import Mathlib.CategoryTheory.Sites.Canonical
 
 /-!
 # FOP schemes: locally representable functors

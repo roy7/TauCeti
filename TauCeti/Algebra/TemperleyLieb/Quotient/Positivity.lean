@@ -9,6 +9,7 @@ public import TauCeti.Algebra.TemperleyLieb.Positivity
 public import TauCeti.Algebra.TemperleyLieb.TypeA
 import Mathlib.Analysis.Matrix.Order
 import TauCeti.Combinatorics.SimpleGraph.EndpointWalk.Harmonic
+import TauCeti.RingTheory.TraceFunctional.Positive
 /-! # Positive path traces and Jones quotients
 
 Over `ℂ` with self-adjoint weights `r : V → ℂ`, `pathAlgebraTrace` on `PathAlgebra ℂ G v₀ n` is a

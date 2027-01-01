@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EuclideanLin.ConjLin
+import TauCeti.Analysis.Matrix.EuclideanLin.ConjLin
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.QuantumGroups.FreeOrthogonal.Admissible
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Analysis.InnerProductSpace.Conjugation
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The antilinear map of a free orthogonal parameter

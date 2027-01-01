@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Algebra.Quaternion.BrauerClass
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
 public import TauCeti.NumberTheory.HilbertSymbol.Basic
 import TauCeti.Algebra.SymbolAlgebra.Quaternion
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.SymbolAlgebra
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
 
 /-!
 # Quaternion symbols in the cohomological Brauer group

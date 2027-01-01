@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.Circle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The invariant graphs of the circular table: checks

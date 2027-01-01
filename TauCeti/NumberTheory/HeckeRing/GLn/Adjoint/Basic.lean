@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Inv
-public import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
+import TauCeti.GroupTheory.DoubleCoset.Inv
+import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
+public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandTrick
+public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Adjoints of spherical Hecke operators over `ℂ`

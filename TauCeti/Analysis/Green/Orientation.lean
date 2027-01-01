@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Affine.Basic
+import TauCeti.Analysis.Green.Affine.Basic
 public import Mathlib.Analysis.InnerProductSpace.TwoDim
 public import TauCeti.Geometry.Manifold.Boundary.Orientation
 import Mathlib.Algebra.Module.Equiv.Basic
+public import TauCeti.Analysis.Green.Basic
+public import TauCeti.Analysis.Complex.Coordinates
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The outward-first planar orientation and flux

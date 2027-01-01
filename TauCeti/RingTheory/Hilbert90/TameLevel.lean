@@ -10,9 +10,9 @@ public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.Artinian.Ring
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
-public import TauCeti.Algebra.Ring.EqLocus
+import TauCeti.Algebra.Ring.EqLocus
 public import TauCeti.Algebra.Ring.Subring.EqLocus
-public import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.RingTheory.Ideal.Quotient.Operations
 import Mathlib.Algebra.Algebra.Subalgebra.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.GroupTheory.Index
@@ -25,6 +25,9 @@ import TauCeti.Algebra.BigOperators.Finset.Periodic
 -- `Matrix.GeneralLinearGroup.iterate_mul_map_eq_twistedNorm_mul_map`: iterates of `v ↦ c * σ(v)`.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.TwistedNorm
 import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert's Theorem 90 for `GL n` and units at a congruence level

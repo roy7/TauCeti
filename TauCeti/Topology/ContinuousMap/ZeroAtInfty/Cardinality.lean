@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
+import TauCeti.Analysis.Normed.Module.Bases.Orthonormal
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Cardinality invariance of nonarchimedean model spaces

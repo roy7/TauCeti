@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Calculus.ParametricIntervalIntegral
 public import Mathlib.Analysis.Fourier.AddCircle
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Analysis.Fourier.FourierCoeffOn
+import TauCeti.Analysis.Fourier.FourierCoeffOn
 public import TauCeti.Analysis.ODE.TrajectoryOperator.FourierMode
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Analysis.ODE.ScalarLinear.Vanishing
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Fourier modes of the operator `∂s + i ∂t - ν(s)` on the cylinder

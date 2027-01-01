@@ -8,9 +8,11 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Cartan.RootForm
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Corner
-public import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
-public import TauCeti.RingTheory.Morita.Corner.Exact
+import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
+import TauCeti.RingTheory.Morita.Corner.Exact
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic restriction of modules

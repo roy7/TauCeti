@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Pullback.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitization
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitization
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
 

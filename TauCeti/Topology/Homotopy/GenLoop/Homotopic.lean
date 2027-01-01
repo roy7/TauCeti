@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
-public import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Topology.Homotopy.Homotopic.With
 
 /-!
 # Homotopy of generalized loops is path connectedness

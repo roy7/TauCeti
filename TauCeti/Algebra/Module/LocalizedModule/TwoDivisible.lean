@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
-public import TauCeti.Algebra.Module.ZMod.TensorProduct
+import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
+import TauCeti.Algebra.Module.ZMod.TensorProduct
 import TauCeti.Algebra.Group.PowMonoidHom
+public import Mathlib.GroupTheory.MonoidLocalization.Away
+public import Mathlib.RingTheory.OreLocalization.Ring
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.LinearAlgebra.TensorProduct.Defs
 
 /-!
 # Uniquely two-divisible abelian groups

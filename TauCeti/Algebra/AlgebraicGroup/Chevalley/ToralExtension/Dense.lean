@@ -12,6 +12,7 @@ import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.ConstantMultiplication
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
 import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.OrderedProduct
 
 /-!
 # The big cell of a toral extension is schematically dense

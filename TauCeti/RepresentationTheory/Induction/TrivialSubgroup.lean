@@ -6,10 +6,12 @@ Authors: Claude
 module
 
 public import Mathlib.RepresentationTheory.FiniteIndex
-public import TauCeti.GroupTheory.Coset.Basic
-public import TauCeti.RepresentationTheory.Induction.Permutation
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 import TauCeti.Algebra.MonoidAlgebra.TensorProduct
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction and coinduction from the trivial subgroup

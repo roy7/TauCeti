@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Reduced
+import TauCeti.AlgebraicTopology.Singular.JordanBrouwer
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Reduced
 import TauCeti.AlgebraicTopology.Sphere.Zero
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.Connected.PathConnected
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Open covers of a twice-punctured sphere

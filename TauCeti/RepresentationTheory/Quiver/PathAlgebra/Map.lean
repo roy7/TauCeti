@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Quiver.Prefunctor
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
+import TauCeti.Combinatorics.Quiver.Path.Weight
 
 /-!
 # Path algebras are functorial in the quiver

@@ -7,11 +7,16 @@ module
 
 public import Mathlib.GroupTheory.ArchimedeanDensely
 public import Mathlib.RingTheory.Valuation.Basic
-public import TauCeti.Algebra.Order.Group.ConvexSubgroup.Basic
+import TauCeti.Algebra.Order.Group.ConvexSubgroup.Basic
 public import TauCeti.RingTheory.Valuation.CharacteristicGroup
 public import TauCeti.RingTheory.Valuation.RestrictToConvex
 import TauCeti.Algebra.Order.Hom.MonoidWithZero
 import TauCeti.RingTheory.Valuation.CofinalIdeal.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Microbial valuations

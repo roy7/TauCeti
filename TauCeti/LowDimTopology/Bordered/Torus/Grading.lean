@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.Grading.OneStrand
+import TauCeti.LowDimTopology.Bordered.Grading.OneStrand
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeA
 public import TauCeti.LowDimTopology.Bordered.Torus.TypeD
 import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Maslov
+public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Summand
+public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Gradings of the solid-torus modules over the torus algebra

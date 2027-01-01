@@ -10,6 +10,7 @@ import Mathlib.RingTheory.TensorProduct.IncludeLeftSubRight
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Universal.Marking
 import TauCeti.Data.Nat.Cast.IsUnit
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.FiniteType.PointSeparation
 
 /-!
 # Descent of arithmetic modular forms from an auxiliary level

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
-public import TauCeti.Geometry.Manifold.Orientation.Quotient
+import TauCeti.Geometry.Manifold.Orientation.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orientation of the flat torus

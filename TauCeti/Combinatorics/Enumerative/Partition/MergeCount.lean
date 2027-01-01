@@ -9,6 +9,11 @@ public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
 import Mathlib.GroupTheory.Perm.DomMulAct
 import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Merging the parts of a partition into those of another

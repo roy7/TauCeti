@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.GRH
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Quadratic
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Quadratic
 public import TauCeti.NumberTheory.LFunctions.Zeros.RiemannHypotheses
 import TauCeti.Algebra.Squarefree
 import TauCeti.Analysis.Meromorphic.Divisor
@@ -17,6 +17,12 @@ import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
 import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannHypothesis
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.NumberField.Discriminant.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+import Mathlib.Tactic.NormNum.NatFib
+import Mathlib.Tactic.NormNum.Prime
 
 /-!
 # The extended Riemann hypothesis for quadratic fields

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat
 public import TauCeti.Topology.Category.BasedTopologicalSpace.ReducedSuspension
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The reduced suspension functor on the pointed homotopy category

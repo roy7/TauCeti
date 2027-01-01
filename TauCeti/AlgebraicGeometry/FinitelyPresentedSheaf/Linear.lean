@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Linear
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.CategoryTheory.Linear.FullyFaithful
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linear category of finitely presented sheaves on a scheme over a ring

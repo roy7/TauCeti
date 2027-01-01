@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Category.Trace
 public import TauCeti.CategoryTheory.Dagger.Biproduct
 import TauCeti.Analysis.CStarAlgebra.Category.Standard.Biproduct
+import TauCeti.Analysis.CStarAlgebra.Category.Standard
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The canonical trace of a direct sum in a C*-tensor category

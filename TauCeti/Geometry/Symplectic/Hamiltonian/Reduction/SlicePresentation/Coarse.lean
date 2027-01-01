@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+public import TauCeti.Topology.CategoryTheory.InducedCategory
+import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.CategoryTheory.Action
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coarse space of the slice presentation of a locally free level

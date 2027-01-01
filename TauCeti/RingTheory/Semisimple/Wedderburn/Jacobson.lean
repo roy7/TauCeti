@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Semisimple.Wedderburn.Blocks
-public import TauCeti.RingTheory.Semisimple.Wedderburn.Split
+import TauCeti.RingTheory.Semisimple.Wedderburn.Blocks
+import TauCeti.RingTheory.Semisimple.Wedderburn.Split
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Jacobson.Semiprimary
 public import TauCeti.RingTheory.Jacobson.Semilocal
 import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
 import TauCeti.RingTheory.SimpleModule.Basic
+public import TauCeti.RingTheory.Semisimple.Wedderburn.Presentation
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Simple modules of a ring with semisimple radical quotient

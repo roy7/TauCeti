@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.FrobeniusDivisibility
+import TauCeti.NumberTheory.HeckeStacks.ADLV.FrobeniusDivisibility
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.MonomialLattice
 public import TauCeti.NumberTheory.NumericalSemigroup.ExtendedSemiModule
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # The lattices of an extended semi-module with given chart coordinates

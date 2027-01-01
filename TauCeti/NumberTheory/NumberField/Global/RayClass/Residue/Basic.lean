@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
 public import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Congruence
+import TauCeti.RingTheory.DedekindDomain.SInteger.Congruence
 
 import TauCeti.RingTheory.Ideal.Quotient.DedekindDomain
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
 
 /-!
 # Reduction modulo the finite part of a modulus

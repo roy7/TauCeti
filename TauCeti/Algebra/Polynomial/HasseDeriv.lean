@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Floor.Semifield
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Polynomial.Taylor
 
 import Mathlib.Algebra.Polynomial.Eval.SMul
 import Mathlib.Data.Int.Interval
@@ -16,6 +16,8 @@ import Mathlib.Data.Nat.Factorial.NatCast
 import Mathlib.Data.Rat.Floor
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.FieldSimp
+public import Mathlib.Algebra.Polynomial.HasseDeriv
+public import Mathlib.Algebra.Order.Floor.Defs
 
 /-!
 # Univariate Hasse jets: ordinary jets and nonvanishing on finite sets

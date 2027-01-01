@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Covering.Monodromy.Connected
 import TauCeti.Topology.Covering.Clopen
+import TauCeti.Topology.Covering.Monodromy.Full
 
 /-!
 # Monodromy of connected covers over a path-connected base

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Fredholm.Parametric
 public import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 public import TauCeti.Topology.Algebra.Module.Complement
 import TauCeti.Analysis.Normed.Operator.Surjective
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The gluing map and exact sequence of glued operators over the strip

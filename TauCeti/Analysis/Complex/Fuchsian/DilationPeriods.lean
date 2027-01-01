@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Translation
 import TauCeti.Topology.Algebra.Group.ConjPeriods
 import TauCeti.Topology.Algebra.Order.Archimedean
+public import TauCeti.Topology.MetricSpace.TranslationLength
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Dilation
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Signed dilation periods of a subgroup of `PSL(2, ℝ)`

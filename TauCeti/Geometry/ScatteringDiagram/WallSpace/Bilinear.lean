@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Hom.Int
+import TauCeti.Algebra.Group.Hom.Int
 public import TauCeti.Algebra.Lie.CharacterBracket
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 

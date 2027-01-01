@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Representation.Nondegenerate
 public import TauCeti.Analysis.InnerProductSpace.Compression
-public import TauCeti.Analysis.InnerProductSpace.PartialIsometry
+import TauCeti.Analysis.InnerProductSpace.PartialIsometry
 import TauCeti.Analysis.InnerProductSpace.Small
 import TauCeti.Topology.Separation.Cardinality
 

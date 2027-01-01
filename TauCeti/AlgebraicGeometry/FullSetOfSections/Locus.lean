@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.FullSetOfSections.Basic
 public import TauCeti.AlgebraicGeometry.SectionTupleScheme
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The scheme of full sets of sections

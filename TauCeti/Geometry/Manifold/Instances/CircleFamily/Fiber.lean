@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The fibres of the circle family as smooth circles

@@ -8,14 +8,16 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 public import Mathlib.AlgebraicGeometry.Restrict
 public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
-public import TauCeti.Algebra.MonoidAlgebra.TorusMutation
+import TauCeti.Algebra.MonoidAlgebra.TorusMutation
 public import TauCeti.Algebra.MonoidAlgebra.TropicalMutation
 public import TauCeti.AlgebraicGeometry.Birational.FunctionField.Basic
-public import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
 public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Basic
 public import TauCeti.RingTheory.Localization.Away.FractionRing
 
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Mutation overlaps of cluster tori

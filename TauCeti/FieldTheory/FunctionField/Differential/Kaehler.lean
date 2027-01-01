@@ -7,14 +7,16 @@ module
 
 public import Mathlib.RingTheory.Etale.Field
 public import Mathlib.RingTheory.Kaehler.Polynomial
-public import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
-public import TauCeti.FieldTheory.RatFunc.Transcendental
-public import TauCeti.RingTheory.Kaehler.BaseChange
-public import TauCeti.RingTheory.Kaehler.FormallyEtale
-public import TauCeti.RingTheory.Kaehler.Separable
+import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+import TauCeti.FieldTheory.RatFunc.Transcendental
+import TauCeti.RingTheory.Kaehler.BaseChange
+import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.Kaehler.Separable
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.FieldTheory.RatFunc.Kaehler
 import TauCeti.RingTheory.Unramified.Differentials
+import TauCeti.FieldTheory.Separable.TranscendenceDegreeOne
+public import TauCeti.FieldTheory.FunctionField.Basic
 
 /-!
 # One-dimensionality of the Kähler differentials of a function field

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Colim
-public import TauCeti.Algebra.Homology.TotalComplex.ShortExact
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.Algebra.Homology.TotalComplex.ShortExact
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Colimit
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The long exact coefficient sequence of Čech hypercohomology

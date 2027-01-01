@@ -9,6 +9,9 @@ public import Mathlib.AlgebraicGeometry.Morphisms.LocalIso
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Hom
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weierstrass equations of elliptic curves over an affine cover

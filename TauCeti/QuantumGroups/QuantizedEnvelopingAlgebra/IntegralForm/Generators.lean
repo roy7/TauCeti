@@ -9,6 +9,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Spec
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Basic
 import TauCeti.RingTheory.Adjoin.Tower
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generators of the specialized integral form

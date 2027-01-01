@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Normal extensions for adapted coordinates

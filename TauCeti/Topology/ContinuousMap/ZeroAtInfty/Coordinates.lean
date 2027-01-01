@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Recognising the model spaces `C₀(I, E)` by coordinates

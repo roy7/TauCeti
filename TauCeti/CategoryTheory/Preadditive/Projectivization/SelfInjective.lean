@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
+import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Limits
 import TauCeti.Algebra.Module.Injective.SelfInjective
 import TauCeti.CategoryTheory.Abelian.Injective.Basic
 import TauCeti.CategoryTheory.EpiMono
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import Mathlib.Algebra.Module.Injective
 
 /-!
 # Splitting ambient epimorphisms between objects of an additive closure

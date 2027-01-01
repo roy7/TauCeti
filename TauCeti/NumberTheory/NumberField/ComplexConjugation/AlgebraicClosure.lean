@@ -7,9 +7,9 @@ module
 
 public import Mathlib.FieldTheory.Galois.Infinite
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.FieldTheory.IntermediateField.FieldRange
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
-public import TauCeti.RingTheory.IntegralClosure.Subfield
+import TauCeti.FieldTheory.IntermediateField.FieldRange
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
+import TauCeti.RingTheory.IntegralClosure.Subfield
 
 /-!
 # CM or totally real fields via the complex conjugations of a normal extension of `ℚ`

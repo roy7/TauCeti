@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
-public import TauCeti.MeasureTheory.VectorMeasure.RiemannSums
-public import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.MeasureTheory.VectorMeasure.RiemannSums
+import TauCeti.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Change of variables along continuous finite-variation paths

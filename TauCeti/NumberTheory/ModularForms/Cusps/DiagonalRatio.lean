@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Disc
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
-public import TauCeti.LinearAlgebra.Projectivization.PSL.Stabilizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+import TauCeti.LinearAlgebra.Projectivization.PSL.Stabilizer
 -- Non-public: `AddMonoidHom.map_ofMul_conj` says that characters are invariant under conjugation.
 import TauCeti.Algebra.Group.TypeTags.Hom
 -- Non-public: `TauCeti.geom_sum_eq_zero_iff_pow_eq_one` gives `1 + u + ⋯ + u ^ (n - 1) = 0`.
@@ -17,6 +17,9 @@ import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
 -- Non-public: `TauCeti.GL2Borel.stabilizer_mk_infty` identifies the stabilizer of `∞` with the
 -- Borel subgroup.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
+public import Mathlib.LinearAlgebra.Projectivization.PSL.Stabilizer
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
+public import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The diagonal of a cusp stabilizer and its ratio

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The index of the image of an endomorphism of a free module over a PID

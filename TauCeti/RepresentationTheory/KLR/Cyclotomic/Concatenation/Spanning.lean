@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
+import TauCeti.RepresentationTheory.KLR.Concatenation.Spanning
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Shuffle crossings span a cyclotomic quotient over the cyclotomic concatenation

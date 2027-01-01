@@ -9,8 +9,8 @@ public import Mathlib.RepresentationTheory.FDRep
 public import Mathlib.RepresentationTheory.Rep.Iso
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Basic
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.OfModule
 
 /-!
 # Finite-dimensional modules over a monoid algebra are finite-dimensional representations

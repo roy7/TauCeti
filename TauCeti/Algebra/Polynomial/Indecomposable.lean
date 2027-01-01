@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors, Bastiaan Braams, Claude
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Degree.Comp
+import TauCeti.Algebra.Polynomial.Degree.Comp
 import Mathlib.Data.Nat.Prime.Basic
+import Mathlib.Algebra.Polynomial.Degree.Lemmas
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Degree.Defs
+import Mathlib.Algebra.Field.IsField
 
 /-!
 # Indecomposable polynomials and complete decompositions

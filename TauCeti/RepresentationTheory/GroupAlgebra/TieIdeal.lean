@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Basic
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.Algebra.Algebra.Hom.Sub
+import TauCeti.Algebra.Algebra.Hom.Sub
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.TiedRows
 
 /-!

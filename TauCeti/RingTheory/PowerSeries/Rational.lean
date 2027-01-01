@@ -24,6 +24,7 @@ import TauCeti.RingTheory.PowerSeries.Catalan
 import TauCeti.RingTheory.PowerSeries.Exp.Transcendental
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.RingTheory.PowerSeries.LinearRecurrence
+import TauCeti.Algebra.LinearRecurrence.Basic
 
 /-!
 # Rational power series

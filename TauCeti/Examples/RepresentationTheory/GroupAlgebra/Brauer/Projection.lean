@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Rat.Init
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Projection
 
 /-!

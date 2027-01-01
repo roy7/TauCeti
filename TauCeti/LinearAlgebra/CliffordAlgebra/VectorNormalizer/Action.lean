@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Inversion
 public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Basic
 
 /-!

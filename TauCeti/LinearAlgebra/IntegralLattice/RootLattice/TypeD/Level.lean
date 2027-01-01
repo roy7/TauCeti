@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Level
+import TauCeti.LinearAlgebra.IntegralLattice.Level
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Levels of the checkerboard lattices

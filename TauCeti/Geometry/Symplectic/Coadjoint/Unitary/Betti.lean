@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.EulerCharacteristic
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.GroupRootPlane
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.EulerCharacteristic
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.GroupRootPlane
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import TauCeti.Analysis.CStarAlgebra.Basic
 import TauCeti.Data.Fin.Tuple.Sort
@@ -14,6 +14,18 @@ import TauCeti.Data.Finset.Inversions
 import TauCeti.Geometry.Manifold.Morse.BettiNumber
 import TauCeti.GroupTheory.Perm.Poincare
 import TauCeti.GroupTheory.Perm.Rearrangement
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.Analysis.Matrix.UnitaryGroup.MaximalTorus
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Betti numbers of the coadjoint orbits of `U(n)`

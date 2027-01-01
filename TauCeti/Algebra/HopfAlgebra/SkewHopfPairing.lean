@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.Coop
-public import TauCeti.Algebra.Bialgebra.ModuleAlgebra.TensorProduct
+import TauCeti.Algebra.Bialgebra.ModuleAlgebra.TensorProduct
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
 import TauCeti.Algebra.Coalgebra.Contraction
 import TauCeti.Algebra.Coalgebra.Convolution.TensorProduct
+public import TauCeti.Algebra.Bialgebra.ModuleAlgebra.Basic
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Skew-Hopf pairings

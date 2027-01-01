@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Measurable
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Measurable
 import TauCeti.Geometry.Euclidean.Volume.Measure
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Cone
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.Basic
 
 /-!
 # Approximate tangent planes of rectifiable sets

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Isotropy.Quotient
-public import TauCeti.Geometry.Symplectic.Groupoid.Level
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Groupoid.Level
+import TauCeti.Geometry.Symplectic.Manifold.Descent
 import TauCeti.Geometry.Symplectic.Lagrangian.Presymplectic
+public import TauCeti.Geometry.Symplectic.Groupoid.Action
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced form on the isotropy quotient of a level

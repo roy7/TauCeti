@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.Weight
-public import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.MonoidAlgebra.Grading
 public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Degree.Width
+public import Mathlib.Algebra.MonoidAlgebra.Grading
+import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Initial forms of Laurent polynomials

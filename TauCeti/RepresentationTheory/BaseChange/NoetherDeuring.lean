@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.Intertwiner
-public import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.BaseChange.Intertwiner
+import TauCeti.RepresentationTheory.Semisimple
+public import TauCeti.RepresentationTheory.BaseChange
+public import Mathlib.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of isomorphisms of semisimple representations

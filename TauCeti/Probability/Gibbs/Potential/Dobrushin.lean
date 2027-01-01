@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Dobrushin.GeneralSpin
+import TauCeti.Probability.Gibbs.Dobrushin.GeneralSpin
 public import TauCeti.Probability.Gibbs.Potential.Specification
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.Probability.Gibbs.Potential.Oscillation
+public import TauCeti.Probability.Gibbs.Dobrushin.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Dobrushin's condition for the specification of a potential

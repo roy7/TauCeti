@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Configuration
-public import TauCeti.LinearAlgebra.CrossProduct
+import TauCeti.LinearAlgebra.CrossProduct
 public import TauCeti.Topology.ComplexProjectiveSpace.Line.Basic
 public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
-public import TauCeti.Topology.Grassmannian.Plucker
+import TauCeti.Topology.Grassmannian.Plucker
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.Data.Fin.Tuple.Basic
 

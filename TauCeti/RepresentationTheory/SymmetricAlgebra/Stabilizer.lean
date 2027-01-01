@@ -8,7 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 public import TauCeti.RepresentationTheory.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularLocalRing
+import TauCeti.RepresentationTheory.SymmetricAlgebra.RegularLocalRing
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Translation
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.Ideal.LiesOver
@@ -21,6 +21,15 @@ import TauCeti.RepresentationTheory.SymmetricAlgebra.ShephardTodd
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.Invariant.AdicCompletion
 import TauCeti.RingTheory.RegularLocalRing.MvPolynomial
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Completed-local comparison at a vector and Steinberg's stabilizer theorem

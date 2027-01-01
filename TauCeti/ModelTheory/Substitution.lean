@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.FreeVarSupport
-public import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Infinitary.FreeVarSupport
+import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Syntax
+public import Mathlib.ModelTheory.Syntax
 
 /-!
 # Substitution in first-order formulas

@@ -5,11 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Soliton.Surface.CriticalPoints
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
+import TauCeti.Geometry.RicciFlow.Soliton.Surface.CriticalPoints
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Sublevel
 import TauCeti.Geometry.RicciFlow.Soliton.Regularity
 import TauCeti.Geometry.RicciFlow.Soliton.Surface.PotentialVolume
+import TauCeti.Geometry.RicciFlow.Soliton.Surface.Basic
+public import TauCeti.Geometry.RicciFlow.Soliton.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rigidity of compact gradient shrinking surfaces

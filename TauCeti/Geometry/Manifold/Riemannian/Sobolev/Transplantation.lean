@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Covering
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Resolvent
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Resolvent
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Transplantation of eigenfunctions, resolvents and spectral projections along finite coverings

@@ -15,6 +15,7 @@ import TauCeti.Data.Finsupp.Pointwise
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Basic
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 
 /-!
 # Restricted series at radii in the divisible hull of the value group

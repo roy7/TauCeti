@@ -13,6 +13,7 @@ import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Perimet
 import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.TwoCells
 import TauCeti.Analysis.BoundedVariation.LipschitzDomain.OuterNormal
 import TauCeti.Analysis.BoundedVariation.Weighted.Translation
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # The derivative of the measure map of the canonical Gaussian model clusters

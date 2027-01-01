@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.RingTheory.Trace.Basic
@@ -13,6 +13,12 @@ import Mathlib.RingTheory.Trace.Quotient
 import TauCeti.NumberTheory.LocalField.Henselian
 import TauCeti.RingTheory.Norm.Henselian
 import TauCeti.RingTheory.Norm.Quotient
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Norms in unramified extensions of local fields

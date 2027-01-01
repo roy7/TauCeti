@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CellularComparison
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CellularComparison
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Suspension
 import TauCeti.Algebra.Module.Equiv.SpanSingleton

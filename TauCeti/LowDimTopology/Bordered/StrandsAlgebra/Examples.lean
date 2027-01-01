@@ -8,6 +8,20 @@ module
 import Mathlib.Data.ZMod.Defs
 import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Generators
 import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Primitive
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
+import TauCeti.Algebra.Homology.DG.Module.Defs
+import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Basic
+import TauCeti.Algebra.CharP.Two
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Products, differentials and gradings in small strands algebras

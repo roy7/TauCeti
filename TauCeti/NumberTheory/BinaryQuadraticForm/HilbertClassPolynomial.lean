@@ -9,10 +9,14 @@ public import Mathlib.FieldTheory.Separable
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 import TauCeti.Analysis.Complex.ModularForms.LevelOne.ModularInvariantBound
 import TauCeti.Analysis.Polynomial.CoeffBound
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.ClassNumber
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Root
 import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
 import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Reflection
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.PicEquivalence
+public import TauCeti.NumberTheory.BinaryQuadraticForm.PrimitiveReduced
+import TauCeti.NumberTheory.BinaryQuadraticForm.Reduction
+public import Mathlib.NumberTheory.NumberField.ClassNumber
 
 /-!
 # Singular moduli and the Hilbert class polynomial

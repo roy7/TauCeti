@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.Randomized
+import TauCeti.Analysis.Fourier.Multiplier.Randomized
+public import Mathlib.MeasureTheory.Group.Circle
 
 /-!
 # Randomized interval projections

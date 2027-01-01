@@ -11,6 +11,7 @@ public import Mathlib.Analysis.InnerProductSpace.TwoDim
 public import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Rotation
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # The oriented unit normal of a curve on a surface

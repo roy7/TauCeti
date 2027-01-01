@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.Kernel.Kolmogorov
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Feature
+import TauCeti.Analysis.PositiveDefinite.Kernel.Kolmogorov
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Feature
 public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
 import TauCeti.Analysis.InnerProductSpace.Schmidt
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Topology.Algebra.InfiniteSum.Constructions
 import TauCeti.Topology.Algebra.InfiniteSum.UniformTail
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Basic
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
+import TauCeti.Topology.Order.DecreasingRearrangement.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mercer's theorem

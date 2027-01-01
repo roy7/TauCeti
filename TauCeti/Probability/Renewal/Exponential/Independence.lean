@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.UnusedTail
-public import TauCeti.Probability.Renewal.Excess.Memoryless
+import TauCeti.Probability.Renewal.Excess.Memoryless
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Process.PathLaw.Basic
 import TauCeti.Probability.Renewal.History
 import TauCeti.Probability.Renewal.Restart.Basic
+import TauCeti.Probability.Renewal.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Distributions.Exponential
+import TauCeti.Probability.HasLaw
 
 /-!
 # Independence of the future of exponential renewals

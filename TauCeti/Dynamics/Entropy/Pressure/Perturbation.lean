@@ -5,7 +5,7 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Dynamics.BirkhoffSum.Basic
+import TauCeti.Dynamics.BirkhoffSum.Basic
 public import TauCeti.Dynamics.Entropy.Pressure
 public import Mathlib.Topology.ContinuousMap.Compact
 

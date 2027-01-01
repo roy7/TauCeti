@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Function
-public import TauCeti.FieldTheory.FunctionField.Radical.Genus
+import TauCeti.FieldTheory.FunctionField.Radical.Genus
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
 import TauCeti.FieldTheory.FunctionField.Different.Radical
 import TauCeti.FieldTheory.Kummer.Extension
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Radical
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The function field of an elliptic cyclic cover

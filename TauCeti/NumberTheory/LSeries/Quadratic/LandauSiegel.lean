@@ -13,6 +13,9 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.PrimeBias
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.InertPrimeSum.Basic
 import TauCeti.NumberTheory.LSeries.Quadratic.RealZero
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Uniform exclusion of Landau–Siegel zeros

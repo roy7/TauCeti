@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.MulLeft
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.MulLeft
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
 import TauCeti.Analysis.Complex.RealChart.Mul

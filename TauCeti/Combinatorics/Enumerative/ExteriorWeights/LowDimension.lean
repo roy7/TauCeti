@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.ExteriorWeights.Extremal
+import TauCeti.Combinatorics.Enumerative.ExteriorWeights.Extremal
 public import TauCeti.NumberTheory.LawrenceSawin.Exceptional.Degree
 import TauCeti.Data.Finset.Card
 import TauCeti.Data.Nat.Choose.Basic
+public import TauCeti.Combinatorics.Enumerative.ExteriorWeights.Eulerian
 
 /-!
 # Eulerian exterior weights for rows of length two and three

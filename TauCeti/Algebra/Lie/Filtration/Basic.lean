@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Abelian
-public import TauCeti.Algebra.Lie.LowerCentralSeries
+import TauCeti.Algebra.Lie.LowerCentralSeries
 import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.Nilpotent
 
 /-!
 # Descending Lie algebra filtrations

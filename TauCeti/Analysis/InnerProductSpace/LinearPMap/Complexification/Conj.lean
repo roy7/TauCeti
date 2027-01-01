@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.RealForm
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.RealForm
+public import TauCeti.LinearAlgebra.LinearPMap.Comap
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complexified operators and complex conjugation

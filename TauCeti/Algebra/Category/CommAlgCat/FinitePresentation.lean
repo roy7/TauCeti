@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Ring.FinitePresentation
-public import TauCeti.Algebra.Category.CommAlgCat.BaseChange
-public import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
+import TauCeti.Algebra.Category.CommAlgCat.BaseChange
+import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Finitely presented algebras over a filtered colimit of base changes

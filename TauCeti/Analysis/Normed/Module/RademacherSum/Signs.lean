@@ -9,7 +9,7 @@ public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 public import Mathlib.Algebra.Order.BigOperators.Expect
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Data.Fintype.Pi
-public import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.Algebra.Ring.Int.Units
 
 import Mathlib.Algebra.Star.BigOperators
 

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Laurent
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Laurent
 public import TauCeti.QuantumGroups.HalfAlgebra.Bar
-public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
 import TauCeti.QuantumGroups.QuantumInteger.Transcendental
+public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # Lusztig's characterization of the canonical basis needs integral coefficients

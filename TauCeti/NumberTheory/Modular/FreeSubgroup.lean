@@ -16,6 +16,11 @@ import TauCeti.GroupTheory.FreeGroup.Schreier
 import TauCeti.NumberTheory.Modular.Torsion
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Sanov
+import TauCeti.GroupTheory.FreeGroup.Rank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Torsion-free subgroups of the modular group are free

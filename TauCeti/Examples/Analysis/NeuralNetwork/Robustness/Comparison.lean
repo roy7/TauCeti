@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.Crown
-public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.IntervalBound
-public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.LipSDP
-public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.ProductBound
+import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.Crown
+import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.IntervalBound
+import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.LipSDP
+import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.ProductBound
+public import TauCeti.Examples.Analysis.NeuralNetwork.Robustness.ExactRadius
+public import TauCeti.Analysis.NeuralNetwork.Robustness.LipSDP.Basic
+public import TauCeti.Analysis.NeuralNetwork.Robustness.Crown
+public import TauCeti.Analysis.NeuralNetwork.Robustness.IntervalBound
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Comparing the certified radii of a two-neuron ReLU network

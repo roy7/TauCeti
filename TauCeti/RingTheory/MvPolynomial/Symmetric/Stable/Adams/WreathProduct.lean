@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 public import TauCeti.GroupTheory.Perm.WreathProduct.CycleProduct
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.WreathProduct
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Adams operations and the cycle types of block permutations

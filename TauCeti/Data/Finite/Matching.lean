@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.SetTheory.Cardinal.Finite
 import Mathlib.Logic.Equiv.Fintype
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Labelling the two sides of a partial matching

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.BaseChange
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry.OfSimilitude
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 
 /-!
 # The isomorphism of even Clifford algebras of a similitude

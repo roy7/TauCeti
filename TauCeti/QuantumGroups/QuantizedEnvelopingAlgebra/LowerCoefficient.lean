@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Crystal.Coefficient
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Triangular
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Triangular
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Basic
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 /-!
 # The coefficients of an element of `U` at a simple root

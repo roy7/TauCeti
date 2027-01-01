@@ -10,6 +10,7 @@ public import Mathlib.Topology.GDelta.Basic
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
 
 import Mathlib.Algebra.Module.Submodule.EqLocus
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # The generic stabilizer of a finite linear action

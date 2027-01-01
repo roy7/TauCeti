@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Finprod
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Continuity
 public import TauCeti.Analysis.Matrix.Hermitian.Signature.Crossing
 import TauCeti.Data.Finset.Basic
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The negative index along a path with regular crossings

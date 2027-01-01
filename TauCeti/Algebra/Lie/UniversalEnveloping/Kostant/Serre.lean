@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Presentation.Serre.Automorphism
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
+import TauCeti.RingTheory.Binomial
 
 /-!
 # The Kostant form of a Serre presentation

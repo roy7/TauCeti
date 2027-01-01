@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateT.Marginal
-public import TauCeti.Probability.Distributions.StudentT.Quantile
+import TauCeti.Probability.Distributions.MultivariateT.Marginal
+import TauCeti.Probability.Distributions.StudentT.Quantile
+public import TauCeti.Probability.Distributions.MultivariateT.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Endpoint limits for multivariate t projection quantiles

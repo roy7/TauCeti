@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.AuslanderReiten.AuslanderBridgerSequence
+import TauCeti.Algebra.Module.AuslanderReiten.AuslanderBridgerSequence
 public import TauCeti.CategoryTheory.ObjectProperty.Syzygy
+public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # `k`-torsionfree modules are `k`-th syzygies

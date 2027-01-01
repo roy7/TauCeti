@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
-public import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
+import TauCeti.Algebra.Lie.Current.AdjointLift.Enveloping
 public import TauCeti.Algebra.Lie.Current.Congruence.Tangent
 import TauCeti.RingTheory.Derivation.Ideal
+public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.RingTheory.PowerSeries.Ideal
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Positive loops preserve the order filtration

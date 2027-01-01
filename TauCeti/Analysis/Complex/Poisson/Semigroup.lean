@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Fourier
+import TauCeti.Analysis.Complex.Poisson.Fourier
 import TauCeti.Analysis.Fourier.Uniqueness
+public import TauCeti.Analysis.Complex.Poisson.Dilation
 
 /-!
 # The Poisson semigroup on integrable circle functions

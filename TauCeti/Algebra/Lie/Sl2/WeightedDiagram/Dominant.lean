@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Weyl.Cartan
+import TauCeti.Algebra.Lie.Sl2.Weyl.Cartan
 public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Finite
-public import TauCeti.Algebra.Lie.AdjointAction.CartanConjugacy
+import TauCeti.Algebra.Lie.AdjointAction.CartanConjugacy
 import TauCeti.Algebra.Lie.CartanExists
 import TauCeti.Algebra.Lie.Sl2.Borel
 import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
 import TauCeti.Algebra.Lie.Sl2.Spectrum
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.LinearAlgebra.RootSystem.IntegralCoweight
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
+public import TauCeti.Algebra.Lie.Weights.Borel
 
 /-!
 # Conjugating the neutral element of an `sl₂` triple into the dominant chamber

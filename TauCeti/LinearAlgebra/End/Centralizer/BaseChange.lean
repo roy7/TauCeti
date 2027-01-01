@@ -12,6 +12,7 @@ import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.BaseChange.Intertwiner
 import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of the centralizer of a set of endomorphisms

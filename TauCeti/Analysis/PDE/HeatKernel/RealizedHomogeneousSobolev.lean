@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
-public import TauCeti.Analysis.Semigroups.Basic
+import TauCeti.Analysis.Semigroups.Basic
 public import TauCeti.Analysis.Sobolev.Homogeneous.Realized
-public import TauCeti.Topology.ContinuousMap.Bounded.UniformContinuous
+import TauCeti.Topology.ContinuousMap.Bounded.UniformContinuous
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Normed.Operator.CodRestrict
@@ -19,6 +19,7 @@ import TauCeti.Analysis.Sobolev.Homogeneous.Besov
 import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The heat semigroup on the realised homogeneous Sobolev spaces

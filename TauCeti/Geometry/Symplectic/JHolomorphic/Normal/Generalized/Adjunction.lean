@@ -13,6 +13,11 @@ import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Generic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
+import TauCeti.Topology.VectorBundle.Complex.EulerClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+import Mathlib.Geometry.Manifold.Sheaf.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The adjunction formula for immersed pseudoholomorphic curves

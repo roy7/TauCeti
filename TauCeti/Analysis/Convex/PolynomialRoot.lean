@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.ClusterSet
-public import TauCeti.Topology.Algebra.Polynomial.Basic
-public import TauCeti.Topology.Algebra.Polynomial.Root.Extension
+import TauCeti.Analysis.Convex.ClusterSet
+import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.Topology.Algebra.Polynomial.Root.Extension
 public import Mathlib.Topology.Algebra.MvPolynomial
+public import Mathlib.Topology.ExtendFrom
+public import Mathlib.Topology.Algebra.Module.LocallyConvex
+public import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-!
 # Extension of bounded roots over convex bases

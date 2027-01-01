@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 public import TauCeti.RingTheory.Spectrum.Homogeneous.Basic
-public import TauCeti.Topology.Spectral.PatchCriterion
+import TauCeti.Topology.Spectral.PatchCriterion
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import TauCeti.Topology.Spectral.SpectralMap
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # The homogeneous spectrum is a spectral space

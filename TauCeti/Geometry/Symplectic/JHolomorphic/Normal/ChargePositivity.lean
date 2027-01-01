@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Root.Branch
+import TauCeti.Analysis.Complex.Wirtinger.Root.Branch
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
 public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.RingTheory.Polynomial.Vieta
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Positive intersections of `J_N`-holomorphic discs with the root multigraph

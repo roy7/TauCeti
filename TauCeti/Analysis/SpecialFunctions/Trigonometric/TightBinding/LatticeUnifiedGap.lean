@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.TightBinding.ChainSpectralGap
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.TightBinding.CoherenceConstant
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.NormNum.NatFib
+import Mathlib.Tactic.NormNum.Prime
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Dimensionless mass constant, unified lattice gap, and Mandelstam–Tamm ratio

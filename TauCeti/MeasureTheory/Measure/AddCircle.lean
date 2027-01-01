@@ -6,9 +6,9 @@ Authors: Codex
 module
 
 public import Mathlib.Analysis.Fourier.AddCircle
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Topology.Algebra.InfiniteSum.Automorphize
 public import TauCeti.Topology.Instances.AddCircle.Flow
 public import TauCeti.Topology.Instances.AddCircle.GapAfter
 

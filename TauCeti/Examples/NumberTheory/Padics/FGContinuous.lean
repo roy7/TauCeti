@@ -10,6 +10,7 @@ public import TauCeti.Topology.Algebra.Module.FGContinuous.Tensor
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Examples of FG-continuous functions over `ℤ_p`

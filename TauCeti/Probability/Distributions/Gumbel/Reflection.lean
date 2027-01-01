@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.Gumbel.Basic
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Gumbel.PDF
 import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Cdf
 
 /-!
 # Minimum Gumbel laws by reflection

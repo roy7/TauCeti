@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The volume element of an oriented Euclidean space

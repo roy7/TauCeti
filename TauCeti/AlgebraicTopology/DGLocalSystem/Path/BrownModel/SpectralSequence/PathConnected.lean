@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Continuation
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Map
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Continuation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Map
 public import TauCeti.AlgebraicTopology.Singular.Fibration.ArbitraryBase
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
 import TauCeti.AlgebraicTopology.DGLocalSystem.BaseChange.SpectralSequence
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.Fibration
 import TauCeti.AlgebraicTopology.Singular.Fibration.ArbitraryBase.ApproximationIndependence
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConnectedMap
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 
 /-!
 # The index spectral sequence of a Brown model over a path-connected base

@@ -11,6 +11,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import TauCeti.AlgebraicGeometry.AffineScheme.PullbackOpen
 import TauCeti.AlgebraicGeometry.AffineScheme.SubalgebraOpenImmersion
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 /-!
 # Affine charts through quasi-affine opens of finite type

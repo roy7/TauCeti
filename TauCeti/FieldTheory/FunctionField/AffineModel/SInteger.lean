@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `S`-integers of an algebraic function field

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CyclotomicJ
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Holomorphic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CyclotomicJ
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Holomorphic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Value.Localization
 import TauCeti.RingTheory.Invariant.Basic
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # Galois conjugates of values of level-`N` modular functions

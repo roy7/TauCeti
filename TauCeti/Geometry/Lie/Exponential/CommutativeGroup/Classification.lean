@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
-public import TauCeti.Algebra.Module.ZLattice.Quotient
-public import TauCeti.Topology.Circle.AddCircle
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Topology.Circle.AddCircle
 
 import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Geometry.Lie.Interior
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
 # Compact connected commutative Lie groups are products of circles

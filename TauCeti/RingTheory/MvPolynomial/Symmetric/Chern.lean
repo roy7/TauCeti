@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Chern
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Chern coefficients and elementary symmetric polynomials

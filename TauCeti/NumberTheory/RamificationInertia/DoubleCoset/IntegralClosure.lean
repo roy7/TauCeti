@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.IsGaloisGroup.Dedekind
-public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Inertia
-public import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
-public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Inertia
+import TauCeti.RingTheory.IsGaloisGroup.IntegralClosure
+import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.IntermediateRing
+import TauCeti.GroupTheory.DoubleCoset.Finite
+import Mathlib.RingTheory.RamificationInertia.Basic
+public import TauCeti.GroupTheory.DoubleCoset.Map
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The double coset law over a Dedekind base

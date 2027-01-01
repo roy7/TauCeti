@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Stabilization.Homology
-public import TauCeti.KnotTheory.Grid.SimplyBlocked.Basic
+import TauCeti.KnotTheory.Grid.SimplyBlocked.Basic
 import TauCeti.KnotTheory.Grid.Homology.ExactSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The simply blocked stabilization chain map

@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Dual
-public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
-public import TauCeti.Analysis.Normed.Operator.Bilinear
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.Analysis.Normed.Operator.Bilinear
 public import TauCeti.Geometry.Manifold.Lorentzian.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
-public import TauCeti.LinearAlgebra.BilinearForm.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.ContinuousProd
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Signatures of constant metrics

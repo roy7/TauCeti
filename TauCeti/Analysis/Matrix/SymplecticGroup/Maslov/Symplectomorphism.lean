@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov.Pair
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov.Pair
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The pair index under linear symplectomorphisms of `ℂⁿ`

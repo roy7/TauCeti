@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.LinearAlgebra.Exact
 import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Low-degree finiteness and the Ext dimension difference

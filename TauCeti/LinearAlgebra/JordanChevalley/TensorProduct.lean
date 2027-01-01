@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.TensorProduct
+import TauCeti.LinearAlgebra.End.TensorProduct
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.TensorProduct
 public import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
 public import Mathlib.RingTheory.TensorProduct.Finite

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.EtaleChart
+import TauCeti.RingTheory.Node.EtaleChart
 public import TauCeti.RingTheory.Pullback.TensorProduct
 import TauCeti.RingTheory.Etale.Coordinates
 import TauCeti.RingTheory.Ideal.Quotient.KerEquiv
 import TauCeti.RingTheory.RingHom.Etale
+public import TauCeti.RingTheory.Node.Basic
+public import Mathlib.RingTheory.RingHom.Etale
 
 /-!
 # The étale chart from a wedge to the split node

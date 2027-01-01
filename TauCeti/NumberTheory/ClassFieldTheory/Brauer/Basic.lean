@@ -7,11 +7,15 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.FieldTheory.GaloisCohomology.DiscreteGalRep
-public import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 public import TauCeti.FieldTheory.GaloisCohomology.Inflation
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
+import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Colimit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Explicit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
 
 /-!
 # The Brauer group as continuous cohomology, and its finite layers

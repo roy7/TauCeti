@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 import TauCeti.Analysis.Calculus.DifferentialForm.Stokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # Stokes' formula and the ω-energy of maps into a cylinder `ℝ × V`

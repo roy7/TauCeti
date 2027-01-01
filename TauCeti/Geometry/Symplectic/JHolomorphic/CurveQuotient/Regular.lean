@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Basic
 import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The quotient by coincident branches off the critical values

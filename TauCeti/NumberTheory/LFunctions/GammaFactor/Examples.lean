@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
 
 /-!
 # Gamma poles, reciprocal zeros and their multiplicities

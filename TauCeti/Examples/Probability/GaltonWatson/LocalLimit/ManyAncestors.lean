@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
-public import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Stable
-public import TauCeti.Probability.GaltonWatson.LocalLimit.ManyAncestors
+import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
+import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Stable
+import TauCeti.Probability.GaltonWatson.LocalLimit.ManyAncestors
 
 /-!
 # Examples: the total progeny of many ancestors

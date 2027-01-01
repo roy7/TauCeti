@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.Grading.Basic
+import TauCeti.LowDimTopology.Bordered.Grading.Basic
 public import TauCeti.LowDimTopology.Bordered.Grading.TypeDA.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.TypeDD
-public import TauCeti.LowDimTopology.Bordered.TypeDD
+import TauCeti.LowDimTopology.Bordered.TypeDD
 public import TauCeti.RingTheory.TensorProduct.Grading
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Algebra.GradedMonoid
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of type `DD` structures

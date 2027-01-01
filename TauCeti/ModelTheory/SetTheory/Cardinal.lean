@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Absolute
+import TauCeti.ModelTheory.SetTheory.Absolute
 public import TauCeti.ModelTheory.SetTheory.LevyHierarchy.Basic
 public import TauCeti.SetTheory.ZFC.Class.Cardinal
+import TauCeti.ModelTheory.SetTheory.Pair
+import TauCeti.ModelTheory.SetTheory.Ordinal
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.ModelTheory.Semantics
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # `Π₁` and `Σ₁` formulas for power set, cardinals, and countability

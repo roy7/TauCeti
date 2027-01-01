@@ -13,6 +13,7 @@ import Mathlib.Tactic.Group
 import TauCeti.Data.Fin.Basic
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Data.List.ProdOfFn
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The braid-orbit monoid

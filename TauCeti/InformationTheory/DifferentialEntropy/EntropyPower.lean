@@ -17,6 +17,10 @@ import TauCeti.InformationTheory.DifferentialEntropy.HeatFlow
 import TauCeti.InformationTheory.FisherInformation.Convolution
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
+import TauCeti.InformationTheory.FisherInformation.SmoothedDensity
+public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The entropy power inequality

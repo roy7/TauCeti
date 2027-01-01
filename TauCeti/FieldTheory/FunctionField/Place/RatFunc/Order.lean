@@ -10,6 +10,7 @@ public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import TauCeti.FieldTheory.RatFunc.Basic
 import TauCeti.Algebra.Polynomial.LinearFactor.Basic
 import TauCeti.FieldTheory.RatFunc.Degree
+import TauCeti.RingTheory.Polynomial.HeightOneSpectrum
 
 /-!
 # Orders at the finite places of the rational function field

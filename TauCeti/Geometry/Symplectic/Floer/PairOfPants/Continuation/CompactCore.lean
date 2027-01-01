@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
+import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Topology.Instances.Real.Periodic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Core perturbations of pairs of pants with continuation necks

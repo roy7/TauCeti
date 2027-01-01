@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.DG.Basic
 import TauCeti.Algebra.Homology.ComplexShape.Signs
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 
 /-!
 # Differential graded categories from explicit Hom-complex data

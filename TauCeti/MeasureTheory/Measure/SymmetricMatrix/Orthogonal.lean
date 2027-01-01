@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
 
 /-!
 # Orthogonal conjugation on the symmetric subspace

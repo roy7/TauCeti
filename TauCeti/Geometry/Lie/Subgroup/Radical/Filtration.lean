@@ -13,6 +13,8 @@ public import Mathlib.Algebra.Lie.Nilpotent
 import Mathlib.Algebra.Lie.Engel
 import TauCeti.LinearAlgebra.FiniteDimensional.Stabilizer
 import Mathlib.Algebra.Ring.Action.ConjAct
+import TauCeti.Algebra.Lie.Solvable.NilpotentAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariant filtration for the bracket with the solvable radical

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Diagonal.Orientation
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Diagonal.Orientation
 import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diagonal
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Native clients of the diagonal normal comparison

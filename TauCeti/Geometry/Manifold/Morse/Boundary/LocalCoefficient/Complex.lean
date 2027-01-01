@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Differential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # The Morse complex with coefficients in a local system

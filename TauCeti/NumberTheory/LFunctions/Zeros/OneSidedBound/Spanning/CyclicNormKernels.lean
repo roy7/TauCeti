@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Spanning.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Spanning.Basic
 import TauCeti.NumberTheory.ModularForms.ThetaLift.RamifiedCodimension
+public import TauCeti.LinearAlgebra.Spreading
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Spanning under cyclic ramification conditions

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ModelWithCorners.Polyhedron
+import TauCeti.Geometry.Manifold.ModelWithCorners.Polyhedron
 public import TauCeti.Geometry.Manifold.PLGroupoid.Map
 import TauCeti.Geometry.Manifold.ExtChartAt.Inverse
 import TauCeti.Topology.PL.LocalInverse

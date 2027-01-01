@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Weighted
-public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Weighted
+import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
+import TauCeti.Analysis.Fourier.LpSpace
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Littlewood–Paley form of the homogeneous Sobolev seminorm

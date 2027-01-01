@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Filter.SmallSets
+import TauCeti.Order.Filter.SmallSets
 public import TauCeti.RepresentationTheory.Compact.Convolution
 public import Mathlib.Topology.UrysohnsLemma
 

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Rep.Basic
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.Algebra.Exact.Pi
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # Products of representations

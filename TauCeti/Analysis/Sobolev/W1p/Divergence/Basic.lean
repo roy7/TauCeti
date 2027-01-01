@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.MeasureTheory.Function.L2Space.Integral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Divergence of a field of Sobolev functions

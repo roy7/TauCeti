@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Polynomial.Reverse.Monic
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
 import TauCeti.FieldTheory.Minpoly.IsConjRoot
+import TauCeti.Algebra.Polynomial.Reverse
 
 /-!
 # Minimal polynomials of inverses and reciprocal algebraic numbers

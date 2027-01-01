@@ -12,6 +12,11 @@ import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.SharedRoots
 import TauCeti.Geometry.RealAlgebraic.Stack.Analytic
 import TauCeti.Geometry.RealAlgebraic.Stack.Root.Count
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Delineations with semialgebraic and Nash coefficients

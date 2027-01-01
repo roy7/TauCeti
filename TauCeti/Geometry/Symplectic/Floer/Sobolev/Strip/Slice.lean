@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.BoundaryValue.Strip
-public import TauCeti.Analysis.Sobolev.Strip.Slicing.TrajectoryOperator
-public import TauCeti.Geometry.Symplectic.JHolomorphic.StripSobolev
-public import TauCeti.Geometry.Symplectic.Lagrangian.Rotation
+import TauCeti.Analysis.ODE.BoundaryValue.Strip
+import TauCeti.Analysis.Sobolev.Strip.Slicing.TrajectoryOperator
+import TauCeti.Geometry.Symplectic.JHolomorphic.StripSobolev
+import TauCeti.Geometry.Symplectic.Lagrangian.Rotation
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Sobolev.Strip.Frame
 import TauCeti.Geometry.Symplectic.AlmostComplex.Rotation
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.Geometry.Symplectic.Lagrangian.CompatibleMetric
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import TauCeti.Analysis.Sobolev.Strip.Slicing
+public import TauCeti.Analysis.Sobolev.JetOperator
+public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 
 /-!
 # Slicing `W^{1,2}` of the strip at Lagrangian boundary conditions

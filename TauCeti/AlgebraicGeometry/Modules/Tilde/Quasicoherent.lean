@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor compatibility of the functor `M ↦ M~` to quasi-coherent modules

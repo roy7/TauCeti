@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.NonproperSupport.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
 import TauCeti.Topology.LocallyFinite.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally smoothing operators between bundles are the operators with smooth kernels

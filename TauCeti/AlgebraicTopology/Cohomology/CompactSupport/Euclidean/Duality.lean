@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Euclidean
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Euclidean
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
-public import TauCeti.Analysis.Convex.Topology
+import TauCeti.Analysis.Convex.Topology
 
 /-!
 # Poincaré duality for a vector space and its star-convex open subsets

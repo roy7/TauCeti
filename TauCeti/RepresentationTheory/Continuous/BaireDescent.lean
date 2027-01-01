@@ -12,6 +12,8 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Descend
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Descend.Topology
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.IntermediateField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Coefficient-field descent for continuous matrix representations

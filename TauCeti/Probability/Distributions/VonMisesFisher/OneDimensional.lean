@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
-public import TauCeti.Probability.Distributions.Uniform.Sphere.OneDimensional
+import TauCeti.Probability.Distributions.Uniform.Sphere.OneDimensional
 public import Mathlib.Probability.Moments.Variance
+import TauCeti.MeasureTheory.Measure.Tilted
+import Mathlib.Analysis.Normed.Module.Ball.Action
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Von Mises–Fisher laws in dimension one

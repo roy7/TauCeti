@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.Algebra.Module.GradedModule.Homology
 public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
 public import TauCeti.KnotTheory.Grid.Homology.HatBigrading
-public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Basic
+import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Basic
 public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Collapsed
 
 /-!

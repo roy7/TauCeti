@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `W^{k,p}(V)` over a surface with boundary is infinite-dimensional

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.CoefficientPoly
-public import TauCeti.RingTheory.MvPolynomial.JetPairing.Rename
+import TauCeti.RingTheory.MvPolynomial.JetPairing.Rename
 
 /-!
 # Multi-place Schur matrices under reindexing of the places

@@ -9,7 +9,7 @@ public import Mathlib.Topology.Homotopy.Path
 public import Mathlib.Topology.Instances.AddCircle.Real
 public import TauCeti.Order.Circular.CyclicSucc
 import Mathlib.Analysis.Convex.Contractible
-import Mathlib.Analysis.Convex.PathConnected
+public import Mathlib.Analysis.Convex.PathConnected
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Data.Fintype.Lattice
 import TauCeti.Algebra.Order.ToIntervalMod

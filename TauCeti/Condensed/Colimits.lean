@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Limits.Constructions.Filtered
 public import Mathlib.CategoryTheory.Limits.FilteredColimitCommutesFiniteLimit
 public import Mathlib.Condensed.Limits
-public import TauCeti.CategoryTheory.Sites.Coherent.Colimits
-public import TauCeti.CategoryTheory.Sites.EpiMono
-public import TauCeti.Condensed.Functors
+import TauCeti.CategoryTheory.Sites.Coherent.Colimits
+import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.Condensed.Functors
+public import Mathlib.Condensed.Functors
 
 /-!
 # Colimits of condensed sets

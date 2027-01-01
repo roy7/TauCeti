@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.InnerTwist
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
 
 /-!
 # The twisted centralizer of a point of an affine group

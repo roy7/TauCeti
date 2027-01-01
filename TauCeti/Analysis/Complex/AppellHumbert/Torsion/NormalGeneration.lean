@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.SchurOrthogonality
+import TauCeti.Analysis.Complex.AppellHumbert.SchurOrthogonality
 public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.NormBall
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Translation
 
 /-!
 # Integral normal generation of theta functions under good reduction

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Circle.Normalize
-public import TauCeti.Topology.VectorBundle.Associated.Circle
+import TauCeti.Topology.VectorBundle.Associated.Circle
 public import TauCeti.Topology.VectorBundle.ZeroSection
 import Mathlib.Topology.LocalAtTarget
+public import TauCeti.Topology.VectorBundle.Associated.Basic
 
 /-!
 # The direction map from the nonzero vectors of a circle bundle's line

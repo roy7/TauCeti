@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
-public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.MatrixPolynomial
-public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import TauCeti.Analysis.Matrix.UnitaryGroup.Torus
+import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.MatrixPolynomial
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Cauchy
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Action
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The characters of rectangular matrix forms

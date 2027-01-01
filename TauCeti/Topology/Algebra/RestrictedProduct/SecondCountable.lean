@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.RestrictedProduct.Box
+import TauCeti.Topology.Algebra.RestrictedProduct.Box
 import Mathlib.Logic.Equiv.List
 import Mathlib.Order.Filter.Finite
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Second countability of restricted products

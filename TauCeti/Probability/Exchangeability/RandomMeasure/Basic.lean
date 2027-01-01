@@ -7,7 +7,7 @@ module
 
 -- Public: the coding theorem is the endpoint for the exchangeable sequence of coordinate
 -- marginals, and re-exports the exchangeability predicates used below.
-public import TauCeti.Probability.DeFinetti.Coding
+import TauCeti.Probability.DeFinetti.Coding
 -- Public: the coordinate-marginal paths occur in the conclusions below.
 public import TauCeti.Probability.Process.PathLaw.Marginals
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
@@ -16,6 +16,10 @@ import TauCeti.MeasureTheory.Measure.Measurability
 -- Non-public: full exchangeability is used only to prove the finitary process predicate.
 import TauCeti.Probability.Exchangeability.FullyExchangeable
 import TauCeti.Probability.Exchangeability.Map
+import TauCeti.Probability.DeFinetti.Theorem
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+public import TauCeti.Probability.Kernel.Randomization
 
 /-!
 # Coordinate marginals of an invariant random path measure

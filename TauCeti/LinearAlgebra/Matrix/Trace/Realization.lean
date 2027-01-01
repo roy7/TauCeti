@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Trace.Pi
+import TauCeti.LinearAlgebra.Matrix.Trace.Pi
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+public import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-!
 # Realizing an integral tracial form by matrices

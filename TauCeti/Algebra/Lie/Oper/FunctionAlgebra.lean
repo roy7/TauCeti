@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.Oper.Coordinate
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Basic
 import Mathlib.Algebra.CharZero.Infinite
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The action of formal coordinates on functions of opers

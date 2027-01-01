@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.Asymptotic
+import TauCeti.NumberTheory.LSeries.WienerIkehara.Asymptotic
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Distribution.SchwartzSpace.CompactSupport
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
@@ -17,6 +17,7 @@ import TauCeti.Analysis.Asymptotics.Sum.Window
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import TauCeti.NumberTheory.LSeries.CoefficientGrowth
+public import Mathlib.NumberTheory.LSeries.Basic
 
 /-!
 # Approximating the test function in the smoothed Wiener--Ikehara asymptotic

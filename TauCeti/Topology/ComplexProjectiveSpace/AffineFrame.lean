@@ -11,6 +11,8 @@ public import TauCeti.Topology.ComplexProjectiveSpace.Charts
 public import TauCeti.Topology.ComplexProjectiveSpace.Grassmannian
 public import TauCeti.Topology.Grassmannian.Tautological
 import TauCeti.Topology.FiberBundle.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The affine frames of the tautological line bundle

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Lazard.RootFactorization
+import TauCeti.Analysis.MvPolynomial.Lazard.RootFactorization
 import TauCeti.Topology.LocallyConstant.Preconnected
 import Mathlib.Analysis.Analytic.Constructions
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+public import Mathlib.Analysis.Analytic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Constancy of removed Lazard exponents from Laurent factorizations

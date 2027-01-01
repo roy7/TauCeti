@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Retraction
-public import TauCeti.CategoryTheory.Pro.Hom
+import TauCeti.CategoryTheory.Limits.Retraction
+import TauCeti.CategoryTheory.Pro.Hom
 public import Mathlib.CategoryTheory.CofilteredSystem
+public import TauCeti.CategoryTheory.Pro.Basic
 
 /-!
 # Limits of pro-constant cofiltered systems

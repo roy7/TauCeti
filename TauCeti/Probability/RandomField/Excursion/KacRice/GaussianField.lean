@@ -11,7 +11,7 @@ public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
 public import TauCeti.Probability.Distributions.Gaussian.Density
-import Mathlib.Analysis.InnerProductSpace.NormDet
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Analysis.Normed.Module.FiniteDimension
@@ -25,6 +25,7 @@ import TauCeti.Probability.Distributions.Gaussian.PathDerivative
 import TauCeti.Probability.Process.Version
 import TauCeti.Probability.RandomField.Excursion.KacRice.IndependentLevel
 import TauCeti.Probability.RandomField.GaussianField.LocalRegression
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Kac–Rice formula for a Gaussian field

@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.Lp.PointReflection
 public import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
 import TauCeti.MeasureTheory.Group.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Point reflections of first-order weak-derivative graph spaces

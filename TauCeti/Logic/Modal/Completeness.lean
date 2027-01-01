@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Modal.Canonicity
-public import TauCeti.Logic.Modal.Soundness
+import TauCeti.Logic.Modal.Canonicity
+import TauCeti.Logic.Modal.Soundness
 import TauCeti.Logic.Modal.Correspondence
+public import TauCeti.Logic.Modal.Derivability
+public import TauCeti.Logic.Modal.Semantics
+public import TauCeti.Logic.Modal.System
 
 /-!
 # Strong completeness of the Geach systems

@@ -6,9 +6,10 @@ Authors: Bastiaan Braams, Claude
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.ConditionalProbability
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation
-public import TauCeti.Probability.Independence.Conditional
+import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Function.ConditionalExpectation
+import TauCeti.Probability.Independence.Conditional
+public import Mathlib.Probability.Independence.Conditional
 
 /-!
 # Missingness at random

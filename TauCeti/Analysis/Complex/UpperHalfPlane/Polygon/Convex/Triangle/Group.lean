@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.IdealVertex.Reflection
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.IdealVertex.Reflection
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Reflection
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex
 
 /-!
 # The triangle group of a hyperbolic triangle

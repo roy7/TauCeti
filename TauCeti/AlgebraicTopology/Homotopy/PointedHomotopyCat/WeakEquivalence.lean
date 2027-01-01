@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat.CWComplex
-public import TauCeti.CategoryTheory.MorphismProperty.Quotient
+import TauCeti.CategoryTheory.MorphismProperty.Quotient
 public import TauCeti.Topology.Category.BasedTopologicalSpace.WeakEquivalence
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import Mathlib.CategoryTheory.Localization.Bousfield
 import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 import TauCeti.Topology.CWComplex.Classical.Zero
+public import Mathlib.CategoryTheory.MorphismProperty.Quotient
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Weak homotopy equivalences in the pointed homotopy category

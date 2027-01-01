@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Derivative
 public import Mathlib.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normal ordering of fields

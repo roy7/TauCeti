@@ -12,6 +12,7 @@ public import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Data.Fintype.Fin
 import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Combinatorics.ButcherTree.Finite
 
 /-!
 # Grafting independent random trees

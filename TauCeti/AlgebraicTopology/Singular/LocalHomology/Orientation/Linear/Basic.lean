@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PicardGroup
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Chart
-public import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
+public import TauCeti.Topology.Category.TopPair.ContinuousLinearEquiv
 
 /-!
 # Local orientations of oriented vector spaces

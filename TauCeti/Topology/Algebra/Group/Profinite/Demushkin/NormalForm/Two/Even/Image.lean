@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Existence
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Exact
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Existence
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Exact
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.PadicExponent.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Index.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Image
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The orientation image of a Demushkin group of even rank

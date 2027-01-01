@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArtinRepresentation.Restriction
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.FrobeniusReciprocity
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Induced.Basic
 
 /-!
 # Induction of Artin representations from a finite extension

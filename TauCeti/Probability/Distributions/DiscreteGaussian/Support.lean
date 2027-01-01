@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
 public import TauCeti.Probability.Distributions.DiscreteGaussian.Basic
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of discrete Gaussian laws

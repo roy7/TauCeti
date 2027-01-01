@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Right
-public import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # X-avoidance of the remaining rectangle in a terminal-side overlap

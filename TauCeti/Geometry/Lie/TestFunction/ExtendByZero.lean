@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Lie.TestFunction.Basic
 public import Mathlib.Geometry.Manifold.ContMDiff.Basic
 public import Mathlib.Topology.Sets.Opens
-public import TauCeti.Topology.Algebra.Support
+import TauCeti.Topology.Algebra.Support
 
 /-!
 # Extension by zero of test functions from an open subset

@@ -13,6 +13,7 @@ import Mathlib.Order.Interval.Finset.Nat
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.Order.Fin.Basic
+import TauCeti.CategoryTheory.Subobject.Limits
 
 /-!
 # Harder–Narasimhan filtrations in abelian categories

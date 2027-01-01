@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.Noetherian.Basic
 public import TauCeti.LinearAlgebra.End.AdicLocallyFinite
+import TauCeti.Algebra.Module.Submodule.Finite
 
 /-!
 # Locally finite semilinear endomorphisms

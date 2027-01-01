@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.AdmissibleExponent
-public import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.CompactMultiplication.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compact multiplication at admissible exponents in the plane

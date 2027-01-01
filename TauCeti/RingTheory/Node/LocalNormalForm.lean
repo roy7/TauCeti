@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FittingIdeal.Basic
-public import TauCeti.RingTheory.Node.CriticalChart
+import TauCeti.RingTheory.Node.CriticalChart
 public import TauCeti.RingTheory.Syntomic.StandardSyntomic
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.FittingIdeal.BaseChange
@@ -19,6 +19,8 @@ import TauCeti.RingTheory.Node.Hypersurface
 import TauCeti.RingTheory.Node.Parameter
 import TauCeti.RingTheory.RingHom.Quotient
 import TauCeti.RingTheory.TensorProduct.Descent
+public import TauCeti.RingTheory.Node.Basic
+public import Mathlib.RingTheory.RingHom.Etale
 
 /-!
 # The étale local normal form of a nodal relative curve

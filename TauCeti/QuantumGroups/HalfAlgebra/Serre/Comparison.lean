@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Hopf
-public import TauCeti.QuantumGroups.HalfAlgebra.Presentation
+import TauCeti.QuantumGroups.HalfAlgebra.Presentation
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Coproduct
 
 import TauCeti.Algebra.Coalgebra.Graded.Primitive

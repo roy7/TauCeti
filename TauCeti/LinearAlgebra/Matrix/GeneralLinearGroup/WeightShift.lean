@@ -9,7 +9,11 @@ public import Mathlib.Algebra.Group.Submonoid.Units
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.Algebra.Order.UpperLower
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
-public import TauCeti.LinearAlgebra.Matrix.RaisesDegree.WeightShift
+import TauCeti.LinearAlgebra.Matrix.RaisesDegree.WeightShift
+public import TauCeti.LinearAlgebra.Matrix.RaisesDegree.WeightShift.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Subgroups of the general linear group cut out by a weight shift

@@ -8,6 +8,11 @@ module
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.RamificationGroup
 public import Mathlib.GroupTheory.PGroup
 import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Positive ramification groups are p-groups

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Existence
-public import TauCeti.Algebra.Lie.GeneralLinear.Restriction
-public import TauCeti.Algebra.Lie.GeneralLinear.Twist
-public import TauCeti.Algebra.Lie.GeneralLinear.Uniqueness
-public import TauCeti.Algebra.Lie.Submodule.Atom
+import TauCeti.Algebra.Lie.GeneralLinear.Existence
+import TauCeti.Algebra.Lie.GeneralLinear.Restriction
+import TauCeti.Algebra.Lie.GeneralLinear.Twist
+import TauCeti.Algebra.Lie.GeneralLinear.Uniqueness
+import TauCeti.Algebra.Lie.Submodule.Atom
+public import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The named irreducible `gl N`-module of a dominant weight

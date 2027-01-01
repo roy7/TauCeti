@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Pair.StronglyZariskiClosed
-public import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # Quotient mappings of Huber pairs

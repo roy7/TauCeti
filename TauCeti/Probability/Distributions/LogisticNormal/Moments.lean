@@ -6,6 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.LogisticNormal.Basic
+public import TauCeti.Probability.Moments.Covariance.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Moments of simplex logistic-normal laws

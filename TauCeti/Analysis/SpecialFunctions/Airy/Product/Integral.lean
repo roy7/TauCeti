@@ -18,6 +18,9 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.MeasureTheory.Integral.Exp.PowerDecay
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral representation and Maclaurin series of `Ai(z)² + Bi(z)²`

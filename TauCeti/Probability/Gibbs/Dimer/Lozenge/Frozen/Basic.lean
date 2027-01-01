@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.RowCode
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Basic
-public import TauCeti.Dynamics.Ergodic.Action.TimeMap
+import TauCeti.Dynamics.Ergodic.Action.TimeMap
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Measures on frozen tilings are lozenge Gibbs

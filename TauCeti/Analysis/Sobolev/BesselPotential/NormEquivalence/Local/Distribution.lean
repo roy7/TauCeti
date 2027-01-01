@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Local
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Local
 import TauCeti.Analysis.Distribution.OfFun
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Analysis.Sobolev.BesselPotential.Local
+import TauCeti.Analysis.Distribution.Sobolev
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recognizing local Sobolev representatives of distributions

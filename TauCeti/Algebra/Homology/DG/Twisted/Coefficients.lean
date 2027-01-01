@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
 
 /-!
 # Twisted complexes are functorial in their DG coefficients

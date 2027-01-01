@@ -8,8 +8,11 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 public import Mathlib.LinearAlgebra.Matrix.DotProduct
-public import TauCeti.CategoryTheory.Semisimple.Rigid
+import TauCeti.CategoryTheory.Semisimple.Rigid
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
+public import TauCeti.CategoryTheory.Simple.Rigid
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Rigid
 
 /-!
 # Characters of the Grothendieck ring of a fusion category are ⋆-characters

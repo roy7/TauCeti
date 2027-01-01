@@ -6,17 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.WhitneyEmbedding
-public import TauCeti.Analysis.Calculus.Deriv.DominatedLimit
-public import TauCeti.Analysis.Calculus.Equicontinuity
+import TauCeti.Analysis.Calculus.Deriv.DominatedLimit
+import TauCeti.Analysis.Calculus.Equicontinuity
 public import TauCeti.Geometry.Manifold.Flow.Periodic
-public import TauCeti.Geometry.Manifold.LocallyEquiconnected
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.VectorField.Regularity
-public import TauCeti.Topology.Compactness.Compact
-public import TauCeti.Topology.ContinuousMap.CompactConvergence.Group
-public import TauCeti.Topology.Homotopy.Homotopic.With
-public import TauCeti.Topology.Homotopy.LocallyEquiconnected.MappingSpace
+import TauCeti.Geometry.Manifold.LocallyEquiconnected
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.ContinuousMap.CompactConvergence.Group
+import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Topology.Homotopy.LocallyEquiconnected.MappingSpace
 import TauCeti.Topology.Separation.InvFunOn
+public import TauCeti.Topology.Homotopy.LocallyEquiconnected.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Limits of periodic orbits of converging vector fields

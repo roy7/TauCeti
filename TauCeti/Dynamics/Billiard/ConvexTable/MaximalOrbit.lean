@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.Perimeter
-public import TauCeti.Dynamics.Billiard.ConvexTable.PeriodicConfiguration
+import TauCeti.Dynamics.Billiard.ConvexTable.PeriodicConfiguration
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Analysis.Calculus.Deriv.Slope
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Birkhoff's maximal periodic orbits

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Product.Finite
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product.Finite
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Sections cut out by ideal sheaves

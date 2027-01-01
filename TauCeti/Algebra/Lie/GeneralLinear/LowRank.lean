@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.Classification
+import TauCeti.Algebra.Lie.GeneralLinear.Classification
 public import TauCeti.Algebra.Lie.Sl2.Standard
 public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
+public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
+import TauCeti.Algebra.Lie.GeneralLinear.Restriction
+import TauCeti.Algebra.Lie.Subalgebra.Top
 
 /-!
 # The irreducible modules of `gl 2` and `gl 1`, concretely

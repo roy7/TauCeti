@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.MurrayVonNeumann
+import TauCeti.Analysis.Matrix.MurrayVonNeumann
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
 
 import TauCeti.RingTheory.GrothendieckRing
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The projection monoid and `K₀` of `ℝ` and `ℂ`

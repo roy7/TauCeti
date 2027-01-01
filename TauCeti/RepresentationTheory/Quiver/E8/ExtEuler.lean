@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.E8.EulerForm
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.ExtEuler
+import TauCeti.RepresentationTheory.Quiver.E8.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Simple.ExtEuler
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+public import TauCeti.RepresentationTheory.Quiver.E8.Basic
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Ext-Euler matrix of the oriented `E₈` quiver

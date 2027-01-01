@@ -10,6 +10,8 @@ public import TauCeti.Probability.Process.IntegrableSup
 import TauCeti.Probability.Process.FiniteVariation.Localization
 import TauCeti.Probability.Process.SupremumProcess
 import TauCeti.Topology.EMetricSpace.BoundedVariation.LeftApproximation
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Topology.Order.WithTop
 
 /-!
 # Locally integrable variation and locally integrable supremum

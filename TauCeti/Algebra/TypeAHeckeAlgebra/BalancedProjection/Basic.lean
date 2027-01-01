@@ -9,6 +9,10 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.MarkovTrace
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The balanced projection presentation of the type-A Hecke algebra

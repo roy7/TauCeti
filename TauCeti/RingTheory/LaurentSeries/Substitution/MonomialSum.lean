@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.ResiduePairing
-public import TauCeti.RingTheory.LaurentSeries.Substitution.Lattice
+import TauCeti.RingTheory.LaurentSeries.Substitution.Lattice
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Schwarzian
 
 import Mathlib.Tactic.LinearCombination

@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Topology.ContinuousMap.Bounded.Star
 public import TauCeti.Analysis.CStarAlgebra.AF.Basic
-public import TauCeti.Topology.ContinuousMap.Bounded.Nonseparable
-public import TauCeti.Topology.ContinuousMap.Bounded.Normed
+import TauCeti.Topology.ContinuousMap.Bounded.Nonseparable
+import TauCeti.Topology.ContinuousMap.Bounded.Normed
 
 /-!
 # Bounded functions on a discrete space: locally finite-dimensional, not AF

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Subspace
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Subspace
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.LinearAlgebra.Basis.Submodule
+import TauCeti.LinearAlgebra.Basis.Submodule
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The top exterior line of a subspace

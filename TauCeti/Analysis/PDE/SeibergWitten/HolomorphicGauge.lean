@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.Complex.Wirtinger.WholeSpace
+import TauCeti.Analysis.Complex.Wirtinger.WholeSpace
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
-public import TauCeti.Analysis.PDE.Vortex.TransverseRatio
+import TauCeti.Analysis.PDE.Vortex.TransverseRatio
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The holomorphic gauge of a flat abelian Higgs pair

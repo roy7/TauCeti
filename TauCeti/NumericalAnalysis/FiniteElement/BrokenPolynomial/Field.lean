@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.Function.Lp.PiLp
 public import TauCeti.RingTheory.MvPolynomial.PolynomialVectorFields
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Broken polynomial fields in L²

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Basic
-public import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
 import Mathlib.Algebra.Polynomial.Coeff
 import TauCeti.Algebra.BigOperators.Finset.Range
 import Mathlib.Data.Nat.Choose.Basic
@@ -15,6 +15,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Positivity
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
 
 /-!
 # Narayana numbers: noncrossing partitions counted by their number of parts

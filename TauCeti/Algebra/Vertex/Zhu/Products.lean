@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Zhu.Residue
-public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
-public import TauCeti.Algebra.DirectSum.HomogeneousExtend
+import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
 public import TauCeti.Algebra.Vertex.Conformal.Transport
 public import Mathlib.Algebra.Module.Submodule.Bilinear
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zhu's products and the circle span of a vertex operator algebra

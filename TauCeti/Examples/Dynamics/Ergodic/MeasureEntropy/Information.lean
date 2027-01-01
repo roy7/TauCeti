@@ -8,6 +8,7 @@ module
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
 public import TauCeti.InformationTheory.ConditionalLabelEntropy
 import TauCeti.Probability.ProductMeasure
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: information quotients of itineraries

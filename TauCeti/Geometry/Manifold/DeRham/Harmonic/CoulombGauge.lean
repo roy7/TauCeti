@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.CircleMapDecomposition
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import TauCeti.Geometry.Manifold.DeRham.CircleMapDecomposition
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
 import TauCeti.Geometry.Manifold.DeRham.Harmonic.Gaffney
 import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.Geometry.Manifold.DeRham.IntegralLattice
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Projection
+import TauCeti.Geometry.Manifold.Riemannian.CoulombGauge
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The global Coulomb gauge with bounded harmonic part

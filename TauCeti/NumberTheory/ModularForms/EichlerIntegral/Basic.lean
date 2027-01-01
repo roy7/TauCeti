@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.ModularForms.Derivative
 public import Mathlib.NumberTheory.ModularForms.QExpansion
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.SeriesDerivative
+import TauCeti.Analysis.Complex.Periodic.Basic
 
 /-!
 # The Eichler integral of a cusp form

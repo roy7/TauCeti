@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.VectorField
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.VectorField
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Character
 public import TauCeti.Algebra.Lie.Current.Sugawara.Coordinate
 public import TauCeti.Algebra.Lie.Current.Sugawara.Independence
@@ -13,6 +13,14 @@ public import TauCeti.Algebra.Lie.Current.Sugawara.OuterDerivation
 
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.Lie.Current.LevelDeformation.ProductDefect
+import TauCeti.Topology.Algebra.Algebra.Center
+public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.FirstOrder
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Regular.Locus
+import TauCeti.RingTheory.Poisson.Extension
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Oper.Hamiltonian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Poisson property of the Segal--Sugawara map, and the anchor in oper coordinates

@@ -18,6 +18,8 @@ import TauCeti.Probability.Martingale.QuadraticSums
 import TauCeti.Probability.Process.CountableLevelLocalizer
 import TauCeti.Probability.Process.GridIncrement
 import TauCeti.Topology.Instances.NNReal.UniformGrid
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Exponential characterization of the quadratic variation

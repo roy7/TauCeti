@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 import Mathlib.Data.Int.NatAbs
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.FundamentalDiscriminant
+import TauCeti.Algebra.Squarefree
 
 /-!
 # Prime-discriminant factorization of a fundamental discriminant

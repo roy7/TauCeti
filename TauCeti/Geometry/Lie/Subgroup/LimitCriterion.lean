@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Lie.Exponential.Smoothness
 
 /-!
 # A limit criterion for the Lie algebra of a closed subgroup

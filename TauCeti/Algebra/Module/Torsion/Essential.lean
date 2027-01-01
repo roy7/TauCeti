@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Essential
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 public import Mathlib.RingTheory.Filtration
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
+public import TauCeti.Order.Essential
 
 /-!
 # Ideal-power torsion in essential extensions

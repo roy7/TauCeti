@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.BackAndForth.Game.Finite
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
+public import TauCeti.ModelTheory.BackAndForth.TupleSystem
+import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # Coherent infinite Ehrenfeucht–Fraïssé strategies

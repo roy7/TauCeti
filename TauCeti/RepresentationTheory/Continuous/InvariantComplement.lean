@@ -12,7 +12,7 @@ public import Mathlib.RepresentationTheory.Submodule
 public import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 public import TauCeti.RepresentationTheory.Continuous.Irreducible
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.Analysis.InnerProductSpace.Adjoint.Contraction
 import TauCeti.RepresentationTheory.Continuous.Transport
 

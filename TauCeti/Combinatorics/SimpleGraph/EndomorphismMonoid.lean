@@ -11,6 +11,7 @@ import Mathlib.Order.Preorder.Finite
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Coloring.IndepNum
 import TauCeti.Combinatorics.SimpleGraph.Core.Coloring
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Finite monoids as graph endomorphism monoids

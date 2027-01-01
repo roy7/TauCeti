@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicTopology.Quasicategory.Basic
 public import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
-public import TauCeti.AlgebraicTopology.SimplicialNerve.HornThickening.Gluing
+import TauCeti.AlgebraicTopology.SimplicialNerve.HornThickening.Gluing
+public import Mathlib.AlgebraicTopology.SimplicialNerve
 
 /-!
 # The simplicial nerve of a locally Kan simplicial category is a quasicategory

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Composition
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Identity
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Composition
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Identity
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
-public import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.Monoidal.Mon
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.CategoryTheory.Adjunction.Mates
 
 /-!
 # Pullback of quasicoherent algebras

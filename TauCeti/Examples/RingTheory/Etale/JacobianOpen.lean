@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.RingTheory.Etale.JacobianOpen
+import TauCeti.RingTheory.Etale.JacobianOpen
 import TauCeti.FieldTheory.IntermediateField.Quadratic
+public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the Jacobian criterion

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Commutator.Product
-public import TauCeti.GroupTheory.FreeGroup.Basis
+import TauCeti.GroupTheory.FreeGroup.Basis
 public import TauCeti.GroupTheory.GroupAction.PeripheralSurjection.Basic
 import TauCeti.Algebra.Group.Conj
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Peripheral surjections in a surface basis

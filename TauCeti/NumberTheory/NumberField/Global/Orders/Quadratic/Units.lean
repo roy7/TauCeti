@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.IntAddMulOrder
-public import TauCeti.NumberTheory.NumberField.Quadratic.Units
+import TauCeti.NumberTheory.NumberField.Quadratic.Units
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Units of the order of conductor `f` in an imaginary quadratic field

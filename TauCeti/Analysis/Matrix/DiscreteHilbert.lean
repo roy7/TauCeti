@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.DiscreteHilbert
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.NumberTheory.Harmonic.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # Finite sections of the discrete Hilbert transform and triangular truncation

@@ -13,6 +13,8 @@ import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.Tactic.FieldSimp
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RingTheory.TensorProduct.Basic
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The rational divided power pre-envelope

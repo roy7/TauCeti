@@ -7,13 +7,18 @@ module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.HilbertClassPolynomial
 public import TauCeti.NumberTheory.ModularForms.LevelOne.CyclicIsogenyPolynomial
-public import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
-public import TauCeti.NumberTheory.ModularForms.LevelOne.IsogenyQExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.WeaklyHolomorphic
+import TauCeti.NumberTheory.ModularForms.LevelOne.IsogenyQExpansion
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import Mathlib.RingTheory.Polynomial.IsIntegral
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import TauCeti.Analysis.Complex.UpperHalfPlane.FixedDetMatrices
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Singular moduli are algebraic integers

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.RepresentationSpace.RegularLocus
-public import TauCeti.Geometry.Manifold.Algebra.Pi
+import TauCeti.Geometry.Manifold.Algebra.Pi
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
+import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.Geometry.Lie.Adjoint.WordMap
@@ -25,6 +25,14 @@ import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
 import TauCeti.RepresentationTheory.InvariantForm.Invariants
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The regular locus of the representations of a surface group is a manifold

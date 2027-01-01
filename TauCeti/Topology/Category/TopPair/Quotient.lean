@@ -8,11 +8,16 @@ module
 public import Mathlib.Topology.Category.TopPair
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Separation.Regular
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 
 import TauCeti.Topology.Category.TopCat.DisjointOpens
 import TauCeti.Topology.Category.TopCat.Pushout
 import TauCeti.Topology.Category.TopPair
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Topology.Metrizable.Uniformity
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The pointed quotient of a topological pair

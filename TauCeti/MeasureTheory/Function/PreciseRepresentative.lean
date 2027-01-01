@@ -7,10 +7,11 @@ module
 
 public import Mathlib.MeasureTheory.Covering.DensityTheorem
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.MeasureTheory.Covering.Besicovitch
+import TauCeti.MeasureTheory.Covering.Besicovitch
 import Mathlib.Analysis.Convex.Integral
 import TauCeti.Topology.LimUnder
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The precise representative of a function

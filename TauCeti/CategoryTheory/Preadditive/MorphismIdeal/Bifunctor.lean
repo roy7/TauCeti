@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
 
 /-!
 # Bifunctors on ideal quotients

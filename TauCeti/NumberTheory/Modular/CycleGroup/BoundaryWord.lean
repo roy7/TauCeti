@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Complex.Fuchsian.LimitSet
 public import TauCeti.NumberTheory.Modular.CycleGroup
 import TauCeti.Data.List.Rotate
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary word of a quadratic cycle group

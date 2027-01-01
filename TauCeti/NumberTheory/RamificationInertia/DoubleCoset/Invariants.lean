@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
 public import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 public import TauCeti.NumberTheory.NumberField.FixedField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ramification indices and the fundamental identity in the double coset law

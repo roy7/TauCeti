@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Quasicoherent
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 import Mathlib.RingTheory.Kaehler.TensorProduct
 import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
 import TauCeti.AlgebraicGeometry.Modules.Differentials.BaseTower
@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.RingTheory.Kaehler.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
 
 /-!
 # Pullback, cotangent map, and base change of relative differentials

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Appell.Derivative
+import TauCeti.Analysis.SpecialFunctions.Appell.Derivative
 import TauCeti.Analysis.Complex.DoublePowerSeries
 import TauCeti.Analysis.SpecialFunctions.Appell.Convergence
+public import TauCeti.Analysis.SpecialFunctions.Appell.Series
+public import TauCeti.Analysis.SpecialFunctions.Appell.Domains
 
 /-!
 # The differential system of the Appell function `F₄`

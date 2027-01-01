@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.SkewHermitian
-public import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Pairing
+import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Pairing
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
+public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
+public import Mathlib.RingTheory.DedekindDomain.Different
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The trace dual of a Hermitian lattice

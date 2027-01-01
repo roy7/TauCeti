@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Regular.Normal
-public import TauCeti.GroupTheory.GroupAction.Simple.Suborbit
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Order
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Primitive
-public import TauCeti.GroupTheory.Subgroup.NormalGeneration
+import TauCeti.GroupTheory.GroupAction.Regular.Normal
+import TauCeti.GroupTheory.GroupAction.Simple.Suborbit
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Primitive
+import TauCeti.GroupTheory.Subgroup.NormalGeneration
 import TauCeti.Algebra.Group.Subgroup.Closure
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Basic
 
 /-!
 # Simplicity of the Higman--Sims permutation model

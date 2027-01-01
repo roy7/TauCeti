@@ -10,6 +10,8 @@ import Mathlib.Analysis.Normed.Field.Lemmas
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Analysis.SpecificLimits.GrowthComparison
 import TauCeti.Topology.Algebra.Field
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
 
 /-!
 # The Poincaré–Perron theorem for second-order recurrences

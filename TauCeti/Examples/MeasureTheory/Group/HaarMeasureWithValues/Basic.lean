@@ -7,6 +7,42 @@ module
 
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.UnitProOrder
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
+import TauCeti.Topology.Algebra.GroupAction.TypeTags
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Algebra.Group.GeneratingTuples
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.TopologicallyFinitelyGenerated
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+import TauCeti.GroupTheory.Automorphism.Outer.Basic
+import TauCeti.GroupTheory.PGroup.Basic
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Nonarchimedean.OpenSubgroupBasis
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.Algebra.Group.End
+import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Examples of Haar measures with values in a ring

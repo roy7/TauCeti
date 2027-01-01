@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
-public import TauCeti.Combinatorics.SimpleGraph.Ihara.Regular
+import TauCeti.Combinatorics.SimpleGraph.Ihara.Regular
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.NumberTheory.WeilNumber.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Hashimoto
 
 /-!
 # The Riemann hypothesis for the Ihara zeta function

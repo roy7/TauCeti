@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.Orthogonal
 public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 
 /-!
 # Normalized bases and the sum-of-squares normalization
@@ -194,7 +195,7 @@ theorem isometryEquivSumSquaresOfIsOrthoᵢ_apply_basis (i : ι) :
 vector to the corresponding basis vector. -/
 theorem isometryEquivSumSquaresOfIsOrthoᵢ_symm_single (i : ι) :
     (Q.isometryEquivSumSquaresOfIsOrthoᵢ b hb hQ).symm (Pi.single i 1) = b i := by
-  rw [IsometryEquiv.symm_apply_eq, isometryEquivSumSquaresOfIsOrthoᵢ_apply_basis]
+  rw [QuadraticMap.IsometryEquiv.symm_apply_eq, isometryEquivSumSquaresOfIsOrthoᵢ_apply_basis]
 
 end isometryEquivSumSquaresOfIsOrthoᵢ
 

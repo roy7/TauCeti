@@ -12,6 +12,7 @@ import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.RCLike.TangentCone
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
 import TauCeti.Analysis.Complex.Conformal.Reflection.Injective
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # The pre-Schwarzian derivative along a straight boundary arc

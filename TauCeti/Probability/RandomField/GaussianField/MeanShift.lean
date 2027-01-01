@@ -22,6 +22,7 @@ import TauCeti.Probability.Distributions.Gaussian.ClosedSpan
 import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 import TauCeti.Probability.Distributions.Gaussian.Tilted
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Admissible mean shifts of Gaussian field laws

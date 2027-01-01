@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CategoryO
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
 import TauCeti.LinearAlgebra.LinearIndependent.NatSpan
 import TauCeti.RingTheory.Finiteness.Bilinear
+public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
 
 /-!
 # Tensor products in the category `O` of the quantized enveloping algebra

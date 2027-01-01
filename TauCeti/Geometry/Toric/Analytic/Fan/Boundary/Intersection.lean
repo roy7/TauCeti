@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 
 /-!
 # Intersections of toric boundary components

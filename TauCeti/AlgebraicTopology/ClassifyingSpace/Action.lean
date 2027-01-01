@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.CountableJoin
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 public import Mathlib.Topology.Algebra.ConstMulAction
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
 
 /-!
 # The free action on Milnor's countable join

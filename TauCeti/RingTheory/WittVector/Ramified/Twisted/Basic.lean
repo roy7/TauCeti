@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.TransferInstance
 public import TauCeti.RingTheory.WittVector.Ramified.Basic
-public import TauCeti.RingTheory.WittVector.Ramified.Twisted.Ghost
+import TauCeti.RingTheory.WittVector.Ramified.Twisted.Ghost
 
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.MvPolynomial.RegularSequence

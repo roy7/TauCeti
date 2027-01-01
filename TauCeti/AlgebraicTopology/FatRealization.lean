@@ -10,7 +10,7 @@ public import Mathlib.AlgebraicTopology.TopologicalSimplex
 public import Mathlib.Topology.CompactOpen
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Homotopy.Basic
-public import TauCeti.AlgebraicTopology.TopologicalSimplex
+import TauCeti.AlgebraicTopology.TopologicalSimplex
 
 import TauCeti.Data.Set.Function
 import TauCeti.Geometry.Convex.ConvexSpace.Defs

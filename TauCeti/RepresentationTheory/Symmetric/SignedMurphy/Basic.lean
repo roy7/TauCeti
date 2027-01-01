@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
-public import TauCeti.Algebra.MonoidAlgebra.Antipode
+import TauCeti.Algebra.MonoidAlgebra.Antipode
 public import TauCeti.Combinatorics.Young.StandardTableau.Reading
 public import TauCeti.RepresentationTheory.Symmetric.RowColumnSubgroup
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.RingTheory.HopfAlgebra.Convolution
 
 /-!
 # Murphy's signed elements of the symmetric group algebra

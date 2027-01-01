@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pushforward.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.CategoryTheory.Adjunction.Mates
 
 /-!
 # The adjoint of the morphism `M~ ⟶ (Spec φ)_* N~`

@@ -6,13 +6,14 @@ Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang
 module
 
 public import Mathlib.RingTheory.Etale.Field
-public import TauCeti.RingTheory.Discriminant.BaseChange
-public import TauCeti.RingTheory.Trace.Form
+import TauCeti.RingTheory.Discriminant.BaseChange
+import TauCeti.RingTheory.Trace.Form
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Ideal.Nonunits
 import Mathlib.RingTheory.Smooth.Fiber
 import TauCeti.RingTheory.Unramified.Fiber
+public import Mathlib.RingTheory.Discriminant
 
 /-!
 # The discriminant criterion for étaleness

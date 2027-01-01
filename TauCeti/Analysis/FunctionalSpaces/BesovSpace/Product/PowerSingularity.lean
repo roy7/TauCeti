@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Product
-public import TauCeti.Analysis.Holder.Zygmund.Basic
+import TauCeti.Analysis.Holder.Zygmund.Basic
 public import TauCeti.Topology.MetricSpace.BallCutoff
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.PowerSingularity

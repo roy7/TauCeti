@@ -7,10 +7,14 @@ module
 
 public import Mathlib.Algebra.Homology.HomologySequence
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.Algebra.Homology.Monoidal.Summand
+public import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # The cross product and connecting morphisms

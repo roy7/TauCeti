@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
 import TauCeti.Analysis.Fredholm.Spectral.CommonDomain.Shift
 import TauCeti.Analysis.ODE.DysonSeries.Path
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
@@ -16,6 +16,17 @@ import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
 import TauCeti.Topology.Instances.AddCircle.Coe
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.LocallyConstant.Preconnected
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Analysis.Fredholm.Spectral.CommonDomain
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The spectral flow and the index of a continuous path of asymptotic operators

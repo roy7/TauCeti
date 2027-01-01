@@ -6,6 +6,9 @@ Authors: Claude
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restrictions of a finite normal layer, and its finite quotient system

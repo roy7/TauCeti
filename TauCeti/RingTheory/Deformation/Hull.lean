@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Deformation.CompleteLocalAlg
 public import TauCeti.RingTheory.Deformation.Smooth
-public import TauCeti.RingTheory.Deformation.TangentMap
+import TauCeti.RingTheory.Deformation.TangentMap
 public import Mathlib.RingTheory.Kaehler.Basic
 import TauCeti.RingTheory.Kaehler.Finite
 

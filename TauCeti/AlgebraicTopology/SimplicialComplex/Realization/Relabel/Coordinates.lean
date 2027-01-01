@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
 public import TauCeti.Topology.Algebra.Module.ExtendByZero
-public import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Data.Finsupp.MapDomain
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Linear coordinate formulas for relabeling polyhedra

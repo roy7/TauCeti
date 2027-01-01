@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.MeasurableSpace.BorelCode
-public import TauCeti.ModelTheory.SetTheory.Function
-public import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.ModelTheory.SetTheory.Function
+import TauCeti.ModelTheory.SetTheory.Rank
+import TauCeti.SetTheory.ZFC.Rank
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+public import TauCeti.ModelTheory.SetTheory.ZFSet
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Borel codes in transitive models

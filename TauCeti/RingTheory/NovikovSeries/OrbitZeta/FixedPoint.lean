@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The orbit logarithm as a sum over fixed points

@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
-public import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Poisson.Measurability
 import TauCeti.Probability.Distributions.Gamma.Poisson
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Negative-multinomial distributions

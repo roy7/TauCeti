@@ -7,8 +7,8 @@ module
 
 public import TauCeti.RingTheory.NovikovModule.Grading
 public import TauCeti.RingTheory.NovikovModule.Topology
-public import TauCeti.RingTheory.NovikovSeries.BaseChange
-public import TauCeti.RingTheory.NovikovSeries.Map
+import TauCeti.RingTheory.NovikovSeries.BaseChange
+import TauCeti.RingTheory.NovikovSeries.Map
 public import TauCeti.RingTheory.NovikovSeries.TensorProduct
 public import Mathlib.LinearAlgebra.Matrix.Basis
 public import Mathlib.LinearAlgebra.Matrix.ToLin

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Simple
 public import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
 public import TauCeti.CategoryTheory.Monoidal.Center.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Center.Limits
+import TauCeti.CategoryTheory.Monoidal.Center.Limits
 public import TauCeti.CategoryTheory.Preadditive.Schur
 
 /-!

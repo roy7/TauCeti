@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.PairedSupports
-public import TauCeti.Algebra.Order.Antidiag.Pi
+import TauCeti.NumberTheory.ArithmeticProbability.PairedSupports
+import TauCeti.Algebra.Order.Antidiag.Pi
 
 /-!
 # Examples of paired supports in the centered prime model

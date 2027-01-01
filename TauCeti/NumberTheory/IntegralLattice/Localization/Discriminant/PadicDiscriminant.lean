@@ -7,12 +7,15 @@ module
 
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.NikulinDecomposition
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Form
+import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Form
 import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Bilinear
 import TauCeti.NumberTheory.IntegralLattice.Diagonalization
 import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Diagonal
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.Squares
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Bilinear
+public import TauCeti.LinearAlgebra.IntegralLattice.Gram
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Nikulin's determinant class `discr K(q_p)`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.BranchTuple.ComponentRing.Basic
-public import TauCeti.GroupTheory.BranchTuple.Stabilization
+import TauCeti.GroupTheory.BranchTuple.Stabilization
 import Mathlib.Data.SetLike.Fintype
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
@@ -14,6 +14,9 @@ import Mathlib.Order.Preorder.Finite
 import TauCeti.Algebra.DirectSum.Supported
 import TauCeti.Algebra.Group.Conj
 import TauCeti.GroupTheory.Index.Basic
+public import TauCeti.GroupTheory.Nonsplitting
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Stability of the component ring of Hurwitz spaces

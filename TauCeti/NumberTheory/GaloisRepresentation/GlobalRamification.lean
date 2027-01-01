@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
 import Mathlib.RepresentationTheory.Character
@@ -20,6 +20,7 @@ import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 import TauCeti.RepresentationTheory.Quotient
 import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Ramification of global Galois representations

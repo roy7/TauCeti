@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
-public import TauCeti.InformationTheory.Coding.Puncture.Basic
+import TauCeti.InformationTheory.Coding.Puncture.Basic
 import TauCeti.InformationTheory.Coding.MinimumDistance.Residual
 import TauCeti.InformationTheory.Hamming
+public import TauCeti.InformationTheory.Coding.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The Griesmer bound

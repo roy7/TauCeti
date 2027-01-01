@@ -13,13 +13,15 @@ public import Mathlib.Data.Finset.Sort
 public import Mathlib.Data.Finsupp.Order
 public import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 public import Mathlib.Topology.Category.TopCat.ULift
-public import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
-public import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 public import TauCeti.Topology.Category.TopCat.Action
 
 import TauCeti.Topology.Homotopy.Contractible
+public import Mathlib.Topology.Homotopy.Contractible
+public import Mathlib.Topology.Connected.LocallyPathConnected
 
 /-!
 # The topological simplices and the singular simplices of a space

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.Distributions.Gaussian.Stein.IndependentSum
+import TauCeti.Probability.Distributions.Gaussian.Stein.IndependentSum
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Gaussian.Stein.SizeBias
 import TauCeti.Probability.Distributions.PoissonBinomial.SizeBias
 import TauCeti.Probability.Moments.Variance
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Normal approximation of sums of independent Bernoulli variables in `W₁`

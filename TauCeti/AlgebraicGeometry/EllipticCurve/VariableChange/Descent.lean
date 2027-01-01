@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.IncludeLeftSubRight
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 
 import TauCeti.RingTheory.Flat.Amitsur.Basic
 import TauCeti.RingTheory.Flat.Amitsur.Unit
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange
 
 /-!
 # Faithfully flat descent of Weierstrass curves

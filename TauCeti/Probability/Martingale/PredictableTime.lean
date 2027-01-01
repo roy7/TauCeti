@@ -17,6 +17,7 @@ import TauCeti.Probability.Martingale.SingleJump
 import TauCeti.Probability.Process.Progressive
 import TauCeti.Probability.Process.StoppedValue.Basic
 import TauCeti.Probability.Process.Stopping
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Martingales at foretellable times

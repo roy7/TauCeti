@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.Spatial.Kriging.Universal
+import TauCeti.MeasureTheory.Integral.Bochner.Finset
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Contrasts in universal kriging

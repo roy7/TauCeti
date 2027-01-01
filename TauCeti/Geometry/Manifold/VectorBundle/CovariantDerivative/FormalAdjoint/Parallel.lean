@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.DifferentialOperator
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Composition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Parallel homomorphisms commute with the formal adjoints

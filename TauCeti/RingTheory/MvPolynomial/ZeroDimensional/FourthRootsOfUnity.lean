@@ -25,6 +25,7 @@ import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Basic
 import TauCeti.RingTheory.MvPolynomial.Groebner.Basic
 import TauCeti.RingTheory.MvPolynomial.Groebner.ZeroDimensional
 import TauCeti.RingTheory.PowerBasis
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # The zero-dimensional ideal `(x² − y, y² − 1)`

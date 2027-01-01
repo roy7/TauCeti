@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
-public import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.LocallyClosed
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Uniqueness
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+public import Mathlib.AlgebraicGeometry.Noetherian
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Scheme models of locally closed orbits

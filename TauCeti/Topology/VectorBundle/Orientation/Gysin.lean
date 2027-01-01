@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
-public import TauCeti.Topology.VectorBundle.Thom.Gysin
+import TauCeti.Topology.VectorBundle.Thom.Gysin
 import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
 

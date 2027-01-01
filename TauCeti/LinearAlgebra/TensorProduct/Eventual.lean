@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.LinearAlgebra.Span.Eventual
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.Span.Eventual
+public import Mathlib.LinearAlgebra.TensorProduct.Tower
+public import Mathlib.Order.Filter.Defs
 
 /-!
 # Eventual triviality after extension of scalars

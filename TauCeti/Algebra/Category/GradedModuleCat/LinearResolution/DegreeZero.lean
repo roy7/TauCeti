@@ -5,8 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Converse
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Converse
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.Degree.Quotient
+import TauCeti.Algebra.Module.GradedModule.Linearity
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.MinimalResolution
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The degree-zero Ext criterion for linear resolutions

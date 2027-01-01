@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.SInteger
-public import TauCeti.NumberTheory.NumberField.Global.Places.Rat
+import TauCeti.NumberTheory.Height.SInteger
+import TauCeti.NumberTheory.NumberField.Global.Places.Rat
 public import TauCeti.NumberTheory.NumberField.SUnits.Regulator
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
-public import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
-public import TauCeti.NumberTheory.NumberField.Units.SUnit.FundamentalSystem
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import TauCeti.NumberTheory.NumberField.Units.SUnit.FundamentalSystem
+public import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 
 /-!
 # The `S`-units of `ℚ`

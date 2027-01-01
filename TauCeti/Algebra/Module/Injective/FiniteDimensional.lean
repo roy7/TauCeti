@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Dual.ProjectiveInjective
+import TauCeti.Algebra.Module.Dual.ProjectiveInjective
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Algebra.Module.Injective.SelfInjective
-public import TauCeti.LinearAlgebra.Dual.Cogenerator
+import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.LinearAlgebra.Dual.Cogenerator
+public import Mathlib.Algebra.Module.Injective
+import TauCeti.LinearAlgebra.Dual.RightAction
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Finite-dimensional injective modules over a self-injective algebra

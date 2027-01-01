@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Channel.Defs
-public import TauCeti.LinearAlgebra.Matrix.Stochastic
+import TauCeti.LinearAlgebra.Matrix.Stochastic
 public import TauCeti.Probability.MDP.Basic
 import TauCeti.Algebra.Ring.Invertible
 import TauCeti.Analysis.Convex.StdSimplex.DotProduct
 import TauCeti.Analysis.Matrix.Stochastic
 import TauCeti.Probability.ProbabilityMassFunction.Finite
 import TauCeti.Topology.Instances.Matrix.MulVec
+public import Mathlib.LinearAlgebra.Matrix.Stochastic
 
 /-!
 # Values of weight tables in a finite discounted Markov decision process

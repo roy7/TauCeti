@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
 import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # The Chevalley commutator relation for integral nilpotent exponentials

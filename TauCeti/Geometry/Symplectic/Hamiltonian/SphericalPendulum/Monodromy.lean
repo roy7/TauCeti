@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.PeriodLattice
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.PeriodLattice
 import TauCeti.Topology.Circle.Degree
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.RotationAngle
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Motion
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Hamiltonian monodromy of the spherical pendulum

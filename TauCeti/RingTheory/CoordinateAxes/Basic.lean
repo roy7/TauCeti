@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.CommRing
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.Algebra.Category.Ring.Pullback
+import TauCeti.Algebra.Category.Ring.Pullback
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 import TauCeti.Algebra.MvPolynomial.Monomial.Quadratic
 import TauCeti.Data.Finsupp.Order
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # The coordinate axes in affine space and their normalization square

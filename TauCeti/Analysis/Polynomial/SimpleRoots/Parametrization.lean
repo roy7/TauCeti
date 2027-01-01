@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
-public import TauCeti.Topology.Covering.Punctured.Decomposition
+import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
+import TauCeti.Topology.Covering.Punctured.Decomposition
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Polynomial.Puiseux.Extension
 import TauCeti.Topology.ContinuousOn.Extension
 import TauCeti.Topology.Covering.PowerSubstitution
+public import TauCeti.Topology.Covering.Punctured.Disc
+import TauCeti.Topology.Algebra.Polynomial.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Analytic parametrizations of the components of a root covering

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
-public import TauCeti.Topology.Algebra.MulAction.Orbit.Inclusion
+import TauCeti.Topology.Algebra.MulAction.Orbit.Inclusion
 import Mathlib.Topology.Baire.LocallyCompactRegular
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Subgroup equality from orbit inclusion and tangent dimension

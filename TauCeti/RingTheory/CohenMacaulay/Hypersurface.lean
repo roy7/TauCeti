@@ -12,6 +12,7 @@ import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import Mathlib.RingTheory.KrullDimension.Regular
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.RingTheory.Depth.AuslanderBuchsbaum
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Maximal Cohen–Macaulay modules over a hypersurface

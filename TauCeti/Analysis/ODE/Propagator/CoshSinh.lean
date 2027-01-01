@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.ODE.Propagator
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Constant coefficients squaring to a complex scalar

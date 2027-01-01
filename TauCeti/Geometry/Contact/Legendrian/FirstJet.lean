@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Legendrian.TrivialLine
-public import TauCeti.Geometry.Contact.OneJet.Legendrian
-public import TauCeti.Geometry.Contact.OneJet.Levi
-public import TauCeti.Geometry.Contact.PrescribedDerivative.Distribution
+import TauCeti.Geometry.Contact.Legendrian.TrivialLine
+import TauCeti.Geometry.Contact.OneJet.Legendrian
+import TauCeti.Geometry.Contact.OneJet.Levi
+import TauCeti.Geometry.Contact.PrescribedDerivative.Distribution
 import TauCeti.LinearAlgebra.BilinearMap.Sum
 import TauCeti.Geometry.Manifold.Distribution.Diffeomorph
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
@@ -18,6 +18,18 @@ import TauCeti.Geometry.Manifold.PartitionOfUnity.TangentCoordinates
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.TubularNeighborhood.PrescribedDifferential
+import TauCeti.Geometry.Contact.OneJet.Cartan
+public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Cartan
+public import TauCeti.Geometry.Contact.Isotropic
+import TauCeti.Geometry.Contact.Levi
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Legendrian neighbourhoods modelled on the first jets of a line bundle

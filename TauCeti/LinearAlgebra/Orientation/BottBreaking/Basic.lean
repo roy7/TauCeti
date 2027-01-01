@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Breaking
+import TauCeti.LinearAlgebra.Orientation.Breaking
 public import TauCeti.LinearAlgebra.Orientation.FiberProduct.Basic
 import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Orientations at broken Morse–Bott trajectories

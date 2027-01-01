@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.InvariantCosets
 import TauCeti.GroupTheory.GroupAction.ConjAct
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rational conjugacy classes inside a geometric conjugacy class

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteMultiplier
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
+public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The adelic multiplier of Weil data

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
-public import TauCeti.RingTheory.Huber.QuotientMapping
+import TauCeti.RingTheory.Huber.QuotientMapping
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The adic spectrum of a quotient by an idempotent

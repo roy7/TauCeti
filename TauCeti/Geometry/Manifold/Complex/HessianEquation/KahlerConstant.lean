@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
+import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
 public import TauCeti.Geometry.Manifold.Complex.HessianEquation
 public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
 import TauCeti.Geometry.Manifold.Complex.DdbarForm.KahlerInvariance
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.MixedPower
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.TopPower
+import TauCeti.Geometry.Manifold.DeRham.Wedge
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The constant of a complex Hessian equation in the Kähler case

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 public import Mathlib.Analysis.CStarAlgebra.Hom
 public import TauCeti.Algebra.TemperleyLieb.Dimension
-public import TauCeti.Algebra.TemperleyLieb.Quotient.Expectation
+import TauCeti.Algebra.TemperleyLieb.Quotient.Expectation
 public import TauCeti.Algebra.TemperleyLieb.Quotient.Positivity
-public import TauCeti.Analysis.CStarAlgebra.ConditionalExpectation.CompletelyPositive
+import TauCeti.Analysis.CStarAlgebra.ConditionalExpectation.CompletelyPositive
 public import TauCeti.Analysis.StarAlgebra.GNS.FiniteDimensional
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances
+public import TauCeti.Analysis.CStarAlgebra.ConditionalExpectation.Basic
+public import TauCeti.Algebra.TemperleyLieb.Trace.Expectation
 /-! # The C⋆-tower of positive Jones quotients and its conditional expectations
 
 For `δ ∈ jonesLoopParameters`, `htr.Quotient n` forms a unital C⋆-algebra tower equipped with

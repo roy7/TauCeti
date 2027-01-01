@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.ReductionPolynomial
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.LengthZero
+import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.LengthZero
 import TauCeti.Algebra.MonoidAlgebra.ZeroSumFree
+import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.Reduction
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.Basic
+import TauCeti.NumberTheory.HeckeStacks.ADLV.LengthZero
 
 /-!
 # Reduction polynomials detect nonempty affine Deligne–Lusztig loci

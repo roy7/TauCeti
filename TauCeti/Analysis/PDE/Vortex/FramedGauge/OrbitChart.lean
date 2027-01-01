@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.CoulombGauge
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.SliceChart
-public import TauCeti.Topology.Algebra.ProperAction.TransverseSlice
+import TauCeti.Topology.Algebra.ProperAction.TransverseSlice
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.Proper
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.Slice
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Coulomb slices chart the orbit space of framed plane vortex fields and the vortex moduli

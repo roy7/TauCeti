@@ -9,7 +9,9 @@ import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 public import TauCeti.KnotTheory.Grid.Diagram.Components
-public import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
+public import TauCeti.KnotTheory.Grid.Gradings
 
 /-!
 # The Alexander multigrading of a grid diagram

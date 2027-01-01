@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Descent
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rational cyclic isogenies

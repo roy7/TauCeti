@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Basic
-public import TauCeti.MeasureTheory.Measure.Vague
+import TauCeti.MeasureTheory.Measure.Vague
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The principle of descent for Riesz potentials

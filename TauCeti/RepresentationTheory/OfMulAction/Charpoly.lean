@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.Partition
-public import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Charpoly
 import TauCeti.LinearAlgebra.Charpoly.Permutation
+public import Mathlib.RepresentationTheory.Intertwining
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Characteristic polynomials of permutation representations

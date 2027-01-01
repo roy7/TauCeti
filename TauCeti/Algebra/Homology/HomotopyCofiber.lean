@@ -8,9 +8,11 @@ module
 import Mathlib.CategoryTheory.Abelian.Refinements
 public import Mathlib.Algebra.Homology.HomotopyCofiber
 public import Mathlib.CategoryTheory.Preadditive.Comma
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.Algebra.Homology.OneObject
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Mapping cones of split monomorphisms, and maps of mapping cones

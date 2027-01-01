@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Group.ComplexLinear
-public import TauCeti.Analysis.Semigroups.Resolvent.Complex
+import TauCeti.Analysis.Semigroups.Group.ComplexLinear
+import TauCeti.Analysis.Semigroups.Resolvent.Complex
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
+public import TauCeti.Analysis.Semigroups.Group.Basic
+public import TauCeti.Analysis.Semigroups.Generator.ComplexLinear
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Resolvents of strongly continuous groups

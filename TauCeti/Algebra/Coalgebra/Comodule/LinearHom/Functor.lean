@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The linear Hom functor on comodules

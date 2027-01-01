@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Eval
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Eval
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import Mathlib.Algebra.CharP.Algebra
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Interpolation of p-adic exponential polynomials on closed discs

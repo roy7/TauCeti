@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Standard
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Standard
 public import Mathlib.Basic.Real.Star
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Orbit
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.CoordinateRotation
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+public import Mathlib.LinearAlgebra.UnitaryGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Special orthogonal group of the standard sum-of-squares form

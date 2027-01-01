@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InverseProblems.GeneralizedInverse
 public import TauCeti.Analysis.InverseProblems.SingularSystem
-public import TauCeti.Analysis.Normed.Operator.Compact.ClosedRange
+import TauCeti.Analysis.Normed.Operator.Compact.ClosedRange
 
 /-!
 # The Picard series for the generalized inverse

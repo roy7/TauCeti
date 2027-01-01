@@ -9,6 +9,12 @@ public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Residue
 
 import Mathlib.RingTheory.WittVector.Identities
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # Triviality of `φ ^ n ∘ f` on the Witt residue specialization

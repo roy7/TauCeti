@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
 public import Mathlib.FieldTheory.IsSepClosed
 -- Proof-only: a quadratic with nonvanishing derivative has a root in a separably closed field.
 import TauCeti.FieldTheory.IsSepClosed
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic
 
 /-!
 # Which `x`-coordinates of a Weierstrass curve are attained over a separably closed field

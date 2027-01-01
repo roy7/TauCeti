@@ -15,6 +15,7 @@ import TauCeti.Geometry.Symplectic.Floer.Continuation.Reflection
 import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Chain
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Reflection
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Chains of Floer trajectories broken off continuation cylinders

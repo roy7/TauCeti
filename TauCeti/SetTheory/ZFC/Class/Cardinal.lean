@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Regular
-public import TauCeti.SetTheory.ZFC.Cofinality
+import TauCeti.SetTheory.ZFC.Cofinality
+public import TauCeti.ModelTheory.SetTheory.Function
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Cardinal notions relative to a class

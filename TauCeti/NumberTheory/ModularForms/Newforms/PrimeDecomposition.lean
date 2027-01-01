@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.MainLemma
+import TauCeti.NumberTheory.ModularForms.Newforms.MainLemma
+import TauCeti.NumberTheory.ModularForms.Newforms.AtkinLehner
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
 
 /-!
 # Prime degeneracy decomposition in the Atkin--Lehner Main Lemma

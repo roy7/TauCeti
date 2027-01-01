@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.BinaryNumeral
+import TauCeti.Computability.BinaryNumeral
+public import Mathlib.Computability.Encoding
 
 /-!
 # Variable names for splitting long clauses

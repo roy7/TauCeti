@@ -9,6 +9,8 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.CommonSpace
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Rooted Gromov–Hausdorff–Prokhorov convergence in one compact space

@@ -8,7 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Restriction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Brauer
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Localization of the Weil cup product

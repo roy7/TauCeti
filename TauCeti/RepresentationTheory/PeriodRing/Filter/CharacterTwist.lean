@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.Filter.Bilinear
+import TauCeti.RepresentationTheory.PeriodRing.Filter.Bilinear
 
 import TauCeti.Algebra.Polynomial.Eval.Degree
 import TauCeti.RepresentationTheory.Character.Twist
+public import TauCeti.RepresentationTheory.PeriodRing.Filter.Basic
 
 /-!
 # Filter-based character twists of period-admissible representations

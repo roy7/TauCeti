@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
 public import Mathlib.RingTheory.Regular.RegularSequence
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 import Mathlib.RingTheory.KrullDimension.Field
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
 import TauCeti.RingTheory.CohenMacaulay.RegularSequence
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.CohenMacaulay.Ring
 import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.KrullDimension.Localization
 import TauCeti.RingTheory.Regular.Graded
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 
 /-!
 # Regularity of the symmetric algebra of a finite free module

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Star.Unitary
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
-public import TauCeti.LinearAlgebra.Matrix.Hessenberg.Basic
+import TauCeti.LinearAlgebra.Matrix.Hessenberg.Basic
 public import TauCeti.LinearAlgebra.Matrix.Krylov
+public import Mathlib.LinearAlgebra.Matrix.Hessenberg.Defs
 
 /-!
 # Krylov matrices of a Hessenberg reduction

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Units.CharacterMultiplicity.Basic
+import TauCeti.NumberTheory.NumberField.Units.CharacterMultiplicity.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.WittVector.Teichmuller
 import TauCeti.Algebra.Group.Hom.Defs
@@ -13,6 +13,13 @@ import TauCeti.NumberTheory.NumberField.Units.Torsion.Representation
 import TauCeti.RepresentationTheory.LinearCharacter.BaseChange
 import TauCeti.RingTheory.WittVector.PadicInt
 import TauCeti.RingTheory.WittVector.Units
+import TauCeti.NumberTheory.NumberField.InfinitePlace.CharacterMultiplicity
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import TauCeti.RepresentationTheory.BaseChange
+public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The multiplicity of a character in the units of a number field modulo `p`

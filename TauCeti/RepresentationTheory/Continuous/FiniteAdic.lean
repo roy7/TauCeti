@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Rep.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 import TauCeti.RepresentationTheory.Continuous.Adic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Continuous representations on finitely generated adic modules

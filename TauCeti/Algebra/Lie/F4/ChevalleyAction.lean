@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Weights.Root.CorootSpan
-public import TauCeti.Algebra.Lie.Weights.Root.KostantStability
-public import TauCeti.LinearAlgebra.RootSystem.HomInvariance
-public import TauCeti.RingTheory.DividedPowers.Associative
+import TauCeti.Algebra.Lie.Weights.Root.KostantStability
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.RingTheory.DividedPowers.Associative
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.RootString
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.System
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Lie.Weights.Root.String
 
 /-!
 # Exact low-degree Chevalley action in type F₄

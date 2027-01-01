@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Dynamics.Billiard.PolygonalTable.Trajectory
 import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finitely many reflections in bounded time

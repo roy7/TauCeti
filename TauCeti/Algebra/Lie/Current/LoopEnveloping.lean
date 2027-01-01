@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Current.LeftIdeal
 public import TauCeti.Algebra.Lie.Current.SmoothAction
+import TauCeti.RingTheory.Ideal.RightMulStable
 
 /-!
 # Polynomial and formal currents in level enveloping algebras

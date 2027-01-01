@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
-public import TauCeti.Analysis.Green.WindingWeight.Convergence
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.PolygonalApproximation
+import TauCeti.Analysis.Green.WindingWeight.Convergence
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polygonal approximation preserving an index domain

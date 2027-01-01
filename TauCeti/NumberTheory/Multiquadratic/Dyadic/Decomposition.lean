@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Dyadic.Inertia
+import TauCeti.NumberTheory.Multiquadratic.Dyadic.Inertia
 import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.NumberTheory.Multiquadratic.ResidueDegree
+import Mathlib.RingTheory.Ideal.Int
+public import Mathlib.NumberTheory.NumberField.Basic
+import TauCeti.Algebra.Squarefree
 
 /-!
 # The number of primes above two in a multiquadratic field

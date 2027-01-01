@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Covering
-public import TauCeti.MeasureTheory.Measure.FiniteMeasure.LowerDensity
-public import TauCeti.MeasureTheory.Measure.Vague.LowerDensity
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Covering
+import TauCeti.MeasureTheory.Measure.FiniteMeasure.LowerDensity
+import TauCeti.MeasureTheory.Measure.Vague.LowerDensity
 import TauCeti.MeasureTheory.Covering.HausdorffDensity
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import Mathlib.MeasureTheory.Measure.FiniteMeasure
+public import Mathlib.Topology.UniformSpace.Closeds
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lower density of the limit defect measure at the limit zero set

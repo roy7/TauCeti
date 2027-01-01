@@ -7,10 +7,15 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.MinimalGenus
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Map
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
 import TauCeti.Topology.Algebra.Projectivization.Homotopy
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Basic
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Clutching
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Any two lines of `CPⁿ⁺¹` are homotopic

@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
 import TauCeti.Data.Fin.SuccAbove
+import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.FlatPullback
 
 /-!
 # Connection maps on face-admissible cubical cycles

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CuspFormSubmodule
-public import TauCeti.NumberTheory.ModularForms.Integral.Cusps
-public import TauCeti.NumberTheory.ModularForms.Integral.Trace.Basic
+import TauCeti.NumberTheory.ModularForms.CuspFormSubmodule
+import TauCeti.NumberTheory.ModularForms.Integral.Cusps
+import TauCeti.NumberTheory.ModularForms.Integral.Trace.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
-import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.RepresentationTheory.GaloisDescent.Coordinatewise
+public import TauCeti.NumberTheory.ModularForms.Integral.Basic
+import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Forms integral at every cusp span the modular and cusp forms

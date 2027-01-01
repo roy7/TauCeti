@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
-public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Basic
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Basic
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Checks: twisted Kasteleyn matrices and the torus partition function

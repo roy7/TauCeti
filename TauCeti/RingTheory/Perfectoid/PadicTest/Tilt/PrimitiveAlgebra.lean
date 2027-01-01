@@ -11,6 +11,9 @@ public import TauCeti.Algebra.Category.CommAlgCat.LocallyConstant
 public import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RingTheory.Perfect.TensorProduct
 import TauCeti.Topology.LocallyConstant.CharP
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The primitive map of coefficient algebras

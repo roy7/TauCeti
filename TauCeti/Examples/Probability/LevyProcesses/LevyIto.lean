@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.LevyProcesses.LevyIto
 public import TauCeti.Probability.LevyProcesses.Poisson.Basic
 import TauCeti.Probability.LevyProcesses.Jump.Poisson
+public import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Examples: the Lévy–Itô decomposition

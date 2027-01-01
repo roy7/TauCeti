@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CompletelyMonotone.Laplace.MassFunction
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # Laplace transforms of measures supported on the natural numbers

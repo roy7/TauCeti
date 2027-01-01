@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.CentralLimitTheorem
-public import TauCeti.Probability.Moments.Sample.Variance
+import TauCeti.Probability.Moments.Sample.Variance
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Gaussian.Affine
+public import TauCeti.Analysis.Convex.FiniteMean
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The studentized mean: asymptotic normality and the confidence interval

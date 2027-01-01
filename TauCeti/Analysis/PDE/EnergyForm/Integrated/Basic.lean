@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Linearity
+import TauCeti.Analysis.PDE.EnergyForm.Linearity
 public import TauCeti.Analysis.PDE.Ellipticity.Energy
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Analysis.PDE.EnergyLowerBounds
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Integrated divergence-form energy forms

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
-public import TauCeti.LinearAlgebra.End.Aeval
+import TauCeti.LinearAlgebra.End.Aeval
 public import TauCeti.LinearAlgebra.End.Split
 import Mathlib.Algebra.Polynomial.Div
 import TauCeti.LinearAlgebra.LinearMap.Ker
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Intertwining linear maps

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
-public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
+import TauCeti.Geometry.Manifold.VectorBundle.ContinuousMultilinearMap
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+public import TauCeti.Topology.VectorBundle.ContinuousMultilinearMap
 
 /-!
 # Alternating-map sections as multilinear-map sections

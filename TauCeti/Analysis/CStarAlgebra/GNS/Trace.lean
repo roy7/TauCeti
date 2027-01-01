@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
 public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
 public import TauCeti.Analysis.VonNeumannAlgebra.NormalFunctional
 import TauCeti.Analysis.CStarAlgebra.GNS.Unitization.VonNeumannAlgebra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normal vector traces on GNS von Neumann algebras

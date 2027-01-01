@@ -10,7 +10,8 @@ public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Topology.Algebra.Polynomial
-public import TauCeti.RingTheory.Polynomial.Hermite.Derivative
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
+public import Mathlib.RingTheory.Polynomial.Hermite.Basic
 
 /-!
 # Basic Hermite functions

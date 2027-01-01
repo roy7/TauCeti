@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Analysis.Complex.Inner
-public import TauCeti.MeasureTheory.Integral.PolarCoord
+import TauCeti.Analysis.Complex.Inner
+import TauCeti.MeasureTheory.Integral.PolarCoord
+import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
+public import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 /-!
 # Cartesian slope from radial and angular derivatives

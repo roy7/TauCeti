@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.RootLocation
+import TauCeti.Analysis.Polynomial.RootLocation
+public import Mathlib.Analysis.Normed.Ring.Basic
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Irreducibility from a single root outside the open unit disc

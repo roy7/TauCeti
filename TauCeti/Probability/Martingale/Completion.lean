@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Process.Filtration.Completion
 public import Mathlib.Probability.Martingale.Basic
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
 
 /-!
 # Raw martingales across ambient completion

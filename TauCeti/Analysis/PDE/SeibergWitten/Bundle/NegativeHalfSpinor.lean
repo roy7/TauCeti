@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Line
 public import TauCeti.Geometry.Symplectic.Complex.ZeroOneCovector
-public import TauCeti.Topology.VectorBundle.Complex.Structure
+import TauCeti.Topology.VectorBundle.Complex.Structure
 import TauCeti.Geometry.Symplectic.Complex.AntilinearPart
 import TauCeti.Topology.VectorBundle.Complex.Hermitian
+public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The negative half-spinors of the canonical `Spinᶜ` structure

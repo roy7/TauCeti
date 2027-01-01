@@ -10,9 +10,10 @@ public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Defs
 import TauCeti.Analysis.PSeries
-public import TauCeti.Analysis.PSeries.Integer
+import TauCeti.Analysis.PSeries.Integer
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Legendre
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The lattice sums of the power series of the theta functions

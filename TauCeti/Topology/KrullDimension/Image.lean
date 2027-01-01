@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Topology.KrullDimension.ClosedCover
+import TauCeti.Topology.KrullDimension.ClosedCover
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.KrullDimension
 
 /-!
 # Dimensions of image closures

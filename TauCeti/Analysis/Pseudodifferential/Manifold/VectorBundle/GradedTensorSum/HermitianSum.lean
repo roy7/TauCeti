@@ -11,6 +11,20 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTe
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.HermitianSum.PartialOperator
 public import TauCeti.MeasureTheory.Function.LpSection.Action.HermitianSum.EquivariantIndex
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Basic
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
+import TauCeti.MeasureTheory.Function.LpSection.Action.GradedTensorSum
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
+public import TauCeti.MeasureTheory.Function.LpSection.HermitianSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+public import TauCeti.Topology.VectorBundle.IsometricAction.HermitianSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Normed.Operator.LinearPMap.ArrowCongr
+import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+public import TauCeti.MeasureTheory.Group.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The even-to-odd block of `D_P ⊗ 1 + Γ ⊗ D_Q` between orthogonal sums of bundles

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.Jet.Higher
 public import TauCeti.Geometry.Manifold.FiberBundle.Jet
 import TauCeti.Geometry.Manifold.VectorBundle.Jet.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Section jets of a trivial bundle

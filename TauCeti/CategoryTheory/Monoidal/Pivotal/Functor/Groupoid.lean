@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Balanced
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Balanced
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Braided
+public import TauCeti.CategoryTheory.Monoidal.Braided.Balanced.Functor
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.OfBalanced
+public import Mathlib.CategoryTheory.Core
 
 /-!
 # Equivalence of twist-preserving and pivotal-preserving braided functor groupoids

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
+import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
 public import TauCeti.Analysis.Matrix.SymplecticGroup.UnitaryFrame
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic naturality of the Maslov index of a pair of Lagrangian paths

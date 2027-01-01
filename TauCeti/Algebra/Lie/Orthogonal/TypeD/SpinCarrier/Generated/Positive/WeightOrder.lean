@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Positive.StandardComodule
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.Positive
 
 /-!
 # Positive-root order and invariant spin coordinate spans

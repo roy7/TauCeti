@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
+import TauCeti.NumberTheory.Chebotarev.FixedField.FiberCount
 public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.VonMangoldt
 public import TauCeti.NumberTheory.Chebotarev.Primes.AboveRamifiedPrimes
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.Contraction
 import TauCeti.NumberTheory.Chebotarev.PrimeCounting.Discard
+public import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Contracting Frobenius `ϑ` and `ψ` from a cyclic fixed field

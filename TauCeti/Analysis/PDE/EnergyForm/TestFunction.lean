@@ -6,6 +6,7 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Sobolev energy form against test functions

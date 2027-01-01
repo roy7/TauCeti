@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypoexponential.Transforms
+import TauCeti.Probability.Distributions.Hypoexponential.Transforms
+public import TauCeti.Probability.Distributions.Hypoexponential.Basic
 
 /-!
 # Closure properties of hypoexponential laws

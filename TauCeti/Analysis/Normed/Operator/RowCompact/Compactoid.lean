@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.Compactoid
 public import TauCeti.Analysis.Normed.Operator.RowCompact
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Compactoid
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Compactoid
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row compactness is compactoid image

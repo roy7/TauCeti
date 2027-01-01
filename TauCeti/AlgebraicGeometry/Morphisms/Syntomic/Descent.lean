@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
-public import TauCeti.RingTheory.Syntomic.Descent
+import TauCeti.RingTheory.Syntomic.Descent
 
 /-!
 # Syntomic morphisms satisfy fpqc descent

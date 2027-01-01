@@ -7,6 +7,9 @@ module
 
 import Mathlib.RingTheory.MvPolynomial.Localization
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.InvariantPresentation
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.FundamentalEsymm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Positive Weyl invariants of the symplectic similitude group

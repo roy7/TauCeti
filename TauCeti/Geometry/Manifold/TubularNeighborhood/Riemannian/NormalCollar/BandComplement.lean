@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Sides
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Sides
 public import Mathlib.Topology.Connected.PathConnected
+public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 
 /-!
 # Pushing paths off a normal collar band

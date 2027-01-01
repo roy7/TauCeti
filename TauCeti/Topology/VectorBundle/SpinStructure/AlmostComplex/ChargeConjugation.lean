@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.ChargeConjugation
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Charge conjugation of the canonical `Spinᶜ` structure and the canonical line

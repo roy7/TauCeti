@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
 public import TauCeti.Topology.Sphere.Suspension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Hopf map `S³ → S²` and `CP¹ = S²`

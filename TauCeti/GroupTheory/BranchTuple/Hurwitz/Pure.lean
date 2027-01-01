@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Basic
 import Mathlib.Tactic.Group
-import TauCeti.Algebra.Group.End
+public import TauCeti.Algebra.Group.End
 import TauCeti.GroupTheory.SpecificGroups.Braid.Squares
 
 /-!

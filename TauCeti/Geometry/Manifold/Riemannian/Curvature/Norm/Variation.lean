@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
 import TauCeti.Analysis.Calculus.Deriv.TensorContraction
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Gram
 import TauCeti.Topology.VectorBundle.Riemannian.PairingVariation
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 
 /-!
 # First variation of the squared Riemann curvature norm

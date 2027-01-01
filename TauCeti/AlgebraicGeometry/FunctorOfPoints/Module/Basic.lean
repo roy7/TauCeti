@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.CategoryTheory.Elements
-public import TauCeti.Algebra.Category.AlgCat.Sections
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.AlgCat.Sections
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Counit
+public import Mathlib.Algebra.Category.AlgCat.Limits
 
 /-!
 # Modules over a functor on commutative algebras

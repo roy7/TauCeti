@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
+import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
 import TauCeti.Analysis.PDE.Schrodinger.Gaussian
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
+public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
+import TauCeti.Analysis.PDE.Schrodinger.Dispersive
 
 /-!
 # Other normalizations of the Schrödinger equation

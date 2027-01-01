@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Basic
 public import TauCeti.Analysis.CStarAlgebra.Quotient
+public import TauCeti.Algebra.Star.Basic
 
 /-!
 # The corona algebra

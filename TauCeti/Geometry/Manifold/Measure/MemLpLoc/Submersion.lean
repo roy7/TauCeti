@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Measure.MemLpLoc
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.MeasureTheory.Function.MemLpLoc.Submersion
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # Local `Lᵖ` functions pull back along submersions

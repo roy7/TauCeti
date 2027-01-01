@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 public import TauCeti.Probability.Moments.SubExponential
-public import TauCeti.Analysis.SpecialFunctions.Exp.CenteredBound
+import TauCeti.Analysis.SpecialFunctions.Exp.CenteredBound
 public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Exponential variables are sub-exponential

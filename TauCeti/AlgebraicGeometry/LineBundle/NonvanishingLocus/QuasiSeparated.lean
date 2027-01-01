@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Quasi-separatedness from a cover by nonvanishing loci

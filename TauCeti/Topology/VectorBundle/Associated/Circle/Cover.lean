@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Cover.Associated
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Cover.Associated
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
-public import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
-public import TauCeti.Topology.VectorBundle.Associated.Circle.Section
+import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
+import TauCeti.Topology.VectorBundle.Associated.Circle.Section
+public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
+public import TauCeti.Topology.FiberBundle.Associated.Map
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Products of lines of characters killed by equivariant functions without common zeros

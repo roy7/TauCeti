@@ -10,6 +10,12 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Scheme.Adjoint
 
 import Mathlib.Algebra.Group.Action.TransferInstance
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The adjoint action on the nilpotent cone

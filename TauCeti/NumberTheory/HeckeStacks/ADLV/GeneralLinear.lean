@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
-public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
 import TauCeti.NumberTheory.LocalField.Unramified.Points
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
+public import TauCeti.NumberTheory.LocalField.Unramified.Completion
 
 /-!
 # Lattices without modification over the completed maximal unramified extension

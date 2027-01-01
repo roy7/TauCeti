@@ -9,6 +9,7 @@ public import Mathlib.Algebra.QuadraticAlgebra.Discriminant
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # Period-algebra presentations of quadratic rings of integers

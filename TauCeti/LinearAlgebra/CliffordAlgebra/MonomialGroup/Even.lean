@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 -- those in the even subalgebra.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 import Mathlib.Tactic.LinearCombination
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
 
 /-!
 # The even signed monomials of a Clifford algebra

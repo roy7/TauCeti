@@ -9,13 +9,17 @@ public import Mathlib.GroupTheory.GroupAction.SubMulAction
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.GroupTheory.CrossedCocycle.CentralTwist
-public import TauCeti.GroupTheory.CrossedCocycle.Twist
-public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
+import TauCeti.GroupTheory.CrossedCocycle.Twist
+import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
 import Mathlib.GroupTheory.GroupAction.FixingSubgroup
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Separation
 import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuity of crossed cocycles

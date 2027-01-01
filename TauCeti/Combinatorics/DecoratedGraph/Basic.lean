@@ -9,6 +9,9 @@ public import TauCeti.Combinatorics.DecoratedGraph.LogLabel
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Data.ZMod.Cast
 import TauCeti.Data.ZMod.Two
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Decorated graphs and their isomorphisms

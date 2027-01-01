@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Indexed
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Cone
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
-public import TauCeti.Topology.Homotopy.HomotopyGroup.FundamentalGroupAction
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Cone
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Restriction
+import TauCeti.Topology.Homotopy.HomotopyGroup.FundamentalGroupAction
+import TauCeti.Topology.Homotopy.Path
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Weak contractibility of indexed joins

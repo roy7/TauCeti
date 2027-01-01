@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 public import Mathlib.Algebra.Homology.DerivedCategory.KInjective
-public import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
+import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
+public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
 
 /-!
 # The linear Hom complex into a K-injective complex

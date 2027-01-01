@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.WeilDeligne.Operations
+import TauCeti.RepresentationTheory.WeilDeligne.Operations
 public import TauCeti.RepresentationTheory.WeilDeligne.Special
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Scalar extension of raw Weil–Deligne parameters

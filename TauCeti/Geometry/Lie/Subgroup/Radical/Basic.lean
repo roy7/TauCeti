@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Conjugation
-public import TauCeti.Algebra.Lie.Solvable.Basic
-public import TauCeti.Algebra.Lie.Solvable.NilpotentAction
+import TauCeti.Geometry.Lie.Subgroup.Conjugation
+import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Solvable.NilpotentAction
+public import TauCeti.Geometry.Lie.Subgroup.Units
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # Solvable radicals in the ambient algebra

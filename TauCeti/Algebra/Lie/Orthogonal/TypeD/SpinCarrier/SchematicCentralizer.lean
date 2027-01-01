@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.TorusCentralizer
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Centralizer
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 
 /-!
 # The schematic weight-torus centralizer of the type-D spin carrier

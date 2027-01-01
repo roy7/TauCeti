@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Depth.Basic
 
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.RingTheory.Depth.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Injectivity on Ext for quotient maps up to the depth

@@ -5,8 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
+import TauCeti.Algebra.Category.Ring.FinitePresentation
+import TauCeti.AlgebraicGeometry.Limits.Affine.SpreadOut
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 
 /-!
 # Descent of affine finitely presented schemes

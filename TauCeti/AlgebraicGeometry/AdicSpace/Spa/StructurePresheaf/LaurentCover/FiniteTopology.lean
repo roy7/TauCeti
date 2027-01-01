@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Topology
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Topology
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Sheaf
-public import TauCeti.Topology.Category.TopCommRingCat.Sheaf
+import TauCeti.Topology.Category.TopCommRingCat.Sheaf
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.IsSheafFor
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuous gluing for finite Laurent covers

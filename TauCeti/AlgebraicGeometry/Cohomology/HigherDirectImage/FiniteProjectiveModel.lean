@@ -6,14 +6,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.ComplexPullback
+import TauCeti.AlgebraicGeometry.Modules.Tilde.ComplexPullback
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.Resolution.HigherDirectImage
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Finite projective cohomology models for proper families

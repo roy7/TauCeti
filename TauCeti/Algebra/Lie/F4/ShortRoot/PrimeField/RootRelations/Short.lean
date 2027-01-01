@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Subgroup
-public import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.Short
+import TauCeti.Algebra.Lie.F4.ShortRoot.RootRelations.Short
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The adjacent short-root relation in the characteristic-two F₄ carrier

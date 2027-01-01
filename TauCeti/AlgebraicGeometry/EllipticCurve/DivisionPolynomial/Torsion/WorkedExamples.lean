@@ -7,7 +7,9 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
 public import Mathlib.GroupTheory.Torsion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Discriminant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Discriminant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NagellLutz
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # Worked example: the torsion subgroup of the curve 11.a3 is `ℤ/5ℤ`

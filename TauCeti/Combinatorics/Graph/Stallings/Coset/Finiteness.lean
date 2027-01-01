@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Construction
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
 
 /-!
 # Finite subgroup graphs and finitely generated subgroups

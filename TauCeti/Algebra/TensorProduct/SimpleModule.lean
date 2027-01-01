@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TensorProduct.Module
-public import TauCeti.RingTheory.Semisimple.IsotypicTensor
+import TauCeti.RingTheory.Semisimple.IsotypicTensor
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import Mathlib.RepresentationTheory.AlgebraRepresentation.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Finite-dimensional simple modules over a tensor product of algebras

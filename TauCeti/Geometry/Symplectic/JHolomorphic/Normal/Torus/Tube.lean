@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
-public import TauCeti.Geometry.Manifold.PontryaginThom.NormalFraming
+import TauCeti.Geometry.Manifold.PontryaginThom.NormalFraming
 import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
 import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The tube of a framed pseudoholomorphic torus

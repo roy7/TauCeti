@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Circle.Degree.BoundaryExtension
+import TauCeti.Topology.Circle.Degree.BoundaryExtension
 public import TauCeti.Topology.VectorBundle.Complex.TorusClutching
 import TauCeti.Topology.FiberBundle.SquareQuotient
 import TauCeti.Topology.VectorBundle.Smul
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.Contractible
 
 /-!
 # Frames of complex line bundles from vanishing clutching numbers

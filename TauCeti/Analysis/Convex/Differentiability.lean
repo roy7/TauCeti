@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Rademacher
-public import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Analysis.Calculus.Rademacher
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
 public import TauCeti.Analysis.Convex.Subdifferential.Basic
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Convex.Deriv
 import TauCeti.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Analysis.Convex.ContinuousFDeriv
+import TauCeti.Analysis.Convex.Measure
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Differentiability of extended-real convex functions

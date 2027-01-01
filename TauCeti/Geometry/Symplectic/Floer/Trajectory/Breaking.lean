@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Level
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Neck
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Level
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Neck
 import TauCeti.Analysis.Normed.Group.Lipschitz
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Order.Filter.AtTopBot
@@ -14,6 +14,9 @@ import TauCeti.Order.Interval.Finite
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.Topology.Sequences.Basic
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Trajectory
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 
 /-!
 # Selecting the levels of a breaking sequence of Floer trajectories

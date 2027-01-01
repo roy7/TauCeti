@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Unramified.AdjoinRoot
-public import TauCeti.RingTheory.Localization.Away.Units
+import TauCeti.RingTheory.Unramified.AdjoinRoot
+import TauCeti.RingTheory.Localization.Away.Units
+public import Mathlib.RingTheory.Unramified.Basic
 
 /-!
 # Invertibility of the exponent of an unramified root extraction

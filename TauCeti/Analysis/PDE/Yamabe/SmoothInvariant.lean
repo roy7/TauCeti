@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.FirstEigenvalue
+import TauCeti.Analysis.PDE.Yamabe.FirstEigenvalue
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Analysis.PDE.Yamabe.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The smooth Yamabe invariant

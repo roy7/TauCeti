@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Numerator
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+import TauCeti.LinearAlgebra.RootSystem.Reduced
+import Mathlib.Algebra.Order.Star.Int
 
 /-!
 # Alternating elements of the group algebra of a weight space

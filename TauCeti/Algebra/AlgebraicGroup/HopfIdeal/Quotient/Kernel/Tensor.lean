@@ -6,6 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # The kernel pair of an affine group homomorphism in coordinates

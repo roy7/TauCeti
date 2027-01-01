@@ -8,6 +8,10 @@ module
 public import Mathlib.Topology.AlexandrovDiscrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Canonical
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Explicit
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 
 /-!
 # Comparing the explicit and canonical finite-quotient systems

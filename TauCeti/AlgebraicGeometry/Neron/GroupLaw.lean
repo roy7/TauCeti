@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 public import Mathlib.CategoryTheory.Monoidal.CommMon_
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Over
 public import TauCeti.AlgebraicGeometry.Neron.Model
+public import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
 
 /-!
 # The group law of a Néron model

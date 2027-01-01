@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Approximation.Poisson.TriangleCount
+import TauCeti.Probability.Approximation.Poisson.TriangleCount
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
@@ -17,6 +17,12 @@ import TauCeti.Probability.Approximation.Poisson.LeCam
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Clique
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.EdgeProb
+public import TauCeti.Combinatorics.SimpleGraph.Clique.Triangle.Count
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Checks for the Poisson approximation of the triangle count

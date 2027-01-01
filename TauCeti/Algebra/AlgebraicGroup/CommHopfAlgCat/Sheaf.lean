@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import Mathlib.CategoryTheory.Sites.Canonical
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+public import Mathlib.Algebra.Category.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Subcanonical descent for lifted groups of points

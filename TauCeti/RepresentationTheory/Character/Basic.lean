@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.LinearAlgebra.Trace.Basic
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Invariants
 import TauCeti.LinearAlgebra.FiniteDimensional.LinearMap
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.LinHom.Basic

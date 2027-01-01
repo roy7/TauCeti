@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal.Bundle
-public import TauCeti.Geometry.Manifold.Distribution.Levi.Bundle
+import TauCeti.Geometry.Manifold.Distribution.Levi.Bundle
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # The smoothness of the form on the conformal symplectic normal bundle

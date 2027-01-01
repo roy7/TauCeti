@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Mixture.Basic
-public import TauCeti.Probability.StochasticOrder.Integral
+import TauCeti.Probability.Distributions.Mixture.Basic
+import TauCeti.Probability.StochasticOrder.Integral
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Mixtures in the usual stochastic order

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Indecomposable
-public import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
 public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Opposite
 import TauCeti.CategoryTheory.Endomorphism
 import TauCeti.CategoryTheory.Idempotents.Split
@@ -16,6 +16,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 import Mathlib.CategoryTheory.Adjunction.Limits
 public import Mathlib.RingTheory.LocalRing.Basic
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
+public import Mathlib.CategoryTheory.Idempotents.Basic
 
 /-!
 # Krull-Schmidt categories

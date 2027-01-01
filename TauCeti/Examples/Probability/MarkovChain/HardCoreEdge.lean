@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Examples.HardCore.Equilibrium
+import TauCeti.Probability.MarkovChain.Examples.HardCore.Equilibrium
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
+public import TauCeti.Probability.MarkovChain.Examples.HardCore.Basic
+public import TauCeti.Probability.Distributions.HardCore
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples: the hard-core chain on a single edge

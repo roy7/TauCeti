@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.CharP.Lemmas
 public import Mathlib.GroupTheory.Exponent
 public import Mathlib.LinearAlgebra.Matrix.CharP
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
 
 /-!
 # Exponents of the superdiagonal subgroups of `Uₙ(R)`

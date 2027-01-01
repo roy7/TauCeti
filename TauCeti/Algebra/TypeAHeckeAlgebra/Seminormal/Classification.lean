@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
-public import TauCeti.Combinatorics.Young.StandardTableau.Reading
-public import TauCeti.RingTheory.Idempotents.Hom
-public import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Classification of the simple modules of a split type-A Hecke algebra

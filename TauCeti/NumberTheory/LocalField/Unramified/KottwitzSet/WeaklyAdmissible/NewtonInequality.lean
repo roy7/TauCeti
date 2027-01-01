@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.Rational
-public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Dominance
+import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Dominance
+public import TauCeti.Algebra.AlgebraicGroup.WeaklyAdmissible.Basic
+import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
 
 /-!
 # The Newton inequality over a local field

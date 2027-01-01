@@ -9,6 +9,11 @@ public import TauCeti.LinearAlgebra.Matrix.Signature
 import TauCeti.LinearAlgebra.Matrix.Determinant.Antitriangular
 import TauCeti.LinearAlgebra.Pi.Coordinates
 import TauCeti.LinearAlgebra.QuadraticForm.Matrix
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import Mathlib.Basic.Sign.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Antitriangular matrices: inertia and signature

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.HittingTime
-public import TauCeti.Topology.Order.Cadlag
+import TauCeti.Probability.Process.HittingTime
+import TauCeti.Topology.Order.Cadlag
 import TauCeti.Data.Set.Card
 import TauCeti.Topology.Order.Cadlag.Counting
 import TauCeti.Topology.Order.LeftRight
 import TauCeti.Topology.Order.Monotone.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Topology.Instances.NNReal.Lemmas
+public import Mathlib.Dynamics.HittingTime
+public import Mathlib.Topology.Order.Cadlag
+public import Mathlib.Topology.UniformSpace.Real
+public import Mathlib.Data.Set.Card
 
 /-!
 # Deterministic simple counting paths

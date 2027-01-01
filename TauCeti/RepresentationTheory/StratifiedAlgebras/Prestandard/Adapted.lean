@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Recognition
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Pseudostandard
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import TauCeti.Order.OfLT
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Adaptedness and refinements of a prestandard stratification

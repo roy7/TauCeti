@@ -8,9 +8,10 @@ module
 public import Mathlib.GroupTheory.GroupAction.Basic
 public import Mathlib.GroupTheory.Perm.Basic
 public import Mathlib.GroupTheory.Subgroup.Centralizer
-public import TauCeti.GroupTheory.Perm.Centralizer.Basic
+import TauCeti.GroupTheory.Perm.Centralizer.Basic
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.GroupTheory.GroupAction.Transitive
+public import Mathlib.Algebra.Group.Subgroup.Actions
 
 /-!
 # The orbits of the centralizer of a group action

@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.OperatorSpace.Maps
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Lift
-import TauCeti.Analysis.CStarAlgebra.Matrix.Rectangular
+public import TauCeti.Analysis.CStarAlgebra.Matrix.Rectangular
 
 /-!
 # Concrete operator spaces and complete isometries

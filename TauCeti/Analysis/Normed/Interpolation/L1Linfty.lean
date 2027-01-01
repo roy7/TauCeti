@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.KFunctional
+import TauCeti.Analysis.Normed.Interpolation.KFunctional
 public import TauCeti.Analysis.Normed.Interpolation.Lebesgue
 public import TauCeti.MeasureTheory.Function.DecreasingRearrangement
-public import TauCeti.MeasureTheory.Function.Lp.L1AddLinfty
+import TauCeti.MeasureTheory.Function.Lp.L1AddLinfty
 import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!

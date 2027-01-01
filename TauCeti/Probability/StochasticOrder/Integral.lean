@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.StochasticOrder.Basic
+import TauCeti.Probability.StochasticOrder.Basic
 import TauCeti.MeasureTheory.Measure.Interval
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Monotone tests for the usual stochastic order

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.LocalField
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Realization
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Classification
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Realization
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
 
 /-!
 # The local invariants of a quadratic form, and the classification as an equivalence

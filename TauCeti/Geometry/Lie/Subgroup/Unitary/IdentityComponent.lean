@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.Connected
 
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
 import TauCeti.Geometry.Manifold.Instances.Unitary
+public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+public import Mathlib.Topology.Connected.LocallyPathConnected
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.Topology.Algebra.Star.Unitary
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The identity component of a closed subgroup of the unitary group

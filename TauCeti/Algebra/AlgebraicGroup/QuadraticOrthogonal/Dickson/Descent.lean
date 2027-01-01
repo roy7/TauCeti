@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Basic
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Congruence.Split
 import TauCeti.Algebra.AlgebraicGroup.FaithfullyFlatDescent
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.ZModTwo
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Dickson invariant of a quadratic form that splits after a faithfully flat extension

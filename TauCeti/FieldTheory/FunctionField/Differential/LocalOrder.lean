@@ -7,6 +7,10 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
 public import TauCeti.FieldTheory.FunctionField.Differential.LocalComponent
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The order of a Weil differential is a local invariant

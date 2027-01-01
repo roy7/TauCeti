@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.Gumbel.Basic
 public import TauCeti.Probability.Distributions.Logistic.Basic
 import TauCeti.Probability.Distributions.Beta.Uniform
 import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Differences of independent Gumbel variables

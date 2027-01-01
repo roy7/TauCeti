@@ -6,6 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential tilting of von Mises–Fisher laws

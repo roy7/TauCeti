@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Similitude
 import TauCeti.RingTheory.NormTrace.BaseChange
 import TauCeti.RingTheory.Trace.BaseChange
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+public import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-!
 # Change of rings for similitude groups of a sesquilinear form

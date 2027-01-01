@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.LinearTangent
-public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Equivariance
-public import TauCeti.MeasureTheory.Group.LinearTangent
-public import TauCeti.Dynamics.Ergodic.Action.SubspaceGenerators
+import TauCeti.Probability.Kernel.LinearTangent
+import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Equivariance
+import TauCeti.MeasureTheory.Group.LinearTangent
+import TauCeti.Dynamics.Ergodic.Action.SubspaceGenerators
 import TauCeti.Dynamics.Ergodic.Action.ConditionalInvariance
+public import TauCeti.Geometry.Lie.Subgroup.LinearTangent.Basic
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
+public import TauCeti.MeasureTheory.Group.TranslationStabilizer
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Infinitesimal symmetries of component measures

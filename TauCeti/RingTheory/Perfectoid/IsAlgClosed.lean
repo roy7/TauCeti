@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.Perfectoid.Basic
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.Perfection
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Algebraically closed nonarchimedean fields are perfectoid

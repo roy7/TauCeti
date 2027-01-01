@@ -10,6 +10,7 @@ import Mathlib.Algebra.Polynomial.Expand
 import TauCeti.Data.Nat.Choose.Bounds
 import TauCeti.Data.Nat.Choose.Vandermonde
 import TauCeti.InformationTheory.Coding.Krawtchouk.Symmetry
+import TauCeti.Algebra.Polynomial.Binomial
 
 /-!
 # Binary Krawtchouk values and the middle-degree bound

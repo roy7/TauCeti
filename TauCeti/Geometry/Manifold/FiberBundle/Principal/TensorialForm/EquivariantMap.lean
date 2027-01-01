@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Descent
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Descent
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
 import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Tensorial forms along equivariant maps of principal bundles

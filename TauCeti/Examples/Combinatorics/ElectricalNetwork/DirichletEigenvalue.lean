@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.ElectricalNetwork.Dirichlet.Eigenvalue
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Capacity
 import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The principal Dirichlet eigenvalue of a weighted triangle

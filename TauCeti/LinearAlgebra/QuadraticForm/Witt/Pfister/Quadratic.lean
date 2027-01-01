@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Round
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Round
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quadratic Pfister forms

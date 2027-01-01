@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.ModularLattice
-public import TauCeti.CategoryTheory.Abelian.ImageSubobject
+import TauCeti.CategoryTheory.Abelian.ImageSubobject
 import TauCeti.CategoryTheory.Subobject.Image
+public import Mathlib.CategoryTheory.Subobject.Lattice
+public import Mathlib.CategoryTheory.Abelian.Basic
 
 /-!
 # The subobject lattice of an object of an abelian category is modular

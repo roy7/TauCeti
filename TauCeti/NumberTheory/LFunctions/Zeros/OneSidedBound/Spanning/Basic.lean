@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Spreading
+import TauCeti.LinearAlgebra.Dimension.Submodule
 
 /-!
 # Spanning by translates restricted to a large subspace

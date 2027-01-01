@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Resolvent
 import TauCeti.Analysis.InnerProductSpace.FejerMonotone
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Analysis.InnerProductSpace.Minty
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # The proximal-point algorithm

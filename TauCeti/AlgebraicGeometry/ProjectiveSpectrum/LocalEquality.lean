@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-!
 # Local unit rescaling and equality of projective morphisms

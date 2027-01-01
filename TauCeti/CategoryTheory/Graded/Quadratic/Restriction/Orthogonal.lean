@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Graded.Quadratic.Restriction.Pairing
+import TauCeti.CategoryTheory.Graded.Quadratic.Restriction.Pairing
+public import TauCeti.CategoryTheory.Graded.Quadratic.Restriction.Basic
+public import TauCeti.CategoryTheory.Graded.Quadratic.Orthogonal
 
 /-!
 # Dual relations of a full subquiver

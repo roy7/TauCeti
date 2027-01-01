@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.CylinderJet
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Concordance
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.CylinderJet
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.CompTime
 import Mathlib.Analysis.Calculus.IteratedDeriv.FaaDiBruno
 import TauCeti.Analysis.Calculus.FDeriv.Const
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The scalar curvature of a cylinder over a path of metrics

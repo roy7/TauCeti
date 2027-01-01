@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Theta.Gaussian
 public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Coordinates
-public import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
+import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform decay of archimedean theta kernels

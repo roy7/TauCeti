@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Convex
 public import Mathlib.Analysis.Complex.RemovableSingularity
-public import TauCeti.Analysis.Contour.DslopeFTC
-public import TauCeti.Analysis.Contour.LogDerivFTC
-public import TauCeti.Analysis.Contour.Primitive
+import TauCeti.Analysis.Contour.DslopeFTC
+import TauCeti.Analysis.Contour.LogDerivFTC
+import TauCeti.Analysis.Contour.Primitive
 import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 /-!

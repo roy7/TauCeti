@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Support
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Trivial
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Trivial
+import TauCeti.CategoryTheory.Abelian.RightDerived
 public import TauCeti.Topology.Sheaves.LocalCohomology.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # The sheaf of sections with supports and the local cohomology sheaves

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Affine
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Affine
 public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Complex
 
 import TauCeti.Algebra.Module.PseudoCoherent.Homology
 import TauCeti.AlgebraicGeometry.Cohomology.SectionsHomology
 import TauCeti.AlgebraicGeometry.VectorBundle.Free.OpenSections
 import TauCeti.CategoryTheory.ObjectProperty.Homology
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
 
 /-!
 # Pseudo-coherent complexes concentrated in one degree

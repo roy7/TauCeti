@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.RelativeDegree
+import TauCeti.NumberTheory.Multiquadratic.RelativeDegree
 import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+public import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
+import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The relative Galois group of a multiquadratic field

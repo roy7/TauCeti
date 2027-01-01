@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Basis
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The adjoint action on the modular F₄ short-root ideal

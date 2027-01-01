@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contraction.Linear.HomotopyEquiv
-public import TauCeti.LowDimTopology.Heegaard.Bigon
+import TauCeti.Algebra.Homology.Contraction.Linear.HomotopyEquiv
+import TauCeti.LowDimTopology.Heegaard.Bigon
 public import TauCeti.LowDimTopology.Heegaard.FingerMove.Cancellation
-public import TauCeti.LowDimTopology.Heegaard.Reverse.Differential
+import TauCeti.LowDimTopology.Heegaard.Reverse.Differential
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant.Equiv
+public import TauCeti.LowDimTopology.Heegaard.FingerMove.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.FingerMove.Nice
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariance of the hat homology under a finger move

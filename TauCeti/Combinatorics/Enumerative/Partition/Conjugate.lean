@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Sum.Min
+import TauCeti.Algebra.Order.BigOperators.Sum.Min
 public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
-public import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.Partitions
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Conjugate partitions and dominance

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Pullback
-public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Trajectory
-public import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Riemannian.OneForm.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.OneForm.Trajectory
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Length of negative-dual trajectories away from zeros

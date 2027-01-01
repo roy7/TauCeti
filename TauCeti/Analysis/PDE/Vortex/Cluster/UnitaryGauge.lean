@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Cluster
+import TauCeti.Analysis.PDE.Vortex.Cluster
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
 public import TauCeti.Analysis.PDE.Vortex.Product
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
@@ -21,6 +21,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Overlap
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.SpecialFunctions.Log.NormSq
+import TauCeti.Analysis.PDE.Vortex.Flux.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A split plane vortex in the unitary gauge of its clusters

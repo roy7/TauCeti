@@ -9,10 +9,10 @@ public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal
 public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Pullback
 public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 public import TauCeti.AlgebraicGeometry.Morphisms.MaximallyDominating
 public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 
 import Mathlib.Data.ENat.BigOperators
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
@@ -29,6 +29,7 @@ import TauCeti.RingTheory.LocalRing.Length
 import TauCeti.RingTheory.OrderOfVanishing.Basic
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.Sober
+import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 
 /-!
 # Flat pullback of principal cycles

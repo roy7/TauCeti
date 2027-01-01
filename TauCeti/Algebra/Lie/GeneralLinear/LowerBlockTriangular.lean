@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Lie.Character
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import TauCeti.Algebra.Lie.GeneralLinear.UpperRightBlock.Basic
-public import TauCeti.Data.Matrix.Block
+import TauCeti.Data.Matrix.Block
 
 /-!
 # The block lower triangular subalgebra of `gl (m ⊕ n)`

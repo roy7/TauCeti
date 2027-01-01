@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.GroupAlgebra
+import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.GroupAlgebra
 public import TauCeti.RepresentationTheory.Symmetric.InductionProduct
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
 import TauCeti.RepresentationTheory.CharacterTable.Pairing
 import TauCeti.RepresentationTheory.Symmetric.Specht.Pieri
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
+public import TauCeti.Combinatorics.Young.Interlacing
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The character of the shuffle module at `q = 1`

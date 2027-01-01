@@ -14,6 +14,7 @@ import TauCeti.Analysis.CStarAlgebra.GNS.Extreme
 import TauCeti.Analysis.CStarAlgebra.GNS.RadonNikodym
 import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
 
 /-!
 # A state is pure exactly when its GNS representation is irreducible

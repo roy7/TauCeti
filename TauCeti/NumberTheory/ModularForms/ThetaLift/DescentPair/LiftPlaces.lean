@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
 import TauCeti.NumberTheory.NumberField.CMField.Split.PlaceAvoidance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Infinitely many places off the level of a descent pair

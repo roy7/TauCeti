@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.DetSquareClass
 import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
 import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Norm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Kernel
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # The image of the Pin group

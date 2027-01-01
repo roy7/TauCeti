@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Sweep
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Sweep
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.LocallyClosed
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import TauCeti.Analysis.Convex.FourierMotzkin
 
 /-!
 # Polyhedral encounters along finite affine segments

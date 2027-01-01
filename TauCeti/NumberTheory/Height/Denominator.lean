@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Minpoly.Primitive
+import TauCeti.FieldTheory.Minpoly.Primitive
 public import TauCeti.NumberTheory.Height.House
-public import TauCeti.RingTheory.Algebraic.Denominator
-public import TauCeti.Analysis.Polynomial.CoeffBound
+import TauCeti.RingTheory.Algebraic.Denominator
+import TauCeti.Analysis.Polynomial.CoeffBound
 
 import TauCeti.FieldTheory.Minpoly
 

@@ -6,8 +6,10 @@ Authors: Tau Ceti Contributors
 module
 
 public import TauCeti.CategoryTheory.Profunctor.Companion
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Profunctor.Bicategory
+import TauCeti.CategoryTheory.Profunctor.Comp
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # The companion–conjoint adjunction for profunctors

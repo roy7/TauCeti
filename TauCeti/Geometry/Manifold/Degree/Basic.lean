@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Sign
+import TauCeti.Geometry.Manifold.Orientation.Sign
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Algebra.BigOperators.ModEq
 import Mathlib.Data.Set.Card.Arithmetic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The signed count of a fibre over a regular value

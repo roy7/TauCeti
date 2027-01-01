@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.HasZeroIdeal.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Pullback
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Pullback
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
 
 /-!
 # Pullback of zero ideals

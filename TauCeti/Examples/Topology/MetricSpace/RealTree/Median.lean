@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Topology.MetricSpace.RealTree.Star
+import TauCeti.Examples.Topology.MetricSpace.RealTree.Star
 import TauCeti.Topology.MetricSpace.RealTree.FourPoint
 import TauCeti.Topology.MetricSpace.RealTree.Median
+public import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Most recent common ancestors in the unit interval and in star trees

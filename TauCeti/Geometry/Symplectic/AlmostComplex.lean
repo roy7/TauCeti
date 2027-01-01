@@ -12,12 +12,13 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.Algebra.Ring.CayleyChart
 public import TauCeti.LinearAlgebra.Complex.LinearPart
-public import TauCeti.LinearAlgebra.Determinant.Prod
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NoncommRing
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Almost complex structures and compatible symplectic forms

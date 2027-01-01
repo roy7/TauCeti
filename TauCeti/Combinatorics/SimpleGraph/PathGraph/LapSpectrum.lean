@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
-public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.NodalDomain
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosPiMulDiv
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm

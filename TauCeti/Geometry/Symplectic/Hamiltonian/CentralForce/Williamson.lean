@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Nondegenerate
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Nondegenerate
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SingularPoint.Williamson
 import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.SingularPoint
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Integrable
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Williamson types of the circular orbits of a planar central force

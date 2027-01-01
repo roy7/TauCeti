@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
-public import TauCeti.Analysis.Calculus.DSlope.Polynomial
+import TauCeti.Analysis.Calculus.DSlope.Polynomial
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Quasicommutator
+public import Mathlib.Analysis.Calculus.DSlope
 
 /-!
 # Continuity and Schur form of the quasicommutator expansion

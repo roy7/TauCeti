@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
-public import TauCeti.RingTheory.Ideal.GoingUp
+import TauCeti.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Functoriality of integral closures

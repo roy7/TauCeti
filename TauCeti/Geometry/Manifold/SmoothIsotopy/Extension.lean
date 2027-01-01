@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Flow
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Flow
 public import TauCeti.Geometry.Manifold.SmoothAmbientIsotopic.Basic
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Diffeotopy
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Velocity.Isotopy
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Diffeotopy
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Velocity.Isotopy
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
+public import TauCeti.Topology.UnitInterval.SmoothTransition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The isotopy extension theorem

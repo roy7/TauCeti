@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Neighborhood
-public import TauCeti.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Neighborhood
+import TauCeti.Topology.OpenPartialHomeomorph.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import Mathlib.Geometry.Manifold.ContMDiffMap
 
 /-!
 # Closed disc neighbourhoods in bundle coordinates

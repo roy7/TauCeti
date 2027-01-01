@@ -7,11 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.Topology.VectorBundle.Basic
-public import TauCeti.Topology.Category.CompHaus.Pushout
+import TauCeti.Topology.Category.CompHaus.Pushout
 import TauCeti.Topology.VectorBundle.Contractible
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Topology.Category.CompHaus.Basic
 
 /-!
 # Vector bundles clutched over a pushout of compact Hausdorff spaces

@@ -7,9 +7,13 @@ module
 
 public import Mathlib.RingTheory.TensorProduct.Quotient
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Coreflection
-public import TauCeti.RingTheory.Pure.Basic
-public import TauCeti.Topology.LocallyConstant.CharFn
+import TauCeti.RingTheory.Pure.Basic
+import TauCeti.Topology.LocallyConstant.CharFn
 public import TauCeti.Topology.LocallyConstant.CompactSupport.Ideal
+import TauCeti.Topology.Sets.CompactOpens
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Smooth and complete modules over locally constant functions

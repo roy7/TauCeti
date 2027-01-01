@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Maps.Strict.Group
-public import TauCeti.Geometry.Lie.Exponential.Generation
-public import TauCeti.Geometry.Lie.Exponential.Trotter
+import TauCeti.Geometry.Lie.Exponential.Generation
+import TauCeti.Geometry.Lie.Exponential.Trotter
 public import Mathlib.Algebra.Module.ZLattice.Basic
 public import TauCeti.Topology.Algebra.Module.Submodule
-public import TauCeti.Algebra.Group.AddSubgroup.ToIntSubmodule
+import TauCeti.Algebra.Group.AddSubgroup.ToIntSubmodule
 import TauCeti.Topology.Algebra.Module.CompactQuotient
 import Mathlib.Topology.Algebra.Group.Neighborhood
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponential map of a commutative Lie group

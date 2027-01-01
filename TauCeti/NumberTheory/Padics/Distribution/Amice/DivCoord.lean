@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Mul.Coord
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Topology
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Mul.Coord
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Topology
 public import TauCeti.NumberTheory.Padics.Distribution.Residue
 public import TauCeti.NumberTheory.Padics.Measure.InverseWeight
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Primitive
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Primitive
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.CharP.Algebra
 
 /-!
 # Dividing locally analytic distributions by the coordinate

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CSA
-public import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.CSA
+import TauCeti.GroupTheory.PushoutI.Reduced
+public import Mathlib.GroupTheory.PushoutI
+public import TauCeti.GroupTheory.TrivialIntersection
 
 /-!
 # Centralizers of factor elements in an amalgam with malnormal edge groups

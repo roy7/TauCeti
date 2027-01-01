@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Basic
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 import TauCeti.CategoryTheory.Comma.Over
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Closed immersions of affine group schemes

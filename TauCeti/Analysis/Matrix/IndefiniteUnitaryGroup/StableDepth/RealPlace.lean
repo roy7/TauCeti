@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.StableDepth
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The depth of a frame vector at a complex place

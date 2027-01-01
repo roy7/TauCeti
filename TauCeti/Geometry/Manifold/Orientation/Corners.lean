@@ -9,6 +9,8 @@ public import Mathlib.Geometry.Manifold.Instances.Real
 public import TauCeti.Geometry.Manifold.Orientation.Atlas
 import TauCeti.Geometry.Manifold.Orientation.Interval
 import TauCeti.LinearAlgebra.Reflection
+public import Mathlib.LinearAlgebra.Reflection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Oriented atlases on half-spaces and quadrants

@@ -6,13 +6,14 @@ Authors: Claude
 module
 
 public import Mathlib.Probability.Moments.Covariance
-public import TauCeti.Statistics.Completeness.Symmetric
+import TauCeti.Statistics.Completeness.Symmetric
 public import TauCeti.Statistics.Samples.EmpiricalMean
 public import TauCeti.Statistics.Samples.UStatistic
 import Mathlib.Probability.HasLaw
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Probability.Moments.Sample.Mean
+public import TauCeti.Statistics.Completeness.Basic
 
 /-!
 # Symmetric UMVU estimators and U-statistics

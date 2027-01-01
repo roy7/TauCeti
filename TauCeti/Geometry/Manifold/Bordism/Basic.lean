@@ -9,7 +9,9 @@ public import Mathlib.Geometry.Manifold.Bordism
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Geometry.Manifold.Boundary.Sum
 public import TauCeti.Geometry.Manifold.Diffeomorph.Sum
-public import TauCeti.Geometry.Manifold.Instances.Icc.Product
+import TauCeti.Geometry.Manifold.Instances.Icc.Product
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unoriented bordisms between singular manifolds

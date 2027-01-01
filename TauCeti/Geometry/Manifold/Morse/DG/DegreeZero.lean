@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
 public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
 import TauCeti.Geometry.Manifold.Morse.Boundary.SignedUniqueExtremum
 import TauCeti.Geometry.Manifold.Morse.Boundary.UniqueExtremum
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The degree-zero part of the Barraud–Cornea cocycle

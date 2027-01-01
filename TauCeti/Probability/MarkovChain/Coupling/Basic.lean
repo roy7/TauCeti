@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Process.HittingTime.Meeting
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.HittingTime.Meeting
 import TauCeti.MeasureTheory.Measure.TotalVariation.Coupling
 import TauCeti.Probability.Kernel.Composition.Power
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Markovian couplings and the meeting-time coupling inequality

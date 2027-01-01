@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 public import Mathlib.RingTheory.Kaehler.Basic
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.Antisymmetrization
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.Chains
+import TauCeti.RingTheory.CyclicCohomology.Normalized.Chains
 import Mathlib.Algebra.Module.ULift
 import Mathlib.Data.Fintype.Perm
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic

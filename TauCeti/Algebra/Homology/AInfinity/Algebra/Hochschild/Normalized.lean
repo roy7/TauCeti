@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.EpiMono
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hochschild.Complex
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit.Degenerate
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit.Degenerate
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
+public import TauCeti.LinearAlgebra.TensorCoalgebra.Degenerate
 
 /-!
 # Normalized Hochschild cochains of a strictly unital `A∞` algebra

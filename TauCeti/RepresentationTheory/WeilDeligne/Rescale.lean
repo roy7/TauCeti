@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.WeilDeligne.Special
 
 import TauCeti.LinearAlgebra.Monomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rescaling the monodromy of a Weil–Deligne parameter

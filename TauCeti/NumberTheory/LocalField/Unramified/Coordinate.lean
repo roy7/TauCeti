@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.ZHat
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.NumberTheory.LocalField.Unramified.ZHat
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
 
 /-!
 # The unramified coordinate of the abelianized absolute Galois group

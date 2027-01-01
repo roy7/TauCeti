@@ -12,6 +12,42 @@ public import Mathlib.MeasureTheory.Measure.Count
 public import Mathlib.Probability.UniformOn
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import TauCeti.MeasureTheory.Group.Measure
+public import TauCeti.RepresentationTheory.Compact.Character.Basic
+import TauCeti.RepresentationTheory.Compact.SchurOrthogonality
+public import TauCeti.RepresentationTheory.Compact.Unitarizable
+public import TauCeti.RepresentationTheory.Compact.Invariants
+public import TauCeti.RepresentationTheory.Continuous.Transport
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.RepresentationTheory.Continuous.LeftRegular.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Definite
+import TauCeti.RepresentationTheory.Compact.Integrated
+import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Conjugate
+import TauCeti.Analysis.InnerProductSpace.ConjOperator
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.GroupTheory.GroupAction.Closure
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 
 /-!
 # Finite groups: normalized Haar, the `L²` pairing, and orthogonality

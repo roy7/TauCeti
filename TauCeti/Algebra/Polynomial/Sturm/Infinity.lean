@@ -6,7 +6,11 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.OneSided
-public import TauCeti.Algebra.Polynomial.Eval.Infinity
+import TauCeti.Algebra.Polynomial.Eval.Infinity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Sturm–Tarski with infinite endpoints
 

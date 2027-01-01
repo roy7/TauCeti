@@ -10,6 +10,8 @@ public import Mathlib.Analysis.InnerProductSpace.StarOrder
 public import TauCeti.Analysis.Pseudodifferential.Elliptic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.InnerProductSpace.Modulus
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Strictly positive homogeneous symbols

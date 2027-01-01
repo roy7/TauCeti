@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Valuation.RamificationGroup
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 
 import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The inertia group of a valuation subring and Mathlib's inertia subgroup

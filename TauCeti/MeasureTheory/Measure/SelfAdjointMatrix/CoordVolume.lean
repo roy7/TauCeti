@@ -7,13 +7,15 @@ module
 
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.Lebesgue
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Congruence
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Congruence
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.Analysis.Matrix.PosDef.Measurable
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.MeasureTheory.Function.Jacobian
+public import TauCeti.LinearAlgebra.Matrix.Hermitian.Congruence
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # The coordinate measure and the invariant measure on self-adjoint matrices

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.EffectiveEpi.Comp
-public import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
+import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
 
 /-!
 # Refining a cover in descent data

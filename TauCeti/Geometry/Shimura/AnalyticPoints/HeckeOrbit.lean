@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Shimura.AnalyticPoints.Map
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hecke orbits on the analytic points of a Shimura variety

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Congruence
 import Mathlib.LinearAlgebra.Projection
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Eisenstein projection and nebentypus

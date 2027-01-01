@@ -10,6 +10,10 @@ public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
 public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.AlgebraicTopology.Singular.Empty
+public import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.SpectralObject.Edge
+import TauCeti.Algebra.Homology.SpectralSequence.Comparison
 
 /-!
 # The Serre spectral sequence of a fibration over a sphere

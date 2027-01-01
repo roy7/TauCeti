@@ -8,11 +8,15 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Descent
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Sheaf
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.CyclicQuotient
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.CyclicQuotient
 
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Gluing
 import TauCeti.Topology.Category.TopCat.CyclicQuotient
+import TauCeti.Geometry.RingedSpace.OpenImmersion
+public import TauCeti.Dynamics.WanderingSet
+public import TauCeti.Geometry.RingedSpace.PresheafedSpace.HasColimits
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The quotient of a pre-adic space by an automorphism

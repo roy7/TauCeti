@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.AntiInvolution
-public import TauCeti.NumberTheory.HeckeRing.NormalSubgroup
+import TauCeti.NumberTheory.HeckeRing.NormalSubgroup
 public import TauCeti.NumberTheory.HeckeRing.Product.Prod
 
 import TauCeti.Algebra.Polynomial.Laurent.MonoidAlgebra
 import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
+public import Mathlib.Algebra.Polynomial.Laurent
 
 /-!
 # The Hecke ring of a factor inside the Hecke ring of a product

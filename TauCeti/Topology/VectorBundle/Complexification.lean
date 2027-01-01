@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Constructions
-public import TauCeti.Topology.VectorBundle.Complex.SmulI
+import TauCeti.Topology.VectorBundle.Complex.SmulI
 public import TauCeti.Topology.Algebra.Module.Complexification
+public import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.Smul
+public import Mathlib.Topology.VectorBundle.Hom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complexification of topological real vector bundles

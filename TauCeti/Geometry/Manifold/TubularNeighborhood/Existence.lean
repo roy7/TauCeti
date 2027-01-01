@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.DeformationRetract
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Manifold.TubularNeighborhood.DeformationRetract
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Euclidean
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Homotopy.Equiv
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Tubular neighbourhoods without a prescribed metric

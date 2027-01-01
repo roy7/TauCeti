@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Discrete
 import TauCeti.RingTheory.Huber.LocalizationTopology.Discrete
 import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+public import TauCeti.Topology.UniformSpace.DiscreteUniformity
+public import Mathlib.Topology.Connected.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complete affinoid open immersions and rational chart refinement

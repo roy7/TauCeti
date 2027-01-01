@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.DividedPowers.Padic.IdealEnvelope.Functoriality
 public import TauCeti.RingTheory.Perfectoid.ACris.Galois
 public import TauCeti.RingTheory.Perfectoid.ACris.Constants
+import TauCeti.Algebra.Ring.Action.End
 
 /-!
 # Galois action on the completed envelope of Fontaine's kernel

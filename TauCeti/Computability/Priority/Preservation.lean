@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Limit
+import TauCeti.Computability.SingleOracle.Limit
 public import TauCeti.Computability.Priority.Breach
+public import TauCeti.Computability.SingleOracle.Evaln
 
 /-!
 # Preservation of protected stage computations

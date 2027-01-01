@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.RingTheory.PowerSeries.CongruencePart
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # The unit coefficient in the normalized theta exponent

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.Dual.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import Mathlib.Algebra.Module.Submodule.Pointwise
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Dual lattices under form scaling

@@ -14,6 +14,9 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.PartialFourier
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
+import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Partial Fourier transforms for bilinear pairings

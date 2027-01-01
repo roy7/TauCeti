@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Adjunction.Reflective
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import TauCeti.Algebra.Homology.DieudonneComplex.Colimits
 public import TauCeti.Algebra.Homology.DieudonneComplex.Decalage
-public import TauCeti.Algebra.Homology.DieudonneComplex.TorsionFreeQuotient
+import TauCeti.Algebra.Homology.DieudonneComplex.TorsionFreeQuotient
 import TauCeti.Algebra.Category.Grp.FilteredColimits
 import TauCeti.Algebra.Homology.CochainComplex.NormalizedDecalage.Colimits
 import TauCeti.Algebra.Homology.HomologicalComplex.Colimits

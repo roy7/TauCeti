@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.OpenImmersion
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.OpenImmersion
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of adic spaces locally of finite type: basic definition

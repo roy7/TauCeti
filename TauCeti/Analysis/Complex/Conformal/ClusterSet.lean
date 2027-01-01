@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
 public import TauCeti.Topology.ClusterSet
-public import TauCeti.Topology.JordanCurve.Subcontinuum
+import TauCeti.Topology.JordanCurve.Subcontinuum
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 import TauCeti.Analysis.Convex.ClusterSet
 import TauCeti.Topology.Frontier
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The boundary cluster set of a conformal map

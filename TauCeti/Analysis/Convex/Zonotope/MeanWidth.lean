@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.MeanWidth
-public import TauCeti.Analysis.InnerProductSpace.Cube
+import TauCeti.Analysis.InnerProductSpace.Cube
 public import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mean width of segments and zonotopes

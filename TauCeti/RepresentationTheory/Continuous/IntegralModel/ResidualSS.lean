@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.BrauerNesbitt
+import TauCeti.RepresentationTheory.Continuous.BrauerNesbitt
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
 public import TauCeti.RepresentationTheory.Continuous.Reduction
+public import TauCeti.RepresentationTheory.Continuous.Semisimplification
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The semisimplified reduction of an integral model

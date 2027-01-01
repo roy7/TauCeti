@@ -12,6 +12,11 @@ public import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Basic
 import TauCeti.Geometry.Manifold.Orientation.Cover.Chart
 import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orientations of the spaces of unparametrized Morse trajectories

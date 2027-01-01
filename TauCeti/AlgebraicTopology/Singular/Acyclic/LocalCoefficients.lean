@@ -15,6 +15,10 @@ import TauCeti.AlgebraicTopology.Singular.Twisted.MapCoefficients
 import TauCeti.AlgebraicTopology.Singular.Twisted.QuotientCovering.QuasiIso
 import TauCeti.Topology.Covering.Quotient.Pullback
 import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Sigma
+import TauCeti.Topology.Homotopy.SerreFibration.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
 
 /-!
 # Acyclic maps and homology with local coefficients

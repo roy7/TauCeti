@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Quotient
-public import TauCeti.Analysis.Normed.Module.Quotient
-public import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.RingTheory.Huber.ClosedSubmodule
 public import Mathlib.Topology.MetricSpace.Ultra.Pi
+import TauCeti.RingTheory.Huber.OpenMapping
+public import TauCeti.RingTheory.Huber.Basic
+import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Analysis.Normed.Group.Quotient
 
 /-!
 # Quotient norms on finite modules

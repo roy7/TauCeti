@@ -13,6 +13,7 @@ import TauCeti.RingTheory.CohenMacaulay.Height
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Regular local rings are Cohen–Macaulay

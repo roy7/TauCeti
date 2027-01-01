@@ -7,15 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.NumberTheory.Padics.RingHoms
-public import TauCeti.NumberTheory.Padics.FreeModuleReduction
-public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.NumberTheory.Padics.FreeModuleReduction
+import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.Invariants
 import Mathlib.Algebra.Module.Submodule.Pointwise
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.NumberTheory.Padics.GroupAlgebra.Reduction
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.BaseChange.Noetherian
 import TauCeti.RepresentationTheory.OfModule
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Invariants of projective `p`-adic group-algebra modules

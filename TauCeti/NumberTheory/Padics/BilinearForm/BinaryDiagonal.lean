@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.NumberTheory.Padics.DyadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Binary diagonal forms with two scales over `ℤ_[2]`

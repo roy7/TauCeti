@@ -7,7 +7,11 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
-public import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connected components of finite-type affine groups

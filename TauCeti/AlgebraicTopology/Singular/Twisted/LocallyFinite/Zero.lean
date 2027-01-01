@@ -12,6 +12,9 @@ public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
 import TauCeti.Topology.Connected.ProperRay
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Degree-zero Borel–Moore homology of spaces without compact components

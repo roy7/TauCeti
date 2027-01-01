@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Morse.Examples.BlownUpPlane.Morse
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.DiagonalCircle
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The height of the blown-up plane is the moment map of its circle action

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Basic
-public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Basic
+import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.FieldTheory.FunctionField.Different.Divisor
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.RatFunc.Automorphism
+public import TauCeti.FieldTheory.FunctionField.Belyi.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Every curve over an algebraic extension of `ℚ` admits a Belyi map

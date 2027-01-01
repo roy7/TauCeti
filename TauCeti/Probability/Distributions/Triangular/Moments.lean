@@ -10,6 +10,7 @@ public import Mathlib.Probability.Moments.IntegrableExpMul
 import Mathlib.Probability.Moments.Basic
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Moments of the triangular distribution

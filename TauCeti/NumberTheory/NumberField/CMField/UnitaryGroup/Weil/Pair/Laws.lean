@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant.Weight
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant.Weight
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.WeilRep
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
-public import TauCeti.NumberTheory.NumberField.CMType.IdeleWeight
+import TauCeti.NumberTheory.NumberField.CMType.IdeleWeight
 import TauCeti.Analysis.Normed.Algebra.NoSmallSubgroups
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom.IntegralOn
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real points and levels of the Weil representation of a pair

@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.Padics.MirabolicPsiModule
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `(P(ℤ_p), φ, ψ)`-modules and restriction to residue balls

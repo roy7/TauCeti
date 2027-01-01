@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.CentralLimitTheorem.McLeish
+import TauCeti.Probability.CentralLimitTheorem.McLeish
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
@@ -13,6 +13,9 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Supremum
 import TauCeti.Probability.Martingale.Difference.SumSq
 import TauCeti.Probability.Martingale.Dvoretzky
 import TauCeti.Probability.Process.Stopping
+public import TauCeti.Probability.Martingale.Difference.Array
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # The martingale central limit theorem with conditional variances

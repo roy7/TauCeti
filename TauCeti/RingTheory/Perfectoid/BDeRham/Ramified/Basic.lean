@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Ideal.AssociatedGraded
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.IntegralPerfectoid
+import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.IntegralPerfectoid
 
 import Mathlib.Algebra.Group.Submonoid.Saturation
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import TauCeti.Algebra.Regular.Basic
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.Ideal.RegularPrincipal
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.FontaineTheta
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The completed local period ring of an untilt

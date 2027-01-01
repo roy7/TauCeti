@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
 public import TauCeti.MeasureTheory.Group.Convolution.Power
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Convolution powers of Bernoulli laws

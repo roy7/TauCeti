@@ -10,6 +10,8 @@ import Mathlib.LinearAlgebra.Lagrange
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Tensor.Power
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integer character values and the order of the group

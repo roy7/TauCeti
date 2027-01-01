@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Determinant
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CutGL
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 
 /-!
 # Determinants of finite points supported on a set of places and its conjugate

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Projective.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Surjective
-public import TauCeti.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.Maps.Proper.LocalAtTarget
+import TauCeti.AlgebraicGeometry.Chow
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Projective.Basic
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Surjective
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.Maps.Proper.LocalAtTarget
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.Noetherian
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Proper morphisms induce proper maps of points

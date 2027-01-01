@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.NonUnitalSubalgebra
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Block
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Block
 public import TauCeti.NoncommutativeGeometry.FredholmModule.DirectSum
 public import TauCeti.NoncommutativeGeometry.FredholmModule.Normalization
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Contraction
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
 
 /-!
 # Finitely summable Fredholm modules

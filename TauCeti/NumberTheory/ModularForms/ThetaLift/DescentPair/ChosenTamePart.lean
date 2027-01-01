@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
 
 import TauCeti.Algebra.Group.Hom.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The tame part of a descent pair at the chosen places

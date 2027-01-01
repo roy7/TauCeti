@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Sobolev.Semiclassical.Mixed
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.Analysis.Sobolev.GagliardoNirenberg.Basic
 import TauCeti.Topology.Algebra.Support.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The tame product estimate for semiclassical Sobolev norms

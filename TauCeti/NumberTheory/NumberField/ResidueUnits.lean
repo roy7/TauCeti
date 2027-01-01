@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ResidueDegree
-public import TauCeti.RingTheory.DedekindDomain.Totient
+import TauCeti.NumberTheory.NumberField.ResidueDegree
+import TauCeti.RingTheory.DedekindDomain.Totient
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Residue units modulo a rational integer

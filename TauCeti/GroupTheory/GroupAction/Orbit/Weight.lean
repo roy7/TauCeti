@@ -12,6 +12,9 @@ public import TauCeti.GroupTheory.DoubleCoset.Orbits
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Algebra.GroupAction.CosetRepresentation
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Orbit weights of a subgroup relative to a subset

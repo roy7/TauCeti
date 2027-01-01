@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Gluing.Extension
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Localization
-public import TauCeti.AlgebraicGeometry.Limits.Descent
-public import TauCeti.AlgebraicGeometry.Limits.Proper
+import TauCeti.AlgebraicGeometry.Gluing.Extension
+import TauCeti.AlgebraicGeometry.Limits.Affine.Localization
+import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Limits.Proper
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation
@@ -18,6 +18,12 @@ import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.AlgebraicGeometry.Restrict
 
 /-!
 # Extending modifications of a local scheme

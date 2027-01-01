@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Hom
+import TauCeti.GroupTheory.GroupAction.Hom
 public import TauCeti.SetTheory.Descriptive.BorelReducibility
 
 /-!

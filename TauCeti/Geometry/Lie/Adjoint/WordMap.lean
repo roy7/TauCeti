@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.ConjAct
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Manifold.Algebra.Pi
+import TauCeti.Geometry.Manifold.Algebra.Pi
 public import TauCeti.Geometry.Manifold.RegularValue.Rank
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PresentedGroup
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
 import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The derivative of a word map on a Lie group is its Fox map

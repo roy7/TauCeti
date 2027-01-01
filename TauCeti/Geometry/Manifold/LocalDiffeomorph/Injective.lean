@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
-public import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 

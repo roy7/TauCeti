@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.Abelian
 
 import TauCeti.Algebra.Homology.Ext.Equivalence
 import TauCeti.Data.ENat.Monoid
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Bounded projective dimension subcategories

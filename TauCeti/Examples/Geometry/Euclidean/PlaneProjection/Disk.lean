@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Euclidean.PlaneProjection.Disk
+import TauCeti.Geometry.Euclidean.PlaneProjection.Disk
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.Quadratic
 import TauCeti.MeasureTheory.Measure.Hausdorff.Capacity
+public import TauCeti.MeasureTheory.Measure.RieszCapacity
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The unit disk and the projection theorems

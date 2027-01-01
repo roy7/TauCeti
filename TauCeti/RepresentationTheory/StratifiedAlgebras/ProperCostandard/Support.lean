@@ -11,6 +11,9 @@ public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.CategoryTheory.Abelian.SimpleDetection
 import TauCeti.Algebra.Module.LinearMap.Defs
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Strict support of proper costandards

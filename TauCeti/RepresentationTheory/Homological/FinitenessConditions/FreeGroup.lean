@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.FinitenessConditions.Basi
 import TauCeti.Algebra.MonoidAlgebra.FoxDerivative
 import TauCeti.GroupTheory.FreeGroup.Rank
 import TauCeti.RepresentationTheory.Homological.Augmentation.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Type `FL` for free groups

@@ -12,6 +12,8 @@ import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.Combinatorics.SimpleGraph.CompleteMultipartite
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Idempotents
 import TauCeti.LinearAlgebra.Trace.Idempotent
+public import Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite
+public import TauCeti.Combinatorics.SimpleGraph.Sum
 
 /-!
 # Spectra of complete bipartite and complete equipartite graphs

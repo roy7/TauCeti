@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Content
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.RingTheory.Grassmannian.Basic
+public import Mathlib.RingTheory.Grassmannian
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Closed conditions on the Grassmannian

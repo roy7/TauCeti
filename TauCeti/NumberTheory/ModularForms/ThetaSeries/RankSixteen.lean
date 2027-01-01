@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.RealModel
-public import TauCeti.NumberTheory.IntegralLattice.EvenUnimodular.Genus
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Eisenstein
+import TauCeti.NumberTheory.IntegralLattice.EvenUnimodular.Genus
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Eisenstein
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.EvenUnimodular
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Plus.Basic
+public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The theta series does not determine the lattice

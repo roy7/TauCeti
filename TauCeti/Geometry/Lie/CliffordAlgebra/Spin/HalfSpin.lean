@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.EvenRepresentation
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.EvenRepresentation
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.HalfSpin
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
 public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Smooth half-spin actions in an orthonormal frame

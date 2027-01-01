@@ -7,8 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Category.Preorder
 public import Mathlib.CategoryTheory.Limits.IsLimit
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
 import TauCeti.Topology.CWComplex.Classical.CompactSupport
+public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.ENat.Lattice
 
 /-!
 # A relative CW complex is the colimit of its skeleta

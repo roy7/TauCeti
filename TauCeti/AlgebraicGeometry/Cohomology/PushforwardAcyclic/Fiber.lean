@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Rank
 import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.FirstCohomology
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 
 /-!
 # The first cohomology of the structure sheaf of fibres along a composite

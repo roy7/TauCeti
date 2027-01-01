@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.MonoidHomotopy
-public import TauCeti.Topology.PathSpace.Moore.DurationScaling
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.MonoidHomotopy
+import TauCeti.Topology.PathSpace.Moore.DurationScaling
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+public import TauCeti.Algebra.Homology.DG.Module.Right.Derived.Restriction
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The loop chain algebra and the DG local systems of a point

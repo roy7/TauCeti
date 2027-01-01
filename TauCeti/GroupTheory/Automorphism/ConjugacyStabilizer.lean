@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit
+import TauCeti.GroupTheory.Automorphism.FiniteConjugacyOrbit
 public import TauCeti.RepresentationTheory.InversePullback
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
+public import TauCeti.GroupTheory.GroupAction.ConjAct
+public import TauCeti.Algebra.Group.End
 
 /-!
 # Stabilizers of quotient homomorphisms and their character actions

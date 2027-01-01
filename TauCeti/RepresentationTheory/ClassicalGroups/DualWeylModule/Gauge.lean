@@ -10,9 +10,11 @@ public import Mathlib.Analysis.Normed.MulAction
 public import Mathlib.Topology.MetricSpace.Ultra.Pi
 public import TauCeti.GroupTheory.DoubleCoset.ClassSum
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Ultrametric
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Ultrametric
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.UnitBallDilation
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Adjoint
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The gauge of a vector of a product of dual Weyl modules

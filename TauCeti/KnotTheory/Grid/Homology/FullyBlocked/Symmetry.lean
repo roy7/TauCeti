@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bigraded.Conjugation
-public import TauCeti.KnotTheory.Grid.Differential.HalfTurn
-public import TauCeti.KnotTheory.Grid.Differential.Symmetry
-public import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Grading.HalfTurn
+import TauCeti.KnotTheory.Grid.Differential.HalfTurn
+import TauCeti.KnotTheory.Grid.Differential.Symmetry
+import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Grading.HalfTurn
 public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
-public import TauCeti.KnotTheory.Grid.Homology.Symmetry
+import TauCeti.KnotTheory.Grid.Homology.Symmetry
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Symmetries of fully blocked grid homology

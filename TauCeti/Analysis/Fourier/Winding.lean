@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.Homotopy
+import TauCeti.Analysis.Contour.Winding.Number.Homotopy
 public import TauCeti.Analysis.Fourier.AddCircle
 public import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.Normalize
-public import TauCeti.Topology.Homotopy.AddCircle
+import TauCeti.Topology.Homotopy.AddCircle
 
 import TauCeti.Analysis.Complex.ContinuousLog.AddCircle
 import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
 import TauCeti.Analysis.Fourier.Monomial
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Winding number, continuous logarithms, and homotopy of nowhere-zero circle functions

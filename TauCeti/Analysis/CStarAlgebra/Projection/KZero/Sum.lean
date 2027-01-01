@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Star.OrthogonalCoprod
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Countable
-public import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Prod
+import TauCeti.Algebra.Star.OrthogonalCoprod
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Countable
+import TauCeti.Analysis.CStarAlgebra.Projection.KZero.Prod
+public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import TauCeti.RingTheory.GrothendieckRing
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Orthogonal sums and point-norm limits of star homomorphisms on `K₀`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.Adjoint
 public import TauCeti.Analysis.Pseudodifferential.Manifold.BundleTest
 import TauCeti.Analysis.Pseudodifferential.Manifold.Conjugation
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 
 /-!
 # Transposes of classical pseudodifferential operators on a manifold

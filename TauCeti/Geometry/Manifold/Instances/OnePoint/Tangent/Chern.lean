@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of the Riemann sphere

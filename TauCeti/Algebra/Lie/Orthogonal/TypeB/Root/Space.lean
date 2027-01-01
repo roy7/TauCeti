@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.DiagonalCartan
 import TauCeti.Algebra.Lie.GeneralLinear.Root.Space
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.Basic
+import TauCeti.LinearAlgebra.Eigenspace.Diagonal
 
 /-!
 # Root-space coordinates for the split odd orthogonal Lie algebra

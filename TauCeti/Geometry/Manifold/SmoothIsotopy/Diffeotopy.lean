@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
 public import TauCeti.Geometry.Manifold.SmoothAmbientIsotopic.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth isotopies induced by diffeotopies

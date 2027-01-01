@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.ClosedProperConvex
-public import TauCeti.Analysis.LocallyConvex.Mazur
+import TauCeti.Analysis.LocallyConvex.Mazur
 public import Mathlib.Analysis.Convex.Quasiconvex
 public import Mathlib.Topology.Semicontinuity.Basic
 public import Mathlib.Order.LiminfLimsup
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.Topology.Algebra.Module.LocallyConvex
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Quasiconvex energies at weak limits, by Mazur's lemma

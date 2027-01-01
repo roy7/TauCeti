@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.HadamardDeriv
-public import TauCeti.MeasureTheory.Integral.OuterIntegral.Mapping
+import TauCeti.MeasureTheory.Integral.OuterIntegral.Mapping
+public import TauCeti.MeasureTheory.Integral.OuterIntegral.WeakConvergence
 
 /-!
 # The functional delta method

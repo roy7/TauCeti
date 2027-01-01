@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Braiding.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.RSymbols.Reverse
 import TauCeti.CategoryTheory.Monoidal.Ext
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The braiding of the F-symbol model given by reversed R-symbols

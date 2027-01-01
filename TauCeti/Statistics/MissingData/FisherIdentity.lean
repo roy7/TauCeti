@@ -5,7 +5,7 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Gradient.ParametricIntegral
+import TauCeti.Analysis.Calculus.Gradient.ParametricIntegral
 public import TauCeti.Statistics.MissingData.EM
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.Gradient

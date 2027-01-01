@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Basic
 import TauCeti.MeasureTheory.Measure.SmallPartition
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuity sets, null-boundary thickenings and finite partitions

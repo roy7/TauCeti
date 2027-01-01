@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
-public import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartPatching
+import TauCeti.Analysis.Pseudodifferential.UniformSobolev
 public import TauCeti.Geometry.Manifold.Sobolev.Completion
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 import TauCeti.Analysis.Sobolev.BesselPotential.LocalizedChangeOfVariables
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
 
 /-!
 # Sobolev estimates for classical pseudodifferential operators on a manifold

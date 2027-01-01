@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.LaurentSeries.Ramified
 public import TauCeti.RingTheory.Valuation.AddValuation
 import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 import TauCeti.Topology.Algebra.Valued.Nonarchimedean
+import TauCeti.RingTheory.LaurentSeries.Convergence
 
 /-!
 # The real order valuation on Laurent series

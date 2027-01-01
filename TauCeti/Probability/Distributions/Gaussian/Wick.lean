@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Weighted
-public import TauCeti.Probability.Distributions.Gaussian.MomentRecursion
+import TauCeti.Probability.Distributions.Gaussian.MomentRecursion
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Wick--Isserlis formula for Gaussian mixed moments

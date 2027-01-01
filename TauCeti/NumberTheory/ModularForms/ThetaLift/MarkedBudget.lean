@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Data.Nat.Log
-public import TauCeti.GroupTheory.OrderOfElement.NegOne
+import TauCeti.GroupTheory.OrderOfElement.NegOne
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
+public import Mathlib.GroupTheory.OrderOfElement
 
 /-!
 # The transfer budget at marked primes of a theta lift

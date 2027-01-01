@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Permutation
+import TauCeti.AlgebraicTopology.Cellular.Permutation
 public import TauCeti.AlgebraicTopology.Cellular.Equivariant
-public import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.RepresentationTheory.FreeOfBasis
 public import TauCeti.Topology.CWComplex.Classical.Covering
 public import Mathlib.RepresentationTheory.Rep.Basic
 public import Mathlib.RepresentationTheory.Rep.Iso
 
 import TauCeti.RepresentationTheory.Rep.Free
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
 
 /-!
 # The cellular chains of a lifted CW structure are free over the group ring

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Whiskering
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Whiskering
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Duality
 public import Mathlib.CategoryTheory.Monoidal.Opposite
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
 
 /-!
 # Negative ordinal interpretation and right whiskering

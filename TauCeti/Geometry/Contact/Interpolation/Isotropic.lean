@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Interpolation
-public import TauCeti.Geometry.Contact.Hamiltonian.PrescribedLinearization
+import TauCeti.Geometry.Contact.Interpolation
+import TauCeti.Geometry.Contact.Hamiltonian.PrescribedLinearization
 import TauCeti.Geometry.Contact.Flat
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Contact.Gray.Stationary
@@ -20,6 +20,13 @@ import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint.Linearization
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+public import TauCeti.Geometry.Contact.Gray
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gray's isotopy along an isotropic submanifold, corrected to first order

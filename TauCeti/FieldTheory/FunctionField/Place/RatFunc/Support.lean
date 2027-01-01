@@ -8,6 +8,9 @@ module
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 import TauCeti.FieldTheory.FunctionField.Basic
 import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A rational function has nonzero order at finitely many finite places

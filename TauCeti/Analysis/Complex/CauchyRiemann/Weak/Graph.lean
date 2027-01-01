@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
-public import TauCeti.Analysis.Sobolev.WeakDeriv.WithLp
+import TauCeti.Analysis.Sobolev.WeakDeriv.WithLp
 public import TauCeti.Geometry.Symplectic.Floer.Graph.Basic
 import TauCeti.LinearAlgebra.Complex.LinearPart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weak solutions and their graphs

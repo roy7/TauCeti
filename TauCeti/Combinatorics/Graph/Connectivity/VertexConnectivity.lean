@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Component
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
+import TauCeti.Combinatorics.Graph.Connectivity.Component
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Maps
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Vertex connectivity of multigraphs

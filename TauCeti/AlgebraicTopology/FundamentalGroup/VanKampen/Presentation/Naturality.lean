@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.VanKampen.Presentation.Cover
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Naturality of van Kampen cover presentations

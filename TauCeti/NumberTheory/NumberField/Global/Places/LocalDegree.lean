@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Action.Sum
-public import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Tower
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Tower
 public import TauCeti.NumberTheory.NumberField.PlacesOver.Ramification
-public import TauCeti.Order.Filter.TendstoCofinite
+import TauCeti.Order.Filter.TendstoCofinite
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
+public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
+public import Mathlib.NumberTheory.NumberField.Completion.Ramification
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Restriction and local degrees of places

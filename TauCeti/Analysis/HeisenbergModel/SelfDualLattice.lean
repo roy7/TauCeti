@@ -9,6 +9,7 @@ public import TauCeti.Analysis.HeisenbergModel.Basic
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Analysis.Complex.Circle
 import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Self-dual lattices of a Heisenberg datum

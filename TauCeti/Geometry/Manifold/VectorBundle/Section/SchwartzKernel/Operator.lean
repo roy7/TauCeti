@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExternalTensor
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 
 /-!
 # Schwartz kernels of operators between bundle tests

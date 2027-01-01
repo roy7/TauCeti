@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
+import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
 
 /-!
 # Functorial duality and biduality of finite locally free sheaves

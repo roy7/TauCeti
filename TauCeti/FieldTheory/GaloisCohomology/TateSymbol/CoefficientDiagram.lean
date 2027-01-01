@@ -7,7 +7,7 @@ module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.RootCup
 public import TauCeti.FieldTheory.GaloisCohomology.TateSymbol.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicalShortExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicalShortExact
 public import TauCeti.RingTheory.MilnorK.RootSymbol
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist.Quotient

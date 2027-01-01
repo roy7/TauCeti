@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cup products and connecting maps in all degrees

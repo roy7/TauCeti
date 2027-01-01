@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.DennisStein.Sym
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Semilocal
 import TauCeti.RingTheory.MilnorK.Grading
 import TauCeti.RingTheory.MilnorK.Sign
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.StarProduct
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks for the Dennis–Stein relations

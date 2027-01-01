@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.ZeroColumn.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Zero
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
-public import TauCeti.Topology.CWComplex.Classical.Zero
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+import TauCeti.Topology.CWComplex.Classical.Zero
 
 /-!
 # The column `s = 0` of the cohomological Serre spectral sequence with local coefficients

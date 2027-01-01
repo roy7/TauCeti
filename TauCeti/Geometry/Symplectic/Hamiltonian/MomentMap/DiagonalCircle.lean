@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Group.Action.Pi
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Kahler
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.Morse.ComplexProjectiveSpace
 import TauCeti.Geometry.Manifold.Projectivization.Map
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ComplexProjectiveSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Diagonal circle actions on complex projective space

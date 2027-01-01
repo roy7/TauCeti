@@ -8,7 +8,10 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.EvenToOdd
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
 public import TauCeti.RepresentationTheory.Continuous.EvenToOdd
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Fredholm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The equivariant index of the even-to-odd part of an equivariant odd operator

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Embedding
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Embedding
 public import Mathlib.CategoryTheory.Category.Preorder
 public import Mathlib.CategoryTheory.Functor.FullyFaithful
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
+import TauCeti.Combinatorics.Graph.Stallings.Morphism
 
 /-!
 # Subgroup containment as a morphism of subgroup graphs

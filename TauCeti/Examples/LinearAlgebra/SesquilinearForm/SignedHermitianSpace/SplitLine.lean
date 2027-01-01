@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.Witt
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.Witt
 import TauCeti.Algebra.Ring.Prod
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Hyperbolic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Regression examples: the split hermitian line is anisotropic

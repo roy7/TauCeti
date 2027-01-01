@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Analysis.Calculus.ParametricIntegral.CompactSupport
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Analysis.Calculus.Taylor.Integral
 
 /-!
 # Second variation along an affine family

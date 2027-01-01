@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Invariant
-public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.RatioLimit
-public import TauCeti.Topology.UnitInterval.Half
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Invariant
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.RatioLimit
+import TauCeti.Topology.UnitInterval.Half
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Communication
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.HittingProbability
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.ReturnMean
 import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Probability.MarkovChain.RatioLimit
+public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
+public import TauCeti.Combinatorics.Enumerative.SuccessorArray
+import TauCeti.Probability.Process.PathLaw.Shift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: the hypotheses of the ratio limit theorem

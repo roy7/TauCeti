@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Compactness
-public import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.Local.Compactness
+import TauCeti.Analysis.Sobolev.Local.Morrey
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.MeasureTheory.Function.L2Space.InnerSL
 import TauCeti.Topology.Algebra.IsUniformGroup.Basic
+import TauCeti.Analysis.Sobolev.Local.FirstOrder.Morrey
+import TauCeti.Analysis.Sobolev.Local.Coordinates
+import TauCeti.Analysis.Sobolev.Local.Wkp
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Topology.Sets.Opens
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Locally uniform convergence of local Rellich subsequences for `p > 2`

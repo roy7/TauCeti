@@ -6,10 +6,13 @@ Authors: Claude Code
 module
 
 public import Mathlib.Probability.Independence.Basic
-public import TauCeti.Probability.CentralLimitTheorem.ConditionalVariance
+import TauCeti.Probability.CentralLimitTheorem.ConditionalVariance
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
 import Mathlib.Probability.BorelCantelli
 import Mathlib.Probability.ConditionalExpectation
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.Process.Filtration
 
 /-!
 # The central limit theorem for martingale transforms

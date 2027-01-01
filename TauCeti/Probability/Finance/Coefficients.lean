@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.TimeAverage
+import TauCeti.Probability.Process.TimeAverage
+import TauCeti.Probability.Process.Predictable.Basic
+public import Mathlib.Probability.Process.Predictable
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Predictable representatives of nondegenerate market coefficients

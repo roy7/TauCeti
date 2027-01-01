@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Bounded
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Bounded
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
 import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralIntegral.Mul
 import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence
 
 /-!
 # Canonical spectral measures of self-adjoint operators and real multipliers

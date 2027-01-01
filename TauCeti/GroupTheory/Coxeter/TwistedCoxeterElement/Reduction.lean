@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.TwistedReduction
 import TauCeti.GroupTheory.Coxeter.Parabolic.Commute
 import TauCeti.GroupTheory.Coxeter.Restriction
 import TauCeti.GroupTheory.Perm.Cycle.SameCycle
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 
 /-!
 # Reduction to twisted Coxeter elements

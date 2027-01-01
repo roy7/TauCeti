@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.OscillationDecay
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.OscillationDecay
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.TangentialPart
 import TauCeti.Analysis.InnerProductSpace.UnitVector
 import TauCeti.Analysis.Matrix.Contraction.LpNorm
@@ -22,6 +22,11 @@ import TauCeti.MeasureTheory.Integral.Average.Comparison
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.MeanInequalities
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.MeasureTheory.Integral.Average
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `W^{2,p}` estimate up to a flat boundary for coefficients of small mean oscillation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.ShiftedFontaineTheta
-public import TauCeti.RingTheory.Perfectoid.Pair
+import TauCeti.RingTheory.Perfectoid.Pair
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.RingTheory.Huber.Normed
 public import TauCeti.RingTheory.WittVector.Ideal.Basic
@@ -17,6 +17,10 @@ import TauCeti.RingTheory.Huber.ValuedField
 import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.Units
+public import TauCeti.RingTheory.Perfectoid.Basic
+import TauCeti.RingTheory.Perfectoid.Untilt
+public import TauCeti.RingTheory.WittVector.Primitive.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cyclotomic periods

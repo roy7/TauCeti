@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.ConcreteCategory
 public import Mathlib.Topology.Separation.Hausdorff
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Stalks
+public import Mathlib.Topology.Sheaves.Stalks
 
 /-!
 # Stalks of a direct image and the stalks over a fiber

@@ -20,6 +20,7 @@ import Mathlib.Topology.Algebra.InfiniteSum.Module
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.RingTheory.PowerSeries.GaussNorm
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluation of power series as infinite sums

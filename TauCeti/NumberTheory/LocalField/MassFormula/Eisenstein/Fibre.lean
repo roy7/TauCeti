@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Region
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
 
 /-!
 # Eisenstein coefficient fibres over balls of uniformizers

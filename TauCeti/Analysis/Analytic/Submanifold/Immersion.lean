@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Analytic.Inverse
 import TauCeti.LinearAlgebra.FiniteDimensional.Extension
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Analytic immersions parametrize analytic submanifolds

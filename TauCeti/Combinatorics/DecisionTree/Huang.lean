@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.DecisionTree.Sensitivity
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 import TauCeti.Algebra.MvPolynomial.BooleanCube
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Huang's theorem on induced subgraphs of the cube and the sensitivity theorem

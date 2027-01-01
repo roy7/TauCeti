@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Zero
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
+import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Calculus.Gradient.Exp
 import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak gradient as a closed unbounded operator on `Lᵖ`

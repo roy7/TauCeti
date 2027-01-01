@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.BranchComplex.DualComplex
 public import TauCeti.Topology.Constructions.OpenCone
 import TauCeti.Geometry.Convex.ConvexSpace.NonnegativeWeights
 import TauCeti.Logic.Function.Extend
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Radial coordinates for a branch complex

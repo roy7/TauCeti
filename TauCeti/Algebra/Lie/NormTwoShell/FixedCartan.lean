@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.NormTwoShell.Reindex
-public import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+import TauCeti.LinearAlgebra.FixedSubmodule.Permutation
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The integral fixed Cartan lattice and its centralizer

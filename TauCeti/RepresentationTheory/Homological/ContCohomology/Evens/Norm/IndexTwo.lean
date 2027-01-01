@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.IndexTwoNorm
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.TensorInduction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Evens norm at index two in degree one

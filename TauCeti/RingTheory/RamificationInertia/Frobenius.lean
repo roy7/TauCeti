@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.FiniteQuotient
-public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
-public import TauCeti.RingTheory.RamificationInertia.Inertia
+import TauCeti.RingTheory.Ideal.FiniteQuotient
+import TauCeti.RingTheory.Ideal.Quotient.Frobenius
+import TauCeti.RingTheory.RamificationInertia.Inertia
+public import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-!
 # Residue-field Frobenius order and inertia degree

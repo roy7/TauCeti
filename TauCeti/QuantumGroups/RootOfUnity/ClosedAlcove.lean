@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.DominanceMinimal
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.DominanceMinimal
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Chamber
+public import TauCeti.LinearAlgebra.RootSystem.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Points of the closed fundamental alcove of `W_ℓ` are minimal in their orbits

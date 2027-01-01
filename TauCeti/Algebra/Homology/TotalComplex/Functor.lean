@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
-public import TauCeti.Algebra.Homology.TotalComplex.Additive
+import TauCeti.Algebra.Homology.TotalComplex.Additive
 
 /-!
 # Total complexes of diagrams of double complexes

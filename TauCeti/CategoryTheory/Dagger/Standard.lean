@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Dagger.Monoidal.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Rescale
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Rescale
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Retract
 import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.CategoryTheory.Monoidal.Category
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Linear
 
 /-!
 # Standard solutions of the conjugate equations in dagger categories

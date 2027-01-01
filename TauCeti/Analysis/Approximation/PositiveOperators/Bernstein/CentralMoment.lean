@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.Polynomial.Bernstein.CentralMoment
 import Mathlib.Topology.Algebra.Polynomial
 import Mathlib.Topology.Order.Compact
 import TauCeti.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RingTheory.Polynomial.Bernstein.Basic
 
 /-!
 # Growth of the central moments of the Bernstein basis

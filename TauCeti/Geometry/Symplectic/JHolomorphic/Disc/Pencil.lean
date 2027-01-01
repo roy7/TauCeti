@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.MeasureTheory.Measure.Hausdorff
 import Mathlib.Analysis.Calculus.ContDiff.Operations
@@ -15,6 +15,9 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.TwoVector
 import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
 import TauCeti.Order.Interval.Finite
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A pseudoholomorphic disc through a point meeting a set of finite area in a compact set

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Complete
 import Mathlib.LinearAlgebra.Matrix.Block
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Basic.ENNReal.Real
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Jacobi--Trudi identity

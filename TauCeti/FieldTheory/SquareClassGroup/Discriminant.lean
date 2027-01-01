@@ -8,10 +8,11 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
-public import TauCeti.RingTheory.Discriminant.Basis
+import TauCeti.RingTheory.Discriminant.Basis
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.FieldTheory.Trace
-import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+public import Mathlib.RingTheory.Discriminant
 
 /-!
 # The discriminant square class and the discriminant root field

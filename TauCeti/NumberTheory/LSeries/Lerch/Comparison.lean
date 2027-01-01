@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.LSeries.Lerch.Integral
 import Mathlib.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.DiscSeries
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Comparisons between the Lerch transcendent and integer-weight polylogarithms

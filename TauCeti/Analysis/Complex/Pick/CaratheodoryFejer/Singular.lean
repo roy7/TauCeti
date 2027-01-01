@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pick.Blaschke
-public import TauCeti.Analysis.Complex.Pick.CaratheodoryFejer.Basic
+import TauCeti.Analysis.Complex.Pick.Blaschke
+import TauCeti.Analysis.Complex.Pick.CaratheodoryFejer.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.MoebiusCongruence
+public import TauCeti.RingTheory.PowerSeries.Matrix.Toeplitz
+public import TauCeti.Analysis.Complex.Pick.Schur
+public import TauCeti.Analysis.Complex.Conformal.BlaschkeProduct
+public import TauCeti.Analysis.Analytic.TaylorSeries
 
 /-!
 # The singular case of the Carathéodory–Fejér problem

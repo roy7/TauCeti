@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global unitary frames and their matching with a given frame

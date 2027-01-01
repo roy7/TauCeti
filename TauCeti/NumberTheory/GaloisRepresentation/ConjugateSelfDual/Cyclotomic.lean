@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.GaloisRepresentation.ConjugateSelfDual.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Inverse
 import TauCeti.Algebra.Group.Hom.Powers
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Rational
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Conjugate self-duality of inverse cyclotomic powers

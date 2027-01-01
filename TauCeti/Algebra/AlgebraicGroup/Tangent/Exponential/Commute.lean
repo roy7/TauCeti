@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Uniqueness
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Uniqueness
 import TauCeti.Algebra.Group.ForwardDiff.Basic
 import Mathlib.Algebra.Polynomial.Bivariate
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Exponentials of commuting tangent vectors

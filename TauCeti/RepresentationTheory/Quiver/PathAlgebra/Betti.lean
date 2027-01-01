@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Betti
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedCartanMatrix
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedResolutionClass
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedResolutionClass
+import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Betti Poincaré matrix of a finite acyclic path algebra

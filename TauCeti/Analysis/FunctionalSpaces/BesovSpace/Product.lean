@@ -9,6 +9,7 @@ public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Estimate
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Resonant
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Basic
 
 /-!
 # The Bony product on Besov spaces

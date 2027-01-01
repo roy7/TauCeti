@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
-public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
+import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
 public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Trivial
 public import TauCeti.RepresentationTheory.Smooth.Induction.Exact
 public import TauCeti.RepresentationTheory.Smooth.Res.Exact
 import TauCeti.Algebra.Homology.Ext.Basic
+public import TauCeti.RepresentationTheory.Smooth.Abelian
 
 /-!
 # Frobenius reciprocity on `Ext` of smooth representations

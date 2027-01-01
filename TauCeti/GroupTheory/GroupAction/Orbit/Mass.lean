@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Algebra.BigOperators.Finprod
 public import TauCeti.GroupTheory.DoubleCoset.Mass
 import Mathlib.Data.Nat.Cast.Order.Field
-import Mathlib.Data.Rat.Cast.CharZero
+public import Mathlib.Data.Rat.Cast.CharZero
 
 /-!
 # Reciprocal stabilizer weights on orbits

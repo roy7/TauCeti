@@ -7,17 +7,19 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import Mathlib.LinearAlgebra.Complex.Orientation
-public import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.Analysis.InnerProductSpace.Orientation
 public import TauCeti.Geometry.Manifold.Degree.Basic
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Orientation.TopForm
-public import TauCeti.Geometry.Diffeomorphism.Sphere
+import TauCeti.Geometry.Manifold.Orientation.TopForm
+import TauCeti.Geometry.Diffeomorphism.Sphere
 import Mathlib.Analysis.Complex.OperatorNorm
 import Mathlib.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 import TauCeti.Geometry.Sphere.Connected
+public import Mathlib.Analysis.InnerProductSpace.Orientation
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The outward-normal orientation of a unit sphere and the antipodal map

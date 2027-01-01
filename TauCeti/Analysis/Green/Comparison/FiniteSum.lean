@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Weighted
-public import TauCeti.Analysis.Green.FiniteSum
-public import TauCeti.Analysis.Green.WindingWeight.Domain
+import TauCeti.Analysis.Green.Comparison.Weighted
+import TauCeti.Analysis.Green.FiniteSum
+import TauCeti.Analysis.Green.WindingWeight.Domain
+public import TauCeti.Analysis.Green.DifferentialForm
+import TauCeti.Analysis.Green.WindingWeight.FiniteSum
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite winding-weighted Green families as canonical manifold integrals

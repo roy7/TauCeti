@@ -16,6 +16,8 @@ import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.RingTheory.MvPolynomial.Kronecker
 import TauCeti.RingTheory.Polynomial.IrreducibleBasis.Basic
 import TauCeti.RingTheory.Polynomial.Primitive
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Irreducibility of specializations by the Kronecker substitution

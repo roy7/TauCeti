@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeZero
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeZero
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Cup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Low-degree tests for cup product with a fundamental class

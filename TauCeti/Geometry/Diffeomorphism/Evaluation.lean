@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Diffeomorphism.Action
 public import TauCeti.Geometry.Diffeomorphism.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
 public import TauCeti.Topology.Homotopy.Isotopy.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Continuous evaluation of diffeomorphisms

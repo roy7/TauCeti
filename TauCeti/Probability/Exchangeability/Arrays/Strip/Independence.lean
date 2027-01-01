@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
+import TauCeti.Probability.Exchangeability.Arrays.Block.Basic
 public import Mathlib.Probability.Independence.Conditional
 import TauCeti.Probability.Exchangeability.Arrays.Block.Independence
 import TauCeti.Data.Set.Infinite
 import TauCeti.Probability.Independence.Conditional
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
 
 /-!
 # Conditional independence of crossing array strips

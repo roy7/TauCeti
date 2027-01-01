@@ -7,9 +7,12 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.SpinorNormImage
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Spin
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.SpinorNorm
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.SpinorNorm
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
 import TauCeti.NumberTheory.Padics.RatCast
+public import TauCeti.NumberTheory.LocalField.UnitSquareClasses
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The integral compact-open reference family of a basis

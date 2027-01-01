@@ -10,6 +10,7 @@ import Mathlib.Logic.Equiv.Nat
 import TauCeti.Analysis.OrthogonalPolynomials.Hankel
 import TauCeti.LinearAlgebra.Matrix.Hankel.Hamburger
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.LinearAlgebra.Matrix.Hankel.PosSemidef
 
 /-!
 # Stieltjes's moment theorem

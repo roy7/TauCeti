@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.OuterAction
-public import TauCeti.AlgebraicTopology.FundamentalGroup.TopologicalMonoid
+import TauCeti.AlgebraicTopology.FundamentalGroup.TopologicalMonoid
 public import TauCeti.AlgebraicTopology.UniversalCover.Torus.FundamentalGroup
 public import TauCeti.NumberTheory.Modular.Relations
 public import TauCeti.Topology.Circle.MatrixAction
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Linear homeomorphisms of the torus acting on its fundamental group

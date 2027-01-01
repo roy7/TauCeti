@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Opposite
-public import TauCeti.CategoryTheory.Idempotents.Opposite
+import TauCeti.CategoryTheory.Idempotents.Opposite
 public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
+public import Mathlib.CategoryTheory.Idempotents.Karoubi
 
 /-!
 # Additive functors on the Karoubi envelope

@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.Independence.InfinitePi
 public import TauCeti.Probability.RandomClosedSet.BooleanModel.Basic
 import TauCeti.Probability.PointProcess.Poisson.Marking
+import TauCeti.MeasureTheory.Measure.Measurability
 
 /-!
 # The Boolean model by independent marking

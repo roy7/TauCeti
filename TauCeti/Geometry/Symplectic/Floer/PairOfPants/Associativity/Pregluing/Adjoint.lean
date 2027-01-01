@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Pregluing
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.MovingEnds
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
 import TauCeti.Topology.Separation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The estimate of the formal adjoint along the associativity family pre-glued at an end

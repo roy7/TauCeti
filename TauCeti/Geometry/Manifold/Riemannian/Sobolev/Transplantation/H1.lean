@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Covering
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1.ChartSobolev
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Covering
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1.ChartSobolev
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import TauCeti.Geometry.Manifold.Sobolev.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
 
 /-!
 # Transplantation of the chart Sobolev space `H¹` along finite coverings

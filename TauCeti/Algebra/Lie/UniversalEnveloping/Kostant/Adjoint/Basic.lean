@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
-public import TauCeti.Algebra.Lie.Weights.Root.KostantStability
-public import TauCeti.LinearAlgebra.Eigenspace.Binomial
+import TauCeti.Algebra.Lie.Weights.Root.KostantStability
+import TauCeti.LinearAlgebra.Eigenspace.Binomial
+public import TauCeti.Algebra.Lie.Weights.Root.IntegralLattice
+import TauCeti.RingTheory.Binomial
 
 /-!
 # The adjoint admissible lattice of a Chevalley system

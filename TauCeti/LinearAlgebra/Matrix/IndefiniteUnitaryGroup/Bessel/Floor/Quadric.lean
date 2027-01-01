@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The quadrics of the floors

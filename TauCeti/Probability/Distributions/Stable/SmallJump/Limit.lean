@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.Decomposition
+import TauCeti.Probability.Distributions.Stable.Decomposition
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Concentration
+import TauCeti.Probability.Distributions.Stable.Cutoff
+public import TauCeti.Probability.Distributions.Stable.SmallJump.Remainder
+public import TauCeti.Probability.Distributions.Stable.Basic
+import TauCeti.Probability.Distributions.Stable.SmallJump.Basic
 
 /-!
 # Second moments of limiting stable small-jump factors

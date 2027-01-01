@@ -7,13 +7,14 @@ module
 
 public import Mathlib.RingTheory.FormalGroup.Basic
 public import TauCeti.RingTheory.FormalGroup.AddInv
-public import TauCeti.RingTheory.MvPowerSeries.Order
-public import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Substitution
 import Mathlib.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.FormalGroup.Point.Order
 import TauCeti.RingTheory.MvPowerSeries.Equiv
-public import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Subst.Inv
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # Homomorphisms and isomorphisms of formal group laws

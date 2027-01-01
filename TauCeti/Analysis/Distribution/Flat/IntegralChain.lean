@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Rectifiable.Integral.Basic
-public import TauCeti.Analysis.Distribution.Mass.Measure
+import TauCeti.Analysis.Distribution.Mass.Measure
 import TauCeti.Analysis.Distribution.Rectifiable.Integer.Series
+import TauCeti.Analysis.Distribution.Support
 
 /-!
 # Integral flat chains and the integral flat norms

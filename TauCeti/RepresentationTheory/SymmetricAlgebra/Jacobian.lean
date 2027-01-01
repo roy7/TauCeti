@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Ramification
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Ramification
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Galois
 import TauCeti.RingTheory.Derivation.Algebraic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Jacobian of a system of invariants

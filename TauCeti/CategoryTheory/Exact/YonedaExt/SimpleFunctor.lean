@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Resolution.ProjectiveResolution
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Minimal
+import TauCeti.CategoryTheory.Exact.Resolution.ProjectiveResolution
+import TauCeti.CategoryTheory.Exact.YonedaExt.Minimal
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SimpleFunctor
 import TauCeti.CategoryTheory.AlmostSplit.Kernel.Basic
+public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+public import TauCeti.CategoryTheory.Exact.Resolution.ChainComplex
 
 /-!
 # The minimal projective resolution of the simple functor of an almost-split conflation

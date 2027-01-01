@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Jacobson.Radical
-public import TauCeti.Algebra.Group.Units.Basic
+import TauCeti.Algebra.Group.Units.Basic
 public import TauCeti.RingTheory.DeltaRing.Log.Basic
 
 /-!

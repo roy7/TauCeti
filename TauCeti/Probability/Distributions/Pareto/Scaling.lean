@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.Probability.Distributions.Pareto.Basic
 import TauCeti.Probability.Distributions.Affine
+public import Mathlib.Probability.Distributions.Pareto
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Positive scaling of Pareto laws

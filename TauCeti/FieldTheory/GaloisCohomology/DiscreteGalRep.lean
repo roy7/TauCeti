@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
-public import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Discrete Galois modules as `TopRep` objects

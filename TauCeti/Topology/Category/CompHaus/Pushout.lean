@@ -11,11 +11,12 @@ public import Mathlib.RingTheory.LocalRing.Pullback
 public import Mathlib.Topology.Category.CompHaus.Basic
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.RingTheory.MilnorSquare.PatchedModule
-public import TauCeti.RingTheory.Pullback
-public import TauCeti.Topology.ContinuousMap.Algebra
-public import TauCeti.Topology.ContinuousMap.Compact
-public import TauCeti.Topology.Instances.Shrink
-public import TauCeti.Topology.TietzeExtension
+import TauCeti.RingTheory.Pullback
+import TauCeti.Topology.ContinuousMap.Algebra
+import TauCeti.Topology.ContinuousMap.Compact
+import TauCeti.Topology.Instances.Shrink
+import TauCeti.Topology.TietzeExtension
+public import Mathlib.Topology.TietzeExtension
 
 /-!
 # Continuous functions on a pushout of compact Hausdorff spaces

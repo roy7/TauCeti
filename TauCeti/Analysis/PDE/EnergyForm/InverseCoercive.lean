@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.PDE.EnergyForm.Garding
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing inverse-coercive coefficients in the `H¹` energy form

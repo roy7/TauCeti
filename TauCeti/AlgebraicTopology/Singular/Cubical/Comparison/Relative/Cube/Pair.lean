@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Relative
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Relative
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
-public import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
+import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The fundamental cycles of the cube pair and of the boundary of the cube

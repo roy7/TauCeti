@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Orientation
+import TauCeti.Analysis.Green.Orientation
 public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+public import Mathlib.LinearAlgebra.Complex.Orientation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Planar velocities and induced boundary orientation

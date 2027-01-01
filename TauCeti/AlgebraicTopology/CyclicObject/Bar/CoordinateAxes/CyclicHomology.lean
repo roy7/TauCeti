@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.DirectSum
+import TauCeti.Algebra.Category.ModuleCat.DirectSum
 public import TauCeti.Algebra.MonoidAlgebra.Pointed.CoordinateAxes
 public import TauCeti.AlgebraicTopology.CyclicObject.Bar.CoordinateAxes.Homology
 public import TauCeti.NumberTheory.CoordinateAxesIndex

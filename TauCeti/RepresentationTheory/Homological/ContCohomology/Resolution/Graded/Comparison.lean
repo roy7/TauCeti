@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.DirectSum.Decomposition
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The comparison of a graded representation with the total coinduced resolution

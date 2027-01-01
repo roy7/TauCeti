@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.BottSamelson.Moment
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The torus-fixed flags of the word `121` Bott–Samelson variety

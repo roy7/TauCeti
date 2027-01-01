@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Geometry
-public import TauCeti.AlgebraicGeometry.RationalPoint.AlgClosed
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Geometry
+import TauCeti.AlgebraicGeometry.RationalPoint.AlgClosed
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
+public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.Zero.Basic
+import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Testing cyclic-subgroup invariants over a fixed algebraically closed field

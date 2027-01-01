@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
+import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
 public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.SymmetricPower
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Dual
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.SymmetricPower
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Tensor
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Dual
 import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Combinatorics
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
 
 /-!
 # The algebraic coefficients `V_(a,b)` of `GL₂`

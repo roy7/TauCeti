@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Submodule.Zeta
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.EulerProduct
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.EulerProduct
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
 
 import TauCeti.Algebra.Algebra.Subalgebra.Matrix
@@ -22,6 +22,7 @@ import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.EulerProduct.Bound
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.Topology.Algebra.Matrix.SpanCol
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FiniteIndexIdeal
 
 /-!
 # Lattices in the finite adeles of a number field and sums over their sublattices

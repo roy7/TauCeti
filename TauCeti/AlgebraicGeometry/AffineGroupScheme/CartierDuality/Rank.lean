@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.FiniteLocallyFree
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Rank
-public import TauCeti.LinearAlgebra.Dual.Rank
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Rank
+import TauCeti.LinearAlgebra.Dual.Rank
 
 /-!
 # Cartier duality preserves rank

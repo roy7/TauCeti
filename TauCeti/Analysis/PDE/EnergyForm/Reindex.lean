@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relabelling the coordinates of a divergence-form equation

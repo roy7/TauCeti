@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Orientation
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Basic
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
 import TauCeti.Topology.ContinuousMap.Basic
 

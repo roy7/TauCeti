@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
-public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
+import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Simple.Object
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.FiniteSemisimple
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Simple.Basic
+public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The binary forms are a split simple family in characteristic zero

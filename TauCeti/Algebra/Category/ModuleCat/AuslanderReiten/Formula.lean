@@ -11,10 +11,13 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Defect.Basic
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.MatlisDualTranspose
 public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Formula
-public import TauCeti.Algebra.Module.Projective.FinitePresentation
-public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Injective
+import TauCeti.Algebra.Module.Projective.FinitePresentation
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.YonedaExt.Injective
 public import TauCeti.CategoryTheory.Exact.YonedaExt.LocalDuality
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Auslander–Reiten formula

@@ -6,7 +6,7 @@ Authors: Jon Crall, Claude Opus 5, GPT-6
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.Block
-public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 
 /-!

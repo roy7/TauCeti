@@ -10,10 +10,10 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChang
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Aut
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
 -- Proof-only: over a separably closed field, curves with equal `j`-invariants are isomorphic.
 import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
 -- Proof-only: a degree-one isogeny has an inverse, and pullbacks give `x` a pole at infinity.
@@ -28,6 +28,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 import TauCeti.RingTheory.Valuation.IsTrivialOn
 -- Proof-only: a unit of the endomorphism monoid has degree one.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Units
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Isomorphisms of elliptic curves are changes of variables

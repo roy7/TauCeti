@@ -6,10 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Matrix.PartialCorrelation.Submatrix
-public import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
-public import TauCeti.Probability.Distributions.LKJ.Symmetry
+import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
+import TauCeti.Probability.Distributions.LKJ.Symmetry
 import TauCeti.MeasureTheory.Constructions.Pi
 import Mathlib.Logic.Equiv.Fintype
+public import TauCeti.Probability.Distributions.LKJ.Basic
+import Mathlib.Topology.Algebra.Star.Real
+import TauCeti.LinearAlgebra.Matrix.Congruence
 
 /-!
 # Principal blocks of LKJ correlation matrices

@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Valuation.Basic
 import TauCeti.Algebra.BigOperators.WithZero
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.NumberTheory.Padics.PadicNumbers
+public import Mathlib.RingTheory.Valuation.Discrete.Basic
 
 /-!
 # Determinants of matrices with valuation-dominant diagonals

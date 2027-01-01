@@ -10,10 +10,12 @@ public import Mathlib.Analysis.Matrix.Spectrum
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Normed.Algebra.Basic
-public import TauCeti.Analysis.SpecialFunctions.Exponential.Map
-public import TauCeti.Analysis.SpecialFunctions.Exp.DividedDifference
+import TauCeti.Analysis.SpecialFunctions.Exponential.Map
+import TauCeti.Analysis.SpecialFunctions.Exp.DividedDifference
 
 import TauCeti.Analysis.Normed.Algebra.Exponential
+public import TauCeti.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.Calculus.DSlope
 
 /-!
 # The derivative of the exponential at Hermitian matrices

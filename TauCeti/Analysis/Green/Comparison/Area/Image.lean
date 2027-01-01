@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Comparison.Area.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Embedding
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Embedding
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Planar image area of an oriented manifold embedding

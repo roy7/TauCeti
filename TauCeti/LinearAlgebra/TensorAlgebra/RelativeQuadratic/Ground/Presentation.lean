@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.TensorAlgebra.Relative.GroundExtension.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.CentralBaseChange
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Ground.Change
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Ground.Change
 import TauCeti.RingTheory.TwoSidedIdeal.Operations
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Basic
 
 /-!
 # Scalar extension with both the new generators and the new relations

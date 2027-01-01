@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.SUnits.Rat.Structure
+import TauCeti.NumberTheory.NumberField.SUnits.Rat.Structure
 
 import TauCeti.Analysis.SpecialFunctions.Log.AddMulLog
 import TauCeti.Data.Rat.AbcTriple
+public import Mathlib.NumberTheory.SmoothNumbers
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.NumberTheory.Padics.PadicVal.Rat
+public import Mathlib.RingTheory.DedekindDomain.SInteger
+import Mathlib.Tactic.ArithMult.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The rational `S`-unit equation

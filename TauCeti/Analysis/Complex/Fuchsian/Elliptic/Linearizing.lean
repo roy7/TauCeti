@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
-public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Basic
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import TauCeti.Analysis.Complex.RootsOfUnity.Descent
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+public import TauCeti.Topology.MetricSpace.Orbit.StabilizerBall.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 /-!
 # Local linearizing coordinates at a point of finite stabilizer

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Prod
 public import TauCeti.Geometry.Manifold.Morse.Stable.Frame
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normal coordinates and unstable frames on a product manifold

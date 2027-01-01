@@ -8,6 +8,13 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Thom
 public import TauCeti.Topology.VectorBundle.SphereBundle.Pullback
+import TauCeti.Topology.VectorBundle.Thom.DiscSpherePair
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Orientation
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Thom isomorphism of the codisc bundle pulled back along a map

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.Matrix
-public import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.Matrix
+import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.OneStrand
 public import TauCeti.LowDimTopology.Bordered.TypeA.Basic
 import Mathlib.Data.Fin.Tuple.Take
@@ -14,6 +14,8 @@ import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Data.List.OfFn
 import TauCeti.Data.Matrix.ListProd
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # One-generator type `A` modules over the one-strand algebra

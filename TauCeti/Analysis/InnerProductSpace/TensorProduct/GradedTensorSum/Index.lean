@@ -10,6 +10,7 @@ public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.B
 import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Kernel
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The graded index of the graded tensor sum

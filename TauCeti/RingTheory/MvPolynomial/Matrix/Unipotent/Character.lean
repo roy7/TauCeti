@@ -10,6 +10,7 @@ import TauCeti.RingTheory.Nilpotent.NewtonPolyPow
 import TauCeti.Algebra.CharP.Unipotent
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.CharP
 import Mathlib.Algebra.MvPolynomial.Polynomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Polynomial characters of unipotent subgroups

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Kaehler.Hypersurface
-public import TauCeti.RingTheory.LocalRing.Hessian
-public import TauCeti.RingTheory.LocalRing.Module
-public import TauCeti.RingTheory.LocalRing.Quotient
+import TauCeti.RingTheory.Kaehler.Hypersurface
+import TauCeti.RingTheory.LocalRing.Hessian
+import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.RingTheory.LocalRing.Quotient
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.RingTheory.Kaehler.Conormal
+import TauCeti.RingTheory.Derivation.Ideal
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Local coordinates and minimal presentations

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Cyclic.Automorphism
+import TauCeti.RepresentationTheory.Cyclic.Automorphism
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
 public import TauCeti.RingTheory.Invariant.TateDiagonal
+public import TauCeti.Data.ZMod.MonoidHomEquiv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Even-degree Tate cohomology of a ring automorphism of finite period

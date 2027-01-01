@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 public import Mathlib.Data.Nat.Pairing
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.MeasureTheory.Measure.Hausdorff
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Countably rectifiable sets

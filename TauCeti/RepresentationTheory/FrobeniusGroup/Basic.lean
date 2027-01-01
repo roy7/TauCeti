@@ -9,9 +9,10 @@ module
 -- exceptional-character correspondence asks for.
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.GroupTheory.FrobeniusKernel
-public import TauCeti.RepresentationTheory.CharacterTable.Completeness
-public import TauCeti.RepresentationTheory.CharacterTable.Kernel
-public import TauCeti.RepresentationTheory.Induction.ExceptionalCharacter
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Kernel
+import TauCeti.RepresentationTheory.Induction.ExceptionalCharacter
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # Frobenius's theorem: the Frobenius kernel is a normal subgroup

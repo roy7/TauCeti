@@ -14,6 +14,10 @@ import TauCeti.Geometry.RealAnalytic.Semianalytic.Decomposition
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.LocallyConnected
 import TauCeti.Topology.OpenPartialHomeomorph.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected components and local connectedness of semianalytic sets

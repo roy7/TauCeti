@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Profunctor.Comp
-public import TauCeti.CategoryTheory.Limits.Types.End
+import TauCeti.CategoryTheory.Limits.Types.End
 
 /-!
 # Evaluation and extensionality lemmas for `Profunctor.comp`

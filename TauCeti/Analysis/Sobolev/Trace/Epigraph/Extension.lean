@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.Epigraph.Basic
+import TauCeti.Analysis.Sobolev.Trace.Epigraph.Basic
+public import TauCeti.Analysis.Calculus.GraphFlattening.Basic
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev extension above a graph

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Lie.Matrix.Single
-public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.SkewAdjoint
+import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.SkewAdjoint
 public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.Symplectic
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism
+public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
 
 /-!
 # The symplectic frame in the type-A fixed Lie algebra

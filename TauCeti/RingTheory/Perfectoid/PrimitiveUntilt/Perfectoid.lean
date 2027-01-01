@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
 public import TauCeti.RingTheory.Perfectoid.PrimitiveUntilt.Basic
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
 
 import Mathlib.Algebra.CharP.Subring
 import Mathlib.LinearAlgebra.SModEq.Pow
@@ -21,6 +21,16 @@ import TauCeti.RingTheory.Perfectoid.Integral.Map
 import TauCeti.RingTheory.Perfectoid.Integral.Untilt
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.Huber.Pair.Uniform
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primitive untilts are perfectoid Tate rings with tilt `R`

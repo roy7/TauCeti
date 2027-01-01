@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
 import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+public import TauCeti.Topology.ContinuousMap.CodRestrict
 
 /-!
 # Representing chain systems of fundamental classes when `1` is the only unit

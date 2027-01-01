@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.SupportedOn
 public import TauCeti.Topology.LocalSpace
 
 import TauCeti.CategoryTheory.Monoidal.Braided.TensorPow
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
 
 /-!
 # Local tensor triangulated categories

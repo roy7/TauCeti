@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Cartan.Nonsingular
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Cartan.Nonsingular
 
 import Mathlib.GroupTheory.IndexNSmul
+public import TauCeti.RepresentationTheory.GrothendieckGroup.Cartan.ZBlock
+public import TauCeti.Algebra.MonoidAlgebra.TotalQuotient
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The index of the Cartan block for moved simple modules

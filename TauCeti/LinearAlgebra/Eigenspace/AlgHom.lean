@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GradedMonoid
+import TauCeti.Algebra.GradedMonoid
 import TauCeti.Algebra.Algebra.Subalgebra.Basic
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 public import Mathlib.RingTheory.Nilpotent.Defs
 import Mathlib.Algebra.Ring.Action.ConjAct
+public import Mathlib.Algebra.GradedMonoid
 
 /-!
 # Eigenspaces and generalized eigenspaces of algebra endomorphisms

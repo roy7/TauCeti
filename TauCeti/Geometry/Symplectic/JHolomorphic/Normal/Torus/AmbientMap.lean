@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.AmbientMap.Equiv
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Taubes's label of a torus under pseudoholomorphic diffeomorphisms

@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.HopfAlgebra.Primitive
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import TauCeti.Algebra.HopfAlgebra.Antipode
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Elementary
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Hopf algebra of symmetric functions

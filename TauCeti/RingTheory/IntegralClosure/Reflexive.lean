@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Depth.Dual
-public import TauCeti.RingTheory.Depth.Bijectivity
-public import TauCeti.RingTheory.CohenMacaulay.Normal
-public import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import TauCeti.RingTheory.Depth.Dual
+import TauCeti.RingTheory.Depth.Bijectivity
+import TauCeti.RingTheory.CohenMacaulay.Normal
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.RingTheory.Localization.Module
+import TauCeti.RingTheory.Localization.Module
 public import Mathlib.RingTheory.Finiteness.Small
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Ideal.Height
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Reflexive duals over normal domains

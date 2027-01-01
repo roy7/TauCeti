@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.ConstantSystem
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Extension
-public import TauCeti.Analysis.Meromorphic.RegularSingular.Constant.Reduction
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Extension
+import TauCeti.Analysis.Meromorphic.RegularSingular.Constant.Reduction
 import TauCeti.Algebra.Group.Hom.Defs
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Reversal.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 import TauCeti.RingTheory.LaurentSeries.RatFunc
 import TauCeti.Analysis.Normed.Field.ZPowers
+public import TauCeti.Analysis.Meromorphic.RegularSingular
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.EndpointCharts
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 /-!
 # Birkhoff connection matrices for regular singular q-difference systems
 

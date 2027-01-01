@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Geometric.Sign
-public import TauCeti.GroupTheory.Coxeter.LongestElement
+import TauCeti.GroupTheory.Coxeter.Geometric.Sign
+import TauCeti.GroupTheory.Coxeter.LongestElement
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
 
 /-!
 # Elements with every right descent in a standard parabolic subgroup

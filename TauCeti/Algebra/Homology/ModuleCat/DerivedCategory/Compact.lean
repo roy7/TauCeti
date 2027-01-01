@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Generator
+import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.Generator
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
@@ -15,6 +15,10 @@ import Mathlib.RingTheory.Finiteness.Cardinality
 import TauCeti.Algebra.Homology.DerivedCategory.Perfect
 import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.LocalizingGenerator
 import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
+import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Compact regular stalks in derived categories of modules

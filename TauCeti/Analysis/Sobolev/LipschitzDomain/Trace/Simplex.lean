@@ -12,6 +12,10 @@ public import TauCeti.Geometry.Euclidean.Altitude
 public import TauCeti.Geometry.Euclidean.Volume.Simplex
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Locality
 import TauCeti.MeasureTheory.Function.Lp.Integral.L2NormSq
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SurfaceMeasure.Basic
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Sobolev.W1p.Density
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev traces on simplex facets

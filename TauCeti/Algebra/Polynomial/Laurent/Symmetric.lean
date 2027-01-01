@@ -7,8 +7,13 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Chebyshev
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.Algebra.Polynomial.Laurent.Basic
+public import Mathlib.Algebra.Polynomial.Laurent
+import Mathlib.Algebra.Polynomial.Inductions
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Symmetric Laurent polynomials

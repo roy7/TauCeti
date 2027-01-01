@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dade.Isometry
-public import TauCeti.RepresentationTheory.Induction.TrivialIntersection
+import TauCeti.RepresentationTheory.Induction.TrivialIntersection
 import TauCeti.RepresentationTheory.CharacterTable.Dade.Expansion
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
 
 /-!
 # The Dade isometry with trivial complements is induction

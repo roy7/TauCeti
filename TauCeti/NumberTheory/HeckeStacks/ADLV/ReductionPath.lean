@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.TwistedReduction
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Nonemptiness of affine Deligne–Lusztig sets along reductions and reduction paths

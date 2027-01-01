@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Basic
-public import TauCeti.Topology.Connected.Basic
-public import TauCeti.Topology.Order.FiniteFamily
+import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Order.FiniteFamily
 import TauCeti.Data.Set.Pairwise
 
 /-!

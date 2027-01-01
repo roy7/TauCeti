@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.DeepUnitIndex
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.DeepUnitIndex
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.DyadicSqrt.Two
 
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Deep units and unit norms over `ℚ₂(√2)`

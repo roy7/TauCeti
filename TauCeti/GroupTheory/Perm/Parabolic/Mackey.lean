@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.Parabolic
+public import TauCeti.Data.Fin.Sum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The middle-block exchange for two parabolic subgroups

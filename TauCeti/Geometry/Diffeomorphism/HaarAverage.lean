@@ -7,8 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Group.Integral
 public import Mathlib.MeasureTheory.Integral.Prod
-public import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
-public import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
+import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+public import TauCeti.Geometry.Diffeomorphism.Group
 
 /-!
 # Haar averages of operators over a group of diffeomorphisms

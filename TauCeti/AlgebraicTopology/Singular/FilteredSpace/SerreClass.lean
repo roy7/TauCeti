@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.Triple
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
 
 /-!
 # Homology of a filtered space modulo a Serre class

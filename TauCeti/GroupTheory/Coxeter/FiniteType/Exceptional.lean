@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.FiniteType.Cartan
+import TauCeti.GroupTheory.Coxeter.FiniteType.Cartan
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Graph
+import TauCeti.GroupTheory.Coxeter.Geometric.Comparison
+import TauCeti.GroupTheory.Coxeter.Geometric.Gram
+public import TauCeti.GroupTheory.Coxeter.FiniteType.Basic
+public import TauCeti.GroupTheory.Coxeter.Graph
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 
 /-!
 # Exceptional labels in positive definite Coxeter diagrams

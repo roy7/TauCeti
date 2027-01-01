@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.SingularValues
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.LowRank
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.LowRank
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Matrix.Spectrum
@@ -19,6 +19,11 @@ import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.SingularValues
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Attainment
 import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
+import TauCeti.Analysis.InnerProductSpace.SingularValues.SpanProjection
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The truncated singular value expansion and the Eckart–Young theorems

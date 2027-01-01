@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.FiniteExtension
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
-public import TauCeti.RingTheory.Ideal.MinimalPrime.TensorProduct
+import TauCeti.LinearAlgebra.TensorProduct.FiniteExtension
+import TauCeti.RingTheory.Ideal.MinimalPrime.Finite
+import TauCeti.RingTheory.Ideal.MinimalPrime.TensorProduct
+public import Mathlib.FieldTheory.IntermediateField.Basic
+public import Mathlib.RingTheory.Algebraic.Defs
+public import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
+public import Mathlib.RingTheory.TensorProduct.Maps
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Descent of minimal primes to a finite field extension

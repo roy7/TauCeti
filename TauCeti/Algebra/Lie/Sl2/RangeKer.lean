@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Associative
-public import TauCeti.RepresentationTheory.Lie.AdNilpotent
+import TauCeti.Algebra.Lie.Sl2.Associative
+import TauCeti.RepresentationTheory.Lie.AdNilpotent
 public import Mathlib.Algebra.Lie.Sl2
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

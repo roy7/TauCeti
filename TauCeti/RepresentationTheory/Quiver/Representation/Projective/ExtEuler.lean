@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.EulerForm
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.EulerForm
 public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Module
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
 
 /-!
 # The Ext-Euler characteristic of a vertex projective is the quiver Euler form

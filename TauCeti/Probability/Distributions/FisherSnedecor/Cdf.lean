@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.FisherSnedecor.Basic
-public import TauCeti.Probability.Distributions.Beta.Cdf
+import TauCeti.Probability.Distributions.Beta.Cdf
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # The cumulative distribution function of Fisher's F law

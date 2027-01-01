@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RingTheory.NovikovSeries.Convolution
 public import TauCeti.RingTheory.NovikovSeries.Grading
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+public import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Pairings of vector-valued Novikov series

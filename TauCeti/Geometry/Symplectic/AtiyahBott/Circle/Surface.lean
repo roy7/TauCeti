@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Betti
 public import TauCeti.Geometry.Symplectic.AtiyahBott.Circle.Moduli
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Flat circle connections over a closed oriented surface of genus `g`

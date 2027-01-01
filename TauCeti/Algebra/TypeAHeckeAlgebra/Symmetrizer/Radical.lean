@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenline
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenline
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Normalization
 public import Mathlib.RingTheory.Jacobson.Radical
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Idempotents.Jacobson
 import Mathlib.RingTheory.Nilpotent.Basic
+import TauCeti.GroupTheory.Perm.Poincare
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Full Hecke symmetrizers in the Jacobson radical

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.Tower.ImageTower
-public import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
+import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Boardman's double-tower sequence

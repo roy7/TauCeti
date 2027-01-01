@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.PiWithDensity
 import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.MeasureTheory.Integral.Pi
 
 /-!
 # Densities, masses, and parameter measurability of exponentially tilted measures

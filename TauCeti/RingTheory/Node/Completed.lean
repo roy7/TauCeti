@@ -8,11 +8,14 @@ module
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.MvPowerSeries.Expand
-public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.MvPowerSeries.Dvd
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The completed node `R⟦X, Y⟧ ⧸ (XY - a)`

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SecantEstimate
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Fatness
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
+import TauCeti.Analysis.Convex.SecantEstimate
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Fatness
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 import TauCeti.Analysis.Convex.StdSimplex.Faces
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # First-order secant approximation on edgewise subdivisions

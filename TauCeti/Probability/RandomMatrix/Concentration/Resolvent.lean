@@ -5,14 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
-public import TauCeti.Probability.Independence.Matrix
+import TauCeti.Analysis.Matrix.Resolvent.NormalizedTrace
+import TauCeti.Probability.Independence.Matrix
 public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
 
 import TauCeti.Analysis.Matrix.Resolvent.RankBound
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.McDiarmid.RCLike
+import TauCeti.Probability.HasLaw
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Concentration of Hermitian dilation resolvents

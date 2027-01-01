@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Narrow
-public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.CoprimeRepresentative
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Narrow
+import TauCeti.NumberTheory.NumberField.NarrowClassGroup.CoprimeRepresentative
 import Mathlib.GroupTheory.Congruence.Basic
+public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.CoprimeIdeal
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 
 /-!
 # Genus characters on the narrow class group

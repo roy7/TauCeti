@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PGroup
-public import TauCeti.Algebra.Module.Torsion.Subgroup
+import TauCeti.Algebra.Module.Torsion.Subgroup
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.PrimeTorsion
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Torsion subgroups of abelian `p`-groups

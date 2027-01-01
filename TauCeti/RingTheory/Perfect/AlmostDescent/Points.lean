@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.RestrictScalars
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.Relative.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.Adjunction
 import TauCeti.CategoryTheory.Limits.Shapes.IsTerminal
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Relative cohomology of perfect algebras after change of base

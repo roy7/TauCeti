@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Comparison
+import TauCeti.Geometry.Symplectic.Floer.Cap.Comparison
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Ring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The PSS maps of class-indexed counts are algebra isomorphisms

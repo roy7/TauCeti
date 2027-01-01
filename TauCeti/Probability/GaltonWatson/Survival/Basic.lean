@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.CriticalPGF
-public import TauCeti.Probability.GaltonWatson.Extinction
+import TauCeti.Probability.GaltonWatson.CriticalPGF
+import TauCeti.Probability.GaltonWatson.Extinction
 import TauCeti.Analysis.SpecificLimits.Cesaro.ENNReal
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Probability.GaltonWatson.Process
 
 /-!
 # Kolmogorov's estimate for critical Galton–Watson processes

@@ -9,6 +9,8 @@ public import TauCeti.LowDimTopology.Heegaard.FingerMove.Tip
 public import TauCeti.LowDimTopology.Heegaard.Twisted.FingerMove
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Transport.Cancellation
 import TauCeti.LowDimTopology.Heegaard.FingerMove.Cancellation
+import TauCeti.LowDimTopology.Heegaard.FingerMove.HatDifferential
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finger moves out of basepoint regions do not change the twisted homology

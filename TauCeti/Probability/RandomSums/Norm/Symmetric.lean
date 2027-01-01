@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.UnitRandomization
+import TauCeti.Probability.RandomSums.UnitRandomization
 public import TauCeti.Probability.RandomSums.MomentBound.Basic
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.LpSeminorm.Const
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Random norms with a symmetric coefficient law

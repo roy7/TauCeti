@@ -5,8 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SubsetLipschitz
-public import TauCeti.Geometry.Manifold.SmoothApprox.SphereExtension
+import TauCeti.Geometry.Manifold.Riemannian.SubsetLipschitz
+import TauCeti.Geometry.Manifold.SmoothApprox.SphereExtension
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.Homotopy.Extension.Ball
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Lipschitz fillings of regular maps of spheres

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Kaehler.Lift
+import TauCeti.RingTheory.Huber.Kaehler.Lift
 public import TauCeti.RingTheory.Huber.NoetherianType.Basic
 
 import TauCeti.RingTheory.Huber.NoetherianType.ModuleTopology
+public import TauCeti.RingTheory.Huber.Kaehler.Basic
 
 /-!
 # Universal lift into finite modules

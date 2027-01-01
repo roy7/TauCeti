@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Pullback.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Smooth
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Operator
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Reparametrization
 import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Constructions
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal Cauchy–Riemann operator of a branched cover of a curve

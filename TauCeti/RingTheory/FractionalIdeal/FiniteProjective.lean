@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Projective.FiniteSubmodule
-public import TauCeti.LinearAlgebra.Dimension.Localization
-public import TauCeti.RingTheory.FractionalIdeal.Projective
+import TauCeti.Algebra.Module.Projective.FiniteSubmodule
+import TauCeti.LinearAlgebra.Dimension.Localization
+import TauCeti.RingTheory.FractionalIdeal.Projective
 import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
+public import Mathlib.RingTheory.FractionalIdeal.Basic
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Finite torsion-free modules over rings with invertible ideals

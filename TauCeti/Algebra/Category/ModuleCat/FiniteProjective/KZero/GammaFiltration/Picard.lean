@@ -11,6 +11,7 @@ import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Invertible
 import TauCeti.Data.Nat.Choose.Sum
 import TauCeti.RingTheory.LambdaRing.Binomial
 import TauCeti.RingTheory.LambdaRing.Gamma.FirstQuotient
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.Picard
 
 /-!
 # The first graded quotient of the γ-filtration of projective `K₀`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.LocalPower
+import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.LocalPower
 public import TauCeti.Geometry.Symplectic.JHolomorphic.CurveQuotient.Regular
 public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
 public import TauCeti.Topology.Covering.LocalPower
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import TauCeti.Geometry.Manifold.Complex.Chart
 
 /-!
 # The Riemann surface structure of the quotient by coincident branches

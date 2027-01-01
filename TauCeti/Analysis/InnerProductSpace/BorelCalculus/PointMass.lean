@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Null
 
 /-!
 # Spectral projections of points

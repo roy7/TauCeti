@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Projective
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
-public import TauCeti.Topology.Algebra.GroupExtension.Splitting
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
+import TauCeti.Topology.Algebra.GroupExtension.Splitting
+public import Mathlib.GroupTheory.GroupExtension.Defs
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Extensions of a projective pro-`p` group split

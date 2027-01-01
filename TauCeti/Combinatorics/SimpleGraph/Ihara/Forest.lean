@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Ihara.Zeta
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Newton
 
 /-!
 # Forest criteria for Ihara zeta and the Hashimoto matrix

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Dominance
+import TauCeti.RepresentationTheory.Symmetric.Specht.Dominance
+import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Specht multiplicities in Young permutation modules

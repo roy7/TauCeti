@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Galois.Examples
 public import Mathlib.CategoryTheory.Galois.IsFundamentalgroup
 public import Mathlib.CategoryTheory.ObjectProperty.Small
 public import Mathlib.Topology.Algebra.ClopenNhdofOne
-public import TauCeti.CategoryTheory.Action.EssentiallySmall
+import TauCeti.CategoryTheory.Action.EssentiallySmall
 
 /-!
 # A profinite group is the fundamental group of its finite continuous actions

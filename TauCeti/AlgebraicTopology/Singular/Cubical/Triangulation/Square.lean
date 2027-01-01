@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Square
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Chains
-public import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
 
 /-!
 # The two staircase triangles of the square

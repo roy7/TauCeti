@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.Henselian.Basic
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.Algebra.Group.Even
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Unit square classes in a Henselian local ring

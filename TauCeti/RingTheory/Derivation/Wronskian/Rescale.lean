@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Derivation.Wronskian.Basic
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.Algebra.BigOperators.Intervals
+import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Rescaling the derivation in a Wronskian

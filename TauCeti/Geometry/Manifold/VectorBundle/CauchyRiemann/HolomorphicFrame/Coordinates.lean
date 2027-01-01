@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.HolomorphicFrame.Trivialization
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kernel sections in holomorphic frame coordinates

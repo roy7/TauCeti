@@ -5,12 +5,18 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LogarithmicNorm
-public import TauCeti.Analysis.Matrix.MaxAbsRowSum
+import TauCeti.Analysis.InnerProductSpace.LogarithmicNorm
+import TauCeti.Analysis.Matrix.MaxAbsRowSum
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.Analysis.Normed.Algebra.LogarithmicNorm.Basic
+import TauCeti.Analysis.RCLike.NormSMul
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Logarithmic norms of matrices for the `ℓ²`, `ℓ^∞` and `ℓ¹` norms

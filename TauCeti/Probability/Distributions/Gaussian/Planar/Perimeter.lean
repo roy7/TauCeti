@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.Planar.Deformation
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Analysis.Calculus.Deriv.NormalShift
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Group.Pointwise
@@ -19,6 +19,10 @@ import TauCeti.Topology.Algebra.Module.AddSMul
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Order.Filter.ENNReal
 import Mathlib.Topology.MetricSpace.Thickening
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian boundary length of a planar hypograph

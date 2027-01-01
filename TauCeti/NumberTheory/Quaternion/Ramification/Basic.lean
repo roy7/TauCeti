@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
-public import TauCeti.Algebra.Quaternion.BaseChange
-public import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.Algebra.Quaternion.BaseChange
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
-public import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
+import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.Algebra.Quaternion.NormForm
+public import TauCeti.Data.Nat.Prime.Basic
 
 /-!
 # Ramification of a quaternion algebra over a number field

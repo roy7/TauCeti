@@ -18,6 +18,7 @@ import TauCeti.FieldTheory.PurelyInseparable.Automorphism
 import TauCeti.FieldTheory.RatFunc.Mobius
 import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.FieldTheory.Separable.PerfectField
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The perfect closure of a rational function field

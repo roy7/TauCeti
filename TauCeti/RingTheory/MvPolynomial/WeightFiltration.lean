@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.FilteredAlgebra.Basic
 public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Basic
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.TopForm
+public import TauCeti.RingTheory.MvPolynomial.Rescale
 
 /-!
 # The weight filtration of a polynomial ring and its Rees algebra

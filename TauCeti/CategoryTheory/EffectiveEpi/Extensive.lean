@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.EffectiveEpi.Extensive
 public import Mathlib.CategoryTheory.Limits.Shapes.RegularMono
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 
 /-!
 # Finite effective epimorphic families in regular extensive categories

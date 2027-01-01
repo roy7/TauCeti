@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
+import TauCeti.Combinatorics.Enumerative.Pentagonal.EulerFunction
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.Algebra.Ring.QPochhammer.Order
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.SetTheory.Cardinal.Finite
+public import Mathlib.Combinatorics.Enumerative.Pentagonal.EulerFunction
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
 
 /-!
 # The density of invertible matrices

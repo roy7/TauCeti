@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Local.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
 import TauCeti.Analysis.InnerProductSpace.Dual
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Sobolev.Local.Wkp.Bochner
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.Analysis.Sobolev.Wkp.IteratedGraph
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Local Sobolev classes and the scalar spaces `W^{k,p}`

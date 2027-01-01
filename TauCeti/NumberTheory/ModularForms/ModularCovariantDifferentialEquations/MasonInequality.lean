@@ -7,13 +7,18 @@ module
 
 public import Mathlib.NumberTheory.ModularForms.Discriminant
 public import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
-public import TauCeti.NumberTheory.Modular.Abelianization
-public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.NormalizedJet
-public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.ShiftedQExpansion
+import TauCeti.NumberTheory.Modular.Abelianization
+import TauCeti.NumberTheory.ModularForms.Derivative.Serre.NormalizedJet
+import TauCeti.NumberTheory.ModularForms.Derivative.Serre.ShiftedQExpansion
 import TauCeti.Analysis.Complex.Periodic.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.MulDiscriminant
+public import TauCeti.NumberTheory.ModularForms.Derivative.Wronskian
+public import TauCeti.NumberTheory.ModularForms.Derivative.IndicialRecurrence
+import TauCeti.NumberTheory.ModularForms.QExpansion.SeriesDerivative
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A Mason-type cusp-weight inequality for the modular Wronskian

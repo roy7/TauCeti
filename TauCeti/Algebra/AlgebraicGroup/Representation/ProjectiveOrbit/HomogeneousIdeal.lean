@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Weight
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Weight
 public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
+public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
 
 /-!
 # Homogeneous ideals of projective orbit images

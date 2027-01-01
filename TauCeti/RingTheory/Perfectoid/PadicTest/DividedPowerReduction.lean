@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.DividedPowers.Padic.FontaineThetaReduction
 public import TauCeti.RingTheory.Perfectoid.PadicTest.PeriodAlgebra
 import TauCeti.RingTheory.Perfectoid.Integral.Map
 import TauCeti.RingTheory.Perfectoid.Integral.Pi
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reduction of period algebras of `p`-adic tests modulo divided powers

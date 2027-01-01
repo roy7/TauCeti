@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RingTheory.Depth.Basic
-public import TauCeti.RingTheory.Depth.WeaklyRegular
-public import TauCeti.RingTheory.Regular.RegularSequence
-public import TauCeti.RingTheory.Flat.Noetherian
-public import TauCeti.RingTheory.Flat.QuotSMulTop
-public import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.WeaklyRegular
+import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Flat.Noetherian
+import TauCeti.RingTheory.Flat.QuotSMulTop
+import TauCeti.RingTheory.QuotSMulTop
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Depth along flat local homomorphisms

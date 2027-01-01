@@ -13,6 +13,8 @@ public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
 import TauCeti.Algebra.ContinuedFractions.Denominators
 import TauCeti.Algebra.Polynomial.Homogenize.SignVariations
 import TauCeti.Algebra.Polynomial.RealClosed.Isolation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Vincent's theorem

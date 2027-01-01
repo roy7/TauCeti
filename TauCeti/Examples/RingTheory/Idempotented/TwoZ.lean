@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Algebra.Unitization
 public import Mathlib.RingTheory.Ideal.Operations
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.RingTheory.Idempotented.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks: submodules of nondegenerate modules over a non-idempotented ring

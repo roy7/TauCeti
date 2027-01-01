@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Simple
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Simple
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.GL2.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.OffDiagonal
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Dominant
@@ -19,6 +19,10 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Weight
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.WeightSupport
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Vector
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Highest weights for `GL₂`

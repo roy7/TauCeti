@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.KyFan
 import TauCeti.Analysis.InnerProductSpace.Positive.Trace
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.InnerProductSpace.Positive
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ky Fan gauges of positive operators

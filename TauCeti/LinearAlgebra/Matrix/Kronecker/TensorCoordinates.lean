@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Algebra.Module.Pi
 public import Mathlib.LinearAlgebra.Span.Basic
-import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 import Mathlib.LinearAlgebra.PiTensorProduct.Generators
-import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.LinearAlgebra.StdBasis
 
 /-!
 # Pure tensors in Kronecker coordinates

@@ -7,13 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Bilinear
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Intertwining
+import TauCeti.LinearAlgebra.Eigenspace.Intertwining
 import Mathlib.LinearAlgebra.Eigenspace.Matrix
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import Mathlib.RingTheory.Norm.Transitivity
 import TauCeti.LinearAlgebra.Charpoly.CoprimeFactor
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Resultant
 import TauCeti.LinearAlgebra.Matrix.StdBasis
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Algebra.Algebra.Spectrum.Basic
 
 /-!
 # The Sylvester operator on matrices

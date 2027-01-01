@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
 import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel.Smooth
 import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Smooth
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smoothness of the orthogonal group scheme of a form on a finite free module

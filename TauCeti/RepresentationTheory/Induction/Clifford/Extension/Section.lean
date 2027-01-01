@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Module
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.CrossedProduct.Noncommutative.Gauge
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Independence of Clifford multiplicity modules from the section

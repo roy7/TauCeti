@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Symplectic.Annulus.SmoothIsotopy
+import TauCeti.Geometry.Symplectic.Annulus.SmoothIsotopy
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.ODE.ExistUnique
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
@@ -21,6 +21,9 @@ import TauCeti.Dynamics.Flow.TimeDependent.Diffeomorph
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Instances.AddCircle.Annulus
 import TauCeti.Topology.Instances.Real.TSupport
+public import TauCeti.Geometry.Symplectic.Annulus.PoincareBirkhoffLift
+public import TauCeti.Dynamics.Flow.TimeDependent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isotopies of the closed strip as isotopies of the plane

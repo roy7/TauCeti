@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Isotropic
-public import TauCeti.Geometry.Contact.OneJet.Cartan
+import TauCeti.Geometry.Contact.OneJet.Cartan
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Section
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Cartan
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Legendrian sections of the first jets of a real line bundle

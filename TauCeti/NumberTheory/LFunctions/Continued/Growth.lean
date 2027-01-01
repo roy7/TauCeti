@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Continued.PoleCleared
-public import TauCeti.NumberTheory.LFunctions.Continued.RiemannZeta
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
+import TauCeti.NumberTheory.LFunctions.Continued.RiemannZeta
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Order of the pole-cleared continued functions of the Dirichlet and zeta records

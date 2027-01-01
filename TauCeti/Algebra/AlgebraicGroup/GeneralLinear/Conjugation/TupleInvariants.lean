@@ -16,6 +16,11 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Semisimplification
 import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Tuple.Coaction
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
 import TauCeti.RingTheory.PiTensorProduct.FiniteType
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters of the invariant functions on tuples of invertible matrices

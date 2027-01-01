@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Pullback
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne.BasepointChange
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Twist.Module
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.RestrictScalars
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint commutes with tensoring by a rank-one local system

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Functor.CoveringPoints
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.AffineCover
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.ShortExact
 import TauCeti.CategoryTheory.Yoneda

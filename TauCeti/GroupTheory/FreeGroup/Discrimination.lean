@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Defs
-public import TauCeti.GroupTheory.FreeGroup.ConjugateBasis
+import TauCeti.GroupTheory.FreeGroup.ConjugateBasis
 import Mathlib.Basic.Countable.Defs
 import TauCeti.GroupTheory.FreeGroup.Basic
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Free groups are discriminated by the free group of rank two

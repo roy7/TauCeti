@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.DomMulAct
-public import TauCeti.Analysis.Matrix.UnitaryGroup.MaximalTorus
+import TauCeti.Analysis.Matrix.UnitaryGroup.MaximalTorus
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Weyl
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Poincare
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
 import TauCeti.Analysis.CStarAlgebra.Basic
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Kostant
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler characteristic of the coadjoint orbits of `U(n)`

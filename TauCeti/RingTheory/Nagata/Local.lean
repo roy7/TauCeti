@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Japanese.Finite
+import TauCeti.RingTheory.Japanese.Finite
 public import TauCeti.RingTheory.Nagata
 
 import Mathlib.RingTheory.Localization.Finiteness

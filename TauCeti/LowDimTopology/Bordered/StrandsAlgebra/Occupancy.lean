@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.StrandCount
 import Mathlib.LinearAlgebra.PiTensorProduct.Dual
 import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Generators
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The occupancy summands of the strands algebra and of the matched subalgebra

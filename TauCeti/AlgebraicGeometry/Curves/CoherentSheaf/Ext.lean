@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
 public import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.NumericalClass
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Linear
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
@@ -22,6 +22,14 @@ import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Degree
 import TauCeti.AlgebraicGeometry.VectorBundle.FreeLocus
 import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Cohomology
 import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Detection
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Coherent sheaves on a regular curve are hereditary

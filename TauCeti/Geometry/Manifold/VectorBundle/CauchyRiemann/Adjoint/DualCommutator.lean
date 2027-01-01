@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
-public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
+import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.LinearAlgebra.Dual.Lemmas
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The scalar commutator of the adjoint in dual-line coordinates

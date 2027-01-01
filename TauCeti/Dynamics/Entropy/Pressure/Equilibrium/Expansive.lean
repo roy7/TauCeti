@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Entropy.Pressure.Equilibrium.Compact
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.UpperSemicontinuous
+import TauCeti.Dynamics.Entropy.Pressure.Equilibrium.Compact
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.UpperSemicontinuous
+public import TauCeti.Dynamics.Entropy.Pressure.Equilibrium.Basic
+public import TauCeti.Dynamics.Expansive
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Equilibrium states of expansive maps

@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The sign of the exponential of a Metzler matrix

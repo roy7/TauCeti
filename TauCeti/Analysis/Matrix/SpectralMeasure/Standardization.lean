@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SampleCovariance.Rank
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Scaling
-public import TauCeti.Analysis.Matrix.SpectralMeasure.WeakConvergence
+import TauCeti.Analysis.Matrix.SampleCovariance.Rank
+import TauCeti.Analysis.Matrix.SpectralMeasure.Scaling
+import TauCeti.Analysis.Matrix.SpectralMeasure.WeakConvergence
+import TauCeti.Analysis.Matrix.SpectralMeasure.RankPerturbation
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Standardization of sample covariance spectral laws

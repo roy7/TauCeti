@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Cotangent
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
-public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 import Mathlib.RingTheory.LocalProperties.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Points preserving a bilinear form on the Lie algebra

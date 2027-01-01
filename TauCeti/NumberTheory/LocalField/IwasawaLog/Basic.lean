@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.IwasawaLog.Decomposition
+import TauCeti.NumberTheory.LocalField.IwasawaLog.Decomposition
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.PadicModule
 public import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import Mathlib.RingTheory.Norm.Transitivity
 import TauCeti.NumberTheory.LocalField.DeepUnits.Basic
 import TauCeti.NumberTheory.LocalField.RingHom.Padic
 import TauCeti.NumberTheory.Padics.Complex.IwasawaLog
-import TauCeti.NumberTheory.Padics.Module
+public import TauCeti.NumberTheory.Padics.Module
 import TauCeti.Topology.Algebra.ValuativeRel.AdicTopology
+public import TauCeti.NumberTheory.Padics.IwasawaLog
+import TauCeti.NumberTheory.LocalField.ExpLog
+import TauCeti.NumberTheory.LocalField.Logarithm
+public import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Iwasawa logarithm of a finite extension of `ℚ_[p]`

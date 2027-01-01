@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ConfinedLimit
-public import TauCeti.Analysis.PDE.SeibergWitten.Rescaling.Compactness
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.BlowUp
+import TauCeti.Analysis.PDE.SeibergWitten.ConfinedLimit
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling.Compactness
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.BlowUp
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Analysis.PDE.SeibergWitten.IteratedCovariantDeriv
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The modulus of a large-parameter solution away from its zeros

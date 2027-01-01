@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Weighted.Basis
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Weighted.Basis
 public import TauCeti.Algebra.Lie.Heisenberg.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Weighted.Basic
 
 /-!
 # The seven-dimensional weighted Heisenberg quotient

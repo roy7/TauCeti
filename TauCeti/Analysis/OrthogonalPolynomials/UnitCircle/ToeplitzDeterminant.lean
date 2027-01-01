@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
 -- Proof-only: the determinant of a triangular matrix.
 import Mathlib.LinearAlgebra.Matrix.Block
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Toeplitz determinants of the moments of a measure on the circle

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
-public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
-public import TauCeti.MeasureTheory.Constructions.FullShift.Shift
+import TauCeti.Probability.Gibbs.Dimer.Lozenge.Frozen.Basic
+import TauCeti.MeasureTheory.Constructions.FullShift.Shift
 import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+public import TauCeti.Combinatorics.Tiling.Lozenge.RowCode
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Invariant Gibbs measures on the edge `t = 0` of the slope triangle

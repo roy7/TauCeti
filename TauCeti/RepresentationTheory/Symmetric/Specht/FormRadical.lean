@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.InvariantForm.Radical
+import TauCeti.RepresentationTheory.InvariantForm.Radical
 public import TauCeti.RepresentationTheory.Symmetric.Specht.SelfDual
-public import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
-public import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
+import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+import TauCeti.RepresentationTheory.Symmetric.Specht.SubmoduleTheorem
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.Matrix.BilinearForm.Rank
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RepresentationTheory.Irreducible.Quotient
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.AsAlgebraHom
+public import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The form radical of a Specht module and the modules `D^μ`

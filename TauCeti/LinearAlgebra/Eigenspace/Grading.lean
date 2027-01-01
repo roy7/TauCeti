@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.AlgHom
+import TauCeti.LinearAlgebra.Eigenspace.AlgHom
 public import TauCeti.LinearAlgebra.Eigenspace.Decomposition
 
 /-!

@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.DimensionOne
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.TensorProduct
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Vanishing of `H¹` of globally generated twists in dimension at most one

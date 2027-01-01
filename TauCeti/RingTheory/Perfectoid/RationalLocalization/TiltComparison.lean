@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Basic
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Plus
 import Mathlib.Algebra.CharP.Subring
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.RingTheory.Perfect.Basic
@@ -14,6 +14,10 @@ import TauCeti.RingTheory.Perfectoid.RationalLocalization.RootEval
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Quotient
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Sharp
 import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+public import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Comparing a localization of a perfectoid ring with a localization of its tilt

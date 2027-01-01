@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.StandardFrame
+import TauCeti.Analysis.Complex.CauchyRiemann.StandardFrame
 public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
 import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Invariance
@@ -19,6 +19,12 @@ import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.RankOne
 import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import TauCeti.Analysis.Complex.Pompeiu.Weak
+import TauCeti.Analysis.Sobolev.W1p.Mixed.Leibniz
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Analysis.Sobolev.Local.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The similarity principle for weak solutions with Sobolev coefficients

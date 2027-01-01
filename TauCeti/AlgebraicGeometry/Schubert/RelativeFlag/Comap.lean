@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Classified
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Classified
 
 import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Pullback
 import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Product
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Flag bundles along a surjection

@@ -7,11 +7,17 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.PDeriv
 public import TauCeti.RingTheory.Derivation.DerivationIdeal
-public import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import TauCeti.RingTheory.MvPolynomial.LocalOrder
 import Mathlib.RingTheory.Derivation.Lie
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.Order.Bound
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+public import TauCeti.RingTheory.Ideal.Order.Basic
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Derivative ideals of polynomial ideals

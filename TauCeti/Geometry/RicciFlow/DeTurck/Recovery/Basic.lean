@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Family
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Family
 public import TauCeti.Geometry.RicciFlow.DeTurck.Tensor
 public import TauCeti.Geometry.RicciFlow.Equation
 import TauCeti.Analysis.Calculus.Deriv.Prod
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
 import TauCeti.Geometry.Manifold.Riemannian.LieDerivative.Family
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ricci flow from the Ricci–DeTurck equation

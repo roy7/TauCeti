@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.DirectLimit
-public import TauCeti.CategoryTheory.Functor.ProZero
+import TauCeti.CategoryTheory.Functor.ProZero
 
 import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 

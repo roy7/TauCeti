@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
-public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.RingTheory.Huber.Pair
 public import TauCeti.RingTheory.Perfectoid.Basic
 public import TauCeti.RingTheory.WittVector.Primitive.Basic
 
@@ -14,6 +14,15 @@ import Mathlib.Algebra.CharP.Subring
 import TauCeti.RingTheory.Huber.Pair.Complete
 import TauCeti.RingTheory.Huber.Perfect
 import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.AdicCompletion.Principal
+public import Mathlib.RingTheory.WittVector.Complete
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import TauCeti.RingTheory.Ideal.Extended
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The untilt of a Huber pair along an ideal of `𝕎 R⁺`

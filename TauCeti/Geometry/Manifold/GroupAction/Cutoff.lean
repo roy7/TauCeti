@@ -9,7 +9,7 @@ public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import Mathlib.Geometry.Manifold.Algebra.Structures
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Cutoff
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Cutoff
 public import TauCeti.Topology.Algebra.GroupAction.Cutoff
 
 /-!

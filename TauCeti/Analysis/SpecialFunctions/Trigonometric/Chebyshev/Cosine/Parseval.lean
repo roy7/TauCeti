@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Cosine.HilbertBasis
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Parseval
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Parseval
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Parseval and expansions for the Chebyshev cosine Hilbert basis

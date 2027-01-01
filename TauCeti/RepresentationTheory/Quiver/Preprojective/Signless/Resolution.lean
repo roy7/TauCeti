@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.LengthTwo
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
-public import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Projective
 public import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Algebra.DirectSum.Module
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Projective resolutions over the signless preprojective algebra

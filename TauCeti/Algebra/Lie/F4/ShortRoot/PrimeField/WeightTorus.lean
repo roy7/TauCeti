@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.ClosedGenerators
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.ClosedGenerators
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The weight torus inside the short-root F₄ carrier

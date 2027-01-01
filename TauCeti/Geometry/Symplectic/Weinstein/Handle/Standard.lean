@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.ProdLp
+import TauCeti.Analysis.Normed.Lp.ProdLp
 public import TauCeti.Geometry.Symplectic.Prod.Metric
 public import TauCeti.Geometry.Symplectic.Standard.L2
-public import TauCeti.Geometry.Symplectic.Weinstein.Handle.Linear
+import TauCeti.Geometry.Symplectic.Weinstein.Handle.Linear
 import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
+public import TauCeti.Geometry.Symplectic.Weinstein.Handle.Basic
+import TauCeti.Geometry.Symplectic.Liouville.VectorField.Linear
+public import TauCeti.Geometry.Symplectic.Liouville.Linear.Primitive
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+public import TauCeti.Analysis.ODE.Linear
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The standard Weinstein handle

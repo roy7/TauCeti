@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
-public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
-public import TauCeti.RingTheory.Etale.LocallySplit
+import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+import TauCeti.RingTheory.Etale.LocallySplit
 
 /-!
 # Finite étale morphisms split étale locally

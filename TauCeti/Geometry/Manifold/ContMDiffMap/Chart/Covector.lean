@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.BumpFunction
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.ExtChartAt
 

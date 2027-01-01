@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Basic
-public import TauCeti.MeasureTheory.Function.Lp.ContinuousFunctions
+import TauCeti.MeasureTheory.Function.Lp.ContinuousFunctions
 import TauCeti.Analysis.InnerProductSpace.Compression
+import TauCeti.Analysis.Fourier.AddCircle
+public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 
 /-!
 # Toeplitz operators on boundary Hardy space

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Restriction
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Restriction
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Annihilator
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Pushforward.ClosedEmbedding
@@ -16,6 +16,9 @@ import TauCeti.Algebra.Homology.Ext.Realization
 import TauCeti.AlgebraicGeometry.Modules.Pullback.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
 import TauCeti.CategoryTheory.Abelian.DiagramLemmas.Four
+import Mathlib.CategoryTheory.ExtremalEpi
+public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # Sections, exact lifts and extensions along a closed immersion

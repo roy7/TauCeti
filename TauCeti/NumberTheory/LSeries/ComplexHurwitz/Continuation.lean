@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.ComplexHurwitz.Kernel
+import TauCeti.NumberTheory.LSeries.ComplexHurwitz.Kernel
 public import TauCeti.NumberTheory.LSeries.ComplexHurwitz.Series
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
@@ -15,6 +15,7 @@ import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.BernoulliPolynomials
 
 /-!
 # Analytic continuation of the Hurwitz zeta function with a complex parameter

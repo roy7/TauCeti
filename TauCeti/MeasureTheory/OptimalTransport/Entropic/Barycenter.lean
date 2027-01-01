@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Entropic.ZeroTemperature
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.ZeroTemperature
 public import TauCeti.Topology.Semicontinuity.GammaConvergence
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.Data.EReal.Operations
 import TauCeti.MeasureTheory.OptimalTransport.Entropic.Stability
+public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Entropic Wasserstein barycenters and their zero-temperature limit

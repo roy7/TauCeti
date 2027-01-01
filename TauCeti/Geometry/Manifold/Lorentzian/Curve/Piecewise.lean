@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Pullback
 public import TauCeti.Geometry.Manifold.PiecewisePath.Velocity
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Future-directed timelike and causal piecewise `C¹` curves

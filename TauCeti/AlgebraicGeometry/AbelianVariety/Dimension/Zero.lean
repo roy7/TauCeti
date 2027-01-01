@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Trivial
-public import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.AlgebraicGeometry.AbelianVariety.Trivial
+import TauCeti.Topology.KrullDimension.Irreducible
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Abelian varieties of dimension zero

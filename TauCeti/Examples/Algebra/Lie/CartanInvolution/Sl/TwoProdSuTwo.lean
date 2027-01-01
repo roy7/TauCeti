@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.Lie.CartanInvolution.Prod
+import TauCeti.Algebra.Lie.CartanInvolution.Prod
 public import TauCeti.Algebra.Lie.Killing.CompactIdeal
 public import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Basic
 public import TauCeti.Algebra.Lie.Unitary.Special
@@ -14,6 +14,8 @@ import TauCeti.Algebra.Lie.CartanInvolution.Ideal
 import TauCeti.Algebra.Lie.Killing.Prod
 import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Killing
 import TauCeti.Algebra.Regular.SMul
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+public import TauCeti.Algebra.Lie.Prod
 
 /-!
 # The Cartan involution of `𝔰𝔩₂(ℝ) × 𝔰𝔲(2)`

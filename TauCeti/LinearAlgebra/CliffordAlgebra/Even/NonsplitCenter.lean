@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.QuaternionBasis
-public import TauCeti.Algebra.Quaternion.NormForm
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Center
+import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Center
 
 import TauCeti.Algebra.Quaternion.CentralSimple
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Center
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quaternion models of quaternary even Clifford algebras over field centers

@@ -19,6 +19,7 @@ import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Probability.Moments.LaplaceDeterminacy.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Probability.Moments.Determinacy
 
 /-!
 # Elementary theory of the gamma distribution

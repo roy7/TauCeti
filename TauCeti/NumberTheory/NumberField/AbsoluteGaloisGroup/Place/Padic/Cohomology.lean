@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Cohomology
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Completion
 public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Unramified.Inflation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Unramified and locally trivial classes via the local completions

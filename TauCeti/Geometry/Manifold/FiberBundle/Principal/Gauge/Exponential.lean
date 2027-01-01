@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.AffineExponential
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
+public import TauCeti.Geometry.Lie.Exponential.Smoothness
 
 /-!
 # Exponential gauge transformations of a connection

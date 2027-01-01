@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PermutationTriple.Passport.Stabilizer
+import TauCeti.Combinatorics.PermutationTriple.Passport.Stabilizer
+public import TauCeti.Combinatorics.PermutationTriple.Passport.Normalizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Burnside fixed-point counts for passports

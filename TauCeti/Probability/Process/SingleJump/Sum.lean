@@ -10,6 +10,7 @@ public import TauCeti.Probability.Process.SingleJump.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Basic
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Sums of processes with a single jump

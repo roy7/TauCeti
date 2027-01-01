@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Exponent
 import TauCeti.NumberTheory.DiophantineApproximation.Dirichlet
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The simultaneous Diophantine approximation exponent

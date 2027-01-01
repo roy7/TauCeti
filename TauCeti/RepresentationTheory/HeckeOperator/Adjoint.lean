@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
 public import TauCeti.RepresentationTheory.InvariantForm.Hermitian
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Double coset operators and invariant sesquilinear forms

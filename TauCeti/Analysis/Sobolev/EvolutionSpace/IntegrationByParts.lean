@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.EvolutionSpace.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integration by parts for parabolic energy functions

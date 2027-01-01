@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.UnitRoots
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Field
 import TauCeti.CategoryTheory.Sites.HomRat
 import TauCeti.FieldTheory.RatFunc.Degree
+import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Example: the lift to fppf coefficients does not preserve epimorphisms

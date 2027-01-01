@@ -10,6 +10,7 @@ import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Analysis.InnerProductSpace.Complexification
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # PIC2 as nonnegative complex sectional curvature

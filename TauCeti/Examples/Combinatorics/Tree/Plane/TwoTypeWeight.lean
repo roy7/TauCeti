@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.TwoTypeWeight
+import TauCeti.Combinatorics.Tree.Plane.TwoTypeWeight
+public import Mathlib.Basic.ENNReal.Basic
 
 /-!
 # Examples of two-type weights of plane trees

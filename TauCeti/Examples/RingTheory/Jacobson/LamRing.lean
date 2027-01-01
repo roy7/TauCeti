@@ -12,6 +12,8 @@ import Mathlib.Algebra.Algebra.Operations
 import Mathlib.RingTheory.Nilpotent.Basic
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Lam's ring: right perfect but not left perfect

@@ -12,6 +12,8 @@ import TauCeti.Data.Fin.Crossing
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.LinearAlgebra.Multilinear.Family
 import TauCeti.LinearAlgebra.TensorAlgebra.MatrixPower
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the box tensor product with a type `DA` bimodule

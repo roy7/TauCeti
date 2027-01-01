@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Metrizable.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous cohomology of a trivial group vanishes in positive degrees

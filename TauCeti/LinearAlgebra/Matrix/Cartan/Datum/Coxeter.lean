@@ -8,7 +8,7 @@ module
 public import Mathlib.GroupTheory.Coxeter.Length
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Basic
 public import TauCeti.GroupTheory.Coxeter.Artin
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CoxeterSystem
+import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CoxeterSystem
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Basic
 import TauCeti.GroupTheory.Coxeter.Length
 import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
@@ -16,6 +16,9 @@ import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
 import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 import TauCeti.LinearAlgebra.LinearIndependent.AddSubmonoidClosure
 import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.RealRoot
+import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Weyl.Coxeter
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Weyl group of a Cartan datum is a Coxeter group

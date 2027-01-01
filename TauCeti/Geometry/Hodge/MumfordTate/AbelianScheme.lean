@@ -18,6 +18,7 @@ import TauCeti.Geometry.Hodge.SelfDuality
 import TauCeti.Geometry.Hodge.WeightOne.ComplexTorus.DimensionOne
 import TauCeti.LinearAlgebra.Dual.Transpose
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Isogeny
+import TauCeti.CategoryTheory.Monoidal.Mon
 
 /-!
 # Hodge-generic complex abelian schemes

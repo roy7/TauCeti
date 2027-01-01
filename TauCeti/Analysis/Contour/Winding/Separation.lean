@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.Segment.Jump
-public import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Analysis.Contour.Winding.Number.Segment.Jump
+import TauCeti.Analysis.Normed.Module.FilledHull
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.Closing
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.LocallyConstant
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Topology.FilledHull
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # A segment crossing a set once has its ends on different sides

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct.Completion
 public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.RepresentationTheory.Continuous.Basic
+public import TauCeti.RepresentationTheory.Continuous.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The equivariant index of an external product

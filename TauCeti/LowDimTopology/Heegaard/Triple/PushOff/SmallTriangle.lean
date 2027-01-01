@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Admissibility
+import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Admissibility
 public import TauCeti.LowDimTopology.Heegaard.Triple.TriangleMap
 public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.Linarith
+public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Basic
 
 /-!
 # The small triangles of the push-off triple

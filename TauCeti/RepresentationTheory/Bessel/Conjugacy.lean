@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Conjugacy
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Conjugacy
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Intertwining.Conj
+import TauCeti.RepresentationTheory.Intertwining.Conj
+public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Basic
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Conjugacy of algebraic Bessel models

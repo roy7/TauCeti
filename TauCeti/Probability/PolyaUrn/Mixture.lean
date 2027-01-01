@@ -8,7 +8,7 @@ module
 public import TauCeti.Probability.PolyaUrn.Basic
 public import TauCeti.Probability.Distributions.Categorical.Basic
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
-public import TauCeti.Probability.Process.PathLaw.Basic
+import TauCeti.Probability.Process.PathLaw.Basic
 public import Mathlib.Probability.ProductMeasure
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
@@ -17,6 +17,8 @@ import TauCeti.Probability.Distributions.Dirichlet.Measurability
 import TauCeti.Probability.Distributions.Dirichlet.MixedMoments
 import TauCeti.Probability.Process.Cylinder
 import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+public import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Pólya urns: the law of the draws as a Dirichlet mixture

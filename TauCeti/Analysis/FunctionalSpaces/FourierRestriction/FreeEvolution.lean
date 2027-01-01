@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Unimodular
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Unimodular
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Free evolution on spatial Fourier data

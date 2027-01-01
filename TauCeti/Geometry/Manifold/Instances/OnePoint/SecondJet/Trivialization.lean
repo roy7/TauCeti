@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Instances.OnePoint.SecondJet.Basic
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ProjGenLinGroup
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Second-jet coordinates of Möbius transformations are local trivializations

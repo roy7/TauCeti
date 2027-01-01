@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.AlmostComplexVariation
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint
-public import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation
+import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+import TauCeti.Geometry.Symplectic.Floer.Transversality.AlmostComplexVariation
+import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint
+import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation
+import TauCeti.Topology.Instances.Real.SliceInjective
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cokernel elements of the universal linearized Floer operator vanish

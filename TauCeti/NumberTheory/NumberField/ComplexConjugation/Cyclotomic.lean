@@ -9,11 +9,12 @@ public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
 public import TauCeti.FieldTheory.IntermediateField.Adjoin.AddInv
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
-public import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Algebra.Field.Basic
 import TauCeti.Analysis.Complex.Polynomial.Conjugation
 import TauCeti.NumberTheory.Cyclotomic.Aut
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 
 /-!
 # Complex conjugation and the cyclotomic character

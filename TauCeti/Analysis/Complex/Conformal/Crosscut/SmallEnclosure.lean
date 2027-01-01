@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.ShortCrosscut
+import TauCeti.Analysis.Complex.Conformal.ShortCrosscut
 public import TauCeti.Topology.UniformlyLocallyConnected
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Path
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Image
 import TauCeti.Topology.Path.Puncture
+import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Small enclosing sets through image crosscuts

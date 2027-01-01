@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Lie.Prod
 public import Mathlib.Algebra.Lie.Quotient
-public import TauCeti.Algebra.Lie.BaseChange.Basic
+import TauCeti.Algebra.Lie.BaseChange.Basic
 public import TauCeti.Algebra.Lie.Filtration.Basic
 public import TauCeti.Algebra.Lie.Pi.Basic
-public import TauCeti.Algebra.Order.Floor.Div
+import TauCeti.Algebra.Order.Floor.Div
 import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Order.Floor.Div
 
 /-!
 # Constructions of Lie algebra filtrations

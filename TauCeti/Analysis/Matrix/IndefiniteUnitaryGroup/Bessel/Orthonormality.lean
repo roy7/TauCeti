@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.BesselFunction
-public import TauCeti.RepresentationTheory.Continuous.Unitary.QuotientOrthogonality
+import TauCeti.RepresentationTheory.Continuous.Unitary.QuotientOrthogonality
 public import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orthonormality of Bessel functions on `U \ G`

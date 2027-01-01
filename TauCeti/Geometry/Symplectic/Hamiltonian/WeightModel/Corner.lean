@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 import TauCeti.Analysis.Convex.LocalToGlobal.ExtremePoints
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rational corners from a complete family of weights

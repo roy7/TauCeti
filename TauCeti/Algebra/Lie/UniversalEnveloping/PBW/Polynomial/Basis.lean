@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
 public import Mathlib.Algebra.Polynomial.Basis
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+import Mathlib.Data.Sym.Sym2.Init
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Ordered polynomial bases of an enveloping algebra

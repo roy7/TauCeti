@@ -6,14 +6,29 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Canonical
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Adjunction
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.SmoothRationalCurve
-public import TauCeti.AlgebraicGeometry.Curves.Differentials
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.CartierDivisor.IdealSheaf
-public import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Canonical
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Adjunction
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.SmoothRationalCurve
+import TauCeti.AlgebraicGeometry.Curves.Differentials
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.CartierDivisor.IdealSheaf
+import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Anticanonical
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Finite
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Log Calabi–Yau pairs

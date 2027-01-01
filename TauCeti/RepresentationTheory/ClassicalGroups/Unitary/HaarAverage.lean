@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Topology.Algebra.MvPolynomial.Aeval
 import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Unitary Haar averaging of matrix polynomials

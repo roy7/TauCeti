@@ -14,6 +14,8 @@ import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Analysis.Sobolev.BesselPotential.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Liouville
 import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # The logarithmic variations of a plane vortex

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
 public import TauCeti.Analysis.Normed.Interpolation.PiLp
 import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.Data.ENNReal.InterpolatedExponent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The second mean of finite sums

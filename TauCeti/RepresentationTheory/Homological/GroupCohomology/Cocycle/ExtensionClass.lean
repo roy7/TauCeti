@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Pushforward
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.RelationIdeal
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Extension
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.RelationIdeal
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Extension
 
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Ribet classes are the classes of extensions

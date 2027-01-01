@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Stability
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Stability
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The symmetric functions of a fixed degree

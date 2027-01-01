@@ -10,6 +10,9 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Rescale
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Stabilizer
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The stabilizer of `t^λ` in the positive loop group

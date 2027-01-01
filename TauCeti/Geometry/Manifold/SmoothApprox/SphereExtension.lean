@@ -5,13 +5,17 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Opens
+import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
-public import TauCeti.Geometry.Manifold.SmoothApprox.Basic
-public import TauCeti.Topology.Homotopy.Extension.Ball
-import TauCeti.Analysis.Normed.Module.Ball.Retraction
+import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+import TauCeti.Topology.Homotopy.Extension.Ball
+public import TauCeti.Analysis.Normed.Module.Ball.Retraction
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Topology.Homotopy.Affine
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Smooth extensions of nullhomotopic maps of spheres

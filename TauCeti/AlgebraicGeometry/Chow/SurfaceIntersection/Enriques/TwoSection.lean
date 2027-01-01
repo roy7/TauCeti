@@ -7,8 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Enriques.TwoSection
+import TauCeti.LinearAlgebra.IntegralLattice.Enriques.TwoSection
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProperIntersection
+public import TauCeti.LinearAlgebra.IntegralLattice.Enriques.Incidence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Disjointness of a square-zero two-section from the marked curve

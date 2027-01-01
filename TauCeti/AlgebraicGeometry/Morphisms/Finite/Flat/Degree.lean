@@ -7,9 +7,10 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.LinearAlgebra.Dimension.Localization
-public import TauCeti.AlgebraicGeometry.Morphisms.Affine.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Affine.Degree
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 
 /-!
 # The rank of a finite flat morphism is the degree of its function-field extension

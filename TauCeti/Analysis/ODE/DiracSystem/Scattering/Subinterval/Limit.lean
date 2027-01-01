@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Limit
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.TransmissionLimit
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Subinterval.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Infinite-time scattering data of a potential supported on a subinterval

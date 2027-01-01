@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Continuity
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Continuity
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
 
 /-!
 # Images of weakly parameter-dependent symbols under operations on symbols

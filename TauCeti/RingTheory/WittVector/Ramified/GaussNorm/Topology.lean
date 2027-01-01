@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.Integers
-public import TauCeti.RingTheory.WittVector.Ramified.Complete
+import TauCeti.RingTheory.WittVector.Ramified.Complete
 public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.Basic
 
 import TauCeti.RingTheory.Ideal.Span.Pair
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Gauss norms define the weak topology on ramified Witt vectors

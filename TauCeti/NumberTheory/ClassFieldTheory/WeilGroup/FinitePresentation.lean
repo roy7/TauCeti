@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FinitelyPresentedGroup
+import TauCeti.GroupTheory.FinitelyPresentedGroup
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Discretization
-public import TauCeti.NumberTheory.LocalField.Tame.Discrete.Basic
+import TauCeti.NumberTheory.LocalField.Tame.Discrete.Basic
 
 /-!
 # Finite presentation of finite-wild quotients of the discretized Weil group

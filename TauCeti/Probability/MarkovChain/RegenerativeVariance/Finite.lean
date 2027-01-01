@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.MarkovChain.AsymptoticVariance
 public import TauCeti.Probability.MarkovChain.RegenerativeVariance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Regenerative variance on a finite state space

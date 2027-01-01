@@ -11,6 +11,10 @@ public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Order.Star.Basic
 import Mathlib.Algebra.Star.BigOperators
 public import TauCeti.RepresentationTheory.PermutationForm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The sesquilinear form on a monoid algebra with orthonormal basis

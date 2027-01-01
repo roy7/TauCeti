@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.AldousBroder
+import TauCeti.Combinatorics.ElectricalNetwork.AldousBroder
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.RootedTreeChain
+public import TauCeti.Combinatorics.SimpleGraph.FirstEntranceTree
+import TauCeti.Combinatorics.SimpleGraph.Arborescence
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # First-entrance trees of random walks on small networks

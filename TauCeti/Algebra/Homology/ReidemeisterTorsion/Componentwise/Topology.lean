@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Topology
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Topology
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Topology
+public import Mathlib.Topology.Algebra.GroupWithZero
+public import Mathlib.Topology.Algebra.Ring.Basic
 
 /-!
 # Continuity of componentwise torsion read in a topological field

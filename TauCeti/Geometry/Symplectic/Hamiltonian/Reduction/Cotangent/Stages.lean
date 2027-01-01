@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.LieGroup
+import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.ReducedSpace
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.ReducedSpace
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.LieGroup
 import TauCeti.Geometry.Lie.Submersion
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.ClosedNormal
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Cotangent reduction of a Lie group in stages

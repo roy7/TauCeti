@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Basic
-public import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
-public import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
-public import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.BoundedVariation.Weighted.Interval
 import TauCeti.Probability.Distributions.Gaussian.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for Gaussian clusters

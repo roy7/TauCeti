@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DoldKan.Normalized
+import TauCeti.AlgebraicTopology.DoldKan.Normalized
 public import TauCeti.AlgebraicTopology.DoldKan.SimplicialHomotopy
 import TauCeti.Algebra.Homology.Homotopy
+public import Mathlib.AlgebraicTopology.DoldKan.Equivalence
 
 /-!
 # Simplicial homotopies and normalized Moore complexes

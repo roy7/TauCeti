@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.GroupTheory.Coset.Basic
-public import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+import TauCeti.RepresentationTheory.Coinduced.Level
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The weighted trace formula for twisted Hecke operators on equivariant functions

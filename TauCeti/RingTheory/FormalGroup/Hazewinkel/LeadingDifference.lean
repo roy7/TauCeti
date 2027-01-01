@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Hazewinkel.NSMul
-public import TauCeti.RingTheory.FormalGroup.Logarithm.LeadingDifference
+import TauCeti.RingTheory.FormalGroup.Hazewinkel.NSMul
+import TauCeti.RingTheory.FormalGroup.Logarithm.LeadingDifference
 public import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.Basic
+public import TauCeti.RingTheory.FormalGroup.Hazewinkel.Integral
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The leading difference of two Hazewinkel formal group laws

@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Matrix.SchurStable
 import TauCeti.Analysis.Matrix.Exponential.Spectrum
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Normed.Algebra.Exponential.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Hurwitz stability and decay of the matrix exponential

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.HypergeometricTerm.SisterCeline
 import Mathlib.Algebra.BigOperators.Module
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Zeilberger's theorem: telescopers of proper hypergeometric terms

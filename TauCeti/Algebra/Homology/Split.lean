@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
-public import TauCeti.Algebra.Homology.Boundaries
+import TauCeti.Algebra.Homology.Boundaries
 public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 
 /-!

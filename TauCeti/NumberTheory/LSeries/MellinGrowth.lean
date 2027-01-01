@@ -5,12 +5,15 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform.Growth
+import TauCeti.Analysis.MellinTransform.Growth
 public import TauCeti.Analysis.Complex.FiniteOrder
 public import TauCeti.Analysis.Complex.VerticalStrip.Growth
 public import TauCeti.NumberTheory.LSeries.FEPairWithLevel
 import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
 import TauCeti.Analysis.MellinTransform.StripBounds
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 /-!
 # Order-one and vertical-strip growth from split Mellin integrals

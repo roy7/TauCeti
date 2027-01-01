@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
 public import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Tensoring with a line bundle that has a nowhere-zero section

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.WeakApproximation
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.WeakApproximation
 import TauCeti.NumberTheory.NumberField.CMField.AddChar
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
+public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Automorphic functions are determined by their coefficients along the centre of a radical

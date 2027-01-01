@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Basic
 import TauCeti.Geometry.Manifold.Distribution.Levi
 import TauCeti.Geometry.Manifold.VectorField.Immersion
+public import TauCeti.Geometry.Manifold.Distribution
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Integrable distributions are involutive

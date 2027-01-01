@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+import Mathlib.Analysis.Calculus.FDeriv.Add
 
 /-!
 # Sections of a pull-back along `[c]` that are invariant under torsion translations

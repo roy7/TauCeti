@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.QuantumSpin.GibbsState
+import TauCeti.Analysis.CStarAlgebra.QuantumSpin.GibbsState
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+public import TauCeti.Analysis.CStarAlgebra.QuantumSpin.LocalAlgebra
+public import TauCeti.Analysis.CStarAlgebra.Action.Gibbs
 
 /-!
 # Interactions of quantum spin systems and their finite-volume theory

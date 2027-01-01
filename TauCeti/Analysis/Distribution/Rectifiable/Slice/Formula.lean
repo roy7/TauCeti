@@ -15,6 +15,10 @@ import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.FrameContraction
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Coarea.Integral
 import TauCeti.Geometry.MeasureTheory.Rectifiable.WeakConvergence
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Slices of a current given by integration over a rectifiable set

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Algebraic.Defs
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 public import Mathlib.RingTheory.Jacobson.Ring
-public import TauCeti.RingTheory.Jacobson.DimensionLEOne
+import TauCeti.RingTheory.Jacobson.DimensionLEOne
 
 import Mathlib.Algebra.CharP.Quotient
 import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic

@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Tensor
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
 public import TauCeti.Algebra.Category.SemimoduleCat.Monoidal.PureTensor
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Basic
 
 /-!

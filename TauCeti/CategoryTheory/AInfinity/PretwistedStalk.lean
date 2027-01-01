@@ -10,6 +10,8 @@ public import TauCeti.CategoryTheory.AInfinity.Additive
 public import TauCeti.CategoryTheory.Graded.PretwistedStalk
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Span
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Maurer–Cartan equation for triangular pretwisted stalks

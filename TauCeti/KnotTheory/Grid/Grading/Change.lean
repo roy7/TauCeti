@@ -7,7 +7,8 @@ module
 
 import Mathlib.Tactic.Ring
 public import TauCeti.KnotTheory.Grid.Gradings
-public import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
 
 /-!
 # Grading changes across a rectangle move

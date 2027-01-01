@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
-public import TauCeti.LinearAlgebra.Projectivization.PSL.Stabilizer
+import TauCeti.LinearAlgebra.Projectivization.PSL.Stabilizer
 public import TauCeti.NumberTheory.ModularForms.Cusps.DiagonalRatio
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 -- Non-public: `TauCeti.GL2Borel.stabilizer_mk_infty` identifies the stabilizer of `∞` with the
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjectiveLine
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 -- Non-public: fractional ideals as additive subgroups.
 import TauCeti.RingTheory.FractionalIdeal.Basic
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Cusp stabilizers of the component groups `Γ₀(𝔫, 𝔞)`

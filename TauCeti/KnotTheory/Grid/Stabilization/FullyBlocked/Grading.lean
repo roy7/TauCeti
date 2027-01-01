@@ -8,6 +8,11 @@ module
 public import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Basic
 public import TauCeti.KnotTheory.Grid.Stabilization.Grading
 public import TauCeti.KnotTheory.Grid.Grading.Complex
+import TauCeti.KnotTheory.Grid.Stabilization.Reduction
+import TauCeti.LinearAlgebra.Finsupp.LSum
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bigrading of the fully blocked stabilization comparison

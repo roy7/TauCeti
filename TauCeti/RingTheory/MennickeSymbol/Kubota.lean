@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.OrientedRel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.OrientedRel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Transvection
 public import TauCeti.RingTheory.MennickeSymbol.Matrix
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Coprime
 import TauCeti.RingTheory.StableRange.Commutative
+import TauCeti.RingTheory.MennickeSymbol.Dedekind
+import TauCeti.RingTheory.MennickeSymbol.Reciprocity
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 
 /-!
 # Kubota's homomorphism

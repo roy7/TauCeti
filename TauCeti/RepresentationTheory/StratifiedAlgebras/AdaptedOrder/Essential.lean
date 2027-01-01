@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Comparison
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Comparison
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Minimal
 import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Pseudocostandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Costandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The essential order of an adapted order

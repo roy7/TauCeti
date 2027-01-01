@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.Algebra.MvPolynomial.AffineMap
 public import TauCeti.Algebra.SkewMonoidAlgebra.Action
-public import TauCeti.Algebra.SkewMonoidAlgebra.Subring
+import TauCeti.Algebra.SkewMonoidAlgebra.Subring
 public import Mathlib.RingTheory.Localization.AsSubring
 public import Mathlib.RingTheory.Localization.Integer
 import Mathlib.Algebra.Ring.Action.Field

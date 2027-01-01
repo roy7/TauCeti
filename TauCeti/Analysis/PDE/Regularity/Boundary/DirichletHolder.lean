@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Boundary.GlobalHolder
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity
+import TauCeti.Analysis.PDE.Regularity.Boundary.GlobalHolder
+import TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity
 import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
 import TauCeti.Analysis.PDE.Regularity.Boundary.Oscillation
+import TauCeti.Analysis.PDE.Regularity.Inhomogeneous
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The global Hölder estimate for the Dirichlet problem with zero boundary values

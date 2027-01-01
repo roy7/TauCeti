@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import Mathlib.Data.Nat.Choose.Sum
 import TauCeti.Analysis.Sobolev.Wkp.BilinOfAeMul
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Assembly
 import TauCeti.Analysis.Sobolev.Leibniz
 import TauCeti.Analysis.Sobolev.W1p.Convex
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 
 /-!
 # Multiplication in `W^{k,∞}(Ω)`

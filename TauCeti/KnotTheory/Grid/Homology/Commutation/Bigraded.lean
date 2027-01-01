@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Grading.SimplyBlocked
+import TauCeti.KnotTheory.Grid.Commutation.Grading.SimplyBlocked
 public import TauCeti.KnotTheory.Grid.Homology.Commutation.SimplyBlocked
 public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
 
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bigraded commutation invariance of simply blocked grid homology

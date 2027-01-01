@@ -8,6 +8,22 @@ module
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Quotient
 public import TauCeti.RingTheory.AdicRing.Padic
 public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.IdealIndependence
+import TauCeti.RingTheory.AdicCompletion.IdealIndependence
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.Stalks
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.AlgebraicGeometry.StructureSheaf
+import TauCeti.RingTheory.AdicCompletion.Limit
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Quotient thickenings of formal spectra: examples

@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Diamond
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Hecke
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.Gamma0Conjugation
 import TauCeti.RingTheory.Coprime.Lemmas
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hecke operators on modular symbols of level `Γ₁(N)`

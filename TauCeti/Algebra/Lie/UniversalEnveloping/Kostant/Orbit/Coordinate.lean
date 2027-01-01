@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.HighestWeight
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.HighestWeight
 import Mathlib.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.Weight
+public import TauCeti.Algebra.Module.IntegralOrbit
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The integral highest-weight coefficient

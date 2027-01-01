@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable
 
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Dual.Prod
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The energy–momentum map

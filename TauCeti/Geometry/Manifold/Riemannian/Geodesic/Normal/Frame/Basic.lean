@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Coordinates
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.GramSchmidt
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.GramSchmidt
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 
 /-!
 # Orthonormal geodesic frames

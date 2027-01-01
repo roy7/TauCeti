@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.InducedPrime
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Localization
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Localization
 
 import Mathlib.Algebra.CharP.Quotient
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.SignedFrobenius
 import TauCeti.RingTheory.Ideal.Quotient.Defs
 import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
 import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.Analysis.Normed.Ring.IntegralScalars
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Directed and localized letter embeddings

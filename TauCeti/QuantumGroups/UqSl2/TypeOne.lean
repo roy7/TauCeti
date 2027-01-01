@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.UqSl2.LocallyFinite
-public import TauCeti.QuantumGroups.UqSl2.PBW
+import TauCeti.QuantumGroups.UqSl2.LocallyFinite
+import TauCeti.QuantumGroups.UqSl2.PBW
+public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
+import TauCeti.QuantumGroups.UqSl2.Commutator
+public import TauCeti.RingTheory.Finiteness.LocallyFinite
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Type-1 `U_q(sl₂)`-modules

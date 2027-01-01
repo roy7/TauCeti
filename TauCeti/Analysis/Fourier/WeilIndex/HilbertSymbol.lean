@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.WeilIndex.Signature
-public import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.Analysis.Fourier.WeilIndex.Signature
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 import TauCeti.Algebra.BigOperators.Finset.Pairs
+public import TauCeti.Analysis.Fourier.WeilIndex.Real
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
 
 /-!
 # The real Weil index and the Hilbert symbol

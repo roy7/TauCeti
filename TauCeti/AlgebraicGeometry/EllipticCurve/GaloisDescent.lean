@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 public import Mathlib.FieldTheory.Galois.Infinite
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
-public import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 
 /-!

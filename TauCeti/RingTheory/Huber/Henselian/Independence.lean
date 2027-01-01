@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.RingTheory.Huber.Basic
 public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
 public import TauCeti.RingTheory.Huber.Pair
 import TauCeti.Algebra.GroupWithZero.Basic

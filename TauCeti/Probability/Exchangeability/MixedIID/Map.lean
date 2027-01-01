@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Exchangeability.MixedIID.Basic
 -- Non-public: the Giry-measurability of a pushforward is used only inside the proof below.
 import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # Coordinatewise maps of mixed i.i.d. families

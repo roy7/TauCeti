@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
 public import TauCeti.Analysis.Fredholm.DeterminantLine.Involution.Basic
-public import TauCeti.LinearAlgebra.Determinant.Complex.Prod
-public import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.LinearAlgebra.Determinant.Complex.Prod
+import TauCeti.LinearAlgebra.Complex.Finrank
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Range
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Canonical orientations of operators commuting with involutions

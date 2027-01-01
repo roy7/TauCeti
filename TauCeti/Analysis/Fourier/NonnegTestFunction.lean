@@ -13,6 +13,7 @@ import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import Mathlib.Analysis.Fourier.Convolution
 import TauCeti.Analysis.Bochner.Fourier.Nonneg
 import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # A smooth compactly supported function with nonnegative Fourier transform

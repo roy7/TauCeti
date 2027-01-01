@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Grading
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Grading
 public import TauCeti.Algebra.Category.RelativeHopfModuleCat.Picard.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Generator
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Additive
 
 /-!
 # The `𝔾_m`-equivariant Picard group of an affine scheme

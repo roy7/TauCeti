@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
 import TauCeti.CategoryTheory.Sites.CoverLifting
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of higher direct images to an open subscheme

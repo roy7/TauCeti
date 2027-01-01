@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Divergence
+import TauCeti.Analysis.MvPolynomial.Divergence
 public import TauCeti.Analysis.PDE.DirichletProblem
-public import TauCeti.NumericalAnalysis.FiniteElement.Green
+import TauCeti.NumericalAnalysis.FiniteElement.Green
 public import TauCeti.NumericalAnalysis.FiniteElement.Residual.Estimator
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.NumericalAnalysis.FiniteElement.CellwiseEnergy
 import TauCeti.NumericalAnalysis.FiniteElement.Conformity
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Residual representation of the Galerkin error

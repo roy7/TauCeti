@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Uniform
-public import TauCeti.Geometry.Euclidean.Voronoi.Tessellation
+import TauCeti.Geometry.Euclidean.Voronoi.Tessellation
 import TauCeti.Analysis.Convex.Hull
+public import TauCeti.Geometry.Euclidean.Voronoi.Cell
+public import TauCeti.Geometry.Convex.Tessellation.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Voronoi cells of the integers

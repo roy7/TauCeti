@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Free.Basic
 public import TauCeti.Algebra.Coalgebra.Coop
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
 import TauCeti.LinearAlgebra.Contraction
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # The free comodule of rank one over a co-opposite coalgebra

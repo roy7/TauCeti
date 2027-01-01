@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Complexification
-public import TauCeti.Analysis.Fredholm.Involution
+import TauCeti.Analysis.Fredholm.Complexification
+import TauCeti.Analysis.Fredholm.Involution
 public import TauCeti.Analysis.Sobolev.BesselPotential.Conjugation
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
-public import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
+import TauCeti.LinearAlgebra.Eigenspace.ContinuousLinearMap
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugation on the Sobolev spaces of a complexified real vector bundle

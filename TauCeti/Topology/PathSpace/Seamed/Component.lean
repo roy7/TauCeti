@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
-public import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.On
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
 public import TauCeti.Topology.PathComponent
 public import TauCeti.Topology.PathSpace.Seamed.Basic
 import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.HomotopyEquiv
 import TauCeti.Topology.Homotopy.Homotopic.With
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Path components of seamed path spaces

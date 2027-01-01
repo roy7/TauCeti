@@ -6,7 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.Basic
-public import TauCeti.CategoryTheory.Monoidal.Action.Coherence
+import TauCeti.CategoryTheory.Monoidal.Action.Coherence
 
 /-!
 # Composition of represented internal-Hom objects

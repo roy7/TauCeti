@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Moebius.Basic
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The row estimate for Möbius slash operators

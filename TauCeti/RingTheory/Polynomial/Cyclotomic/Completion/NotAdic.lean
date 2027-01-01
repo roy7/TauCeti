@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.DvdPow
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Cyclotomic completions along infinitely many orders are not adic

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Numerical bounds for sieve errors

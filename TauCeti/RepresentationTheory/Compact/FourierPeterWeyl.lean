@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Compact.Circle
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
+import TauCeti.RepresentationTheory.Continuous.Unitary.Equivalence
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Fourier series as Peter--Weyl theory for the circle

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Derivative
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Thom.Tube.Intersection
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Derivative
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Thom.Tube.Intersection
+public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
+public import TauCeti.Topology.VectorBundle.Thom.Tube.Basic
 
 /-!
 # The Thom class along a map meeting the zero section transversally

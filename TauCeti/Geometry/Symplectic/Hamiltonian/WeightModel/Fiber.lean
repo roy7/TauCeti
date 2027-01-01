@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Subspace
 import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Isolated slices for the fibres of a moment map in weight coordinates

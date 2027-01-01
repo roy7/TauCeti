@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Connected
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.UnipotentRadical
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Connected
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.UnipotentRadical
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 import TauCeti.Algebra.Lie.E7.Minuscule.Generated.RelativeBaseChange
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Smooth
+public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Reductivity of the generated type-E₇ subgroup

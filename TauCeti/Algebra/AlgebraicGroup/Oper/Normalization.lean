@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Gauge
 import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Torus normalization of opers for adjoint root data

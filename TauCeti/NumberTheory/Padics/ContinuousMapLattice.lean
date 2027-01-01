@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Module
-public import TauCeti.Topology.Algebra.Module.ContinuousMapLocalization
+import TauCeti.Topology.Algebra.Module.ContinuousMapLocalization
+public import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Continuous maps from a compact space into `V` land in a lattice

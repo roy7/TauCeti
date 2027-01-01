@@ -8,6 +8,9 @@ module
 public import TauCeti.Dynamics.Billiard.PolygonalTable.Hole
 public import TauCeti.Examples.Dynamics.Billiard.UnitSquare.Basic
 import TauCeti.Topology.Closure
+import TauCeti.Analysis.Complex.Rectangle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A square billiard table with a square hole

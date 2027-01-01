@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Basic
-public import TauCeti.Analysis.Holder.Interpolation
+import TauCeti.Analysis.Holder.Interpolation
 public import TauCeti.Analysis.Holder.Normed
 public import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Parabolic Hölder seminorms on time slabs

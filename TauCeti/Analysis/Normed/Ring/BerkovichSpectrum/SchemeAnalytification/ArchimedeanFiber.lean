@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.LocalAtTarget
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The archimedean fibre of the Berkovich analytification of a scheme over `ℤ`

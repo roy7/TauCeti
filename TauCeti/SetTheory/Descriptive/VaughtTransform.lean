@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.Polish.BooleanSubalgebra
-public import TauCeti.Topology.Baire.MontgomeryNovikov
+import TauCeti.MeasureTheory.Constructions.Polish.BooleanSubalgebra
+import TauCeti.Topology.Baire.MontgomeryNovikov
 public import Mathlib.GroupTheory.GroupAction.Blocks
 public import Mathlib.MeasureTheory.Group.Arithmetic
 public import Mathlib.Topology.Algebra.Monoid.Defs
+import TauCeti.Topology.Baire.Lemmas
+public import Mathlib.Topology.Baire.BaireMeasurable
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.Order.BooleanSubalgebra
 
 /-!
 # Vaught transforms

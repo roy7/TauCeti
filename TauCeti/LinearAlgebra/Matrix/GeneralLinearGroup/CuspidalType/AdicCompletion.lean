@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.AdicCompletion
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CuspidalType.Congruence
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CuspidalType.Congruence
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ValuationSubring
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CuspidalType.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Cuspidal types over completed rings of integers

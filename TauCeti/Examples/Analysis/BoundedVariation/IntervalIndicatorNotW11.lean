@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.BoundedVariation.W1p
 import TauCeti.Analysis.BoundedVariation.OneDimensional.Interval
 import TauCeti.Analysis.BoundedVariation.Real
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The indicator of an interval is in `BV(ℝ)` but not in `W^{1,1}(ℝ)`

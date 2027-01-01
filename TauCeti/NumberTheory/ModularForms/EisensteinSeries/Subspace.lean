@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Normalized
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Eisenstein subspaces with fixed nebentypus

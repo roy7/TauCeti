@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Count
+import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Count
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Algebra.Module.Rat
 
 /-!
 # Quadratic subfields of `ℚ(√p₁, …, √pₙ)`

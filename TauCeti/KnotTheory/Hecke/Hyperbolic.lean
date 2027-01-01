@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Hyperbolic.Basic
-public import TauCeti.KnotTheory.Hecke.Homfly
+import TauCeti.KnotTheory.Hecke.Homfly
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.KnotTheory.Homfly.Reduced
+public import TauCeti.KnotTheory.Hecke.Trace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Hyperbolic specialization of the Hecke Markov braid invariant

@@ -11,13 +11,20 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
-public import TauCeti.Algebra.Group.Prod
+import TauCeti.Algebra.Group.Prod
 import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.DegreeSplitting
+import TauCeti.AlgebraicGeometry.WeilDivisor.AbelJacobi.DegreeSplitting
 public import TauCeti.AlgebraicGeometry.WeilDivisor.PicZeroQuotient
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
 public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Congr
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The degree homomorphism on the Picard group, and `Pic⁰` of a curve

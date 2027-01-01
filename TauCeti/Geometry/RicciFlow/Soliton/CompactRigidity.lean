@@ -5,12 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Soliton.EinsteinRigidity
+import TauCeti.Geometry.RicciFlow.Soliton.EinsteinRigidity
 import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Ricci.Contact
 import TauCeti.Geometry.RicciFlow.Soliton.RicciCurvature
 import TauCeti.Geometry.RicciFlow.Soliton.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Pinching
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.RicciBounds
+public import TauCeti.Geometry.RicciFlow.Soliton.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 
 /-!
 # Compact three-dimensional gradient Ricci solitons

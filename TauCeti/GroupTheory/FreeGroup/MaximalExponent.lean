@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+public import Mathlib.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Bounds on root exponents in a free group

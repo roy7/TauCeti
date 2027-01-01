@@ -16,6 +16,8 @@ import TauCeti.Analysis.Sobolev.W1p.Localization
 import TauCeti.Analysis.Sobolev.W1p.Shear
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flattening weak solutions and `Lᵖ` gradient bounds by a graph shear

@@ -9,11 +9,12 @@ public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Algebra.Polynomial.Taylor
 public import Mathlib.Topology.Instances.ENat
-public import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.Henselian.Basic
 public import TauCeti.RingTheory.Polynomial.NewtonStep
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.Algebra.Polynomial.FieldDivision
 import TauCeti.RingTheory.Henselian.Newton
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Hensel's lemma with an estimate over a discrete valuation ring

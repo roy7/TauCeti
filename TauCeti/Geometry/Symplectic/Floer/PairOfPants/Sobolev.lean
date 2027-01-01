@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Real.Sqrt
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Sobolev space `W^{1,2}` of the pair of pants

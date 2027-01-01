@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Basic
 public import TauCeti.Data.Fin.Crossing
 import TauCeti.Order.Fin.Induction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Forgetting intermediate bundles of a chain of modifications

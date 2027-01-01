@@ -8,13 +8,16 @@ module
 public import Mathlib.LinearAlgebra.CrossProduct
 public import TauCeti.RingTheory.MvPolynomial.FlatnessVector
 public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
-public import TauCeti.RingTheory.MvPolynomial.SecondFundamentalForm
+import TauCeti.RingTheory.MvPolynomial.SecondFundamentalForm
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.CrossProduct
 import TauCeti.LinearAlgebra.Matrix.CrossProduct
 import TauCeti.LinearAlgebra.Matrix.Determinant.RankOne
 import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
 import TauCeti.RingTheory.MvPolynomial.ZeroLocus
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Asymptotic forms of a polynomial in three variables

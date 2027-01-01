@@ -10,7 +10,7 @@ public import Mathlib.RepresentationTheory.Stabilizer
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Geometry.Lie.Subgroup.OneParameter
 public import TauCeti.RepresentationTheory.InvariantForm
 
@@ -23,6 +23,7 @@ import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Geometry.Lie.Subgroup.Commutative
 
 /-!
 # The coadjoint stabilizer and its Lie algebra

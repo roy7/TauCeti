@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Loop
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Pairing
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.Loop
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Pairing
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.CircleProduct
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.RectangularLattice.FundamentalClass
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.SurfaceIntegral
+import TauCeti.Geometry.Manifold.Instances.AddCircle.RectangularLattice.FundamentalClass
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.SurfaceIntegral
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.Geometry.Manifold.SmoothApprox.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hermitian lines on `(ℝ / pℤ) × Y` whose curvature has no circle component

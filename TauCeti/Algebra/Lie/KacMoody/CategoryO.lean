@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Integrable
+import TauCeti.Algebra.Lie.Submodule.Atom
 
 /-!
 # Kac's category O

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-public import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
+import TauCeti.Analysis.Normed.Operator.Splitting.RangeComplement
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
 
 /-!
 # Smoothly varying left and right inverses

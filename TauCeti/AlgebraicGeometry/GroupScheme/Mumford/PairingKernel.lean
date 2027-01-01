@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.Morphisms.Epi
 import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.AlgebraicGeometry.RationalPoint.Finite.Affine
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Slice
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finiteness of `K(L)` for an ample line bundle over a field

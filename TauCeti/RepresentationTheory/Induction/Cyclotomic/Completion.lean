@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.Completion
-public import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
+import TauCeti.NumberTheory.Cyclotomic.Completion
+import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
+public import TauCeti.RingTheory.Cyclotomic.ComplexField
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.RepresentationTheory.BaseChange
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The completion of a cyclotomic field splits every group of exponent dividing `e`

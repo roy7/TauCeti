@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
-public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
+import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Basic
-public import TauCeti.Analysis.InnerProductSpace.Polar.Isometry
+import TauCeti.Analysis.InnerProductSpace.Polar.Isometry
 public import TauCeti.Geometry.Symplectic.CompatibleMetric
 public import TauCeti.Geometry.Symplectic.SymplecticTransport
-public import TauCeti.RepresentationTheory.Compact.UnitaryModel
+import TauCeti.RepresentationTheory.Compact.UnitaryModel
 
 import TauCeti.Geometry.Symplectic.ExistsCompatible
+public import TauCeti.Analysis.InnerProductSpace.Polar.Finite
+import TauCeti.Geometry.Symplectic.Finrank
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Polar normalization and invariant compatible complex structures

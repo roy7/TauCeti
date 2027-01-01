@@ -5,11 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.IrwinHall.Support
-public import TauCeti.Probability.Cdf
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.PositivePart
-public import TauCeti.Algebra.Group.ForwardDiff.Basic
+import TauCeti.Probability.Distributions.IrwinHall.Support
+import TauCeti.Probability.Cdf
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.PositivePart
+import TauCeti.Algebra.Group.ForwardDiff.Basic
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.IrwinHall.Basic
 
 /-!
 # Cumulative distribution functions of Irwin–Hall laws

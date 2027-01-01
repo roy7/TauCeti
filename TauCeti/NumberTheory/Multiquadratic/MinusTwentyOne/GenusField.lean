@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.Multiquadratic.GenusField
 public import TauCeti.NumberTheory.Multiquadratic.MinusTwentyOne.Basic
 public import TauCeti.NumberTheory.Multiquadratic.MinusTwentyOne.Examples
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Square
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The genus field of `ℚ(√-21)`

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Completion
-public import TauCeti.Algebra.Lie.Current.BaseChange.Derivation
+import TauCeti.Algebra.Lie.Current.BaseChange.Derivation
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.VectorField
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Conjugating vector fields by loops with coefficients

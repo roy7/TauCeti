@@ -5,17 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.FixingSubgroupModel
+import TauCeti.FieldTheory.Galois.FixingSubgroupModel
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.GeometricArtinMap
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Decomposition
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
 import TauCeti.Algebra.Group.Pow
 import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Continuous
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Frobenius
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.ResidueField
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Algebra.CharP.LocalRing
 
 /-!
 # The local Artin map at a place of an algebraic closure

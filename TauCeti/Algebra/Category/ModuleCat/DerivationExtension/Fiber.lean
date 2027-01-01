@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Derivation
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Character
+import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Derivation
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Character
 public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Linear
+public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Basic
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 
 /-!
 # Derivation extensions on the fiber of a parameter module

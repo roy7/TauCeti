@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Cyclic
+import TauCeti.FieldTheory.GaloisCohomology.Cyclic
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Brauer.LocalizationKernel
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.RepNorm
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.LocalNorm
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.RepNorm
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.LocalNorm
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SecondInequality
+public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisDescent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The cyclic Hasse norm theorem

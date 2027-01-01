@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.Pontryagin.Basic
+import TauCeti.RepresentationTheory.Continuous.Pontryagin.Basic
+public import TauCeti.RepresentationTheory.Continuous.Integrated.Basic
+public import Mathlib.Topology.Algebra.PontryaginDual
+public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import Mathlib.Analysis.Normed.Algebra.Spectrum
+public import Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Continuity of the integrated-character parameter

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
 public import TauCeti.Topology.GTopology.ContinuousMap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Morphisms of classical affinoid sites

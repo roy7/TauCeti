@@ -13,6 +13,8 @@ import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Signed
 import TauCeti.Topology.ContinuousMap.CompactlySupported
+import TauCeti.Analysis.Distribution.TestFunction.Basic
+public import Mathlib.Algebra.Order.Module.PositiveLinearMap
 
 /-!
 # Distributions of order zero and positive distributions are Radon measures

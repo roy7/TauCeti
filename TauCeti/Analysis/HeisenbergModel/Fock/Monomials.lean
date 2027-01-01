@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Bargmann
+import TauCeti.Analysis.HeisenbergModel.Fock.Bargmann
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.Topology.Algebra.MvPolynomial
 import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecialFunctions.Gaussian.EntireDensity
+public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The monomials in the Gaussian `L²` space of entire functions

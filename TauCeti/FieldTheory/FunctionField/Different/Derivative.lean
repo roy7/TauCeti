@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Complementary
-public import TauCeti.RingTheory.DedekindDomain.Different.Derivative
-public import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
+import TauCeti.FieldTheory.FunctionField.Different.Complementary
+import TauCeti.RingTheory.DedekindDomain.Different.Derivative
+import TauCeti.RingTheory.DedekindDomain.Different.Monogenic
 import TauCeti.FieldTheory.FunctionField.Different.Localization
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.Separable.SimpleRoot
+public import TauCeti.FieldTheory.FunctionField.Different.Basic
+import Mathlib.RingTheory.Valuation.LocalSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different exponent and derivatives of generating equations

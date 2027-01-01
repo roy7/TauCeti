@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
-public import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.HornCriterion
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
 import TauCeti.AlgebraicTopology.Quasicategory.TerminalVertex
 import TauCeti.AlgebraicTopology.SimplicialSet.Op.Faces
 import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration.Fiber
+public import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.Coslice
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+public import TauCeti.AlgebraicTopology.Quasicategory.Core
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # Equivalences are the edges Cartesian over a point

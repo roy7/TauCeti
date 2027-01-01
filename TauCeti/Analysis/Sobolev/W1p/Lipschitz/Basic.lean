@@ -11,6 +11,8 @@ import TauCeti.Analysis.Convex.Lipschitz
 import TauCeti.Analysis.Sobolev.Leibniz
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Analysis.Calculus.Rademacher
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev functions with a Lipschitz representative

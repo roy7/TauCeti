@@ -8,8 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Adjugate
 public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
 public import TauCeti.RingTheory.MvPolynomial.Finrank
-public import TauCeti.RingTheory.MvPolynomial.Trace
+import TauCeti.RingTheory.MvPolynomial.Trace
 import Mathlib.Algebra.MvPolynomial.Funext
+public import Mathlib.RingTheory.Polynomial.Dickson
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The action of integral matrices on binary forms

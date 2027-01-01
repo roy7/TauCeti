@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+public import Mathlib.Analysis.Normed.Group.BallSphere
+public import Mathlib.Topology.ContinuousMap.Algebra
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Maps into an even-dimensional sphere homotopic to their antipode

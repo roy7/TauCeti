@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Presentation.Serre
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootBivectors
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Serre relations for the type-D spin bivectors

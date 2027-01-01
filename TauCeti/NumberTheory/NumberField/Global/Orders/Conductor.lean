@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Basic
 public import TauCeti.RingTheory.Conductor
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The conductor of a number-field order

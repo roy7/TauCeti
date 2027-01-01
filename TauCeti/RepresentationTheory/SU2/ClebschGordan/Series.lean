@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Intertwining
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Intertwining
 public import TauCeti.RepresentationTheory.SU2.ClebschGordan.ThreeJ.Basic
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.BigOperators.Finset.SumComm
 import TauCeti.Analysis.SpecialFunctions.Jacobi.Legendre
 import TauCeti.Analysis.SpecialFunctions.Legendre.Orthogonality
 import TauCeti.RepresentationTheory.SU2.MatrixElement.Orthogonality
+public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
+public import TauCeti.RepresentationTheory.SU2.Borel
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Orthogonality
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # The Clebsch–Gordan series

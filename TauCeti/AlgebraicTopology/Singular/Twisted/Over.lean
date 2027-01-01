@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
 import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+public import Mathlib.Topology.Homotopy.TopCat.Basic
 
 /-!
 # Twisted chains of spaces over a space

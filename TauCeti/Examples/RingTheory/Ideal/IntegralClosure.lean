@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 public import TauCeti.RingTheory.Ideal.Reduction
-public import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.RingTheory.Ideal.IntegralClosure.PowersOfGenerators
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.MvPolynomial.Ideal.AssociatedGraded
 import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.SquaresOfVariables
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
 import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
 
 /-!
 # The integral closure of `(x², y²)`

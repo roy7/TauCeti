@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Topology.Homotopy.Covering
+import TauCeti.Topology.Homotopy.Covering
 
 import Mathlib.Data.Finite.Perm
 import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import Mathlib.Topology.Homotopy.Lifting
 
 /-!
 # The subgroup a cover recovers from a chosen lift of the basepoint

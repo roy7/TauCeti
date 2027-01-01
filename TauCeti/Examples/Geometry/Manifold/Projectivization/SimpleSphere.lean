@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.SimpleSphere
-public import TauCeti.Geometry.Manifold.Projectivization.HolomorphicSphere
+import TauCeti.Geometry.Manifold.Projectivization.HolomorphicSphere
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: simple and multiply covered spheres in the projective plane

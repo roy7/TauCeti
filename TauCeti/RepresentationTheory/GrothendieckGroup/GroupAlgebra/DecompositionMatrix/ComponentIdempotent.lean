@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Idempotent
+import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Idempotent
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMatrix.Osima
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters
 import TauCeti.Algebra.CharP.LocalRing
@@ -18,6 +18,8 @@ import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Decomposition
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RingTheory.Idempotents.Combination
 import TauCeti.RingTheory.RootsOfUnity.LocalRing
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Blocks and integral idempotents of the Brauer graph

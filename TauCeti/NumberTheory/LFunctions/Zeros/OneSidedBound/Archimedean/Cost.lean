@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamificationBudget
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Budget
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Row.Sizes
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale.Admissible
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The level-corrected cost of the rows of a theta-lift chain

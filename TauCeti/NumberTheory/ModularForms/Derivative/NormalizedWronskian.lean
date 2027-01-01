@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.Derivative
-public import TauCeti.Analysis.Analytic.Wronskian
+import TauCeti.Analysis.Analytic.Wronskian
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Analysis.Complex.CauchyIntegral
+public import TauCeti.Analysis.Calculus.IteratedDeriv.Wronskian
 
 /-!
 # The Wronskian criterion for the normalized derivative on the upper half-plane

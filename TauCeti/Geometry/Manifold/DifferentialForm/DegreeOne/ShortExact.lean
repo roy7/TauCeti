@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.ModPresheaf
-public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+import TauCeti.Topology.Sheaves.Cech.LongExactSequence
 public import Mathlib.CategoryTheory.Sites.LocallySurjective
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import Mathlib.CategoryTheory.Sites.Abelian
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The short exact sequence `0 → Λ → P/0 → P/Λ → 0`

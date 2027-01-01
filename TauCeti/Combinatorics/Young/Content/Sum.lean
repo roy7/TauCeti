@@ -9,6 +9,11 @@ public import TauCeti.Combinatorics.Young.Partitions.JackContentSum
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.NoncommRing
 import TauCeti.Data.Nat.Choose.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Algebra.Module.Defs
 
 /-!
 # Upper bounds for the content sum of a Young diagram

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+public import TauCeti.RingTheory.RootsOfUnity.PPower
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Roots of unity of `ℚ_p` for an odd prime `p`

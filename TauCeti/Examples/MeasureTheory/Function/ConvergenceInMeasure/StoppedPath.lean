@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
-public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.StoppedPath
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.StoppedPath
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
+public import TauCeti.Topology.ContinuousMap.Stopped
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 
 /-!
 # Example: convergence of stopped paths does not imply convergence of the paths

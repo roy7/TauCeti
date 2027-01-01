@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Flat.Reduced
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Descent
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Properties of schemes local in the smooth topology

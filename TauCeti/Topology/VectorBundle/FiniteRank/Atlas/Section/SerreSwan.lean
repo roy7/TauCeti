@@ -13,6 +13,8 @@ import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 import TauCeti.CategoryTheory.ObjectProperty.Retract
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.IdempotentComplete
+import Mathlib.Analysis.Complex.Order
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Swan's theorem for real and complex vector bundles

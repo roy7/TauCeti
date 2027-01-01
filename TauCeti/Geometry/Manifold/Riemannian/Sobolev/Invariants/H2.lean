@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Spectrum
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Invariants
+import TauCeti.Analysis.Pseudodifferential.Manifold.Spectrum
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H2
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Invariants
+import TauCeti.RepresentationTheory.Continuous.Unitary.Reducing
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Reducing
+public import TauCeti.RepresentationTheory.Continuous.LpKoopman
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+public import TauCeti.RepresentationTheory.Continuous.Invariants
 
 /-!
 # Group actions by isometries and the `H²` realization of the Laplacian

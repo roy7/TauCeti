@@ -7,10 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ulift
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.Hom
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Tensor
+import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Tensor
 public import TauCeti.LinearAlgebra.Dual.Opposite.Actions
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Bimod.SingleObj.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The tensor–Hom adjunction for bimodules over rings

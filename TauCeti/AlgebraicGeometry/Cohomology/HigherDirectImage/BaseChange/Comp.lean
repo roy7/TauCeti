@@ -5,8 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Restrict
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Restrict
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composition of base change maps for higher direct images

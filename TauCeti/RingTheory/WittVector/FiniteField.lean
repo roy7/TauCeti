@@ -25,6 +25,10 @@ import TauCeti.RingTheory.WittVector.HomEquiv
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
 import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.WittVector.PadicConstants
+import Mathlib.Algebra.Algebra.ZMod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Witt vectors of a finite field

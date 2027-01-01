@@ -9,6 +9,8 @@ public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
 public import TauCeti.Probability.PopulationSampling.Finite
 import TauCeti.Probability.PopulationSampling.Reindex
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonMaclaurin
+import TauCeti.Probability.Distributions.Uniform.Permutation
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Product moments of sampling without replacement

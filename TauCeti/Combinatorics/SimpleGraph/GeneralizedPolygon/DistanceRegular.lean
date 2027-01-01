@@ -10,6 +10,10 @@ public import TauCeti.Combinatorics.SimpleGraph.GeneralizedPolygon.Order
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.StronglyRegular
 import TauCeti.Combinatorics.SimpleGraph.Girth
 import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Point graphs of generalized polygons are distance-regular

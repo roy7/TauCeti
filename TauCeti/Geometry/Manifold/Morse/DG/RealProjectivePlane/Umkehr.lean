@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Twisted
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Twisted
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The shriek map of a point on the real projective plane

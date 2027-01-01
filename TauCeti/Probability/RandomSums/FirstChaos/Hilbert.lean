@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
-public import TauCeti.MeasureTheory.Function.L2Space.ElementaryTensor
+import TauCeti.MeasureTheory.Function.L2Space.ElementaryTensor
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.FirstChaos.Equiv
+import TauCeti.Probability.RandomSums.FirstChaos.Equiv
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.RandomSums.MomentBound.Complex
 import TauCeti.Probability.RandomSums.MomentBound.Real
+public import TauCeti.Probability.RandomSums.FirstChaos.Basic
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import TauCeti.MeasureTheory.Function.Lp.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Square-summable coefficients in the first chaos

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.TurnRow
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.TurnRow
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Terminal-side overlap promotion for the grid commutation map

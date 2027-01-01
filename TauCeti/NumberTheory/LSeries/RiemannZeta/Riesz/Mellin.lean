@@ -7,9 +7,10 @@ module
 
 public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
-public import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
 
 /-!
 # Mellin expression for the Riemann zeta Riesz remainder

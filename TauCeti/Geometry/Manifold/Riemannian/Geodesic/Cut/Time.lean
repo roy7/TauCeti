@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Domain
-public import TauCeti.MeasureTheory.MeasurableSpace.RayCutTime
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Domain
+import TauCeti.MeasureTheory.MeasurableSpace.RayCutTime
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Basic
+public import TauCeti.Topology.MetricSpace.RayCutTime
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Escape
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Trajectory
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Cut times of geodesics

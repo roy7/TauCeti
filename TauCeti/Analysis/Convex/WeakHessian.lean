@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 public import TauCeti.Analysis.BoundedVariation.TotalVariation
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 import TauCeti.Analysis.Calculus.Rademacher
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Convex.Strong
 import TauCeti.Analysis.Distribution.TestFunction.Integral
 import TauCeti.Analysis.Sobolev.DifferenceQuotient
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The distributional Hessian of a convex function

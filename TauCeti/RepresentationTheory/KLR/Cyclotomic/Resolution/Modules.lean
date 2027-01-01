@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
 public import Mathlib.LinearAlgebra.Quotient.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Partial cyclotomic quotients on a block of strands

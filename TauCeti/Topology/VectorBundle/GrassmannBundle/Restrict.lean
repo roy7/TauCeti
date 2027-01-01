@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.GrassmannBundle.Map
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.GrassmannBundle.Map
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.VectorBundle.Coordinates
+public import TauCeti.Topology.VectorBundle.GrassmannBundle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Grassmann bundle over a subset of the base

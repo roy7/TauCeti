@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Content
+import TauCeti.RingTheory.FittingIdeal.Content
 
 import Mathlib.LinearAlgebra.TensorProduct.Projective
 import TauCeti.Algebra.TensorProduct.MapLinear
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # Closed conditions on a projective base change

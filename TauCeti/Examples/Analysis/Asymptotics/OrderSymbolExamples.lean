@@ -10,6 +10,7 @@ import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.TwoMulIntMulPi
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Examples of the order symbols (DLMF 2.1.4–2.1.9)

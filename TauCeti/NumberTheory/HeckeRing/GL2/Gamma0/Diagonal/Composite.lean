@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Factorization.PrimePowerProd.DivisorTable
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.ScalarMul
+import TauCeti.Data.Nat.Factorization.PrimePowerProd.DivisorTable
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.ScalarMul
 -- The Atkin–Lehner anti-involution and the commutativity it buys are used only inside proofs,
 -- so private: pointwise in `heckeTCompositeGamma0_mul_of_coprime`, and as the structure
 -- `commRingHeckeRingGamma0` in `heckeTScalarCompositeGamma0_eq_heckeTScalarGamma0` and
 -- `heckeTCompositeGamma0_mul_eq_sum_divisors_gcd`.
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
+public import TauCeti.Data.Nat.Factorization.PrimePowerProd.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.PrimePower
+import TauCeti.Data.Nat.Factorization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The composite diagonal element of the `Γ₀(N)` Hecke ring

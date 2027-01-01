@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Rigidified
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Poincare
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Representable.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree-zero rigidified Poincaré bundle

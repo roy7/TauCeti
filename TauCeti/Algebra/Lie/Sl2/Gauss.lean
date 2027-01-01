@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.SquareZero
+import TauCeti.Algebra.Lie.Sl2.SquareZero
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Module.Defs
+public import Mathlib.Algebra.Group.Units.Defs
 
 /-!
 # Gauss factorization for square-zero root pairs

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.Ergodic.Conservative
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
-public import TauCeti.Dynamics.Billiard.GeneratingFunction
+import TauCeti.Dynamics.Billiard.GeneratingFunction
 public import TauCeti.Dynamics.Billiard.Inverse
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.InnerProductSpace.Calculus
@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Measure.Subtype
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Order.OrderClosed
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map preserves area, and Poincaré recurrence for billiards

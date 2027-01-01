@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.MetricSpace.Sequences
 public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
-public import TauCeti.Topology.Instances.ENNReal
+import TauCeti.Topology.Instances.ENNReal
 
 /-!
 # Stability of Fréchet barycenters under Wasserstein convergence

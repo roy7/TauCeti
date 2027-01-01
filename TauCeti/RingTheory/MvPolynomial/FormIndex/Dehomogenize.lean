@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Block.Dehomogenize
 public import TauCeti.RingTheory.MvPolynomial.FormIndex.Basic
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Basic.ENNReal.Inv
 
 /-!
 # Dehomogenization of two-coordinate blocks and the weighted index

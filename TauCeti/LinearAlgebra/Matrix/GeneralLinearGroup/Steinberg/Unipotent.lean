@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.RowColumn
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.RowColumn
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Transvection
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ColumnRowFixing
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Basic
+import TauCeti.Data.Matrix.Basis
 
 /-!
 # The upper unipotent subgroup of the Steinberg group

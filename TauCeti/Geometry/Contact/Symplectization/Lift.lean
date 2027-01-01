@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Contact.Symplectization.Basic
 import Mathlib.Geometry.Manifold.Algebra.Structures
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.ContMDiff.Log
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Diffeomorphic lifts to symplectizations

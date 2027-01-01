@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.Orientation
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionMap
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Diffeomorph
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pulling Sobolev sections and one-forms back along a diffeomorphism

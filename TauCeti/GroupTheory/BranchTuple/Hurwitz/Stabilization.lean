@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Gluing
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 import TauCeti.Algebra.MonoidAlgebra.Basis
+public import Mathlib.RepresentationTheory.Rep.Res
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The stabilization operators on the fibres of Hurwitz spaces

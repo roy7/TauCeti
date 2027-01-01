@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Amplitude.LeftSymbol
+import TauCeti.Analysis.Pseudodifferential.Amplitude.LeftSymbol
 public import TauCeti.Analysis.Pseudodifferential.Kernel
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.Analysis.Fourier.FourierCharDeriv
+import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Integral operators with smooth compactly supported kernels

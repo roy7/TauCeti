@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Facet
+import TauCeti.Analysis.Convex.Polyhedron.Facet
 import TauCeti.Analysis.Convex.Exposed
 import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.Analysis.Convex.Polyhedron.Face
+import TauCeti.Analysis.Convex.ZeroLocus
+public import Mathlib.Analysis.Convex.Exposed
+public import TauCeti.Analysis.Convex.Polyhedron.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Exposed facets at a polyhedral ridge

@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Coinvariants
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coinvariants
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
+import TauCeti.RepresentationTheory.Coinvariants
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Zeroth homology with sign coefficients

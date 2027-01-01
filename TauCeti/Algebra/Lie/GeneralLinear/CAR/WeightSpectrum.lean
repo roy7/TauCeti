@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.CAR.HighestWeight
+import TauCeti.Algebra.Lie.GeneralLinear.CAR.HighestWeight
 import TauCeti.Algebra.Lie.GeneralLinear.CAR.Occupation
 import TauCeti.Data.Fin.Basic
 import TauCeti.RingTheory.Idempotents.Eigenvalue
+public import TauCeti.Algebra.Lie.GeneralLinear.Fock
+public import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
 
 /-!
 # The coordinate spectrum of CAR diagonal eigenvectors

@@ -7,10 +7,10 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
 import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Range
 public import TauCeti.Algebra.Module.LinearMap.CompHom
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.GlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Sections
 public import Mathlib.Topology.QuasiSeparated
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.Scheme.Basic
@@ -23,6 +23,7 @@ import TauCeti.RingTheory.Flat.IsBaseChange
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
+import TauCeti.AlgebraicGeometry.Modules.Localization
 /-!
 # Base change of quasicoherent sections
 

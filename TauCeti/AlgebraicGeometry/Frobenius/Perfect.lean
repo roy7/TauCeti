@@ -9,8 +9,10 @@ public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 public import Mathlib.AlgebraicGeometry.Properties
 public import Mathlib.FieldTheory.PerfectClosure
-public import TauCeti.AlgebraicGeometry.Frobenius.Etale
+import TauCeti.AlgebraicGeometry.Frobenius.Etale
 public import TauCeti.AlgebraicGeometry.Frobenius.Iterate
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Perfect schemes

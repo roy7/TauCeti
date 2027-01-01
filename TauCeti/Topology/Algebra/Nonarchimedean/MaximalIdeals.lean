@@ -7,7 +7,11 @@ module
 
 public import Mathlib.RingTheory.Ideal.Maximal
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
+public import Mathlib.Topology.UniformSpace.Cauchy
 
 /-!
 # Maximal ideals of complete linearly topologized rings

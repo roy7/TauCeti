@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Category.Antilinear
-public import TauCeti.Analysis.InnerProductSpace.Category.Dimension
+import TauCeti.Analysis.InnerProductSpace.Category.Dimension
 public import TauCeti.Analysis.InnerProductSpace.Dual.InnerProduct
 import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.Normed.Operator.LinearIsometry
+public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
+import TauCeti.Analysis.CStarAlgebra.Category.Standard
 
 /-!
 # Standard duality of finite-dimensional Hilbert spaces

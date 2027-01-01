@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Truncation
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Basic
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The chains on the loops of a sphere, and the stupid truncation

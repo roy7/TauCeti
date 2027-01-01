@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.Real.Sqrt
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.JucysMurphy
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.SchurElement
 import TauCeti.Combinatorics.Young.StandardTableau.Separation
 public import TauCeti.Combinatorics.Young.StandardTableau.Order
 import Mathlib.Algebra.BigOperators.Group.List.Lemmas
 import Mathlib.Algebra.BigOperators.Pi
+import TauCeti.Algebra.TypeAHeckeAlgebra.Regular.Matrix
 
 /-!
 # Continuous tableau projectors on the regular Hecke carrier

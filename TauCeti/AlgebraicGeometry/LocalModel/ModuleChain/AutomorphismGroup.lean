@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.EndOrder
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.MapAlgHom
-public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.StandardHom
+import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.StandardHom
+public import TauCeti.RingTheory.IntegralOrder.Uniformizer
+public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The automorphism group scheme of the standard chain

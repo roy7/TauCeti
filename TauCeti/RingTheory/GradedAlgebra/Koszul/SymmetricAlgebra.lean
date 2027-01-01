@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.IntegerGrading
 public import TauCeti.RingTheory.KoszulComplex.LinearResolution
 public import TauCeti.RingTheory.GradedAlgebra.Koszul.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.RegularSequence
+import TauCeti.LinearAlgebra.SymmetricAlgebra.RegularSequence
 
 /-!
 # A linear resolution of the symmetric algebra's right augmentation

@@ -15,6 +15,9 @@ import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 import TauCeti.Analysis.MeanInequalities
 import TauCeti.Analysis.Normed.Operator.Completion
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Hilbert–Schmidt energy and the Hilbert–Schmidt norm

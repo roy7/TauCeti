@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.LevelThreeLine
-public import TauCeti.GroupTheory.TriangleGroup.Polyhedral
+import TauCeti.GroupTheory.TriangleGroup.Polyhedral
 import TauCeti.RingTheory.Invariant.PowerBasis
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The tetrahedral action on the level-three line

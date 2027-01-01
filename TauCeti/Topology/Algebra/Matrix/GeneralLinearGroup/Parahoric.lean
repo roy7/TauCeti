@@ -10,6 +10,9 @@ public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.ValuationSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Topology of parahoric subgroups of `GL_m`

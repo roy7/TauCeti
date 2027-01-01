@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.VectorMeasure.IntegrationByParts
+import TauCeti.MeasureTheory.VectorMeasure.IntegrationByParts
 public import Mathlib.MeasureTheory.VectorMeasure.BoundedVariation
 public import TauCeti.Analysis.BoundedVariation.TotalVariation
 import Mathlib.Analysis.BoundedVariation
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
 
 /-!
 # Classical bounded variation and the distributional derivative

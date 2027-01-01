@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Gram.Projection
+import TauCeti.Analysis.InnerProductSpace.Gram.Projection
 public import TauCeti.MeasureTheory.Function.L2Space.MeanZero
 import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 import TauCeti.Analysis.InnerProductSpace.RangeProjection
 import TauCeti.MeasureTheory.Function.L2Space.MeasurePreserving
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hilbert geometry of score spaces

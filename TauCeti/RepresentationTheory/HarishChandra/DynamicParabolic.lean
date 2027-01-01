@@ -12,6 +12,10 @@ import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.CharP
 import TauCeti.Algebra.WithConv
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.RingTheory.FiniteType.AlgHom
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Harish-Chandra functors of a dynamic parabolic over a finite ring

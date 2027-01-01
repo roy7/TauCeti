@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Unimodular
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Unimodular
 import TauCeti.MeasureTheory.Measure.Haar.ContinuousMulEquiv
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # The archimedean and the finite points of the adelic Bessel group

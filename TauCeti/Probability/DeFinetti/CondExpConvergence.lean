@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.CondExp
+import TauCeti.Probability.Exchangeability.CondExp
+public import TauCeti.Probability.Process.Tail.Basic
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 /-!
 # Indicator form of the conditional law of a contractable coordinate

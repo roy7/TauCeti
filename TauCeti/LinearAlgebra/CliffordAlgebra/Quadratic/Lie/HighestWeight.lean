@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.RootWeights
+import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.RootWeights
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.LinearAlgebra.CliffordAlgebra.Annihilation
 import TauCeti.LinearAlgebra.CliffordAlgebra.PBW
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.LeftRegular
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The highest weight vector of weight `ρ` in Kostant's module

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.DirectSum.RestrictScalars
 public import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
-public import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.Quotient
 public import TauCeti.Algebra.Lie.RestrictScalars
 public import TauCeti.Algebra.PositiveDegrees.RestrictScalars
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restriction of scalars for graded Lie algebras

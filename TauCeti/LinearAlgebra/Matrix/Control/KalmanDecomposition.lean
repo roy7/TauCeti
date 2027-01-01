@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.Feedback
+import TauCeti.LinearAlgebra.Matrix.Control.Feedback
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Matrix.Basis
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+public import TauCeti.LinearAlgebra.Matrix.Control.Reachable
 
 /-!
 # The Kalman controllability decomposition

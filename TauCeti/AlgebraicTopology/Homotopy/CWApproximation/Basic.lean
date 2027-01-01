@@ -8,8 +8,13 @@ module
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import TauCeti.AlgebraicTopology.Homotopy.CWApproximation.Relative
 public import TauCeti.Topology.CWComplex.Abstract.Classical
-public import TauCeti.Topology.CWComplex.Abstract.OpenCell
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.CWComplex.Abstract.OpenCell
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # CW approximation of path-connected spaces and of pairs

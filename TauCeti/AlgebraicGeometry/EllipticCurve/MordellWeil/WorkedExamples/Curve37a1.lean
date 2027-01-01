@@ -12,6 +12,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples
 -- in the maximal ideal of the valuation ring at a prime.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralReduction
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Worked example: the curve 37.a1 has positive rank

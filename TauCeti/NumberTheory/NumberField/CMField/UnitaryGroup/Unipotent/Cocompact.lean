@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.RationalParabolic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.IsotropicSplitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.IsotropicSplitting
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Covering
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Instances.Matrix
 
 /-!
 # The rational unipotent elements of a splitting are cocompact

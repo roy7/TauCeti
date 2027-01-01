@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CoordinateAction.Basic
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.Trivial
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The action of formal coordinate changes on loops

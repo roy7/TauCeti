@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Counting.Rectangle
+import TauCeti.Analysis.Meromorphic.Counting.Rectangle
 public import TauCeti.NumberTheory.LFunctions.Data.Basic
+public import TauCeti.Analysis.Meromorphic.Counting.Basic
 
 /-!
 # Height-counting functions of completed L-functions

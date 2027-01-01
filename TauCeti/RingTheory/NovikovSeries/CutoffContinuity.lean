@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Topology
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Topology
 public import TauCeti.RingTheory.NovikovSeries.PeriodKernel
+import TauCeti.RingTheory.NovikovSeries.Field
+public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
 
 /-!
 # Cutoff continuity of torsion in the Novikov field components

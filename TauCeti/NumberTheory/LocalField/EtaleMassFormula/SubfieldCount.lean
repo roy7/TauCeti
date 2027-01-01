@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Main
+import TauCeti.NumberTheory.LocalField.MassFormula.Main
 public import TauCeti.NumberTheory.LocalField.Unramified.IntermediateField
 import Mathlib.Data.Set.Card.Arithmetic
 import Mathlib.FieldTheory.Relrank
 import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.FieldTheory.IsSepClosed
 import TauCeti.NumberTheory.LocalField.Discriminant.Tower
+import TauCeti.NumberTheory.LocalField.MassFormula.Finite
+import TauCeti.NumberTheory.LocalField.Unramified.Factorization
 
 /-!
 # Subextensions of given degree and residue degree, weighted by discriminant

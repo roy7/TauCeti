@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.ChartTransition
 import TauCeti.Analysis.Sobolev.Local.Examples
 import TauCeti.Analysis.Sobolev.Local.Locality
 import TauCeti.Analysis.Sobolev.Local.SmoothCoefficients
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Localizations of Sobolev sections in arbitrary charts and trivializations

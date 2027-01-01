@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Basic
-public import TauCeti.NumberTheory.LSeries.BoundaryConvergence.DirichletEulerProduct
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Basic
+import TauCeti.NumberTheory.LSeries.BoundaryConvergence.DirichletEulerProduct
 import Mathlib.Topology.Algebra.InfiniteSum.ConditionalInt
 import TauCeti.Data.ZMod.Count
 import TauCeti.Data.ZMod.FinEquiv
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Cotangent expression for odd Dirichlet L-values

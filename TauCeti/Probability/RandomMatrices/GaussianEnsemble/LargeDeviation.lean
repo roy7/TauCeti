@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Principle
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.Principle
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 import Mathlib.Analysis.SpecialFunctions.Stirling
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Data.Nat.Factorial.SuperFactorial
 import TauCeti.Probability.Distributions.BetaGas.OneParticle
+import TauCeti.Probability.Distributions.BetaGas.Semicircle
+public import TauCeti.Probability.Distributions.BetaGas.LogarithmicEnergy
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 
 /-!
 # Large deviations of the GOE and GUE empirical spectral measures

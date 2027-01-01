@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pair-of-pants almost complex data on a manifold

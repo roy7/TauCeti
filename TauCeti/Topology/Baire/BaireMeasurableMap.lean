@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.Baire.BaireMeasurable
 public import Mathlib.Topology.Baire.CompleteMetrizable
-public import TauCeti.MeasureTheory.Constructions.Polish.Perfect
-public import TauCeti.Topology.Baire.Perfect
-public import TauCeti.Topology.MetricSpace.Polish.Pi
-public import TauCeti.Topology.Perfect
+import TauCeti.MeasureTheory.Constructions.Polish.Perfect
+import TauCeti.Topology.Baire.Perfect
+import TauCeti.Topology.MetricSpace.Polish.Pi
+import TauCeti.Topology.Perfect
+public import Mathlib.Topology.Perfect
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Baire-measurable maps are continuous on a comeagre set

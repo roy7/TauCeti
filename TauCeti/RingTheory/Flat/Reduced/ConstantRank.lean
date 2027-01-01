@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Projective.Complement
-public import TauCeti.Algebra.Module.Submodule.Finite
-public import TauCeti.LinearAlgebra.TensorProduct.Kernel
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RingTheory.Flat.Reduced.Basic
-public import TauCeti.RingTheory.Spectrum.Prime.FiberDimension
+import TauCeti.Algebra.Module.Projective.Complement
+import TauCeti.Algebra.Module.Submodule.Finite
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.RingTheory.Flat.Reduced.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FiberDimension
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import Mathlib.RingTheory.Finiteness.Prod
+public import Mathlib.RingTheory.Jacobson.Ring
 
 /-!
 # Linear maps of constant rank and intersections of direct summands

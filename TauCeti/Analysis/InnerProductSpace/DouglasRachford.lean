@@ -10,6 +10,8 @@ import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.InnerProductSpace.KrasnoselskiiMann
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
 import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
+import TauCeti.Analysis.InnerProductSpace.Minty
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # The Douglas–Rachford algorithm

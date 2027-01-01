@@ -10,6 +10,7 @@ public import TauCeti.Topology.Algebra.ContinuousZModDual
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Continuous characters and the pro-`p` Frattini subgroup

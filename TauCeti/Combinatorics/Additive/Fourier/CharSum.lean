@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
+public import Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality
 
 /-!
 # Character sums of finite subsets of a finite abelian group

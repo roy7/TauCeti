@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Grading
-public import TauCeti.Geometry.Symplectic.Floer.Cap.PairOfPants
-public import TauCeti.Geometry.Symplectic.Floer.Cap.RelativeChern.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.PairOfPants
+import TauCeti.Geometry.Symplectic.Floer.Cap.RelativeChern.Basic
 import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.Collared
 import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.RelativeChern
+public import TauCeti.Topology.VectorBundle.Complex.CylinderClutching
+import TauCeti.Geometry.Symplectic.Floer.Cap.Chern
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index invariant of capped cylinders and pairs of pants

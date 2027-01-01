@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
-public import TauCeti.Geometry.Manifold.IsManifold.Interior.Boundary
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.Geometry.Manifold.IsManifold.Interior.Boundary
 import Mathlib.Analysis.Normed.Operator.Banach
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Topological invariance of the boundary of a manifold

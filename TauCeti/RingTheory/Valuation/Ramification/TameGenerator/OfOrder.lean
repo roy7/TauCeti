@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.Algebra.Algebra.Hom
+import TauCeti.Algebra.Algebra.Hom
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 
 /-!

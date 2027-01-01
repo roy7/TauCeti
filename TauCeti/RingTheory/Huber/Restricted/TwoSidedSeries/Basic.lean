@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
-public import TauCeti.Topology.Algebra.Nonarchimedean.ZeroAtFilter
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.ZeroAtFilter
+public import Mathlib.Order.Filter.ZeroAndBoundedAtFilter
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Two-sided restricted series `A⟨X, X⁻¹⟩`

@@ -7,7 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
-public import TauCeti.LinearAlgebra.IntegralLattice.Dual.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.Dual.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import TauCeti.Algebra.AddCircle
 
 /-!
 # The level of an integral lattice

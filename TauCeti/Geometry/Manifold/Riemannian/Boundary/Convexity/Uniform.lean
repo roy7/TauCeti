@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.PrincipalCurvatures
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.PrincipalCurvatures
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Smooth
 import TauCeti.Topology.VectorBundle.Bilinear
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform convexity of a compact strictly convex boundary

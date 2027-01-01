@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.DiagonalFrame
-public import TauCeti.RingTheory.DiscreteValuationRing.ColumnReduction
+import TauCeti.NumberTheory.Padics.Complex.HodgeTate.DiagonalFrame
+import TauCeti.RingTheory.DiscreteValuationRing.ColumnReduction
 import Mathlib.Topology.Algebra.Valued.LocallyCompact
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.NumberTheory.Padics.Complex.TateTwist
 
 /-!
 # Hodge frames over a discrete valuation ring of de Rham type

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Conformal.KillingField
+import TauCeti.Analysis.Calculus.Conformal.KillingField
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 import Mathlib.Analysis.InnerProductSpace.PiL2
 

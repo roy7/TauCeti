@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.Cyclic
-public import TauCeti.LinearAlgebra.End.Centralizer.Basic
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Cyclic
+import TauCeti.LinearAlgebra.End.Centralizer.Basic
+import TauCeti.LinearAlgebra.Pi
 import TauCeti.Algebra.BigOperators.Finset.LayerCake
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Centralizer dimensions of sums of nilpotent blocks

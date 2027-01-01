@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.Coinvariant.PairingGrading
+import TauCeti.Algebra.NilHecke.Coinvariant.PairingGrading
 public import TauCeti.Algebra.NilHecke.Restriction.Duality
-public import TauCeti.Algebra.NilHecke.Restriction.GradedHead
+import TauCeti.Algebra.NilHecke.Restriction.GradedHead
+public import TauCeti.Algebra.NilHecke.Coinvariant.Dimension
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.Data.Nat.Choose.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The graded socle of parabolic nilHecke restriction

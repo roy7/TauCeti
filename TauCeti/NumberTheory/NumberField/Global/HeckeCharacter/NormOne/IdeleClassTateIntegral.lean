@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.FiniteTateIntegral
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.PrincipalUnfolding
+import TauCeti.NumberTheory.NumberField.Global.Ideles.PrincipalUnfolding
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Haar
 import TauCeti.NumberTheory.NumberField.Global.Ideles.MeasurePreserving
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tate's integral over the idele classes with the line factor

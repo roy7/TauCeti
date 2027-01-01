@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
+import TauCeti.Analysis.Sobolev.GagliardoNirenberg.L2
 public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.Data.ENNReal.Inv
 import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Embedding
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+public import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
 
 /-!
 # The embedding `H¹(E, F) → L^{2 + 4 / d}(E, F)` and the energy class

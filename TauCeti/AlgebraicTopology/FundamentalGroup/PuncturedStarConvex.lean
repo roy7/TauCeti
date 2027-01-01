@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 public import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.NotSimplyConnected
+import TauCeti.AlgebraicTopology.NotSimplyConnected
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.Topology.Homotopy.Punctured.StarConvex
 public import TauCeti.Topology.JordanCurve.Basic
@@ -16,6 +16,9 @@ import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.AlgebraicTopology.FundamentalGroup.Product
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental group of a punctured star-convex set

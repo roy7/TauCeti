@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.NumberTheory.Padics.Distribution.Amice.Mul.AddChar
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Mul.AddChar
 public import TauCeti.NumberTheory.Padics.Distribution.Residue
 import TauCeti.NumberTheory.Padics.AddChar.Basic
 import TauCeti.RingTheory.RootsOfUnity.Orthogonality
+public import TauCeti.NumberTheory.Padics.Distribution.Mul.AddChar
+import TauCeti.NumberTheory.Padics.Distribution.Amice.AddChar
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Fourier formula for restriction to residue classes

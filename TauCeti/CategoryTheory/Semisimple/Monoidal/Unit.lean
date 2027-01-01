@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Semisimple.Monoidal.Basic
+import TauCeti.CategoryTheory.Semisimple.Monoidal.Basic
 public import TauCeti.CategoryTheory.Simple.Classes
 import TauCeti.CategoryTheory.Simple.Basic
 import TauCeti.CategoryTheory.Monoidal.Scalar
+public import TauCeti.CategoryTheory.Semisimple.Basic
+public import Mathlib.CategoryTheory.Monoidal.Preadditive
 
 /-!
 # Simple constituents of a semisimple tensor unit

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.SkewAdjoint
-public import TauCeti.Logic.Equiv.Fin.Basic
+import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.SkewAdjoint
+import TauCeti.Logic.Equiv.Fin.Basic
 public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.LinearAlgebra.Matrix.Reindex
+public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism
+public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
 
 /-!
 # The odd-dimensional type-A reversal in split orthogonal coordinates

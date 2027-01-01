@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
-public import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Functoriality
+import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Functoriality
 public import TauCeti.RingTheory.MilnorK.Transfer.Tower
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.FieldTheory.GaloisCohomology.Corestriction.GaloisSymbol
 import TauCeti.FieldTheory.GaloisCohomology.Kummer.LevelSequence
 import TauCeti.FieldTheory.GaloisCohomology.TateSymbol.Torsion
 import TauCeti.NumberTheory.Cyclotomic.Aut
+public import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Kummer.TensorPower
 
 /-!
 # Descent of bijectivity of the Galois symbol

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.StandardData.ThetaProduct
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.JetIntegrality
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.StandardData.ThetaProduct
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.JetIntegrality
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.StandardData
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.TightFrameProduct
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Integrality of the jets of standard data

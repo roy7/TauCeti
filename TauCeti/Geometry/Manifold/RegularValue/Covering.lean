@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
-public import TauCeti.Geometry.Manifold.RegularValue.Fibre
-public import TauCeti.Geometry.Manifold.RegularValue.Open
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import TauCeti.Geometry.Manifold.RegularValue.Fibre
+import TauCeti.Geometry.Manifold.RegularValue.Open
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Topology.Covering.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth sheets over regular values

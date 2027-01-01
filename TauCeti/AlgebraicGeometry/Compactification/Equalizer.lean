@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Compactification.FinitePresentation
 public import TauCeti.AlgebraicGeometry.Compactification.Strict
 public import Mathlib.CategoryTheory.Limits.FullSubcategory
+import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Equalizers of scheme compactifications

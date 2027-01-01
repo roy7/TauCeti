@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Kernel
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Basic
-public import TauCeti.MeasureTheory.Integral.DecayMajorant
+import TauCeti.MeasureTheory.Integral.DecayMajorant
 
 /-!
 # `Lᵖ` boundedness of quantizations with integrable kernels

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pre-gluing a Floer cylinder at a moved end of the pair of pants

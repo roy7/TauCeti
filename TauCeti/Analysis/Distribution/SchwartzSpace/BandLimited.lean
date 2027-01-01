@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
-public import TauCeti.Analysis.Distribution.SchwartzSpace.WeightedPlancherel
+import TauCeti.Analysis.Distribution.SchwartzSpace.WeightedPlancherel
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Cutoff
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.TranslationTail
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # Kernels of band-limited symbols and Hörmander's condition

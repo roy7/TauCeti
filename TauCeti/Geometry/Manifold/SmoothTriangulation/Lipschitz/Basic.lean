@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Approximation
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Approximation
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
 
 import TauCeti.Analysis.Calculus.LineDeriv.MeanValue
 import TauCeti.Analysis.Convex.StdSimplex.Faces
@@ -14,6 +14,9 @@ import TauCeti.Analysis.Convex.Lipschitz
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Lipschitz
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Realization
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Lipschitz control of secant errors on edgewise faces

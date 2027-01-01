@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.RestrictedProduct
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
-public import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+public import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # The Borel structure of finite adele rings

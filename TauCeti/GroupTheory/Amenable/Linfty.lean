@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Amenable.Finite
-public import TauCeti.MeasureTheory.Function.Lp.AbsolutelyContinuous
-public import TauCeti.MeasureTheory.Function.Lp.AddContent
+import TauCeti.MeasureTheory.Function.Lp.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Function.Lp.AddContent
 public import TauCeti.MeasureTheory.Function.Lp.Restriction
 public import TauCeti.RepresentationTheory.Compact.Haar
 public import TauCeti.Topology.Algebra.Group.UCB.Discrete
+public import TauCeti.MeasureTheory.Function.Lp.LeftTranslation
+public import Mathlib.MeasureTheory.Measure.AddContent
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Invariant means on `L∞` and invariant means on `UCB`

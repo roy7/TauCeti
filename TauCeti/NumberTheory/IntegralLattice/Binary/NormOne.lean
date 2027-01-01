@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Stabilizer
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
+import TauCeti.NumberTheory.BinaryQuadraticForm.Stabilizer
+import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
 public import TauCeti.NumberTheory.IntegralLattice.Binary.Order
+public import TauCeti.NumberTheory.QuadraticOrder.NormOne
+public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Proper automorphisms of binary lattices and norm-one units

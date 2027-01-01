@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
+import TauCeti.AlgebraicGeometry.Modules.Derived.Restrict
 public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Basic
 
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
 
 /-!
 # Pseudo-coherent complexes on a scheme

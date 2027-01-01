@@ -12,6 +12,7 @@ import TauCeti.Analysis.Matrix.GramFactorization
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The posterior of a linear Gaussian inverse problem

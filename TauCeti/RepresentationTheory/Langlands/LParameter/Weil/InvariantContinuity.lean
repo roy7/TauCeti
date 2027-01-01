@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.FGContinuous
-public import TauCeti.RepresentationTheory.Langlands.LParameter.Weil.Basic
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.FGContinuous
+import TauCeti.RepresentationTheory.Langlands.LParameter.Weil.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Topology
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.CrossedCocycle
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.BaseChange
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+public import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
 
 /-!
 # Continuity of a parameter of the Weil group from its invariants

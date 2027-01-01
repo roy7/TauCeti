@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
-public import TauCeti.Topology.LocallyConstant.CompactSupport.Dirac
+import TauCeti.Topology.LocallyConstant.CompactSupport.Dirac
+public import TauCeti.Topology.LocallyConstant.CompactSupport.Eval
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Dirac distribution at a fixed point

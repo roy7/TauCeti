@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
-public import TauCeti.Geometry.Lie.EnvelopingAlgebra.Faithful
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
+import TauCeti.Geometry.Lie.EnvelopingAlgebra.Faithful
 public import TauCeti.Geometry.Lie.Subgroup.Commutative
-public import TauCeti.Geometry.Lie.Tangent.LeftInvariantDerivation
+import TauCeti.Geometry.Lie.Tangent.LeftInvariantDerivation
 public import TauCeti.Geometry.Manifold.Algebra.TypeTags
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import TauCeti.Geometry.Lie.EnvelopingAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Check: on the real line, `X²` is nonzero but kills the affine functions

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Group.Finsupp
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Algebra.MonoidAlgebra.RayRelPrime
-public import TauCeti.Algebra.MvPolynomial.Division
+import TauCeti.Algebra.MonoidAlgebra.RayRelPrime
+import TauCeti.Algebra.MvPolynomial.Division
 public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 
 /-!
 # Units and relative primality between polynomial and Laurent rings

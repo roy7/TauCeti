@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.CompactConvergence.Postcomp
-public import TauCeti.Topology.Homotopy.OfPath
+import TauCeti.Topology.ContinuousMap.CompactConvergence.Postcomp
+import TauCeti.Topology.Homotopy.OfPath
 public import TauCeti.Topology.Homotopy.TimeReparam
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Topology.CompactOpen
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # The free homotopy of loops swept out by a cylinder

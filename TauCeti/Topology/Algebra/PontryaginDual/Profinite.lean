@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Torsion
 public import Mathlib.Topology.AlexandrovDiscrete
-public import TauCeti.Topology.Algebra.PontryaginDual.Exact
+import TauCeti.Topology.Algebra.PontryaginDual.Exact
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import Mathlib.GroupTheory.FiniteAbelian.Duality
 import TauCeti.Analysis.Complex.Circle.Torsion
@@ -15,6 +15,10 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Circle.Basic
 import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
+public import TauCeti.Topology.Algebra.PontryaginDual.Functoriality
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Pontryagin biduality for profinite abelian groups and discrete abelian torsion groups

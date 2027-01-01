@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.OrthogonalBasis
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 import Mathlib.RingTheory.TwoSidedIdeal.BigOperators
 import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
 import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
+public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The radical of the Clifford scalar-trace pairing

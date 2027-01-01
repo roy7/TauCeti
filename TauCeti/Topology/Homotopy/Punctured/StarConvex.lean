@@ -13,9 +13,10 @@ public import Mathlib.Topology.Homotopy.Equiv
 
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Complex.Circle.Rotation
-import TauCeti.Analysis.Normed.Module.Normalize
+public import TauCeti.Analysis.Normed.Module.Normalize
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A punctured star-convex set retracts onto a sphere about the puncture

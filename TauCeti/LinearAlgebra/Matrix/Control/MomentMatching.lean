@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.TransferFunction
+import TauCeti.LinearAlgebra.Matrix.Control.TransferFunction
 public import TauCeti.LinearAlgebra.Matrix.Krylov
 
 /-!

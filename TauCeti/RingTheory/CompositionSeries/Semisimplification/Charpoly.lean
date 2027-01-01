@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
-public import TauCeti.LinearAlgebra.Charpoly.Lsmul
-public import TauCeti.LinearAlgebra.Charpoly.Quotient
-public import TauCeti.LinearAlgebra.Charpoly.Trace
+import TauCeti.LinearAlgebra.Charpoly.Lsmul
+import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.LinearAlgebra.Charpoly.Trace
 public import TauCeti.RingTheory.CompositionSeries.Semisimplification.Basic
-public import TauCeti.RingTheory.Semisimple.Charpoly
+import TauCeti.RingTheory.Semisimple.Charpoly
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Characteristic polynomials on the semisimplification

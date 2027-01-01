@@ -7,6 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.BarResolution.Basic
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.Relation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The normalized bar resolution of a strictly unital `A∞` right module

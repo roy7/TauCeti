@@ -12,6 +12,10 @@ import TauCeti.Analysis.PDE.Regularity.HigherOrder
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Linear
 import TauCeti.Analysis.Sobolev.Wkp.ClosedGraph
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Chart
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Interior `H²` elliptic regularity on the Sobolev space `H¹(M)`

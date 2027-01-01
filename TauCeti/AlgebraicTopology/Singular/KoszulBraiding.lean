@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.KoszulBraiding
-public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.KoszulBraiding
+import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.Basic
 public import TauCeti.AlgebraicTopology.Singular.Shuffle
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # The singular Alexander–Whitney and shuffle maps and the interchange of factors

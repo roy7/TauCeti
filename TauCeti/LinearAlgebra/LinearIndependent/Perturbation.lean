@@ -9,9 +9,10 @@ public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import Mathlib.Order.Filter.Cofinite
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.RingTheory.MatrixPolynomialAlgebra
 import TauCeti.LinearAlgebra.Matrix.Determinant.Pencil
+public import Mathlib.LinearAlgebra.Basis.Basic
 
 /-!
 # Linear independence survives generic perturbations

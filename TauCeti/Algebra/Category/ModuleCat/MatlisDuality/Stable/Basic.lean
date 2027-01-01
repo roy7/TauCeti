@@ -6,15 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Injective
+import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Injective
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Opposite
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
 public import TauCeti.CategoryTheory.Exact.Stable.Injective
 import TauCeti.CategoryTheory.Exact.Injective
 import TauCeti.CategoryTheory.Exact.Projective
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import Mathlib.Algebra.Category.ModuleCat.Projective
+public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Matlis dual on stable categories

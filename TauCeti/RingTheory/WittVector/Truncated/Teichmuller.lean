@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.Truncated.Frobenius
-public import TauCeti.RingTheory.WittVector.Teichmuller.Basic
+import TauCeti.RingTheory.WittVector.Teichmuller.Basic
 
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 

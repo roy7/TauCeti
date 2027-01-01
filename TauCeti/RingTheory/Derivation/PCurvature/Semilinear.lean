@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Frobenius
-public import TauCeti.RingTheory.Derivation.PCurvature.Flat
+import TauCeti.RingTheory.Derivation.PCurvature.Flat
 import Mathlib.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.RingTheory.Derivation.PCurvature.Basic
+public import TauCeti.RingTheory.Connection.Flat
 
 /-!
 # The `p`-curvature of a flat connection as a Frobenius-semilinear map

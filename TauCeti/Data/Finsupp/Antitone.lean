@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Card
+import TauCeti.Data.Finsupp.Card
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Order.Interval.Set.Infinite
+public import Mathlib.Data.Set.Card
+public import Mathlib.Data.Finsupp.Defs
 
 /-!
 # Antitone finitely supported sequences

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.SmallEnergy
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
+import TauCeti.Geometry.Symplectic.Floer.Compactness.SmallEnergy
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.SmallHamiltonian
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Floer cylinders of small energy for small Hamiltonians are time-independent

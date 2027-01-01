@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Sites.Canonical
 public import Mathlib.CategoryTheory.Sites.LeftExact
 public import Mathlib.CategoryTheory.Sites.LocallySurjective
 public import TauCeti.CategoryTheory.QuotientPresheaf
-public import TauCeti.CategoryTheory.Sites.KernelPair
+import TauCeti.CategoryTheory.Sites.KernelPair
 
 /-!
 # The quotient sheaf of a pre-relation on a site

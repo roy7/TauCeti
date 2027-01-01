@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 public import Mathlib.RingTheory.Polynomial.Ideal
-public import TauCeti.RingTheory.Ideal.IsAugmentation
+import TauCeti.RingTheory.Ideal.IsAugmentation
 
 /-!
 # The polynomial ring of a section through a node

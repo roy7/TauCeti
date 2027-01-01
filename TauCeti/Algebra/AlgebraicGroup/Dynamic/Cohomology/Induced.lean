@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Cohomology
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Induced.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Induced.DegreeOne
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Cohomology
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Induced.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Induced.DegreeOne
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.TensorProduct
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Functor
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # First cohomology of representations induced from a dynamic parabolic

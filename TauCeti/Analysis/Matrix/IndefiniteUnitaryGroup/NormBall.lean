@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
-public import TauCeti.MeasureTheory.Group.NormBall
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Sublevel.Growth
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.MeasureTheory.Group.NormBall
+import TauCeti.MeasureTheory.Integral.Lebesgue.Sublevel.Growth
 import TauCeti.Analysis.Matrix.L2OpNorm
 import Mathlib.Topology.Algebra.Group.Units
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Norm balls in groups of matrices: polynomial volume growth and integrable inverse powers

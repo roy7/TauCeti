@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.MorphismPullback
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Band-preserving morphisms of gerbes are isomorphisms on the sheaves of morphisms

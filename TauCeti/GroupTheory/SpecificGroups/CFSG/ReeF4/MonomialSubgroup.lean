@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Weyl
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.GroupTheory.QuotientGroup.Subquotient
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The monomial subgroup and the Weyl group of the Ree F₄ fixed-point group

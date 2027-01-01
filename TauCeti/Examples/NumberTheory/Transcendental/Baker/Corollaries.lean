@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.NumberTheory.Transcendental.Baker.LinearIndependence
-public import TauCeti.NumberTheory.Transcendental.Baker.Corollaries
+import TauCeti.Examples.NumberTheory.Transcendental.Baker.LinearIndependence
+import TauCeti.NumberTheory.Transcendental.Baker.Corollaries
 
 import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.Analysis.Real.Sqrt.Algebraic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks for the transcendence of products of algebraic powers

@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Map
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Relabel
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Cohomology
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.VertexFixing
 
 /-!
 # Graph relabelling and skew-zigzag cohomology classes

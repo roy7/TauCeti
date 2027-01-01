@@ -8,13 +8,17 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Basis
 public import Mathlib.RepresentationTheory.Semisimple
 public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Triangular
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.RepresentationTheory.Intertwining.Transport
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.Block
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Semisimple graded representations

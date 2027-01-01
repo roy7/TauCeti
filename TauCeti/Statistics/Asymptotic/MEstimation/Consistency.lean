@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.InProbability
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.InProbability
+public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 
 /-!
 # Consistency of M- and Z-estimators

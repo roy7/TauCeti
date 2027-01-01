@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
-public import TauCeti.Algebra.Lie.Current.Completion
+import TauCeti.Algebra.Lie.Current.Completion
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The loop group acts on the enveloping algebra and on its completion

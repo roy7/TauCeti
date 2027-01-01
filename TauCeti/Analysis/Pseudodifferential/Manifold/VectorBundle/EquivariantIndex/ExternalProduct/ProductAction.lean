@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ExternalProduct
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.ProductAction
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ExternalProduct
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.ProductAction
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.SmoothAction
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.ProductAction
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.RestrictScalars
+public import TauCeti.MeasureTheory.Function.LpSection.Action.ContMDiff
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Uncut
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
 
 /-!
 # The equivariant index of an external product for the product of two group actions

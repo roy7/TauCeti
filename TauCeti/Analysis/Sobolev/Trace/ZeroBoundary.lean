@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.HalfSpace
+import TauCeti.Analysis.Sobolev.Trace.HalfSpace
 public import TauCeti.Analysis.Sobolev.W1p.Extension
+public import TauCeti.Analysis.Sobolev.Trace.Hyperplane
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hyperplane traces of zero-boundary Sobolev functions

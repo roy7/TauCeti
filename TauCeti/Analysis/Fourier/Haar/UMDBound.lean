@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Grid.Shift
-public import TauCeti.Analysis.Fourier.Haar.HilbertBound
+import TauCeti.Analysis.Fourier.Haar.Grid.Shift
+import TauCeti.Analysis.Fourier.Haar.HilbertBound
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
 import TauCeti.Analysis.Fourier.Multiplier.Bidual
 import TauCeti.Analysis.Normed.Module.UMD.Duality
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
 import TauCeti.Analysis.Normed.Module.UMD.ScalarField
+public import TauCeti.Analysis.Fourier.Haar.Petermichl
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Hilbert transform on UMD spaces

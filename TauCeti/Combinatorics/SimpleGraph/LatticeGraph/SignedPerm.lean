@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.LatticeGraph
-public import TauCeti.Data.Pi.Interval
+import TauCeti.Data.Pi.Interval
 public import TauCeti.LinearAlgebra.Monomial
+public import Mathlib.Data.Pi.Interval
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Signed permutations of the hypercubic lattice

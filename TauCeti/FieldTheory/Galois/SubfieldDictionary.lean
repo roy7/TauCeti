@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Basic
-public import TauCeti.FieldTheory.IntermediateField.Lift
-public import TauCeti.FieldTheory.IntermediateField.Map
-public import TauCeti.Order.Hom.Set
+import TauCeti.FieldTheory.IntermediateField.Lift
+import TauCeti.FieldTheory.IntermediateField.Map
+import TauCeti.Order.Hom.Set
 
 /-!
 # The subfield dictionary for a field that need not be Galois

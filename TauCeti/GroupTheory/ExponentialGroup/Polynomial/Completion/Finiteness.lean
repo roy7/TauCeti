@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.ExponentialGroup.Polynomial.Finiteness
-public import TauCeti.GroupTheory.ExponentialGroup.Polynomial.Completion.InfiniteOrder
+import TauCeti.GroupTheory.ExponentialGroup.Polynomial.Finiteness
+import TauCeti.GroupTheory.ExponentialGroup.Polynomial.Completion.InfiniteOrder
+public import TauCeti.GroupTheory.ExponentialGroup.Completion
+public import Mathlib.GroupTheory.OrderOfElement
+public import Mathlib.Algebra.Polynomial.Basic
+public import Mathlib.GroupTheory.Finiteness
 
 /-!
 # Finite generation in completions with exponents in `ℤ[t]`

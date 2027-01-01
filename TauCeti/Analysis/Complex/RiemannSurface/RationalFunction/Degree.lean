@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction.Branch
+import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction.Branch
+public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The degree of a rational map of the Riemann sphere

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.UnitInterval
 public import TauCeti.Geometry.Manifold.Corners.CornerChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Corner charts of the unit interval

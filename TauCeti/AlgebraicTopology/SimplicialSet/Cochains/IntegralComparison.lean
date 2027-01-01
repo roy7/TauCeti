@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
 import TauCeti.Algebra.Homology.Kronecker
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integral comparison for simplicial cochains

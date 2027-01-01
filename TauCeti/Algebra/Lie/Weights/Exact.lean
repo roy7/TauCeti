@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Projection
+import TauCeti.Algebra.Lie.Weights.Projection
+public import Mathlib.Algebra.Lie.Weights.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exact sequences and generalized weight spaces

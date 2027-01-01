@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.PontryaginDual
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
+import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.GroupTheory.Exponent
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import Mathlib.Topology.Algebra.PontryaginDual
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Pontryagin duals of pro-p groups

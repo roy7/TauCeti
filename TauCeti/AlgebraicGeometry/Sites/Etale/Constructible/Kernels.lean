@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Kernels
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Kernels
 
 /-!
 # Kernels and cokernels of constructible étale sheaves

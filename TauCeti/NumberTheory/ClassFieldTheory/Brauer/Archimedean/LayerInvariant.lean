@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Formation
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.InfinitePlace
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.TrivialLayer
+public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+public import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Finite-layer invariants at archimedean places

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
-public import TauCeti.Topology.Category.TopCat.OpenEmbedding
+import TauCeti.Topology.Category.TopCat.OpenEmbedding
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Topology.Category.TopCat.DisjointOpens
 import TauCeti.Topology.Category.TopCat.Normal
 import TauCeti.Topology.Category.TopCat.Pushout
 import TauCeti.Topology.Connected.Clopen
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.FiniteLimits
 
 /-!
 # Gluing two bordered manifolds along their boundaries

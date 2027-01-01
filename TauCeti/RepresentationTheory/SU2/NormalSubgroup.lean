@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
-public import TauCeti.RepresentationTheory.SU2.Adjoint
-public import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
+import TauCeti.RepresentationTheory.SU2.Adjoint
+import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
 import TauCeti.RepresentationTheory.SU2.Euler.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+import TauCeti.RepresentationTheory.SU2.TorusConjugacy
+public import TauCeti.RepresentationTheory.SU2.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Normal subgroups of `SU(2)` and the simplicity of `SO(3)`

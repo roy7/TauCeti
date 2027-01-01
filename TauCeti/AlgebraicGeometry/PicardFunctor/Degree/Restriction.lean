@@ -5,8 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
 import TauCeti.CategoryTheory.Sites.EpiMono
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reduction kernels of the Picard fppf sheaf

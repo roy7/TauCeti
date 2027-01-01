@@ -13,6 +13,7 @@ import TauCeti.GroupTheory.Perm.PermCongr
 import TauCeti.Order.Extension.Linear
 import TauCeti.Order.Monotone.FiberCard
 import TauCeti.Order.Prod
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The matrix of a permutation between two families of level sets

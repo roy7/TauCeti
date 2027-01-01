@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LocallyFinite
-public import TauCeti.GroupTheory.OrderOfElement.Cauchy
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.DirectedUnion
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+import TauCeti.GroupTheory.OrderOfElement.Cauchy
+import TauCeti.RepresentationTheory.Homological.GroupHomology.DirectedUnion
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Homology of locally finite groups

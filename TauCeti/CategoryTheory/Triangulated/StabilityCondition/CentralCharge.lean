@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Topology.Algebra.QuadraticForm.NegDefKernel
-public import TauCeti.Topology.Algebra.PointwiseTopology.Module
+import TauCeti.Topology.Algebra.QuadraticForm.NegDefKernel
+import TauCeti.Topology.Algebra.PointwiseTopology.Module
 import Mathlib.RingTheory.TensorProduct.Finite
 import TauCeti.Algebra.Module.ZLattice.LiftBaseChange
 import TauCeti.Analysis.Normed.Group.NearbyNorm
+public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-!
 # Central charges with negative definite kernel

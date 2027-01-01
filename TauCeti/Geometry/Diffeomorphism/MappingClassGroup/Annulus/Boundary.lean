@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Diffeomorphism.MappingClassGroup.Annulus
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Boundary.Basic
 import TauCeti.Geometry.Manifold.Boundary.Invariance.Homeomorph
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The boundary circles of the closed annulus

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split
+import TauCeti.RepresentationTheory.GroupAlgebra.Split
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.Semisimple.Wedderburn.Split
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Splitting fields contain the roots of unity of central elements

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.Algebra.MvPolynomial.Coeff
-public import TauCeti.LinearAlgebra.Submodule.FieldOfDefinition
+import TauCeti.Algebra.MvPolynomial.Coeff
+import TauCeti.LinearAlgebra.Submodule.FieldOfDefinition
 import Mathlib.LinearAlgebra.Basis.VectorSpace
+import TauCeti.Algebra.Module.Submodule.Lattice
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Ideals of polynomial rings defined over a subfield

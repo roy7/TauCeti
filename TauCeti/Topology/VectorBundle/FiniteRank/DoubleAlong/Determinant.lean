@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.VectorBundle.FiniteRank.DoubleAlong
 public import TauCeti.Topology.VectorBundle.FiniteRank.ExteriorPower
 import TauCeti.Analysis.Normed.Operator.ExteriorPowerCoords.Conjugate
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Exterior powers and determinants of doubled bundle cores

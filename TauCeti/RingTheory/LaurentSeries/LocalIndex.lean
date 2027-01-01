@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.LaurentSeries.Primitive
 public import TauCeti.RingTheory.LaurentSeries.ResiduePairing
 public import Mathlib.RingTheory.Trace.Basic
 import Mathlib.Tactic.Ring
+import TauCeti.RingTheory.LaurentSeries.Derivative
 
 /-!
 # Laurent germs with one logarithmic term and their alternating local index

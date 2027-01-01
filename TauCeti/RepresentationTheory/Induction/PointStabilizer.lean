@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.PointStabilizer
-public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.RepresentationTheory.Induction.DoubleCosetPairing
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.GroupTheory.DoubleCoset.PointStabilizer
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.RepresentationTheory.Induction.DoubleCosetPairing
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 public import TauCeti.RepresentationTheory.Symmetric.Standard
+public import TauCeti.RepresentationTheory.CharacterTable.Pairing
+import TauCeti.RepresentationTheory.Induction.Permutation
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.GroupTheory.DoubleCoset
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inducing the trivial representation from a point stabilizer

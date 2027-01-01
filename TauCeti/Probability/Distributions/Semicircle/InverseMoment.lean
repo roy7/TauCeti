@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 import TauCeti.Analysis.SpecialFunctions.Integrals.Sqrt.OneSubSqDivLinear
+import TauCeti.Probability.Distributions.Semicircle.PDF
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The inverse moment of a semicircle law

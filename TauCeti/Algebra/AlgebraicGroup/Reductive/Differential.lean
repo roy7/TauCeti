@@ -5,9 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Reductive
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.LieContainment
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Differential
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Reductive
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.LieContainment
+import TauCeti.Algebra.AlgebraicGroup.Torus.Differential
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The central action in differentiated reductive representations

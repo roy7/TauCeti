@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Reverse
-public import TauCeti.Algebra.Ring.QuadraticPow
+import TauCeti.Algebra.Ring.QuadraticPow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Parabolic q-symmetrizers

@@ -7,6 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.Bilinear
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Occupancy
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coordinates on the one-strand summand of a matched algebra

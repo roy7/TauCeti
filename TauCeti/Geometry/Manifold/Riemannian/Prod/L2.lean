@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+public import TauCeti.MeasureTheory.Function.Lp.Product
 
 /-!
 # `L²` of a Riemannian product as a completed tensor product

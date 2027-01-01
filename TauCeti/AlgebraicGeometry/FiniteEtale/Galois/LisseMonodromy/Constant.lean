@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.LisseMonodromy.Basic
 import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+import TauCeti.AlgebraicGeometry.FiniteEtale.Quotient
 
 /-!
 # Constant sheaves have trivial monodromy

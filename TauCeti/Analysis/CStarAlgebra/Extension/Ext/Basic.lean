@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Extension.Busby.Sum
-public import TauCeti.GroupTheory.Congruence.Submonoid
+import TauCeti.GroupTheory.Congruence.Submonoid
 
 /-!
 # The Ext monoid of C⋆-algebras

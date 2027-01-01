@@ -21,6 +21,8 @@ import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Probability.Distributions.Gaussian.Planar.Mass
 import TauCeti.Probability.Distributions.Gaussian.Planar.Tangent
 import TauCeti.Probability.Distributions.Gaussian.Planar.TangentRadius
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Analysis.Convex.Continuous
 
 /-!
 # Excluding large radial gaps in the planar Gaussian perimeter comparison

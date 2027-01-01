@@ -10,6 +10,7 @@ public import TauCeti.Topology.Connected.Unicoherent.Basic
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Geometry.Sphere.LocallyPathConnected
 import TauCeti.Topology.Connected.Unicoherent.SimplyConnected
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Spheres of dimension at least two are unicoherent

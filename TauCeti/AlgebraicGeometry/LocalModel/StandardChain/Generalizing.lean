@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Basic
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Columns
 import TauCeti.AlgebraicGeometry.Morphisms.LocalLift
 import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.WeightSupport.Cyclic.Lift
 import TauCeti.RingTheory.LocalRing.Localization
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.Topology.Sober
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The incidence scheme of a standard lattice chain is universally generalizing

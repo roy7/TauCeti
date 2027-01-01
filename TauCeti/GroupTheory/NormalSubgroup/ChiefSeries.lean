@@ -11,7 +11,7 @@ public import Mathlib.Order.JordanHolder
 public import Mathlib.Order.RelSeries
 public import TauCeti.Algebra.Category.Grp.FiniteGrp
 public import TauCeti.GroupTheory.NormalSubgroup.Lattice
-public import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 
 /-!

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Discrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tensor induction of smooth discrete representations

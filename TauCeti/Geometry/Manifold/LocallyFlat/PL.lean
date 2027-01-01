@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocallyFlat.Segment
+import TauCeti.Geometry.Manifold.LocallyFlat.Segment
 public import TauCeti.Geometry.Manifold.PLGroupoid.Map
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 
 /-!
 # Piecewise-linear graphs and curves are locally flat

@@ -12,6 +12,9 @@ import TauCeti.Analysis.Sobolev.Trace.BoundaryPart
 import TauCeti.Analysis.Sobolev.Trace.Extension
 import TauCeti.Analysis.Sobolev.Trace.Tangential
 import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Trace.Kernel
+import TauCeti.Analysis.Sobolev.W1p.Density
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Functions vanishing on a part of a Lipschitz graph over an admissible base region

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.Semisimple.GrothendieckRing
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.AlternatingFour
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.TensorMultiplicity
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.TensorMultiplicity
 public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Standard
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The fusion rules of the alternating group of degree four

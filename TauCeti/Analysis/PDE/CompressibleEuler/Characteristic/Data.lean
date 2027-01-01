@@ -11,6 +11,8 @@ public import TauCeti.Analysis.PDE.CompressibleEuler.DomainOfDependence.Basic
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.TangentCone.OneSided
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Characteristic data for the compressible Euler equations

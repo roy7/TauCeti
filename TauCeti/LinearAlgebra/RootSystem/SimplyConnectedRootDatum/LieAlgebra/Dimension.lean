@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.System
 import TauCeti.Algebra.Lie.Weights.Dimension
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Dimension of the pinned Lie algebra

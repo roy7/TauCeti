@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Homology.Opposite
 public import TauCeti.Algebra.Homology.TotalComplex.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+public import Mathlib.Algebra.Homology.HomologicalComplexLimits
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # The Čech double complex of a complex of presheaves

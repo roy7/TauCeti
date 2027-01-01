@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.DistanceToNonunits
+import TauCeti.Analysis.Normed.Operator.DistanceToNonunits
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The last approximation number of an operator in finite dimension

@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.SimpleGraph
+import TauCeti.MeasureTheory.MeasurableSpace.SimpleGraph
 public import TauCeti.ModelTheory.RelationalConfiguration.OrderClass
-public import TauCeti.Order.RelCovBy
-public import TauCeti.ModelTheory.RelationalConfiguration.UnravelTree
-public import TauCeti.SetTheory.Descriptive.Tree.CoverGraph
+import TauCeti.Order.RelCovBy
+import TauCeti.ModelTheory.RelationalConfiguration.UnravelTree
+import TauCeti.SetTheory.Descriptive.Tree.CoverGraph
+public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
+import TauCeti.ModelTheory.RelationalConfiguration.ClassIso
+public import Mathlib.MeasureTheory.Constructions.SimpleGraph
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Marked trees and the cover graph of a coded order

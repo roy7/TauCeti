@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.Artinian.Module
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Ambiguity
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.MatrixBaseChange
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.MatrixBaseChange
 import TauCeti.Algebra.Homology.ReidemeisterTorsion.SquareMinor
 public import TauCeti.RingTheory.Artinian.EquivPi
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.MatrixBaseChange
 
 /-!
 # Componentwise torsion over a finite product of fields

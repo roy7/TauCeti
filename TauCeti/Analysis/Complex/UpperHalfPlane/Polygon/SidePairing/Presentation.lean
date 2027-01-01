@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Relations
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
 public import Mathlib.GroupTheory.PresentedGroup
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Macbeath
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Neighbours
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Elliptic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Geometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 
 /-!
 # The relator quotient of a side-paired polygon

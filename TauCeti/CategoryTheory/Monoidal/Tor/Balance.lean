@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.SnakeLemma
 public import TauCeti.CategoryTheory.Monoidal.Mono
 public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 
 /-!
 # Balance of `Tor₁`

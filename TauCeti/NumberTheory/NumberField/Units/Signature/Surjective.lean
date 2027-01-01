@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.SignApproximation
+import TauCeti.NumberTheory.NumberField.SignApproximation
 public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import Mathlib.Algebra.Order.Ring.Units
 
 /-!
 # The signature map of a number field is surjective

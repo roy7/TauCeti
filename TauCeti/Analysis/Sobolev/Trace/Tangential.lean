@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Lp.ProdLp.Lipschitz
-public import TauCeti.Analysis.Sobolev.Trace.Continuous
+import TauCeti.Analysis.Sobolev.Trace.Continuous
 public import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
 import TauCeti.Analysis.Sobolev.Trace.HalfSpace
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flat trace under tangential changes of variables

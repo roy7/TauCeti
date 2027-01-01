@@ -8,14 +8,15 @@ module
 public import Mathlib.RingTheory.RamificationInertia.Inertia
 public import Mathlib.RingTheory.RamificationInertia.Ramification
 public import Mathlib.RingTheory.Valuation.Extension
-public import TauCeti.RingTheory.LaurentSeries.Level.Kummer
-public import TauCeti.RingTheory.LaurentSeries.Valuation.Ring
-public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
-public import TauCeti.RingTheory.Valuation.Discrete.Order
+import TauCeti.RingTheory.LaurentSeries.Level.Kummer
+import TauCeti.RingTheory.LaurentSeries.Valuation.Ring
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.Valuation.Discrete.Order
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import Mathlib.RingTheory.HahnSeries.Valuation
 import TauCeti.RingTheory.Valuation.Orthogonality
 public import TauCeti.RingTheory.Valuation.ToAdditive
+public import TauCeti.RingTheory.LaurentSeries.Level.Basis
 
 /-!
 # Valuation, integers and ramification of the ramified Laurent-series levels

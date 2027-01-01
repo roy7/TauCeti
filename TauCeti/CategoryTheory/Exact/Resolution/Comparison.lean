@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.CategoryTheory.Exact.Projective
 public import TauCeti.CategoryTheory.Exact.Resolution.ChainComplex
+public import Mathlib.Algebra.Homology.Homotopy
 
 /-!
 # The comparison theorem for finite projective resolutions

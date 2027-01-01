@@ -9,6 +9,10 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.ExponentialSpecia
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
 import TauCeti.Combinatorics.Young.Determinant
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.JacobiTrudi
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Aitken's determinant for the number of standard skew tableaux

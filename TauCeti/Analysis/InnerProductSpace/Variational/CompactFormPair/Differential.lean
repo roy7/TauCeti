@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Operator
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.AdjointComp
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.AdjointComp
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 
 /-!
 # Differential energies on compact form pairs

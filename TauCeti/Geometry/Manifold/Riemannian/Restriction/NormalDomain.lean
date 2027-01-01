@@ -11,6 +11,7 @@ public import TauCeti.Topology.EMetricSpace.Component
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Escape
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Normal domains in open Riemannian submanifolds

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CategoryO.HighestWeight
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CategoryO.TensorProduct
@@ -14,6 +14,7 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CompleteReducibil
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.CharacterFormula
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Multiplicity.ParameterIndependence
+public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
 
 /-!
 # Tensor product multiplicities do not depend on the generic parameter

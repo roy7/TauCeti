@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.Additive
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Basic
+public import Mathlib.Algebra.Homology.Monoidal
 
 /-!
 # Homological complexes form a monoidal preadditive category

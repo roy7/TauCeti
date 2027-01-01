@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.HochschildHomology.Commutative
 import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # The base change map for Hochschild homology

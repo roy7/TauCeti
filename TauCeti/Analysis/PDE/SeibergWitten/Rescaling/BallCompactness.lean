@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Rescaling.Compactness
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling.Compactness
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Topology.Order.Compact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
+public import TauCeti.Analysis.PDE.SeibergWitten.RadialGauge.Connection
+public import TauCeti.Analysis.PDE.SeibergWitten.QuadraticTwoForm
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Compactness modulo gauge for blown-up solutions on balls

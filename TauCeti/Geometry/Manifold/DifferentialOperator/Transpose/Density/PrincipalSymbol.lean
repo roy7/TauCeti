@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Sec
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Density.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The principal symbol of a density transpose

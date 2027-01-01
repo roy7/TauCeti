@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Resolution
-public import TauCeti.LinearAlgebra.SymmetricPower.Derivation
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Resolution
+import TauCeti.LinearAlgebra.SymmetricPower.Derivation
 import TauCeti.LinearAlgebra.End.Exponential
 import TauCeti.LinearAlgebra.End.Nilpotent.Basic
 import TauCeti.LinearAlgebra.End.TensorProduct
@@ -16,6 +16,9 @@ import TauCeti.LinearAlgebra.SymmetricPower.FinTwo
 import TauCeti.LinearAlgebra.TensorProduct.Intersection
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import TauCeti.GroupTheory.GraphOfGroups.Cyclic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import TauCeti.LinearAlgebra.SymmetricPower.Basic
 
 /-!
 # Cohomology of `ℤ²` with unipotent coefficients

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Reconstruction.Basic
 public import TauCeti.RepresentationTheory.FDRep.Balanced.Unit
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recovering multiplicities from Clifford reconstruction

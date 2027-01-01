@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Bridge.Stopped
+import TauCeti.Probability.BrownianMotion.Bridge.Stopped
 import TauCeti.Probability.HasLaw
 
 /-!

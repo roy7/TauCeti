@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Algebra.FiniteSupport.Basic
-public import TauCeti.Analysis.Meromorphic.Divisor
-public import TauCeti.Analysis.Polynomial.Order
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Polynomial.Order
 public import TauCeti.FieldTheory.RatFunc.RootIndex
+public import Mathlib.Analysis.Meromorphic.Divisor
+import TauCeti.FieldTheory.RatFunc.NumDenom
 
 /-!
 # Divisors of polynomial and rational functions

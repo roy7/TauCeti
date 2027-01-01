@@ -7,11 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Subfunctor.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.RestrictScalars
-public import TauCeti.Algebra.Category.Ring.Perfect
+import TauCeti.Algebra.Category.Ring.Perfect
 public import TauCeti.Algebra.Module.ProjectiveLattice.Determinant
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FunctorOfLattices
 public import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Witt vector lattice functor on perfect rings

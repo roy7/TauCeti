@@ -21,6 +21,7 @@ import TauCeti.Analysis.InnerProductSpace.PenalizedLeastSquares
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Order.Compact
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # The soft-margin support vector machine

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
-public import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.MetricSpace.Holder
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Normed.Affine.Convex
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hölder continuity up to a hyperplane

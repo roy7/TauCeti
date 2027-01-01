@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.TorusClass
 public import TauCeti.Topology.MappingTorus.Isotopy
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Torus classes of loops of seamed paths along an ambient isotopy

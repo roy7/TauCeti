@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
-public import TauCeti.Topology.CWComplex.Abstract.Hausdorff
-public import TauCeti.Topology.ContinuousMap.Sigma
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import TauCeti.Topology.ContinuousMap.Sigma
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Products of disks and handle attachments

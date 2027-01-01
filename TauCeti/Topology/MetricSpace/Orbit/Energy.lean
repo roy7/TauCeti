@@ -8,9 +8,10 @@ module
 public import Mathlib.Topology.MetricSpace.Pseudo.Basic
 public import Mathlib.Topology.Algebra.Ring.Real
 public import Mathlib.Topology.Order.Compact
-public import TauCeti.Dynamics.BirkhoffSum.Cyclic
+import TauCeti.Dynamics.BirkhoffSum.Cyclic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Linarith
+public import Mathlib.Dynamics.BirkhoffSum.Basic
 
 /-!
 # Centers of finite orbit energies

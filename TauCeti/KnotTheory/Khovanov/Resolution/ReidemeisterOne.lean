@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
-public import TauCeti.Algebra.Homology.HomotopyCofiber
-public import TauCeti.Algebra.Homology.ShortComplex.Splitting
-public import TauCeti.KnotTheory.Khovanov.Resolution.AdjoinCircle
-public import TauCeti.KnotTheory.Khovanov.Resolution.Reindex
-public import TauCeti.KnotTheory.Khovanov.Resolution.Skein
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.ShortComplex.Splitting
+import TauCeti.KnotTheory.Khovanov.Resolution.AdjoinCircle
+import TauCeti.KnotTheory.Khovanov.Resolution.Reindex
+import TauCeti.KnotTheory.Khovanov.Resolution.Skein
 public import TauCeti.KnotTheory.PDCode.Reidemeister.One.Planar
-public import TauCeti.KnotTheory.PDCode.Reidemeister.One.ResolveCrossing
+import TauCeti.KnotTheory.PDCode.Reidemeister.One.ResolveCrossing
+public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The unnormalized Khovanov complex under the first Reidemeister move

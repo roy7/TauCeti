@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IsAdjoinRoot
-public import TauCeti.RingTheory.Flat.Monogenic
+import TauCeti.RingTheory.Flat.Monogenic
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Coefficient charts for finite flat quotients of the polynomial ring

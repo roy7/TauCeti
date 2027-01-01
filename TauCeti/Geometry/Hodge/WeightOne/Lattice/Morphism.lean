@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Morphism
+import TauCeti.Geometry.Hodge.Morphism
 public import TauCeti.Geometry.Hodge.WeightOne.Lattice.Basic
 
 /-!

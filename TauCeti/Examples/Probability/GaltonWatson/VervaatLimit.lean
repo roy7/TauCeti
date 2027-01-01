@@ -10,6 +10,7 @@ import TauCeti.Examples.Combinatorics.Tree.Plane.Interpolated.Path
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.Probability.BrownianMotion.Bridge.Minimum
 import TauCeti.Topology.UnitInterval.Half
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: limits of Łukasiewicz paths of size-conditioned trees

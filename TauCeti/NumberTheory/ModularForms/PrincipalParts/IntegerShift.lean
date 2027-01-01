@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Data.Int.Interval
 public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Finite coordinates after rowwise integer shifts

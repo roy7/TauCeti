@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+import TauCeti.Algebra.Group.Subgroup.Closure
 
 /-!
 # The permutation model of `M₂₃`, its order, and the surjection from its presented group

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Basic
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
 
 /-!
 # Sliding bijections for companions and conjoints

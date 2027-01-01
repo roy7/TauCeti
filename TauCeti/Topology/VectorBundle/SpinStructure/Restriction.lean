@@ -9,6 +9,8 @@ public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Inclusion
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Restriction
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
 public import TauCeti.Topology.VectorBundle.SpinStructure.UnitSection
+public import TauCeti.Topology.FiberBundle.Principal.Reduction
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Restricting a `Spinᶜ` structure to the orthogonal complement of a unit section

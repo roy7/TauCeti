@@ -12,6 +12,7 @@ import TauCeti.Analysis.Convex.HardyLittlewoodPolya
 import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Lidskii.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.FunctionalCalculus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Lidskii's theorem for Hermitian matrices and the trace norm

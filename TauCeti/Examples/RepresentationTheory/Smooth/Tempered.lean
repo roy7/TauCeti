@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Smooth.Tempered.Embedding
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.NumberTheory.WeilNumber.Embedding
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Examples of temperedness at a complex embedding

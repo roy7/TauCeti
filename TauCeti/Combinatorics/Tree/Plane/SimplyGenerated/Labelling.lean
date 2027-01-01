@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
-public import TauCeti.Combinatorics.Tree.Plane.Graph.Labelling
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.Tree.Plane.Graph.Labelling
 public import TauCeti.Combinatorics.Tree.Plane.SimplyGenerated.Basic
 public import Mathlib.Probability.UniformOn
 import Mathlib.Data.Fintype.Perm
 import TauCeti.Combinatorics.SimpleGraph.Prufer
 import TauCeti.Data.ENNReal.Factorial
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.Combinatorics.Tree.Plane.Graph.Basic
+public import Mathlib.MeasureTheory.Constructions.SimpleGraph
 
 /-!
 # Uniform labellings of simply generated trees

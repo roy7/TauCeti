@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Tower
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Padic
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # The tower `×p` on `ℤ` is not Mittag–Leffler in the categorical sense

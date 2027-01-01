@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.Cyclotomic.IntegralClosure
 import TauCeti.RingTheory.DiscreteValuationRing.Eisenstein
 import TauCeti.RingTheory.Polynomial.Cyclotomic.PrimePow
 import TauCeti.RingTheory.PowerBasis
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Integral cyclotomic levels and their power bases

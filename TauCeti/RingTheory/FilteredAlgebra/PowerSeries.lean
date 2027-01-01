@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.PowerSeries.Exp
 public import TauCeti.RingTheory.FilteredAlgebra.Algebra
 public import TauCeti.RingTheory.FilteredAlgebra.Exp.Basic
-public import TauCeti.RingTheory.PowerSeries.Jet.Basic
+import TauCeti.RingTheory.PowerSeries.Jet.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
 
 /-!

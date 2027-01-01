@@ -16,6 +16,10 @@ import TauCeti.RingTheory.Ideal.Colon
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Ideal.Quotient.DedekindDomain
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.LinearAlgebra.Projectivization.Coprime
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cusps of `K₀(𝔫)` over a principal ideal domain

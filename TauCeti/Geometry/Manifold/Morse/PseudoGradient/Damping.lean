@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Flow.Damping
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Complete adapted pseudo-gradients of proper functions

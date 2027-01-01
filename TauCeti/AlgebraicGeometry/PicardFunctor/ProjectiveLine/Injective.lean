@@ -6,7 +6,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.ConstRepresentability
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.ConstRepresentability
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Distinguishing the twists on the projective line

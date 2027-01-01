@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.ResMapExplicit
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+import TauCeti.FieldTheory.GaloisCohomology.ResMapExplicit
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.BaseChange
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Torsion
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
 
 /-!
 # Restriction of roots-of-unity classes and splitting of Brauer classes

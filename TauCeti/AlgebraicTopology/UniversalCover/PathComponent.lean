@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.PathComponent
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.FundamentalGroup.UniversalCover
-public import TauCeti.Topology.Covering.Clopen
+import TauCeti.Topology.Covering.Clopen
+public import TauCeti.Topology.PathComponent
+import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 /-!
 # The universal cover of a non-path-connected base

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.ModificationCriterion
+import TauCeti.RingTheory.CohenMacaulay.ModificationCriterion
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.RingTheory.CohenMacaulay.Denominators
 import TauCeti.RingTheory.Ideal.CompatibleRoots
 import TauCeti.RingTheory.LocalRing.SystemOfParameters.Integral
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.RingTheory.CohenMacaulay.AlgebraModification
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Almost Cohen–Macaulay algebras

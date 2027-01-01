@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.WithSeminorms
+import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Normed.Group.Seminorm
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 
 /-!
 # Dominated series with respect to a family of seminorms

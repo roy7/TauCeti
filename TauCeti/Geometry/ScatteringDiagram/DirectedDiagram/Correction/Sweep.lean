@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Coboundary
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Obstruction
-public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.Sweep
+import TauCeti.Geometry.ScatteringDiagram.DirectedWall.Sweep
 import TauCeti.Geometry.Convex.PolyhedralCochain.Sweep.Homotopy
 import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
+public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.PureBirth
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Sweep.Basic
 
 /-!
 # Finite families of swept joint correction walls

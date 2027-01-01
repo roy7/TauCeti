@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos
+import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos
 public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
 import TauCeti.Algebra.Polynomial.DivX
 import TauCeti.Algebra.Polynomial.DivX.Aeval
 import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
 import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import TauCeti.LinearAlgebra.Matrix.Arnoldi
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 
 /-!
 # Conjugate gradients through Lanczos

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.PDeriv
-public import TauCeti.RingTheory.MvPolynomial.OrderedEval
+import TauCeti.RingTheory.MvPolynomial.OrderedEval
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 import Mathlib.Algebra.MvPolynomial.Coeff
 import TauCeti.Algebra.MvPolynomial.Fin.Two.Ordered
 import TauCeti.Algebra.Ring.Commutator.Binomial
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The ordered product for the relation `xy = y(x + h)`

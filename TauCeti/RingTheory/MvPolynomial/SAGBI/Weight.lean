@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Initial.Algebra
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Rees
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Rees
 public import TauCeti.RingTheory.MvPolynomial.Subalgebra.WeightFiltration
 import TauCeti.Algebra.Polynomial.AlgHom
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.RingTheory.FinitePresentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Bounded expressions and the induced weight Rees algebra

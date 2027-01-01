@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Pullback.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Pullback.Stalk
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Pullback
 
 /-!
 # Pullback comparison for symmetric powers of modules on schemes

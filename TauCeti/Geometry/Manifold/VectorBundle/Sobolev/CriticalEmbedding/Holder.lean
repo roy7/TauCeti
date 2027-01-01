@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HolderEmbedding
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Concentration
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The critical Sobolev embedding of sections into `Cˡ` sections

@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.Analysis.Calculus.LadderSum
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.RingTheory.Polynomial.ThreeTermRecurrence
+import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 
 /-!
 # Ladder relations for the Hermite functions

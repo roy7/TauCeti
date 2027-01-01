@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.BaseChange.Coinvariants
 public import TauCeti.RepresentationTheory.Smooth.CoefficientChange
 public import TauCeti.RepresentationTheory.Smooth.Coinvariants
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Coinvariants of smooth representations commute with scalar extension

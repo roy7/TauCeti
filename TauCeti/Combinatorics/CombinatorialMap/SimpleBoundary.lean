@@ -10,6 +10,9 @@ public import TauCeti.Combinatorics.CombinatorialMap.Mirror
 public import TauCeti.Combinatorics.CombinatorialMap.Relabelling
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
 import TauCeti.GroupTheory.Perm.ComputedCycleType
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.IntervalCases
 
 /-!
 # Triangulations of a polygon with simple boundary

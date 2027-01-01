@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Vertex.Ideal.Quotient
 public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ideals of vertex operator algebras

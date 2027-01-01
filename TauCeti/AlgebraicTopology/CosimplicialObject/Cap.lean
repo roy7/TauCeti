@@ -10,9 +10,9 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import Mathlib.CategoryTheory.DinatTrans
 public import TauCeti.Algebra.Homology.CapProduct
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
-public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 import Mathlib.Tactic.Abel
 
 /-!

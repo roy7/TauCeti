@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Window
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Fractional.Exponent
 
 import TauCeti.Algebra.Group.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The real radius on `𝒴`

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Divisor
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.TensorSections
 import TauCeti.Topology.VectorBundle.Dual
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Duality of divisor lines

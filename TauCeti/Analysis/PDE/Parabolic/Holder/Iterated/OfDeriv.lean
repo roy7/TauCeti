@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Basic
 import TauCeti.Analysis.Calculus.FDeriv.MixedPartial
 import TauCeti.Analysis.Normed.Module.Multilinear.Curry
 import Mathlib.Analysis.Calculus.Deriv.Comp
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Parabolic Hölder maps from their first derivatives

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.SymmetricAlgebra
+import TauCeti.Analysis.Calculus.SymmetricAlgebra
 public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 public import TauCeti.Geometry.Manifold.Algebra.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Gradient
 
 /-!
 # Fréchet and directional derivatives of smooth symmetric-algebra evaluations

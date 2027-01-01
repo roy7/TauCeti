@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.ClosedGenerators
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.ClosedGenerators
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root-subgroup differentials of the short-root G₂ carrier

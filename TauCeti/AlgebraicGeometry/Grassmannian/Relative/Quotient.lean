@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cover.Open
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Basic
+import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Comap.Basic
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.HopfIdeal
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
 
 /-!
 # Sections of the relative Grassmannian defined by quotients

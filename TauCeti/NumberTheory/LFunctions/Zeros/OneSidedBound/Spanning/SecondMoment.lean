@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.NearIsometry.SecondMoment
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Spanning.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation.ProjectedTranslate.SecondMoment
+import TauCeti.Analysis.InnerProductSpace.NearIsometry.SecondMoment
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Spanning.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.ProjectedTranslate.SecondMoment
+public import TauCeti.RepresentationTheory.Subrepresentation.ProjectedTranslate
+public import TauCeti.Analysis.InnerProductSpace.NearIsometry.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ramified translates from the second moment

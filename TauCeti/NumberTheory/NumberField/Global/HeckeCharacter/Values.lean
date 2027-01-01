@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.PrincipalPower
+import TauCeti.NumberTheory.NumberField.Global.Ideles.PrincipalPower
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 
 /-!
 # Powers of algebraic Hecke character values

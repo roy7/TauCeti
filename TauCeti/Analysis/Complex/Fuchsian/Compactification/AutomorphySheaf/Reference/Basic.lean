@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Comap
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Chart
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Automorphy.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Pullback
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Pullback
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
 import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
 import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.Analysis.Complex.UpperHalfPlane.SmulDeriv
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reference section of a `1`-form on a compactified quotient

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic.OpenEmbedding
+import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic.OpenEmbedding
+public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Meromorphy on a disjoint union

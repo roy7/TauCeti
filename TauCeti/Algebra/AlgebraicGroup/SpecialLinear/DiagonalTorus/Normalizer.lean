@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.GeometricPoints
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Monomial
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.GeometricPoints
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Monomial
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.TitsSystem
 -- Fermat's little theorem for the units of `ZMod 3`, used only in the closing check.
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.Algebra.Ring.Card
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Normalizer
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normalizer
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Character
 
 /-!
 # The rational normalizer of the diagonal torus of `SLₙ` is the determinant-one monomial subgroup

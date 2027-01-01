@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.CharP.Two
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
-public import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.SetTheory.Cardinal.Finite
 
 /-!
 # The transfer sequence of a double cover in characteristic two

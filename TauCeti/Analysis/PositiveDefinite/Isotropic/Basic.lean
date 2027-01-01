@@ -13,6 +13,10 @@ import TauCeti.Analysis.CompletelyMonotone.Composition
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.TwoVector
 import TauCeti.Analysis.PositiveDefinite.CompletelyMonotone
 import TauCeti.Analysis.PositiveDefinite.RealValued
+import TauCeti.Analysis.CompletelyMonotone.Power
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 /-!
 # Isotropic correlation functions

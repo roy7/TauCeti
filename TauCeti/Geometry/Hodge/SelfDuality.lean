@@ -7,11 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import TauCeti.Geometry.Hodge.Dual.Basic
-public import TauCeti.Geometry.Hodge.HodgeForm
-public import TauCeti.Geometry.Hodge.Tate.Twist
+import TauCeti.Geometry.Hodge.HodgeForm
+import TauCeti.Geometry.Hodge.Tate.Twist
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import TauCeti.Geometry.Hodge.Substructure
 import TauCeti.LinearAlgebra.FreeModule.Int
+import TauCeti.Geometry.Hodge.BilinearForm
+import TauCeti.LinearAlgebra.Dimension.BaseChange
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Self-duality from a polarization

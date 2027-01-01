@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.AnalyticPC
+import TauCeti.ModelTheory.RelationalConfiguration.AnalyticPC
 import TauCeti.ModelTheory.Interpolation.Craig
+public import TauCeti.ModelTheory.RelationalConfiguration.PCSentence
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Interpolation between tree presentations of analytic classes

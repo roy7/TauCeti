@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RepresentationTheory.Semisimple
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.RepresentationTheory.Character.OfGL
+import TauCeti.RepresentationTheory.Character.OfGL
 public import TauCeti.Topology.Algebra.ApproximatingMonoid
 import Mathlib.Topology.Algebra.Module.ModuleTopology
 import TauCeti.RepresentationTheory.Character.TraceIdentities
 import TauCeti.RepresentationTheory.Continuous.FromCharacter
+public import TauCeti.RepresentationTheory.OfGL
+public import Mathlib.RepresentationTheory.Character
 
 /-!
 # Limits of traces along an approximating monoid

@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.FinitePresentation
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Flat
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 
 /-!
 # Smooth morphisms of algebraic spaces

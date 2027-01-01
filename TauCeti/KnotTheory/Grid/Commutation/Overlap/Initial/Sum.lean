@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Counted
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Weight
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Counted
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Weight
 import TauCeti.Algebra.BigOperators.Finset.SDiff
+public import TauCeti.KnotTheory.Grid.Commutation.Decomposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Removing common-initial-side contributions from the pentagon chain-map equation

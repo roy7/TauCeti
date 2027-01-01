@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Parallel
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Parallel
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.SimpleBoundary
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.Complex.HorizontalStrip
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Logarithmic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The half-strip end of a logarithmic Schwarz--Christoffel image

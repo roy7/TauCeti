@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Stream.Defs
 public import TauCeti.Algebra.Module.GradedModule.Shift
 public import TauCeti.CategoryTheory.Graded.InducedQuiver
-public import TauCeti.LinearAlgebra.Graded.Insertion
+import TauCeti.LinearAlgebra.Graded.Insertion
 public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
 public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoderivation
 

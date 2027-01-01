@@ -6,7 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import Mathlib.CategoryTheory.Bicategory.Product
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
 
 /-!
 # Cartesian products of pseudofunctors

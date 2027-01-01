@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.AnalyticBelyiPair.Basic
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.AnalyticBelyiPair.Basic
 public import TauCeti.Combinatorics.PermutationTriple.Examples
+public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Iso
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Analytic Belyi pairs unramified over `1`

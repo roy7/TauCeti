@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Spectrum.Maximal.Defs
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FrameComplex
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
 public import TauCeti.RingTheory.Jacobson.Semilocal
 public import TauCeti.RingTheory.StableRange
 public import TauCeti.RingTheory.UnitSubsetSums
@@ -19,6 +19,9 @@ import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.SpectralSequence
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Stability.Embedding
 import TauCeti.RingTheory.StableRange.Semilocal
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # The spectral sequence of `GL_n` acting on the frame complex over a semilocal ring

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import TauCeti.Algebra.MonoidAlgebra.GaussNorm
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 import TauCeti.Algebra.Group.Hom.Instances
 import TauCeti.Algebra.Group.UniqueProds.Submonoid
 import TauCeti.Algebra.Group.UniqueProds.TorsionFree

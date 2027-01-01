@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Data.Set.Card
 public import Mathlib.Probability.Process.HittingTime
-public import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
+import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.MeasureTheory.Constructions.BorelSpace.ENat
 import TauCeti.MeasureTheory.Integral.Lebesgue.Encard
 import TauCeti.Probability.Process.HittingTime.Basic
 import TauCeti.Probability.Process.SuccessiveVisits
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.StoppedValue.Basic
 
 /-!
 # Visits before hitting a set

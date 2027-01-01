@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.GroupExtension.Basic
 public import TauCeti.GroupTheory.GroupExtension.Splitting
-import Mathlib.Tactic.Group
+public import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.GroupExtension.Basic
 
 /-!

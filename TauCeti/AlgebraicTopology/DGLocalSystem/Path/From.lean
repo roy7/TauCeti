@@ -8,8 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
-public import TauCeti.Topology.PathSpace.Moore.From
+import TauCeti.Topology.PathSpace.Moore.From
 public import TauCeti.Topology.PathSpace.Moore.From.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The chains on the based path space as a left module over the loop algebra

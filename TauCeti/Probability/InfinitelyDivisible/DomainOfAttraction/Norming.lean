@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
-public import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.Topology.MetricSpace.Sequences
@@ -19,6 +19,7 @@ import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.InfinitelyDivisible.IidArray
 import TauCeti.Topology.Algebra.Monoid
+public import TauCeti.Probability.InfinitelyDivisible.Stable
 
 /-!
 # The norming and centering constants of a domain of attraction

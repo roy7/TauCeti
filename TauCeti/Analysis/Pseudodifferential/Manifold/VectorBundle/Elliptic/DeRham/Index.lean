@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Defs
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.FiniteComplex
-public import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.FiniteComplex
+import TauCeti.Geometry.Manifold.DeRham.Basic
 import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative.Complexification
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Pi
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The de Rham operator from even to odd forms and its index

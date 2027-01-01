@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.Bilattice.Basic
 public import TauCeti.Algebra.Module.Lattice.TraceFiltration
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The unipotent bilattice in `K²`

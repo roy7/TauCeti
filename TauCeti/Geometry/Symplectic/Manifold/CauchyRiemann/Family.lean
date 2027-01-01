@@ -13,6 +13,9 @@ import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Total
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Constant
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Fibration
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Evaluation
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regular curves of genus zero persist in families of almost complex structures

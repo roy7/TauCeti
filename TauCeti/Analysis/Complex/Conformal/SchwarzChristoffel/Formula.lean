@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Prevertex
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Prevertex
 
 -- Non-public: the boundary-arc continuation of the pre-Schwarzian derivative and the passage from
 -- decay along the upper half-plane to decay at infinity are used only in the proof.
@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Complex.Conformal.Reflection.LogDeriv
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Contour.PolarPart.PartialFraction
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
 
 /-!
 # The Schwarz--Christoffel formula from local polygonal boundary data

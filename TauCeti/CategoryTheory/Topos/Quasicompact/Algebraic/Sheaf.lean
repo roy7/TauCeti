@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Topos.Quasicompact.Algebraic
-public import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
+import TauCeti.CategoryTheory.Topos.Quasicompact.Sheaf
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Quasiseparated sheaves in an algebraic topos

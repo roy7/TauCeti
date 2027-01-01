@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Subgroup.Units.InnerLimit
+import TauCeti.Geometry.Lie.Subgroup.Units.InnerLimit
 import TauCeti.Algebra.Algebra.Unipotent
 import TauCeti.Analysis.Polynomial.Matrix.Flow
 import TauCeti.Analysis.Polynomial.Selection
+public import TauCeti.Topology.Algebra.Group.Subgroup.InnerLimit
+public import TauCeti.Geometry.Lie.Subgroup.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lie dimension of a limit of conjugates under a unipotent flow

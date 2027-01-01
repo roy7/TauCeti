@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory.Limit
+import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory.Limit
 public import TauCeti.AlgebraicTopology.Quasicategory.Stable
+import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory.TerminalVertex
+public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
 
 /-!
 # Stable full subcategories

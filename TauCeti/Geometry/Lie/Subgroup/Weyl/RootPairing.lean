@@ -7,12 +7,18 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.RootPairing
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.Chamber
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Chamber
 import TauCeti.Geometry.Lie.Subgroup.Weyl.Faithful
 import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
 import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Reflection
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+import TauCeti.RepresentationTheory.Dual
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Weyl group of a maximal torus is the Weyl group of its root pairing

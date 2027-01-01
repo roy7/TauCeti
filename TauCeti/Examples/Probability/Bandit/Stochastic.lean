@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Bandit.Stochastic
-public import TauCeti.Probability.Distributions.Cauchy.Basic
+import TauCeti.Probability.Distributions.Cauchy.Basic
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Dirac
+public import Mathlib.Probability.Distributions.Cauchy
 
 /-!
 # Checks of the statistics and the regret of stochastic bandits

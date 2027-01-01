@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.PartitionFunction
 import Mathlib.Algebra.BigOperators.Field
+import TauCeti.Data.Set.BoolIndicator
 
 /-!
 # Correlations of torus tilings from the four Kasteleyn matrices

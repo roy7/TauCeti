@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.GroupTheory.TitsSystem.Bruhat.Subword
+public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
 
 /-!
 # Standard parabolic subgroups of a Tits system

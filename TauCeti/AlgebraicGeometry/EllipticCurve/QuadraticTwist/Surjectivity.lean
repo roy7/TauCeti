@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.VariableChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.VariableChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Structure
 import TauCeti.GroupTheory.Commutator.Twist
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Continuity
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Surjectivity of the mod `n` Galois action is a property of the `j`-invariant

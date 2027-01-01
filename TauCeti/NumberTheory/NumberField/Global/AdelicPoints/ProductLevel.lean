@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RestrictedPro
 public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
 import TauCeti.Topology.Algebra.PointTopology.Separation
 import TauCeti.Topology.Algebra.RestrictedProduct.ProductLevel
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Product levels in the finite adelic points

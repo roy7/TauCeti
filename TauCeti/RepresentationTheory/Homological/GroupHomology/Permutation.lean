@@ -7,10 +7,15 @@ module
 
 public import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Conjugation
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
-public import TauCeti.RepresentationTheory.Induction.Permutation
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Shapiro
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.InnerConjugation
+import TauCeti.RepresentationTheory.Induction.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homology with coefficients in a transitive permutation representation

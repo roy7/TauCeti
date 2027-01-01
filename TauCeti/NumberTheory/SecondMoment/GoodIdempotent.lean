@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.SecondMoment.GoodTuple
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Hyperplane
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Hyperplane
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Idempotent
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.HyperplaneSubgroup
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # The good idempotent

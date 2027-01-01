@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Filtration.Tower
+import TauCeti.Topology.Algebra.Group.Filtration.Tower
 import TauCeti.Algebra.Group.Subgroup.ModularLaw
+public import TauCeti.Topology.Algebra.Group.Filtration.Restrict
 
 /-!
 # Stability of the strict APF condition in a filtered group

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ParameterFamily
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ParameterFamily
 public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
 import TauCeti.LinearAlgebra.Basis.Submodule
+public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic
 
 /-!
 # Rational evaluation of bounded-degree polynomials at a tuple of a number field

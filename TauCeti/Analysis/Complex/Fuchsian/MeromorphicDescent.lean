@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Ramification
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Ramification
+import TauCeti.Analysis.Complex.UpperHalfPlane.Meromorphic
+public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
+import TauCeti.Analysis.Complex.RootsOfUnity.Descent
+public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Meromorphic descent to the coarse Fuchsian quotient

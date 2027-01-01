@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.FiniteOrder
+import TauCeti.RingTheory.MvPolynomial.FiniteOrder
 public import Mathlib.Topology.Perfect
 public import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Choosing finite order detectors in an open set

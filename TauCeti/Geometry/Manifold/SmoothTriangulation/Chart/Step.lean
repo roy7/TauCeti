@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.ManifoldExtension
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.ManifoldRectification
+import TauCeti.Geometry.Manifold.SmoothTriangulation.ManifoldExtension
+import TauCeti.Geometry.Manifold.SmoothTriangulation.ManifoldRectification
 import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Approximation
 import TauCeti.Analysis.Convex.SimplicialComplex.Basic
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
 import TauCeti.Geometry.Manifold.ExtChartAt.Perturbation
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Complex
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Homeomorph
 
 /-!
 # One chart step of the construction of a smooth triangulation

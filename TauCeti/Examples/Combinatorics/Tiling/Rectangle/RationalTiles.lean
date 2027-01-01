@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
+import TauCeti.Combinatorics.ElectricalNetwork.SpanningTree
 public import TauCeti.Combinatorics.Tiling.Rectangle.SmithNetwork
 import Mathlib.Tactic.FinCases
 import TauCeti.Combinatorics.Tiling.Rectangle.IncMatrix
 import TauCeti.Combinatorics.Tiling.Rectangle.Resistance
+public import TauCeti.Combinatorics.SimpleGraph.RootedForest
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 
 /-!
 # A square tiled by four rectangles of rational aspect ratio

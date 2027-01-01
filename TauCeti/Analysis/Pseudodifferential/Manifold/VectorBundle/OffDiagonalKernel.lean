@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Kernel
 import TauCeti.Geometry.Manifold.ContMDiffMap.FundamentalLemma
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Geometry.Manifold.ContMDiffMap.Support
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Off-diagonal kernels and the topology of pseudodifferential operators between bundles

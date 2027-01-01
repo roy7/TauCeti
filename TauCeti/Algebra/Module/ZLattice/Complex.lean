@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Algebra.Module.ZLattice.Scaling
+import TauCeti.Algebra.Module.ZLattice.Scaling
 public import TauCeti.Algebra.Module.ZLattice.ShortestPair
 import Mathlib.Analysis.InnerProductSpace.Convex
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lattices in the complex plane

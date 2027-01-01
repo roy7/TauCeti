@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Liouville
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Integral
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The action functional of two exact graphs and the energy of holomorphic strips

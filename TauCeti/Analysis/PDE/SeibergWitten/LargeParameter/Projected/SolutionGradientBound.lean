@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected
 import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
@@ -22,6 +22,16 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Deri
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism.Bound
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.CliffordTwoForm
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's gradient bound for large-parameter solutions

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Basic
-public import TauCeti.Analysis.PDE.Incompressible.LinearStokes
+import TauCeti.Analysis.PDE.Incompressible.LinearStokes
 import TauCeti.Analysis.PDE.Parabolic.Semilinear
 import TauCeti.Analysis.Sobolev.WeakDeriv.Coordinates
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Solutions of Leray's regularized Navier–Stokes equations

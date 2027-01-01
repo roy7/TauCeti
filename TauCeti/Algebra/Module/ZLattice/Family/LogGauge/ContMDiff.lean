@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.LogGauge.Basic
-public import TauCeti.Analysis.Complex.RootsOfUnity.Manifold
+import TauCeti.Analysis.Complex.RootsOfUnity.Manifold
 public import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Deriv
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of the upstairs logarithmic gauge

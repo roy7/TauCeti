@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
 public import TauCeti.Analysis.ODE.RungeKutta.ClassicalRK4
-public import TauCeti.Analysis.ODE.RungeKutta.LinearStability
-public import TauCeti.Analysis.ODE.RungeKutta.SecondOrder
+import TauCeti.Analysis.ODE.RungeKutta.LinearStability
+import TauCeti.Analysis.ODE.RungeKutta.SecondOrder
 
 /-!
 # Checks for the stability function

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.Patterns
+import TauCeti.NumberTheory.ArithmeticProbability.Patterns
 public import Mathlib.Tactic.NormNum.GCD
 
 /-!

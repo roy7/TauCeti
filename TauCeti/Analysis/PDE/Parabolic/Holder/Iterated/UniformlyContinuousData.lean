@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.PositiveTime
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.PositiveTime
 public import TauCeti.Analysis.PDE.Parabolic.Holder.UniformlyContinuousData
 import TauCeti.Analysis.Holder.Inclusion
 import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniformly continuous initial data at every order

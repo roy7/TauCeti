@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Probability.Distributions.Uniform
 public import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.Basic
-public import TauCeti.Probability.MarkovChain.Mixing
-public import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.MarkovChain.Mixing
+import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.LowerBound
 import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.UpperBound
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cutoff for the random transposition walk

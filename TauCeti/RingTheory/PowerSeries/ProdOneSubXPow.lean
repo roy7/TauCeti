@@ -8,7 +8,9 @@ module
 public import Mathlib.Data.Finsupp.Weight
 public import Mathlib.RingTheory.PowerSeries.WellKnown
 import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import TauCeti.Data.Finset.Finsupp
 
 /-!
 # Products of the series `1 - X ^ d`

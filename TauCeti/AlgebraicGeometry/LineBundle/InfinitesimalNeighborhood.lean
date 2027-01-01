@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.InfinitesimalLift
 import TauCeti.AlgebraicGeometry.Scheme.JacobsonRadical
 import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.RingTheory.Ideal.SmallExtension
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Line bundles trivial on infinitesimal neighbourhoods

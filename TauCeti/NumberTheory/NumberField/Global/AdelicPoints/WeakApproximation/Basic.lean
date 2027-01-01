@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Product.Topology
+import TauCeti.Algebra.AlgebraicGroup.Product.Topology
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 import TauCeti.Data.Finset.Pi
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.DenseRange
+import TauCeti.Topology.Algebra.PointTopology.Prod
+import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Weak approximation for an affine group

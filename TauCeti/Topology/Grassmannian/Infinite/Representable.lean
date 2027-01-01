@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Yoneda
 public import Mathlib.Topology.ContinuousMap.Basic
 public import TauCeti.Topology.Compactness.Paracompact
 public import TauCeti.Topology.Grassmannian.Infinite.Classification
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.Homotopic.Rel
 public import TauCeti.Topology.VectorBundle.FiniteRank.RankClassFunctor
 
 /-!

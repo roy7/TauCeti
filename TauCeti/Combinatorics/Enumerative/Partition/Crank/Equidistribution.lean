@@ -16,6 +16,7 @@ import TauCeti.Combinatorics.Enumerative.Partition.Crank.GenFun
 import TauCeti.Combinatorics.Enumerative.Partition.RamanujanCongruence
 import TauCeti.RingTheory.QCalculus.Jacobi.QPochhammer
 import TauCeti.RingTheory.QCalculus.RootOfUnity
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
 
 /-!
 # The crank modulo `5` and `7`

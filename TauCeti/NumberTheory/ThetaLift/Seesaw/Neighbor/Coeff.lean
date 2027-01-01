@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ThetaLift.Seesaw.Neighbor.Lattice
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The isotropic coefficient of a neighbour-matrix column

@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.Galois.Basic
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 import TauCeti.FieldTheory.Galois.Trace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Character sums of relative norms

@@ -9,14 +9,21 @@ public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
-public import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
 public import TauCeti.Geometry.Manifold.Instances.Unitary
 public import TauCeti.LinearAlgebra.Matrix.Hermitian.TraceZero
-public import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.Star.Unitary
 import TauCeti.Analysis.Matrix.Polar.Deformation
 import TauCeti.Analysis.Calculus.ContDiff.Star
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Analysis.Matrix.Polar
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+import TauCeti.Analysis.Normed.Algebra.Exponential
+public import TauCeti.Algebra.Star.Unitary.Basic
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # The Cartan decomposition of `GL(n, 𝕜)` and `SL(n, 𝕜)` for `𝕜 = ℝ` or `ℂ`

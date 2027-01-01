@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.LeafBroken
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.RootBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.LeafBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.RootBroken
 import TauCeti.Analysis.Normed.Operator.Sign
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.YSliceOrientation
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.TargetBroken
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direction of the orientation at the broken ends of a one-dimensional Y-slice

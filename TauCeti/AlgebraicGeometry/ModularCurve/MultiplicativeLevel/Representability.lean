@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Descent
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.PrimitiveRoot
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Descent
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.PrimitiveRoot
 import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rank
+public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Basic
+public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.One
+public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.Primitive
+public import TauCeti.NumberTheory.ArithmeticFunction.JordanTotient
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 
 /-!
 # The multiplicative level problem where the level is invertible

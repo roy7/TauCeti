@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Adjunction.PartialAdjoint
-public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Hom
-public import TauCeti.Geometry.ComplexAnalyticSpace.Gluing
+import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Hom
+import TauCeti.Geometry.ComplexAnalyticSpace.Gluing
 
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Polynomial.Lift
 import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.GammaSpecAdjunction
+public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Scheme
 
 /-!
 # The universal property of affine analytic models

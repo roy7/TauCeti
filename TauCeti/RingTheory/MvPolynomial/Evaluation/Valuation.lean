@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.RingTheory.LocalRing.MvPolynomial
+import TauCeti.RingTheory.LocalRing.MvPolynomial
 import TauCeti.RingTheory.Valuation.ValuationSubring
 
 /-!

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Basic
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Basic
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Sum
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The mixed partners of terminal self-pairs

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.OrderOfElement.NegOne
+import TauCeti.GroupTheory.OrderOfElement.NegOne
+public import Mathlib.GroupTheory.OrderOfElement
 
 /-!
 # Weights on marked fibers

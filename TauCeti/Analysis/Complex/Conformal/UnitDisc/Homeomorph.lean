@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Basic
+public import TauCeti.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # Unit-disc automorphisms as homeomorphisms

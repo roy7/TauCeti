@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
-public import TauCeti.Analysis.Normed.Group.Basic
-public import TauCeti.Analysis.Normed.Operator.Restrict
+import TauCeti.Analysis.Normed.Group.Basic
+import TauCeti.Analysis.Normed.Operator.Restrict
 
 /-!
 # The Strang lemmas

@@ -12,6 +12,9 @@ import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Algebra.GroupWithZero.Units.Finite
 import TauCeti.LinearAlgebra.Charpoly.Roots
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinant twisting and rank-one evaluation of Green's cuspidal functions `τ_P`

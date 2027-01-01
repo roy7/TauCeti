@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.Gal
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.MarkedPrimeOrder
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.MarkedPrimeOrder
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.PrimeDecomposition
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Kernel
 import TauCeti.Data.ZMod.Pow
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.OfInt
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
 
 /-!
 # Signed Frobenius orbits of cyclotomic place labels

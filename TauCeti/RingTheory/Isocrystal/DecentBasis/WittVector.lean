@@ -6,16 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Isocrystal.DecentBasis.BlockSlopes
-public import TauCeti.RingTheory.Isocrystal.DecentBasis.Realization
-public import TauCeti.RingTheory.Isocrystal.Equiv
+import TauCeti.RingTheory.Isocrystal.DecentBasis.Realization
+import TauCeti.RingTheory.Isocrystal.Equiv
 public import TauCeti.RingTheory.Isocrystal.GeneralLinearGroup
-public import TauCeti.RingTheory.WittVector.FractionRing
+import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.RingTheory.Isocrystal.DecentBasis.Classification
 import TauCeti.RingTheory.Isocrystal.DecentBasis.Existence
 import TauCeti.RingTheory.Isocrystal.DecentBasis.GeneralLinearGroup
 import TauCeti.RingTheory.Isocrystal.SlopeSpace.Basic
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.ResidueField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Newton slopes of isocrystals over Witt vectors

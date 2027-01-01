@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Single
+import TauCeti.Algebra.Homology.LinearHomComplex.Single
 public import TauCeti.RepresentationTheory.Smooth.Invariants.Representable
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.Algebra.Homology.LinearHomComplex.Basic
+public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 
 /-!
 # The complex of invariants as the Hom complex out of `A[G ⧸ U]`

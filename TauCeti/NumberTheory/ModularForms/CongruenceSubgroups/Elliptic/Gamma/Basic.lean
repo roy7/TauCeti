@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Zero
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Zero
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The elliptic points of `Γ(N)`

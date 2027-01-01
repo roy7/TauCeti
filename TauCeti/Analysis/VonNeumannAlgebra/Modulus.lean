@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Modulus
 public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Modulus of an operator in a von Neumann algebra

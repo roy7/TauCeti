@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Excursion.BesselBridge
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Examples: the normalized excursion as the norm of three Brownian bridges

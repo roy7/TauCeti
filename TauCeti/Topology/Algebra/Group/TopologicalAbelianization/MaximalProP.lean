@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
-public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
 import Mathlib.Topology.Separation.Connected
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The maximal pro-`p` quotient of the topological abelianization

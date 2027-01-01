@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contraction.Perturbation.Filtered
-public import TauCeti.RingTheory.AdicCompletion.CompleteFiltration
+import TauCeti.Algebra.Homology.Contraction.Perturbation.Filtered
+import TauCeti.RingTheory.AdicCompletion.CompleteFiltration
 public import TauCeti.RingTheory.AdicCompletion.Map
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.Algebra.Homology.Contraction.Perturbation
 
 /-!
 # The perturbation lemma on adically complete modules and on adic completions

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Polynomial
-public import TauCeti.Algebra.Algebra.Resolvent
-public import TauCeti.Analysis.Contour.Cycle.Circle
-public import TauCeti.Analysis.Contour.Cycle.Fubini
-public import TauCeti.Analysis.Contour.Cycle.Residue
-public import TauCeti.Analysis.Normed.Algebra.Resolvent
+import TauCeti.Algebra.Algebra.Resolvent
+import TauCeti.Analysis.Contour.Cycle.Circle
+import TauCeti.Analysis.Contour.Cycle.Fubini
+import TauCeti.Analysis.Contour.Cycle.Residue
+import TauCeti.Analysis.Normed.Algebra.Resolvent
 import TauCeti.Analysis.Contour.Cycle.Grid
+import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
+public import TauCeti.Analysis.Contour.Cycle.Basic
+public import Mathlib.MeasureTheory.Integral.CircleIntegral
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Resolvent integrals over contour cycles

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Semigroups.Group.Unitary
 public import TauCeti.RepresentationTheory.Continuous.OneParameter.Basic
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unitary representations of the real line as unitary C₀-groups

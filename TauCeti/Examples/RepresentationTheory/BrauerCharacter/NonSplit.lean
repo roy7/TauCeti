@@ -10,8 +10,9 @@ public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
 public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
-public import TauCeti.RepresentationTheory.Irreducible
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples: Brauer characters of `𝔽₂[C₃]`, which `𝔽₂` does not split

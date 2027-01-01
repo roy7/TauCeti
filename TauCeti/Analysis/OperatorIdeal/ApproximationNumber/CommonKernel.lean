@@ -10,6 +10,7 @@ public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 import Mathlib.Analysis.InnerProductSpace.Completion
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Completion
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+import TauCeti.Analysis.Normed.Operator.Completion
 
 /-!
 # Approximation numbers and common kernels of functionals

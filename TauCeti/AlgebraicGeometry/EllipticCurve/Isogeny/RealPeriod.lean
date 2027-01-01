@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Wronskian
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Wronskian
 public import TauCeti.AlgebraicGeometry.EllipticCurve.RealPeriod.Basic
 -- Proof-only: the quotient rule `(N / D)' = W(D, N) / D²`.
 import TauCeti.Analysis.Calculus.Deriv.Polynomial
@@ -26,6 +26,10 @@ import Mathlib.Topology.Order.IntermediateValue
 -- Proof-only: translation by a point of order two, and `-W_X` there from the roots of `Ψ₂Sq`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Discriminant
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.XRatFunc
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.TwoTorsion
 
 /-!
 # The real period under an isogeny

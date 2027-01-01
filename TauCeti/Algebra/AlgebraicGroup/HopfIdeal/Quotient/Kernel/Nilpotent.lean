@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
-public import TauCeti.Algebra.HopfAlgebra.Subalgebra
+import TauCeti.Algebra.HopfAlgebra.Subalgebra
 import Mathlib.RingTheory.Noetherian.Nilpotent
 
 /-!

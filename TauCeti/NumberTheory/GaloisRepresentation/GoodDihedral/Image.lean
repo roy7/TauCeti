@@ -8,12 +8,13 @@ module
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
 public import TauCeti.NumberTheory.GaloisRepresentation.GoodDihedral.Basic
-public import TauCeti.RepresentationTheory.Irreducible.ConjugatePow
-public import TauCeti.RepresentationTheory.Irreducible.Spanning
+import TauCeti.RepresentationTheory.Irreducible.ConjugatePow
+import TauCeti.RepresentationTheory.Irreducible.Spanning
 public import TauCeti.RepresentationTheory.OfGL
 import Mathlib.Tactic.FinCases
 import TauCeti.Data.Nat.ModEq
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.OrderOf
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # The image of a representation at a good-dihedral prime

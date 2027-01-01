@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Polynomial.SpecificDegree
 public import Mathlib.RingTheory.Polynomial.SmallDegreeVieta
-public import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import Mathlib.FieldTheory.Minpoly.Field
 import Mathlib.FieldTheory.Minpoly.Finite
 import TauCeti.Algebra.Group.Even
+public import TauCeti.RingTheory.Polynomial.RootEnumeration
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Polynomials of small degree

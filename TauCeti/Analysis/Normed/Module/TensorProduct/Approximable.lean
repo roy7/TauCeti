@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
 public import Mathlib.Algebra.Module.LinearMap.FiniteRange
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+import TauCeti.Analysis.Normed.Operator.Completion
+public import Mathlib.Analysis.Normed.Operator.Extend
 
 /-!
 # Injective tensors and approximable operators

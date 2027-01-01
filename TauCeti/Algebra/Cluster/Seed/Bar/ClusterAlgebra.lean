@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Cluster.BasedChart.Bar.OreLocalization
 public import TauCeti.Algebra.Cluster.Seed.Bar.Basic
 public import TauCeti.Algebra.Cluster.Seed.OreLocalization
 public import TauCeti.Algebra.Cluster.Seed.Quantum
+import Mathlib.MeasureTheory.Measure.Real
+import TauCeti.Algebra.Algebra.Subalgebra.MulOpposite
+import TauCeti.Algebra.Algebra.Subalgebra.Equalizer
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Bar involutions on quantum cluster algebras in division rings

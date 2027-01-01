@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.Abelian
-public import TauCeti.Data.PNat.PrimesLift
-public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
+import TauCeti.Data.PNat.PrimesLift
+import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
 import Mathlib.NumberTheory.NumberField.Discriminant.Different
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.RingTheory.Ideal.LiesOver
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.Data.PNat.Prime
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Artin map of an abelian number field at positive integers

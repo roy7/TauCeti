@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.BoundedVariation.Space
-public import TauCeti.Analysis.BoundedVariation.WeakDerivative
+import TauCeti.Analysis.BoundedVariation.WeakDerivative
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.Sobolev.W1p.Exponent
 import TauCeti.Analysis.BoundedVariation.Approximation
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuous inclusion of `W^{1,1}` into `BV`, strict approximation, and compactness transfer

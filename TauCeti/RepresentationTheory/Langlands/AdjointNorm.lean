@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 public import TauCeti.RepresentationTheory.Langlands.NormDiagonal
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CounitPoints
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
 
 /-!
 # The norm diagonal acts on the monodromy of an algebraic homomorphism by the norm

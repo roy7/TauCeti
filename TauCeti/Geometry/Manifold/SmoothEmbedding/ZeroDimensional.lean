@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Differential
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Analysis.Analytic.Submanifold.ZeroDimensional
+import TauCeti.Analysis.Analytic.Submanifold.ZeroDimensional
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
 import Mathlib.Topology.Instances.Nat
 import Mathlib.Topology.Compactness.Lindelof
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import TauCeti.Geometry.Manifold.Immersion.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Proper embeddings of zero-dimensional charted spaces

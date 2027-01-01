@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
+import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
 public import TauCeti.Analysis.Complex.AppellHumbert.Restrict
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Algebra.Module.ZLattice.BilinFormDual
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
+public import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-!
 # Theta functions of a self-dual lattice, and the basis of their translates

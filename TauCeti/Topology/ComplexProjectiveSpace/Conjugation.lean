@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Projectivization.Constructions
 public import TauCeti.Analysis.InnerProductSpace.Conjugation
 public import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
 public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complex conjugation of `CPⁿ`

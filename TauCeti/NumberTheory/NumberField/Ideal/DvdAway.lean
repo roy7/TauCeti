@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
-public import TauCeti.RingTheory.DedekindDomain.Ideal.DvdAway
+import TauCeti.RingTheory.DedekindDomain.Ideal.DvdAway
 import Mathlib.NumberTheory.NumberField.ClassNumber
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
 
 /-!
 # Divisors of `m` away from finitely many primes of a number field

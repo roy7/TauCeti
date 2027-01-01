@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.SpectralGap
-public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Exp
+import TauCeti.Analysis.PDE.Vortex.SpectralGap
+import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Exp
 public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.FDeriv.Truncation
@@ -19,6 +19,11 @@ import TauCeti.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.CosSinCombination
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.MeanInequalities
+import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
+import TauCeti.Analysis.PDE.Vortex.ModulusBound
+public import TauCeti.Analysis.PDE.Vortex.Garding
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted energy estimates for the plane-vortex adjoint

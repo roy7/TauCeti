@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
-public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Prod
+import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure.Prod
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
@@ -22,6 +22,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.Area
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+public import TauCeti.LinearAlgebra.Dimension.FactFinrank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman measures of the two-sphere and of `S² × S²`

@@ -10,10 +10,14 @@ public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Corners
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Corner
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Breaks
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Forms are integrable over the unstable manifolds

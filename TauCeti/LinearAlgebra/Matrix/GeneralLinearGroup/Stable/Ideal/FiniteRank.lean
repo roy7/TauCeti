@@ -7,9 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.Suslin
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.ClassMap
-public import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 import TauCeti.GroupTheory.Commutator.Subgroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.CommutatorFormula
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 
 /-!
 # The relative group `SK₁` in finite rank

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Torsion
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Torsion
 import TauCeti.NumberTheory.NumberField.Global.RayClass.ClassNumber
 import TauCeti.RingTheory.DedekindDomain.Totient
 import TauCeti.RingTheory.Valuation.GeomSum
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.Basic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # The congruence filtration of the Galois group of `K(p^∞ 𝔣)`

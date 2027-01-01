@@ -9,6 +9,7 @@ public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 import TauCeti.LinearAlgebra.Alternating.TopDegree
 import TauCeti.Topology.FiberBundle.Prod
 import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The splitting of a half-spinor bundle by a nonvanishing section

@@ -8,7 +8,8 @@ module
 public import Mathlib.Data.Int.ModEq
 public import TauCeti.LinearAlgebra.BilinearForm.Characteristic
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Characteristic vectors of integral lattices

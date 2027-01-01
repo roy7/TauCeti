@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre.BaseChange
+import TauCeti.QuantumGroups.HalfAlgebra.Serre.BaseChange
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.CoefficientRing
 
 import Mathlib.Algebra.GroupWithZero.Units.Lemmas
+public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Grading
 
 /-!
 # The localized Serre presentation

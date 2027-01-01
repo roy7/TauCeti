@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.Naive.GenericFiber
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.ConjugatePairing
-public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Smooth
+import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Smooth
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The generic fibre of a naive local model of PEL type

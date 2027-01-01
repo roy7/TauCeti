@@ -14,6 +14,7 @@ import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Independence.Stopping
 import TauCeti.Probability.Independence.Sup
 import TauCeti.Probability.Process.StoppedValue.Basic
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Resampling at the increments of a clock

@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Dissipative.Relation
+import TauCeti.Analysis.Semigroups.Dissipative.Relation
+public import TauCeti.Analysis.Semigroups.Dissipative.Basic
+import TauCeti.Analysis.Normed.Operator.LinearPMap.SmulSub
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Closures of dissipative operators

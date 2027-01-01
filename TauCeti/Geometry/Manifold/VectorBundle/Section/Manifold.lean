@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.Chart
 public import Mathlib.Geometry.Manifold.Immersion
 import TauCeti.Analysis.Calculus.ContDiff.Shear
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Analysis.Fredholm.LevelSet.Smooth
 
 /-!
 # Smooth atlases on regular zero sets of bundle sections

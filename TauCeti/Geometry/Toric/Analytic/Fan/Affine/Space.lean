@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.AffineSpace.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Affine.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.Affine.Basic
 public import TauCeti.Geometry.Toric.Analytic.Fan.Character
-public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Charts
+import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Charts
 
 /-!
 # The analytic realization of affine space

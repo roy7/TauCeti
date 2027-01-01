@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Toric.Delzant.Quotient.WeightedProjectiveSpace
 public import TauCeti.Geometry.Toric.Delzant.WeightedSimplex.Basic
 import TauCeti.Algebra.Group.Pi.Lemmas
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Delzant quotient of the weighted simplex is a weighted projective space

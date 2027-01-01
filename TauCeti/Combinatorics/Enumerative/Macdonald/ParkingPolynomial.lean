@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Enumerative.DyckWord.AreaSequence
 public import TauCeti.Combinatorics.Enumerative.Macdonald.AttackCharacteristic
 public import Mathlib.Order.Prod.Lex.Basic
 import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite parking polynomials

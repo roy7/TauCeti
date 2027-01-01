@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 -- Public: the common-overfield comparison exposes the coordinate-ring-order tower equivalence.
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 -- Non-public: these imports supply the residue-field construction, tensor-product
 -- nontriviality, and flatness proof used only in definition bodies and proofs below.
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 import Mathlib.RingTheory.TensorProduct.Nontrivial
+public import Mathlib.RingTheory.TensorProduct.Maps
 
 /-!
 # A common overfield of two field extensions

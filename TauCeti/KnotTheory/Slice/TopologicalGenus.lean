@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Slice.Genus
+import TauCeti.Geometry.Manifold.LocallyFlat.Neat
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The topological slice genus of a knot

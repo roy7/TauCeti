@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Analysis.Fredholm.LevelSet.Basic
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.LocalModuli
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Fredholm.Criteria
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The vortex operator is Fredholm of index `2m` on `H^(k+1)`, and the Coulomb slice chart

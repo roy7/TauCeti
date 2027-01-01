@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.Algebra.Lie.InvariantForm.Basic
 public import TauCeti.Algebra.Lie.KacMoody.RootSpace
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.InvariantForm.Basic
 import TauCeti.Algebra.Lie.Coadjoint
@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.End.DiagonalAction
 import TauCeti.LinearAlgebra.LinearIndependent.Extend
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import Mathlib.Algebra.Lie.InvariantForm
 
 /-!
 # The invariant form of a symmetrizable Kac–Moody algebra

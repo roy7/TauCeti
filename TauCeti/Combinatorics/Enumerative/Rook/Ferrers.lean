@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.Young.YoungDiagram
 public import Mathlib.RingTheory.Polynomial.Pochhammer
 public import TauCeti.Combinatorics.Enumerative.Rook.Basic
-import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Combinatorics.Young.Diagram
 import TauCeti.RingTheory.Polynomial.Pochhammer

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RankOne
+import TauCeti.Algebra.Lie.InvariantForm.RankOne
 import TauCeti.Algebra.Lie.Orthogonal.CrossProduct.Spectrum
+public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The Cartan integers of a compact Lie algebra

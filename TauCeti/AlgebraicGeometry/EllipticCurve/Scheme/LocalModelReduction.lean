@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.BaseChange
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.FiberwiseIsomorphism
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.FiberwiseIsomorphism
 import TauCeti.CategoryTheory.MorphismProperty.Limits
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Recognizing a Weierstrass model over a local ring from its closed fibre

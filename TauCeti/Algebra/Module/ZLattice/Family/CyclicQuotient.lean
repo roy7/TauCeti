@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.Algebra.Module.ZLattice.Family.Action
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Algebra.Module.ZLattice.Family.Action
 public import TauCeti.Algebra.Module.ZLattice.Family.AffineQuotient
 public import TauCeti.Analysis.Complex.RootsOfUnity.Manifold
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coordinate `t = z ^ m` on the cyclic quotient of a family of tori

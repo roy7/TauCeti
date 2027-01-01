@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Statistics.Completeness.Dominated
-public import TauCeti.Statistics.Estimation.Symmetric
+import TauCeti.Statistics.Estimation.Symmetric
 public import TauCeti.Statistics.Samples.EmpiricalMean
+public import TauCeti.Statistics.Estimation.Unbiased
 
 /-!
 # Optimal unbiased estimation of a mean under domination

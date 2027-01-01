@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.LinearAlgebra.BilinearForm.SelfAdjoint
+import TauCeti.LinearAlgebra.BilinearForm.SelfAdjoint
 public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.ModTwo
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The operator `v ⊗ v` of a class of short vectors modulo twice a lattice

@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.RingTheory.SimpleModule.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-!
 # The module induced from a character

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.Prod
-public import TauCeti.LinearAlgebra.End.Prod
+import TauCeti.LinearAlgebra.End.Prod
 
 /-!
 # Products of multiplicative Jordan decompositions

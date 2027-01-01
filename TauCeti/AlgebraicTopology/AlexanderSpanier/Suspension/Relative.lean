@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Excision
-public import TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Basic
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Excision
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Basic
 public import TauCeti.Topology.Homotopy.RelativeCylinder
+public import TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative
+import TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy
 
 /-!
 # The relative suspension isomorphism in Alexander–Spanier cohomology

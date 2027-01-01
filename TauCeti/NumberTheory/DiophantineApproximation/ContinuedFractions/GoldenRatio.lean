@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
-public import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Algebra.ContinuedFractions.Computation.Approximations
 
 /-!
 # The continued fraction of the golden ratio

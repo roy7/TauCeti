@@ -10,13 +10,17 @@ public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.Projection
 public import Mathlib.RingTheory.Finiteness.Prod
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
-public import TauCeti.RingTheory.Ideal.Operations
-public import TauCeti.LinearAlgebra.Dual.Annihilator
+import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
+import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.LinearAlgebra.Dual.Annihilator
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
 import TauCeti.LinearAlgebra.Projection
 import TauCeti.LinearAlgebra.Submodule.Quotient
+public import Mathlib.RingTheory.Jacobson.Radical
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Normal decompositions and normal pairs

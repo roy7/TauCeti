@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.HalfSpaceExtension.Slab
+import TauCeti.Geometry.Manifold.ContMDiff.HalfSpaceExtension.Slab
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley.Slab
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # One-sided time extension of sections

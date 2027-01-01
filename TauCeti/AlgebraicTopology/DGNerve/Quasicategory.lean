@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.Quasicategory.Basic
-public import TauCeti.AlgebraicTopology.DGNerve.HornFilling
+import TauCeti.AlgebraicTopology.DGNerve.HornFilling
 import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Data.Finset.Basic
+public import TauCeti.AlgebraicTopology.DGNerve.Basic
 
 /-!
 # The differential graded nerve is a quasicategory

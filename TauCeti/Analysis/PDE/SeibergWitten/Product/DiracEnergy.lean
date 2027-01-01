@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Energy
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Energy
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+import TauCeti.Geometry.Manifold.DifferentialForm.Interior
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Contraction.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Square
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The integrated energy identity of the unperturbed Seiberg–Witten equations on a product

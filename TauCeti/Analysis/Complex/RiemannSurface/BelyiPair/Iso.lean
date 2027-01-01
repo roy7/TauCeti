@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.BelyiPair.Basic
 
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.Chart
 
 /-!
 # Isomorphisms of analytic Belyi pairs

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.DensityTranspose
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.KernelOperator
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
 
 /-!
 # The transpose of a Schwartz kernel on vector bundles

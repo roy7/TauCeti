@@ -8,10 +8,10 @@ module
 public import Mathlib.Combinatorics.Graph.Simple
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 public import Mathlib.Order.Minimal
-public import TauCeti.Combinatorics.Graph.Delete
+import TauCeti.Combinatorics.Graph.Delete
 public import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Trace
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.Trace
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 import Mathlib.Basic.Finite.Sum
 import Mathlib.SetTheory.Cardinal.Finite

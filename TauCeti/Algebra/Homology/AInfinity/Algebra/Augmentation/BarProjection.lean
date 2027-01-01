@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Augmentation
 import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
+public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
 
 /-!
 # Bar projection of an augmented `A∞` algebra

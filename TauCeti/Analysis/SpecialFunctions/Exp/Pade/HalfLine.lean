@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.Pade.Integral
+import TauCeti.Analysis.SpecialFunctions.Exp.Pade.Integral
 public import TauCeti.Analysis.SpecialFunctions.Exp.RationalDecay.Basic
 import TauCeti.Algebra.Order.Ring.Basic
 import TauCeti.Analysis.Approximation.Rational.Basic
 import TauCeti.Analysis.Polynomial.Exp.Integral
 import TauCeti.FieldTheory.RatFunc.NumDenom
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+public import TauCeti.Analysis.SpecialFunctions.Exp.Pade.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The Padé approximants of `e^{-x}` on the half-line

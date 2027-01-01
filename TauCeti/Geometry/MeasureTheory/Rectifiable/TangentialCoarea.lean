@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.AreaFormula
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.Coarea.Basic
+import TauCeti.Geometry.MeasureTheory.Rectifiable.AreaFormula
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Coarea.Basic
 import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.MeasureTheory.Function.Coarea.Lipschitz
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Measurability
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The coarea formula on countably rectifiable sets

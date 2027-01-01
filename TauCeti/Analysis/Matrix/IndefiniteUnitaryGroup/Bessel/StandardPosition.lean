@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Norm
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.StandardPosition
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Norm
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.StandardPosition
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Dimension.Submodule
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.LinearAlgebra.Matrix.Range
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Basic
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Length
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bessel length bounds for unitary positions

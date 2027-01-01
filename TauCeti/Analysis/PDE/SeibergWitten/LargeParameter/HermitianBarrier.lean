@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.MinimumPrinciple
-public import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
+import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.MinimumPrinciple
+import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
 public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Codifferential
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
 import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.OrthonormalBasis
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
+public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Laplacian of the Hermitian part of the curvature, and a barrier for flat limits

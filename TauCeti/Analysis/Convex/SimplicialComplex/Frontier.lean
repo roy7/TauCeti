@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SimplicialComplex.Carrier
+import TauCeti.Analysis.Convex.SimplicialComplex.Carrier
 import TauCeti.Analysis.Convex.SimplicialComplex.Basic
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.Intrinsic.Closure
 import TauCeti.Analysis.Normed.Affine.Frontier
+public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # The frontier of a finite geometric simplicial complex

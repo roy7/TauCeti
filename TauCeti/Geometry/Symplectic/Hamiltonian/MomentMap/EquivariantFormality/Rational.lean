@@ -5,13 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.EquivariantFormality
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.EquivariantFormality
 import TauCeti.AlgebraicTopology.EquivariantCohomology.Formality
 import TauCeti.Geometry.Lie.Subgroup.OneParameter
 import TauCeti.Geometry.Manifold.ModelWithCorners.Small
 import TauCeti.Geometry.Manifold.Morse.BettiNumber
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.DeformationRetract
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect.Rational
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.TorusBorel
+public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Borel
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Rational equivariant formality of Hamiltonian torus manifolds

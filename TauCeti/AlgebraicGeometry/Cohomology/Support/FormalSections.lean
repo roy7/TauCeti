@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
-public import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
-public import TauCeti.AlgebraicGeometry.Cohomology.ScalarQuotient
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
-public import TauCeti.RingTheory.AdicCompletion.Basic
-public import TauCeti.RingTheory.AdicCompletion.BoundedQuotient
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.Pullback.Opens
+import TauCeti.AlgebraicGeometry.Cohomology.ScalarQuotient
+import TauCeti.AlgebraicGeometry.Cohomology.Support.LocalCohomology
+import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.AdicCompletion.BoundedQuotient
+public import TauCeti.AlgebraicGeometry.Modules.ScalarQuotient
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
+public import Mathlib.Algebra.Homology.LocalCohomology
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Sections and formal sections on the complement of `V(I)`

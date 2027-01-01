@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.SkewTableau.Interlacing
+import TauCeti.Combinatorics.Young.SkewTableau.Interlacing
 public import TauCeti.Combinatorics.Young.SkewTableau.Kostka
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+public import TauCeti.Combinatorics.Young.Interlacing
 
 /-!
 # Skew Schur polynomials

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
-public import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Basic
+import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
+import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Basic
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
 import TauCeti.Analysis.SpecificLimits.Cesaro.Integral
 import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import TauCeti.Analysis.Semigroups.Group.Eigenspace
+public import TauCeti.Analysis.Semigroups.Group.Unitary
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Time averages of correlations of a unitary group

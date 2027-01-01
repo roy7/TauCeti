@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Exp.Elimination
-public import TauCeti.NumberTheory.Transcendental.Baker.Padic.Delta
+import TauCeti.NumberTheory.Padics.Exp.Elimination
+import TauCeti.NumberTheory.Transcendental.Baker.Padic.Delta
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Eliminating a logarithm from Yu's auxiliary function

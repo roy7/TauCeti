@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Quantization
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Quantization
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart quantizations of Balakrishnan integrals between vector bundles

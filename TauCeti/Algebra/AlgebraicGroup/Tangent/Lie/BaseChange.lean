@@ -6,11 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
-public import TauCeti.Algebra.Lie.Killing.BaseChange
+import TauCeti.Algebra.Lie.Killing.BaseChange
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import TauCeti.Algebra.Bialgebra.BaseChange
 public import TauCeti.RingTheory.Derivation.BaseChange
@@ -19,6 +19,10 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Evaluation
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
+import TauCeti.Algebra.Lie.Killing.Basic
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Base change of the tangent Lie algebra

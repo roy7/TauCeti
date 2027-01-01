@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.LinearMap.Semilinear.Conj
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisting a semilinear action by a cocycle with values in linear automorphisms

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Flux
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.Flux
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Reflection
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
 import TauCeti.Geometry.Manifold.MFDeriv.Translation
 import TauCeti.MeasureTheory.Integral.Rectangle
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Geometry.Symplectic.AlmostComplex
 
 /-!
 # Reflecting Floer cylinders with a flux term

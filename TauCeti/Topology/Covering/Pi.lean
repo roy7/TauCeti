@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Basic
-public import TauCeti.Topology.Homeomorph.Pi
-public import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Topology.Homeomorph.Pi
+import TauCeti.Topology.Homeomorph.SetCongr
 
 /-!
 # Finite products of covering maps

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Analytic.Polynomial
 public import Mathlib.Analysis.Calculus.LogDeriv
-public import TauCeti.Analysis.Meromorphic.Continuation
+import TauCeti.Analysis.Meromorphic.Continuation
 public import TauCeti.NumberTheory.LFunctions.Data.Basic
 
 import TauCeti.Analysis.Calculus.LogDeriv.Symmetry
 import TauCeti.Analysis.Meromorphic.Order
 import TauCeti.Analysis.Polynomial.Order
+import TauCeti.Analysis.Meromorphic.Conj
+public import Mathlib.Analysis.Meromorphic.NormalForm
 
 /-!
 # Entire completions of meromorphic L-function records

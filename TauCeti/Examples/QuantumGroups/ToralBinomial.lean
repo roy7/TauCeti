@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Choose.Digit
+import TauCeti.NumberTheory.Padics.Choose.Digit
 
 import Mathlib.Tactic.NormNum
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.Binomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A module over the toral binomials that does not come from a grading

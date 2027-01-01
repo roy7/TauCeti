@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
-public import TauCeti.NumberTheory.ModularForms.LFunction.Basic
-public import TauCeti.NumberTheory.ModularForms.ResToImagAxis
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.ModularForms.ResToImagAxis
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional
+public import Mathlib.NumberTheory.ModularForms.LFunction
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ResToImagAxis
 
 /-!
 # The Fricke functional equation of a cusp form

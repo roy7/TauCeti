@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
-public import TauCeti.Topology.OpenPartialHomeomorph.Ball
+import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
+import TauCeti.Topology.OpenPartialHomeomorph.Ball
 import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Analysis.Convex.Parallel
 import TauCeti.Topology.Homotopy.Path
+public import TauCeti.AlgebraicTopology.LocalCoefficient
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Local coefficient systems are constant on chart balls

@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Short
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weierstrass curves that descend to a subfield

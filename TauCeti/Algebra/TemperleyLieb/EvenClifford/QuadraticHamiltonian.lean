@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.StandardBivector
 import Mathlib.Basic.Complex.BigOperators
 import TauCeti.Algebra.Lie.Orthogonal.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.Complex.Conjugation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quadratic Majorana Hamiltonians

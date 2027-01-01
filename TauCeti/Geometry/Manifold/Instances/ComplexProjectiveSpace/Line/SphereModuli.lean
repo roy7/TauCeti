@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.HolomorphicSphere
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Map
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.UnparametrizedMap
+import TauCeti.Geometry.Manifold.Instances.OnePoint.UnparametrizedMap
 public import TauCeti.Topology.ComplexProjectiveSpace.Line.Moduli
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Projectivization.Collinear
+public import TauCeti.Topology.ContinuousMap.UnparametrizedMap
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Topology.Grassmannian.Plucker
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The moduli spaces of holomorphic lines in complex projective space

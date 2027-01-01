@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.Analysis.Convex.Sequence.Asymptotic
+import TauCeti.Analysis.Convex.Sequence.Asymptotic
 public import TauCeti.Analysis.Convex.Sequence.Face
 public import TauCeti.NumberTheory.NewtonPolygon.Basic
 public import TauCeti.NumberTheory.Padics.LogGauge
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.ZeroCount
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary zeros are not determined by the Newton polygon

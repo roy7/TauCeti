@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Descent
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Pullback
-public import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.Descent
+import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
 public import Mathlib.AlgebraicGeometry.RelativeGluing
 import TauCeti.AlgebraicGeometry.Cover.Directed
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
 import TauCeti.AlgebraicGeometry.Gluing.Relative
 import TauCeti.AlgebraicGeometry.Sites.Etale.Opens
+public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 /-!
 # Finite locally constant étale sheaves are representable

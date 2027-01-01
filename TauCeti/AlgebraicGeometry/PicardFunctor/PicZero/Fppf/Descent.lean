@@ -5,9 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Sheaf
 import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fpqc descent for the degree-zero Picard sheaf

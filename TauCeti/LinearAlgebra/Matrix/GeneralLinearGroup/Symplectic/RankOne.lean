@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.Unipotent
-public import TauCeti.LinearAlgebra.FixedSubmodule
+import TauCeti.LinearAlgebra.Eigenspace.Unipotent
+import TauCeti.LinearAlgebra.FixedSubmodule
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
 
 import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The rank-one symplectic group `Sp(2, R) = SL(2, R)`

@@ -10,6 +10,8 @@ import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.RingTheory.MvPolynomial.Symmetric.LeadingTerm
 import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Jack polynomials of degree two as eigenfunctions of `D(α)`

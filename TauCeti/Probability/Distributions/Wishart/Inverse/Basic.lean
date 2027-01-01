@@ -6,8 +6,12 @@ Authors: Claude
 module
 
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Inv
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Probability.Distributions.Wishart.Congruence
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Distributions.Wishart.Congruence
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The inverse-Wishart density and measure

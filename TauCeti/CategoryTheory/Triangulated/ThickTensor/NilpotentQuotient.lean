@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Quotient
-public import TauCeti.Algebra.Module.Torsion.Ideal.Power
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.Algebra.Module.Torsion.Ideal.Power
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
+public import Mathlib.Algebra.Algebra.Operations
 
 /-!
 # Thick tensor ideals and nilpotent quotients

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
-public import TauCeti.Topology.VectorBundle.UnitSection
+import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
+import TauCeti.Topology.VectorBundle.UnitSection
 public import TauCeti.Topology.VectorBundle.Section.Basic
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+import TauCeti.Topology.VectorBundle.Smul
 
 /-!
 # Continuous sections of a real line bundle as odd functions

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialObject.Homotopy
 public import Mathlib.CategoryTheory.Limits.Shapes.FiniteProducts
-public import TauCeti.AlgebraicTopology.SimplexCategory.ToMkOne
+import TauCeti.AlgebraicTopology.SimplexCategory.ToMkOne
 import Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty
+public import Mathlib.AlgebraicTopology.SimplexCategory.ToMkOne
 
 /-!
 # The cylinder functor on simplicial objects

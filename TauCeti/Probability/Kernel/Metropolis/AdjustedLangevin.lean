@@ -10,6 +10,8 @@ public import TauCeti.Probability.Kernel.Metropolis.Hastings.Density
 public import TauCeti.Probability.Kernel.UnadjustedLangevin
 import Mathlib.Tactic.Module
 import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # The Metropolis-adjusted Langevin kernel

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Stability
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Stability
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.SymmetricPower.Incidence
+public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Connected
+public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 
 /-!
 # The basepoint intersection number of pseudoholomorphic curves

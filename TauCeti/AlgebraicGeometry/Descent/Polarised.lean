@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
-public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.Fpqc
-public import TauCeti.AlgebraicGeometry.Descent.RelativelyAmple
+import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.RelativelyAmple
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.SectionAlgebra
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.LineBundle.SectionAlgebra
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.Effective
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum.PullbackAlong
+import TauCeti.AlgebraicGeometry.Descent.Ample
+public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.BaseChange
+public import TauCeti.CategoryTheory.EffectiveEpi.Descent.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+public import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Polarised descent, with the polarisation

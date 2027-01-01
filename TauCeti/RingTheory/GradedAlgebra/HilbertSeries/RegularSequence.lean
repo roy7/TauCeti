@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularElement
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.RingTheory.GradedAlgebra.HilbertSeries.RegularElement
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 public import Mathlib.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hilbert series of homogeneous regular-sequence quotients

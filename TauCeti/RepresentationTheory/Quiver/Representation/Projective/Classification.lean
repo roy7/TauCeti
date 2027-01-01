@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Simple
+import TauCeti.Algebra.Category.ModuleCat.Simple
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
-public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Cover
+import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Cover
+public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Classification of indecomposable projective quiver representations

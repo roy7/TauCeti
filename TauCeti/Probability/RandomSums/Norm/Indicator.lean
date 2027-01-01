@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.RandomSums.Norm
 import TauCeti.MeasureTheory.Function.Lp.Indicator
+import TauCeti.MeasureTheory.Function.Lp.Basic
+public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 /-!
 # Random sums of indicator classes

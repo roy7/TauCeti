@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Basic
 import Mathlib.Tactic.Ring
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Positive-root collection in the seven-dimensional G₂ carrier

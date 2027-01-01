@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
 
 /-!
 # Inflation from the layers of the units formation into the Brauer group

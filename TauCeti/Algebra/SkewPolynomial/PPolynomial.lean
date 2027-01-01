@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.MvPolynomial.Additive
 import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
 public import TauCeti.Algebra.SkewPolynomial.TwistedEval
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Row vectors of twisted polynomials are p-polynomials

@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 public import Mathlib.Topology.Instances.NNReal.Lemmas
 import TauCeti.Topology.EMetricSpace.MetricCoupling
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Based minimizing rays

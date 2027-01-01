@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.TypeTwo.AdviceTable
+import TauCeti.Computability.TypeTwo.AdviceTable
 import TauCeti.Computability.TypeTwo.Interpreter
 
 /-!

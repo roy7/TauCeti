@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.RationalCurves
+import TauCeti.AlgebraicGeometry.AbelianVariety.RationalCurves
 public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.MultiplicativeType
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.LaurentTorus
@@ -13,6 +13,8 @@ import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Power
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 import TauCeti.GroupTheory.Finiteness
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Homomorphisms from tori to abelian varieties

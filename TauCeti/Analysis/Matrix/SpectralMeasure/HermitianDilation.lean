@@ -11,6 +11,9 @@ public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spectral measures of Hermitian dilations

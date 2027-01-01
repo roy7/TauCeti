@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.InverseGamma.Cdf
+import TauCeti.Probability.Distributions.InverseGamma.Cdf
 public import TauCeti.Probability.Distributions.Gamma.Quantile
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.InverseGamma.Basic
 
 /-!
 # Quantiles of inverse-gamma laws

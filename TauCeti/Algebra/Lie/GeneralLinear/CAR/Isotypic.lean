@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.CAR.WeightSpectrum
-public import TauCeti.Algebra.Lie.GeneralLinear.Isotypic
+import TauCeti.Algebra.Lie.GeneralLinear.CAR.WeightSpectrum
+import TauCeti.Algebra.Lie.GeneralLinear.Isotypic
 import TauCeti.Algebra.Lie.GeneralLinear.CAR.Casimir
 import TauCeti.Algebra.Lie.GeneralLinear.CAR.WeightUniqueness
 import TauCeti.Algebra.Lie.GeneralLinear.Existence
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+public import TauCeti.Algebra.Lie.GeneralLinear.Fock
+public import TauCeti.Algebra.Lie.GeneralLinear.Carrier
+public import TauCeti.Algebra.Lie.Isotypic
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Isotypy of the left-regular CAR module

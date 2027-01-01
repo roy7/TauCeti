@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.OneVariable
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.OneVariable
 public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.TraceForm
 import Mathlib.RingTheory.Trace.Basic
 import TauCeti.LinearAlgebra.Charpoly.Trace
+import TauCeti.RingTheory.MvPolynomial.Quotient.OneVariable
+public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Multiplicities, characteristic polynomial and real trace form of a cubic quotient

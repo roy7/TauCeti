@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.DenoisingDiffusion.Tweedie
-public import TauCeti.Probability.ScoreBasedDiffusion.Denoiser.Basic
-public import TauCeti.Probability.ScoreBasedDiffusion.NoisingPath
+import TauCeti.Probability.ScoreBasedDiffusion.Denoiser.Basic
+import TauCeti.Probability.ScoreBasedDiffusion.NoisingPath
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
 import TauCeti.Probability.Kernel.Composition.MeasureComp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Two-time laws and backward kernels of Gaussian noising paths

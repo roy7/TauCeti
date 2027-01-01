@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.NotReduced
+import TauCeti.Algebra.MonoidAlgebra.NotReduced
 public import Mathlib.RingTheory.Smooth.Fiber
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import TauCeti.RingTheory.Unramified.Differentials

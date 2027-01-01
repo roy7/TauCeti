@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperTriFactorization
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperUnit
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperTriFactorization
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperUnit
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
 
 -- Only a proof needs the field structure on `ZMod p` (to read `p ∤ a` as invertibility).
 import Mathlib.Algebra.Field.ZMod
+import TauCeti.GroupTheory.DoubleCoset.RightCoset
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The double coset `Γ₀(N) · diag(1, p) · Γ₀(N)` at a prime

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
 public import Mathlib.RingTheory.RingHom.Flat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Flat morphisms of adic spaces

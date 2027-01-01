@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.BorderStrip
+import TauCeti.RepresentationTheory.Symmetric.Stable.HallInner
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.BorderStrip
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
+public import TauCeti.Combinatorics.Young.BorderStripTableau
+public import TauCeti.RepresentationTheory.Symmetric.ClassSize
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Skew characters and the characters of the symmetric groups

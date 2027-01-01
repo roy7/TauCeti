@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
-public import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Category
+public import Mathlib.AlgebraicGeometry.Sites.Etale
+import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 
 /-!
 # Étale-local properties of morphisms of algebraic spaces

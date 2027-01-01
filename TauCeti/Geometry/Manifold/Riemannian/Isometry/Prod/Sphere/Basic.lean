@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Classification
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Classification
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Curvature
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 
 /-!
 # The full isometry group of a sphere crossed with a line

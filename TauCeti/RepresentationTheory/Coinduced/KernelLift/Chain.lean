@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
 public import TauCeti.LinearAlgebra.PiTensorProduct.Chain.Basic
 public import TauCeti.RepresentationTheory.Coinduced.KernelLift
+import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Jointly invariant combinations of chains of kernel lifts at free levels

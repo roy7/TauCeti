@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.PartialDiffeomorph
-public import TauCeti.Geometry.Manifold.Riemannian.Sum.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sum.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Sigma
 import TauCeti.Geometry.Manifold.MFDeriv.Sum
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
 import TauCeti.Geometry.Manifold.Riemannian.Sigma
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Gluing Riemannian metrics

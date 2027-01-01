@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree of field-valued Picard sheaf sections

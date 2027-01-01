@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.LinearAlgebra.Matrix.Rank.Closed
 public import TauCeti.LinearAlgebra.End.JordanChain.Partition
 import TauCeti.Algebra.Order.BigOperators.Sum.Min
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.RingTheory.MvPolynomial.ZariskiClosure
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Ranks of powers on closures of conjugacy classes

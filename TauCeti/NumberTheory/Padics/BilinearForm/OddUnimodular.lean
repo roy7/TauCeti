@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.NumberTheory.Padics.DyadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Odd unimodular forms over `ℤ_[2]`

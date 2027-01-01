@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Algebra.CharZero.Infinite
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.RingTheory.MvPolynomial.Kronecker
+import TauCeti.RingTheory.MvPolynomial.Kronecker
 public import TauCeti.RingTheory.Polynomial.HasseWronskian
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+public import TauCeti.Algebra.MvPolynomial.HasseDeriv.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Generalized Wronskians of multivariate polynomials

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Triangulated.LocalizingSubcategory
 public import TauCeti.CategoryTheory.Idempotents.FunctorExtension
-public import TauCeti.CategoryTheory.Triangulated.Compact.Localization
-public import TauCeti.CategoryTheory.Triangulated.Karoubi.Basic
+import TauCeti.CategoryTheory.Triangulated.Compact.Localization
+import TauCeti.CategoryTheory.Triangulated.Karoubi.Basic
 
 import TauCeti.CategoryTheory.Localization.Coproducts
 import TauCeti.CategoryTheory.Localization.Preadditive
@@ -20,6 +20,19 @@ import TauCeti.CategoryTheory.Triangulated.Dense
 import TauCeti.CategoryTheory.Triangulated.Generators
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Localization
 import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Triangulated.Compact.Factorization
+public import TauCeti.CategoryTheory.Triangulated.Compact.Basic
+public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
+import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.CategoryTheory.Retract.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Compact objects of the quotient by a compactly generated localizing subcategory

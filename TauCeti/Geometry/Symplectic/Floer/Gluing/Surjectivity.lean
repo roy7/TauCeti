@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing.NeckConstraint
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
 import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Analysis.Sobolev.Cylinder.Regularity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Floer cylinders converging to a broken trajectory lie in the glued family

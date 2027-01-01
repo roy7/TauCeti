@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
-public import TauCeti.Analysis.Normed.Module.Ball.Opens
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
+import TauCeti.Analysis.Normed.Module.Ball.Opens
 import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 /-!
 # The angle of a point of the plane, modulo a period

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.RandomWalk
-public import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
+import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
 public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Discrete skeletons with Poisson increments

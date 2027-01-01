@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
+import TauCeti.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # Analytic elementary symmetric functions of multisets

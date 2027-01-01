@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Monoidal
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
-public import TauCeti.CategoryTheory.Sites.Descent.Monoidal
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.CategoryTheory.Sites.Descent.Monoidal
 public import TauCeti.CategoryTheory.Sites.Descent.PullHomMapObj
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
 
 /-!
 # Restricting morphisms of pullbacks of modules

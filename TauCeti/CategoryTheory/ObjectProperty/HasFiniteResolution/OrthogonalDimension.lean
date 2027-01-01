@@ -7,9 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
 
 import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Finite resolutions by Ext orthogonals and homological dimension

@@ -21,6 +21,8 @@ import TauCeti.NumberTheory.Cyclotomic.PadicTower.Ramification
 import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import TauCeti.NumberTheory.LocalField.Herbrand.Basic
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.IntermediateField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Trace-one elements of small norm over the cyclotomic tower of `ℚ_p`

@@ -9,12 +9,18 @@ public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.TietzeExtension
 public import TauCeti.RepresentationTheory.Compact.Averaging
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
 import Mathlib.Analysis.Complex.Tietze
 import TauCeti.Analysis.Fourier.Pontryagin.ClosedSubgroup
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Topology.TietzeExtension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.FiberBundle.Trivialization
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Character averages and local triviality of free torus actions

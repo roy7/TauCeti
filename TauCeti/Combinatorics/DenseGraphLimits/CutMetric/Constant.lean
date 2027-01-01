@@ -5,8 +5,9 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.AEEqFun.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.Kernel.Pullback
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
 
 /-!
 # The cut distance to a constant graphon

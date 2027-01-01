@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.GroupHomology
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
 
 /-!
 # Loop classes in the singular resolution

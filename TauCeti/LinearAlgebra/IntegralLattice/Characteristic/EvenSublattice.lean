@@ -5,12 +5,15 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Norm
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.Signature
 public import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Algebra.Ring.Int.Parity
 import Mathlib.Tactic.FinCases
+public import TauCeti.LinearAlgebra.IntegralLattice.Even
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The even sublattice of an integral lattice

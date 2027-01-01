@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Malliavin.Chaos.Derivative
+import TauCeti.Probability.Malliavin.Chaos.Derivative
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Probability.Malliavin.ChainRule
 import TauCeti.Probability.Malliavin.Decomposition
+public import TauCeti.Probability.Malliavin.Derivative.Basic
+public import TauCeti.MeasureTheory.Function.L2Space.ToL2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Constants and indicators in `𝔻^{1,2}`

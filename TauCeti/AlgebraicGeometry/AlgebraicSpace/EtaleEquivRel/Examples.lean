@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import Mathlib.RingTheory.Kaehler.Polynomial
 public import Mathlib.RingTheory.PolynomialAlgebra
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleEquivRel
-public import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.Cover.Open
 public import TauCeti.RingTheory.Localization.Away.NegX
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 

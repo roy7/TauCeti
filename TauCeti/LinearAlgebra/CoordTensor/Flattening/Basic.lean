@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.LinearAlgebra.CoordTensor.Basic
+import TauCeti.LinearAlgebra.CoordTensor.Basic
 public import TauCeti.LinearAlgebra.CoordTensor.Pad
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Rank.ERank

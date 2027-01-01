@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
-public import TauCeti.Topology.Category.TopCat.Opens
+import TauCeti.Topology.Category.TopCat.Opens
 public import TauCeti.Topology.Sets.Compacts
 public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
 public import TauCeti.Topology.Sheaves.KSheaf.ToPresheaf
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 
 /-!
 # Pullback of K-sheaves along injective maps

@@ -9,13 +9,17 @@ public import Mathlib.LinearAlgebra.Complex.Orientation
 public import Mathlib.Topology.VectorBundle.Riemannian
 public import TauCeti.Geometry.Manifold.Orientation.Euclidean.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
 public import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.Loop
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Inner
 import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The winding number of a section of a plane bundle around a transverse zero

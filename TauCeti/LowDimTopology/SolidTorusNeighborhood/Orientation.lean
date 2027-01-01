@@ -13,8 +13,11 @@ import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Sphere
+import TauCeti.LowDimTopology.SolidTorusNeighborhood.Sphere
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Unknot
+public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Orientation-preserving solid torus neighbourhoods in the three-sphere

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Orientation
+import TauCeti.Analysis.Convex.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.Cover
-public import TauCeti.Topology.VectorBundle.Section.Basic
+import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.Topology.VectorBundle.Section.Basic
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Positive sections of oriented line bundles

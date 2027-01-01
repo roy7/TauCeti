@@ -7,6 +7,7 @@ module
 
 import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.AdicCompletion.Newton
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for the quantitative Newton method

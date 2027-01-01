@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Algebra.Homology.SpectralObject.NatRecipeNeedsClass
-public import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
+import TauCeti.Algebra.Homology.SpectralObject.Tower.FirstPage
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
+public import TauCeti.Algebra.Homology.SpectralSequence.Tower
 
 /-!
 # The kernel of `δ` into `H^{n+1}(⊥ ≤ q)` can be smaller than every cycle subobject

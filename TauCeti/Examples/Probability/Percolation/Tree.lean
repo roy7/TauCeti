@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Comb
-public import TauCeti.Probability.Percolation.Tree.Lyons
+import TauCeti.Combinatorics.Tree.Comb
+import TauCeti.Probability.Percolation.Tree.Lyons
 
 import TauCeti.Combinatorics.Tree.Growth
 import TauCeti.Probability.Percolation.Tree.KAryTree
 import TauCeti.Probability.Percolation.Tree.SecondMoment
 import Mathlib.Topology.Algebra.Order.Floor
+public import TauCeti.Combinatorics.Tree.BranchingNumber
 
 /-!
 # Worked examples: percolation on trees

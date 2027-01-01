@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.PeriodRing.BaseChange
-public import TauCeti.RepresentationTheory.PeriodRing.FixedBasis
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import TauCeti.RepresentationTheory.PeriodRing.BaseChange
+import TauCeti.RepresentationTheory.PeriodRing.FixedBasis
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+public import TauCeti.RepresentationTheory.PeriodRing.Admissible
+public import TauCeti.RingTheory.Perfectoid.BDeRham.Action
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The de Rham condition over the completed algebraic closure of ℚₚ

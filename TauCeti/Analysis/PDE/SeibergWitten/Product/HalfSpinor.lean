@@ -8,13 +8,22 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.QuadraticTwoForm
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Contraction.Volume
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Contraction.Volume
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Pairing
 import TauCeti.Geometry.Manifold.Riemannian.L2Form.Interior
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Contraction.Bound
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Energy.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature.Determinant
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Seiberg–Witten solutions along a parallel unit vector field

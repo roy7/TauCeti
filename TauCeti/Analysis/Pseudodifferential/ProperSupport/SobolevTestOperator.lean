@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
+import TauCeti.Analysis.Pseudodifferential.ProperSupport.Microlocality
 import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Analysis.Pseudodifferential.MicrolocalCutoff
+public import TauCeti.Analysis.Pseudodifferential.CharacteristicSet
+public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Distribution
+public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `H^s` wave front set by elliptic test operators

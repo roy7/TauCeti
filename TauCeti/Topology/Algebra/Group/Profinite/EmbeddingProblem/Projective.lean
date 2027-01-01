@@ -11,8 +11,13 @@ import TauCeti.Topology.Algebra.ContinuousMonoidHom.Descent
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
 
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Lift
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Lift
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Compatible
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Solutions
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Projectivity from finite embedding problems

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
 import TauCeti.Algebra.Ring.Card
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Perfectness of the elementary Chevalley group

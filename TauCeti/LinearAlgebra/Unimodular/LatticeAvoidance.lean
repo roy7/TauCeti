@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Unimodular
-public import TauCeti.Order.Filter.AtTopBot.PowerSum
+import TauCeti.Order.Filter.AtTopBot.PowerSum
 import TauCeti.Algebra.Module.LinearMap.Defs
 import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.Algebra.Order.Archimedean.Defs
 
 /-!
 # Primitive lattice vectors avoiding linear constraints

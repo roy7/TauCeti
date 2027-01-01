@@ -5,7 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.GenusZero.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.GenusZero.Basic
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 
 /-!

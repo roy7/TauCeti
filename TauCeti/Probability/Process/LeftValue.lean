@@ -13,6 +13,8 @@ public import Mathlib.Topology.Order.LeftRightLim
 public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 import TauCeti.Basic.ENNReal.Real
 import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The left value of a process at a random time

@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov.Limit
 import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.UniformConvergence
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Separation of the Gromov–Hausdorff–Prokhorov distance

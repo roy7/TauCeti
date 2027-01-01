@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.FittingIdeal.Basic
 import Mathlib.RingTheory.Ideal.IdempotentFG
 import TauCeti.LinearAlgebra.Basis.Expansion
 import TauCeti.LinearAlgebra.Determinant.Cons
+import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.LinearAlgebra.Determinant
+public import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
 # The Fitting ideal of a square presentation

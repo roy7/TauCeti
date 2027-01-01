@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Algebra.Shrink
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Tuple
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Basic
 public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The generic tuple of points of a commutative Hopf algebra

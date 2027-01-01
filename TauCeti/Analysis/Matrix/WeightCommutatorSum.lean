@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.OfAssociative
 public import Mathlib.Data.Int.Interval
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Sums of squared Frobenius norms of coordinate-cut commutators

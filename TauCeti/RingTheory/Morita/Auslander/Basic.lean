@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
-public import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
+import TauCeti.CategoryTheory.Preadditive.AdditiveGenerator
 public import TauCeti.RingTheory.DominantDimension.Basic
 
 import Mathlib.RingTheory.HopkinsLevitzki
@@ -19,6 +19,8 @@ import TauCeti.RingTheory.GlobalDimension.AdditiveGenerator
 import TauCeti.RingTheory.GlobalDimension.MulOpposite
 import TauCeti.RingTheory.Morita.GlobalDimension
 import TauCeti.RingTheory.Morita.Tachikawa.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # Auslander algebras

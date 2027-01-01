@@ -7,7 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Basic
 public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Pointwise
-public import TauCeti.LinearAlgebra.BilinearMap.IntLinear
+import TauCeti.LinearAlgebra.BilinearMap.IntLinear
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The pointwise `Hom` as a coefficient object of continuous cohomology

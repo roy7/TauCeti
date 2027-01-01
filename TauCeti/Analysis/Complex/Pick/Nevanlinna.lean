@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors, Jon Crall, Claude Opus 5, OpenAI gpt-6.1-sol
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pick.Basic
+import TauCeti.Analysis.Complex.Pick.Basic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.DiscCoordinate
 import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Inversion
+public import TauCeti.Analysis.Complex.Herglotz.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Boundary Cayley coordinates and Nevanlinna measure transport

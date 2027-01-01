@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
+import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
 public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration.Naturality
 
 /-!

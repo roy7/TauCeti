@@ -5,11 +5,11 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Combinatorics.Optimization.QuadraticBinary.Basic
+import TauCeti.Combinatorics.Optimization.QuadraticBinary.Basic
 public import TauCeti.Combinatorics.Optimization.Qubit.Mixer
 public import TauCeti.Probability.MarkovChain.AbsoluteSpectralGap
 public import TauCeti.Probability.MarkovChain.Bottleneck
-public import TauCeti.Probability.MarkovChain.DirichletForm
+import TauCeti.Probability.MarkovChain.DirichletForm
 public import TauCeti.Probability.MarkovChain.Examples.HypercubeWalk
 import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
@@ -21,6 +21,7 @@ import TauCeti.Probability.MarkovChain.Cheeger
 import TauCeti.Probability.MarkovChain.Product.SpectralGap
 import TauCeti.Probability.MarkovChain.RelaxationTime
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The spectrum and the bottleneck of the lazy walk on the hypercube

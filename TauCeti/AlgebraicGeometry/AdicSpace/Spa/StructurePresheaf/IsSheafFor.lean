@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
 public import Mathlib.CategoryTheory.Sites.IsSheafFor
 public import Mathlib.CategoryTheory.Sites.Spaces
 
@@ -13,6 +13,12 @@ import TauCeti.CategoryTheory.Sites.IsSheafFor
 import TauCeti.CategoryTheory.Sites.IsSheafForTrans
 import TauCeti.Topology.Category.TopCommRingCat.Sheaf
 import TauCeti.Topology.Homeomorph.Inducing
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
+import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
+import TauCeti.Topology.Category.TopCommRingCat.Limits
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The sheaf condition for a family of opens of `Spa(A, A⁺)`

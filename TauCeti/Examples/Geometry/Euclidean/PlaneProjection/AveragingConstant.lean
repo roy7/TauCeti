@@ -9,6 +9,8 @@ import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Geometry.Euclidean.PlaneProjection.AveragingConstant
 import TauCeti.MeasureTheory.Measure.RieszCapacity.Interval
+import TauCeti.Geometry.Euclidean.PlaneProjection.Energy
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Reflection
 
 /-!
 # Values of the constant in the averaging identity for energies

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.TestFunctionDensity
-public import TauCeti.MeasureTheory.Function.Lp.BochnerDual
+import TauCeti.Analysis.Fourier.TestFunctionDensity
+import TauCeti.MeasureTheory.Function.Lp.BochnerDual
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.Analysis.Fourier.Continuous
@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.LpSeminorm.LimitBound
 import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Norming Bochner functions by Fourier-core tests

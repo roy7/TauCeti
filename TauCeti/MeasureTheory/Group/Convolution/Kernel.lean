@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.ApproximateIdentity
+import TauCeti.MeasureTheory.Group.Convolution.ApproximateIdentity
 public import Mathlib.Topology.Sets.Opens
 public import Mathlib.Topology.ContinuousMap.CompactlySupported
 import TauCeti.MeasureTheory.Integral.PeakFunction
+public import TauCeti.MeasureTheory.Function.Lp.GroupConvolution
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A shrinking net of continuous convolution kernels

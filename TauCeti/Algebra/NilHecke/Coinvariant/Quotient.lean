@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.NilHecke.Coinvariant.Basic
 import TauCeti.Data.Matrix.Basis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The coinvariant quotient of the nilHecke algebra

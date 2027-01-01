@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Hypergeometric.CyclotomicData
-public import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Algebra.Polynomial.Reverse
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Reflect
 

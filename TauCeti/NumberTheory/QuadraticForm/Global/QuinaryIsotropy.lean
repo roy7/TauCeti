@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
-public import TauCeti.NumberTheory.QuadraticForm.Global.Isotropy
+import TauCeti.NumberTheory.QuadraticForm.Global.Isotropy
 import TauCeti.NumberTheory.QuadraticForm.Global.AnisotropicPlaces
 import TauCeti.NumberTheory.QuadraticForm.Global.Signature
 

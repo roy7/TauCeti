@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.ConeWeight
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.ConeWeight
 import TauCeti.Analysis.Matrix.DotProduct
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Basic
 
 /-!
 # Checks for the weight of the local energy

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
-public import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.Basic
 -- Proof-only: continuity of `ENNReal.rpow` in its base, for the `p`-Wasserstein cost.
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+public import TauCeti.Topology.Semicontinuity.Approximation
 
 /-!
 # Existence of an optimal transport plan

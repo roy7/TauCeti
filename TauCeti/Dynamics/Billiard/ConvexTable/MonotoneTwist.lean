@@ -10,6 +10,7 @@ public import TauCeti.Dynamics.TwistMap.OpenStrip.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Dynamics.Billiard.ConvexTable.TwistLift
 import TauCeti.Dynamics.TwistMap.OpenStrip.OfClosed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard lift of a convex table is a monotone twist map of the open strip

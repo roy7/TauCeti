@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Transversality.WeakCokernel
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.Sobolev.Cylinder.Periodization
 import TauCeti.Topology.UniformSpace.UniformConvergence.Periodic
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The universal linearized Floer operator along a Floer trajectory is surjective

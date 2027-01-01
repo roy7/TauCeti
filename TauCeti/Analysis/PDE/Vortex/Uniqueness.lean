@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.BranchLogRoot
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.Complex.BranchLogRoot
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
-public import TauCeti.Analysis.PDE.Vortex.ScalarEquation
-public import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.PDE.Vortex.ScalarEquation
+import TauCeti.Analysis.PDE.Vortex.Zeros
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.SpecialFunctions.Log.NormSq
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # Uniqueness of plane vortices with the same zeros

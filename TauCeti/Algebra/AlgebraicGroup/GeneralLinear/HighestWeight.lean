@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Dominance
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Dominance
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.InducedSocle
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.OffDiagonal
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Parabolic.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Simple
+public import TauCeti.Algebra.Order.BigOperators.Dominance
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.Basic
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Cyclic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Highest weight vectors of representations of `GLₙ`

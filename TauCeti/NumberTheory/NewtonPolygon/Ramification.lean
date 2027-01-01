@@ -7,9 +7,11 @@ module
 
 public import Mathlib.FieldTheory.Minpoly.Field
 public import TauCeti.NumberTheory.NewtonPolygon.Factorization
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
-public import TauCeti.RingTheory.Valuation.Denominator
-public import TauCeti.RingTheory.Valuation.Discrete.HasExtension
+import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.RingTheory.Valuation.Denominator
+import TauCeti.RingTheory.Valuation.Discrete.HasExtension
+public import TauCeti.RingTheory.Valuation.Ramification.Idx
+public import TauCeti.RingTheory.Valuation.Discrete.AddVal
 
 /-!
 # Ramification forced by the slopes of a Newton polygon

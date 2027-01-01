@@ -8,7 +8,7 @@ module
 public import Mathlib.Order.Antisymmetrization
 public import Mathlib.Order.Atoms
 public import TauCeti.SetTheory.Forcing.RegularCompletion
-public import TauCeti.SetTheory.Forcing.SeparativeQuotient
+import TauCeti.SetTheory.Forcing.SeparativeQuotient
 
 /-!
 # Forcing equivalence

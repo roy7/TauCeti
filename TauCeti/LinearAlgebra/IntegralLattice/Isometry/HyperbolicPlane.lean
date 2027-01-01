@@ -11,6 +11,7 @@ import Mathlib.Data.Fintype.Card
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Linarith
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Integral isometries of the hyperbolic plane

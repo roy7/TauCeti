@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.RatFunc.BalancedTriple.Basic
-public import TauCeti.FieldTheory.RatFunc.Laurent.Regular
+import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 public import TauCeti.QuantumGroups.HalfAlgebra.Bar
 public import TauCeti.QuantumGroups.HalfAlgebra.Crystal.Lattice
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
 
 import TauCeti.QuantumGroups.QuantumInteger.Transcendental
+public import TauCeti.FieldTheory.RatFunc.Mobius
 
 /-!
 # The global basis map of the half quantum algebra

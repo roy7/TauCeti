@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Functor.OfSequence
 public import Mathlib.CategoryTheory.Limits.IsLimit
 public import TauCeti.Algebra.Homology.DieudonneComplex.Verschiebung.Quotient
-import TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
+public import TauCeti.Algebra.Category.ModuleCat.Tower.AddCommGroup
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 
 /-!
 # The completion of a saturated Dieudonné complex

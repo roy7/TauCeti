@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
-public import TauCeti.RingTheory.Smooth.Jacobian
+import TauCeti.RingTheory.Smooth.Jacobian
 
 /-!
 # Lifting standard smooth and étale algebras along surjections

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Extension
 public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
 import TauCeti.Algebra.GroupAction.TypeTags
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The cohomology class of the pro-p class-module extension

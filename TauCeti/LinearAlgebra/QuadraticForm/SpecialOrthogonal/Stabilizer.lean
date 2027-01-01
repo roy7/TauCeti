@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 
 /-!
 # The last-vector stabilizer in a special orthogonal group

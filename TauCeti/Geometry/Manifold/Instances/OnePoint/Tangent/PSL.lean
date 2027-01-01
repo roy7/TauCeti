@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
+import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.VectorField
 public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Instances.OnePoint.Triple.Biholomorphism
 import TauCeti.Geometry.Manifold.MFDeriv.Pi
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The infinitesimal Möbius action on the sphere

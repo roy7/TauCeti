@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Inclusion
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Embedding
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Embedding
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.LocalSpace
 import TauCeti.Analysis.Sobolev.Morrey.Exponent
 import TauCeti.Analysis.Sobolev.Wkp.InteriorMorrey
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Atlas
+import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morrey's embedding for Sobolev sections of every order

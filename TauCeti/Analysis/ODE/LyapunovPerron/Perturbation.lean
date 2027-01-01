@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.LyapunovPerron.Graph
-public import TauCeti.Analysis.ODE.LyapunovPerron.Linear
+import TauCeti.Analysis.ODE.LyapunovPerron.Linear
 
 /-!
 # Perturbing the nonlinearity in the Lyapunov--Perron construction

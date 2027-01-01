@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Extreme
 public import TauCeti.Probability.Exchangeability.RelationalLaw.Convex
 import TauCeti.MeasureTheory.Measure.Face
 import TauCeti.Analysis.Convex.Extreme
+public import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Extremality of graph laws under relational encoding

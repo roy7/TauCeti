@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Measure.Dirac.Basic
 public import TauCeti.MeasureTheory.Function.Lp.Indicator
 public import TauCeti.MeasureTheory.Function.Lp.Star
 import TauCeti.MeasureTheory.Function.Lp.Const
+public import TauCeti.MeasureTheory.Function.Lp.Norm
 
 /-!
 # `L∞` as a normed algebra and a C⋆-algebra

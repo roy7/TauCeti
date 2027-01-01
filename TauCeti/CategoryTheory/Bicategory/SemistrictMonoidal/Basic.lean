@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Jin-Cheng Guu
 module
 
 public import Mathlib.CategoryTheory.Bicategory.EqToHom
-public import TauCeti.CategoryTheory.Iso.HEq
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Iso.HEq
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Semistrict monoidal 2-categories

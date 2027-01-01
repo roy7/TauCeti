@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Taylor
 public import Mathlib.NumberTheory.BernoulliPolynomials
 public import Mathlib.NumberTheory.Primorial
-public import TauCeti.NumberTheory.Bernoulli.Basic
+import TauCeti.NumberTheory.Bernoulli.Basic
 public import TauCeti.RingTheory.PowerSeries.CharacteristicSeries
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.NumberTheory.Chebyshev

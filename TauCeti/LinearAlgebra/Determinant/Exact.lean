@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.Line
-public import TauCeti.LinearAlgebra.ExteriorPower.ShortExact
+import TauCeti.LinearAlgebra.ExteriorPower.ShortExact
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.ExteriorPower.Basis
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinant lines of exact sequences

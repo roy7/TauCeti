@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypoexponential.Cdf
+import TauCeti.Probability.Distributions.Hypoexponential.Cdf
 public import TauCeti.Probability.Distributions.Gamma.Quantile
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.Hypoexponential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Quantiles of hypoexponential laws

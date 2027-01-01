@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.FourierMultiplier
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import TauCeti.Analysis.PDE.FundamentalSolution.FourierMultiplier
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
 
 /-!
 # Second derivatives of the planar Newtonian potential as Riesz transforms

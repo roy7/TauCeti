@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Eigenrow
-public import TauCeti.RepresentationTheory.CharacterTable.Recovery
+import TauCeti.RepresentationTheory.CharacterTable.Recovery
 
 /-!
 # The degree identity of a central character row

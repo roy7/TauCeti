@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 public import TauCeti.AlgebraicGeometry.EllipticCurve.NodePolynomial
 import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 
 /-!
 # Point counts at a singular Weierstrass model

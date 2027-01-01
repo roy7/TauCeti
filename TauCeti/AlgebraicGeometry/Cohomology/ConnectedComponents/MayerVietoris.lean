@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Connecting
+import TauCeti.AlgebraicGeometry.Cohomology.ClosedImmersion.Connecting
 public import TauCeti.AlgebraicGeometry.Cohomology.ConnectedComponents.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.SectionsQuotient.Linear
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Mayer–Vietoris classes on connected components

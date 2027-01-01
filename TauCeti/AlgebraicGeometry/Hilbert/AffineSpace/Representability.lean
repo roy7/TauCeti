@@ -5,9 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.AffineSpace.Basic
-public import TauCeti.AlgebraicGeometry.Hilbert.Sheaf
-public import TauCeti.AlgebraicGeometry.Sites.Big.OpenRepresentability
+import TauCeti.AlgebraicGeometry.Hilbert.AffineSpace.Basic
+import TauCeti.AlgebraicGeometry.Hilbert.Sheaf
+import TauCeti.AlgebraicGeometry.Sites.Big.OpenRepresentability
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+public import Mathlib.AlgebraicGeometry.AffineSpace
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Hilbert scheme of points of affine space

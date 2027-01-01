@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.MeasureTheory.Function.SimpleFunc.Norm
+import TauCeti.MeasureTheory.Function.SimpleFunc.Norm
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Normed.Lp.Weak.Basic
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Approximation of finite synthesis operators

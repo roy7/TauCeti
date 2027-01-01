@@ -7,12 +7,14 @@ module
 
 public import TauCeti.RingTheory.Affinoid.Subdomain.Rational.Basic
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
-public import TauCeti.RingTheory.Valuation.Continuous.Basic
+import TauCeti.RingTheory.Valuation.Continuous.Basic
 
 import TauCeti.Analysis.Normed.Group.Quotient
 import TauCeti.RingTheory.Huber.Restricted.Noetherian
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Complete
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Normed
 
 /-!
 # Rational domains seen by continuous valuations

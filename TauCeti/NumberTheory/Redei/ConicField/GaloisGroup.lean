@@ -12,6 +12,7 @@ import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.SplittingField.Basic
 import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.FieldTheory.IntermediateField.Quadratic
 
 /-!
 # Existence, uniqueness and Galois group of conic fields

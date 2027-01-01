@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.Gradient
+import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm
+import TauCeti.Geometry.Manifold.Riemannian.Cone.Gradient
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Prod
@@ -14,6 +14,15 @@ import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Gradient
 import TauCeti.Topology.Algebra.Support
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Geometry.Manifold.Riemannian.Cone.CurvatureNorm
+import TauCeti.Geometry.Manifold.Riemannian.Cone.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Integrability of the polar terms for compactly supported cone tests

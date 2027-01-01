@@ -7,12 +7,13 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
 public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.CategoryTheory.Action.Restriction
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.CategoryTheory.Action.Restriction
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.RepresentationTheory.Simple.Basic
 import TauCeti.RepresentationTheory.Quotient
 import TauCeti.RepresentationTheory.OfModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction of representations

@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.LocalExtr.Max
 import TauCeti.Topology.OpenPartialHomeomorph.Collision
 import TauCeti.Topology.MetricSpace.Collision
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # First collisions of the Riemannian exponential map

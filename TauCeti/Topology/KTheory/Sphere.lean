@@ -10,6 +10,8 @@ public import TauCeti.Analysis.CStarAlgebra.ContinuousMap.CircleKTheory
 public import TauCeti.Topology.KTheory.Clutching
 public import TauCeti.Topology.KTheory.Reduced
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Sphere
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import TauCeti.Analysis.Convex.Contractible
 
 /-!
 # The complex `K`-theory of the two-sphere

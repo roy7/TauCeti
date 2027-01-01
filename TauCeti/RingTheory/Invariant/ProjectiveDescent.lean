@@ -7,11 +7,18 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.RingTheory.Invariant.ModuleDescent
+import TauCeti.RingTheory.Invariant.ModuleDescent
 import TauCeti.Algebra.Module.LinearMap.Semilinear.Average
 import TauCeti.Algebra.Module.Projective.RestrictScalars
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.LinearAlgebra.TensorProduct.SMulDistribClass
+public import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Descent of projective modules along a finite group with an element of trace `1`

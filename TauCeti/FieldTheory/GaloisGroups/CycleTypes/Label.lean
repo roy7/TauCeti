@@ -7,7 +7,9 @@ module
 
 public import TauCeti.FieldTheory.GaloisGroups.CycleTypes.Basic
 public import TauCeti.FieldTheory.GaloisGroups.Label
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.CycleTypes
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.CycleTypes
+import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Galois cycle types from transitive-group labels

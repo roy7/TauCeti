@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.ConvergingComparison
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
+import TauCeti.Algebra.Homology.SpectralObject.ConvergingComparison
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 import TauCeti.Algebra.Homology.SpectralSequence.Comparison

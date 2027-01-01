@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.AbelSummation
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
+import TauCeti.NumberTheory.AbelSummation
+import TauCeti.NumberTheory.LSeries.WienerIkehara.SharpCutoff
+public import Mathlib.NumberTheory.LSeries.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Variants of the Wiener--Ikehara theorem

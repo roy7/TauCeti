@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Norm.Basic
-public import TauCeti.RingTheory.Kaehler.Trace.Extension
+import TauCeti.RingTheory.Kaehler.Trace.Extension
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Etale
 public import TauCeti.RingTheory.LaurentSeries.KaehlerDifferential.Residue
 
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
 import TauCeti.RingTheory.Derivation.Determinant
 import TauCeti.RingTheory.LaurentSeries.LogDeriv
+public import TauCeti.RingTheory.Kaehler.Trace.Basic
 
 /-!
 # Differential traces and residues on formally étale Laurent extensions

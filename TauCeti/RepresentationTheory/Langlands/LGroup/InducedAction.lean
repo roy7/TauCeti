@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.IteratedTensorProduct.Induced
-public import TauCeti.GroupTheory.GroupAction.Coinduced.Transversal
+import TauCeti.GroupTheory.GroupAction.Coinduced.Transversal
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Basic
+public import TauCeti.GroupTheory.GroupAction.Coinduced
 
 /-!
 # The L-group of an induced action

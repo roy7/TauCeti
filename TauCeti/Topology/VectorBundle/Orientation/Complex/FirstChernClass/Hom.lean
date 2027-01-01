@@ -7,8 +7,10 @@ module
 
 import TauCeti.Topology.VectorBundle.Orientation.Complex.DisjointZeros
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 import Mathlib.Analysis.Normed.Operator.Mul
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # First Chern classes and evaluation of line bundle homomorphisms

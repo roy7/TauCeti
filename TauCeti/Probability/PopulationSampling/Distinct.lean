@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PopulationSampling.Finite
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.Data.ENNReal.Inv
+import TauCeti.Probability.UniformSampling
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Distinct populations attain the exact sampling discrepancy

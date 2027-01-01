@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Descent
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
-public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.EquivalenceRelation
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.EquivalenceRelation
 public import TauCeti.AlgebraicGeometry.Quotient.EquivalenceRelation.Basic
+public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.Double
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The quotient of a rigidified moduli scheme by the scheme of two rigidifications

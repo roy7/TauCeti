@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ChartFibers
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LocalFibers
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ChartFibers
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LocalFibers
 import TauCeti.LinearAlgebra.Unimodular
 import Mathlib.RingTheory.LocalProperties.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Unimodular
 
 /-!
 # Fibers of projective orbit morphisms

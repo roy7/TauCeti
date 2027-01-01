@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Bipartite
 
 /-!
 # Sign-alternating functions and the bipartite components of a graph

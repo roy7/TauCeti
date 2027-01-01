@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.Decomposition
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
+import TauCeti.Algebra.Lie.HighestWeight.Character
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
+import TauCeti.Algebra.Lie.HighestWeight.FiniteDimensional
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weyl-alternating inversion of isotypic multiplicities

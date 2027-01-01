@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
 public import TauCeti.Algebra.Homology.EulerCharacteristic.GradedDimension
 public import TauCeti.Algebra.Module.GradedModule.HomogeneousPart
+import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Finite Laurent support of graded Hom spaces

@@ -17,6 +17,7 @@ import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Sheafify
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Detection
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
+import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Étale cohomology of quasi-coherent modules on affine schemes

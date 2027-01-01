@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The cubical Hurewicz class in relative cubical homology

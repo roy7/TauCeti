@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Crystal.Highest
-public import TauCeti.RepresentationTheory.LSPath.Highest
+import TauCeti.RepresentationTheory.Crystal.Highest
+import TauCeti.RepresentationTheory.LSPath.Highest
 public import TauCeti.RepresentationTheory.LSPath.Raise
 public import TauCeti.RepresentationTheory.LSPath.Weight
 
 import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.RepresentationTheory.LSPath.Realization.Faithful
+import TauCeti.RepresentationTheory.LSPath.LinearMap
 
 /-!
 # The normal crystal of Lakshmibai–Seshadri paths

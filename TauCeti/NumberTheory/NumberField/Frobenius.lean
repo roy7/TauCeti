@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Ideal.Basic
-public import TauCeti.RingTheory.Frobenius
-public import TauCeti.NumberTheory.LegendreSymbol.Frobenius
+import TauCeti.RingTheory.Frobenius
+import TauCeti.NumberTheory.LegendreSymbol.Frobenius
 public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.IntegralSqrt
+import TauCeti.NumberTheory.NumberField.IntegralSqrt
 import Mathlib.FieldTheory.Galois.Profinite
 import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Galois
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.Invariant.Profinite.Frobenius
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
 
 /-!
 # Frobenius elements of number fields and their action on square roots

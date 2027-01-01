@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Ball.Basic
-public import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Beta.Quantile
 import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Distributions.Beta.Cdf
+import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Cdfs and quantiles of uniform-ball radii

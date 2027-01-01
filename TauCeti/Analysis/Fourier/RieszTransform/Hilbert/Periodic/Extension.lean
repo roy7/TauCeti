@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
 public import TauCeti.Analysis.Fourier.PartialSum
+import TauCeti.Analysis.Fourier.Multiplier.Periodic
 
 /-!
 # Bounded periodic Hilbert transforms on Bochner Lp

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
+import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
 public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.StrictNormalCrossings
 public import TauCeti.AlgebraicGeometry.AffineSpace.RelativeNormalCrossings
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Relative transversality of the branches of an algebraic chart

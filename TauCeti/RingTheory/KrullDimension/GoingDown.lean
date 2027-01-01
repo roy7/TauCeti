@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.FinitePresentation
 public import Mathlib.RingTheory.Ideal.Height
-public import TauCeti.RingTheory.Ideal.GoingDown
+import TauCeti.RingTheory.Ideal.GoingDown
 import Mathlib.RingTheory.Spectrum.Prime.Chevalley
+public import Mathlib.RingTheory.Ideal.GoingDown
 
 /-!
 # Heights near the image of a going-down map

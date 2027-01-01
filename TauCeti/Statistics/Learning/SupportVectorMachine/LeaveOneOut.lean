@@ -9,13 +9,15 @@ public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.Order.Fin.Tuple
 public import TauCeti.Statistics.Learning.SupportVectorMachine.Basic
-public import TauCeti.Statistics.Learning.SupportVectorMachine.HardMargin
+import TauCeti.Statistics.Learning.SupportVectorMachine.HardMargin
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.Data.Fintype.Card.FilterOrder
 
 -- Proof-only: measurability of the inner product and the leave-one-out identity.
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 import TauCeti.MeasureTheory.Integral.Pi
+public import TauCeti.Analysis.InnerProductSpace.HardMargin
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # Leave-one-out bounds for support vector machines

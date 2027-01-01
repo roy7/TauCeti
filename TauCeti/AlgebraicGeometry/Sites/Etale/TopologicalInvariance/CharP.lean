@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Gluing
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Gluing
 import Mathlib.RingTheory.Smooth.NoetherianDescent
 import TauCeti.AlgebraicGeometry.Frobenius.Etale
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.RingTheory.Perfect.IsPRadical.FrobeniusLift
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Topological invariance of the small étale site in characteristic `p`

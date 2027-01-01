@@ -21,6 +21,8 @@ import TauCeti.RingTheory.Huber.BanachModule.ZeroAtInfty
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 import TauCeti.Topology.LiftTendstoCofinite
 import TauCeti.Topology.MetricSpace.Ultra.Completion
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completed tensor products over a nonarchimedean field: kernels and strictness

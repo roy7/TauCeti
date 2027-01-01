@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Multiplicity
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Multiplicity
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Algebraic multiplicities under bounded field extension

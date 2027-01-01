@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Star.StarRingHom
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # The projection monoid and `K₀` of a finite product

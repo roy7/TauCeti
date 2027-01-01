@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.ConditionalLExpectation
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.Probability.Martingale.MaximalInequality.MixedNorm.Basic
 import TauCeti.Probability.Martingale.MaximalInequality.MixedNorm.Dual
+import TauCeti.Probability.Martingale.MaximalInequality.Weighted
 
 /-!
 # Doob's inequality in mixed norms below the diagonal

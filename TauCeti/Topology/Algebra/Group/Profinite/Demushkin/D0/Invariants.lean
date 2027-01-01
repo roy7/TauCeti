@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.D0.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.D0.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Orientation
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Abelianization

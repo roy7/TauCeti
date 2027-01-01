@@ -16,6 +16,13 @@ import TauCeti.NumberTheory.ModularForms.Integral.CoefficientModule
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional
 import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
+public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The coefficient field of a newform is a number field

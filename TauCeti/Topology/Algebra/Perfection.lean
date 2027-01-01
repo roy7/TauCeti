@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfection
-public import TauCeti.RingTheory.Teichmuller
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.RingTheory.Teichmuller
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.RingTheory.Teichmuller
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.Topology.Algebra.Ring.Ideal
 
 /-!
 # The inverse-limit topology on perfection

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The subgroup `Matrix.unipotentRadical J A` is closed

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.UMD
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.UMD
 import TauCeti.MeasureTheory.Function.Lp.HaarBasis.PaleyWalsh
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The exact finite Haar multiplier bound

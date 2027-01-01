@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LocalRing.Herbrand.Jump
-public import TauCeti.RingTheory.LocalRing.RamificationGroup.IntegralClosure
+import TauCeti.RingTheory.LocalRing.RamificationGroup.IntegralClosure
+public import TauCeti.RingTheory.IntegralClosure.FixedField
+public import TauCeti.RingTheory.LocalRing.FixedPoints.Basic
 
 /-!
 # Integral-closure and fixed-field transport of Herbrand functions and upper filtrations

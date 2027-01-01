@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.FreeLocus
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.FreeLocus
 public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.AlgebraicGeometry.Descent.Morphism
+public import TauCeti.AlgebraicGeometry.GroupAction.Inertia
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+import TauCeti.RingTheory.Invariant.Basic
+import Mathlib.AlgebraicGeometry.Sites.Fpqc
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of the quotient by a finite group

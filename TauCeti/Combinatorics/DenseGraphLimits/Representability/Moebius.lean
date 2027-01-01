@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Representability.ConnectionMatrix
 public import TauCeti.Combinatorics.SimpleGraph.Moebius
+import TauCeti.Data.Finset.Basic
 
 /-!
 # The Möbius transform of a graph parameter

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.Boundary.BicollarSide
+import TauCeti.Geometry.Manifold.Boundary.BicollarSide
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.Ball.Radial.Equiv
 import TauCeti.Geometry.Manifold.Instances.Cylinder
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exterior of a coordinate ball is a manifold with boundary

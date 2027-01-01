@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Displacement interpolation as a relation

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
-public import TauCeti.RingTheory.ClassGroup.Square
-public import TauCeti.Algebra.Group.SquareRoot
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+import TauCeti.RingTheory.ClassGroup.Square
+import TauCeti.Algebra.Group.SquareRoot
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.NumberField.ClassNumber
 
 /-!
 # Square ideal representatives in quadratic fields

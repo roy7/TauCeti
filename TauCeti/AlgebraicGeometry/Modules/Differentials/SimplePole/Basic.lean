@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Generation
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Generation
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
 import TauCeti.CategoryTheory.Thin
 import TauCeti.RingTheory.KrullDimension.Zero
 import TauCeti.Topology.Sober
+public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Differentials with at most a simple pole

@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.TruncatedNormal.Basic
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Real
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Support of interval-truncated normal laws

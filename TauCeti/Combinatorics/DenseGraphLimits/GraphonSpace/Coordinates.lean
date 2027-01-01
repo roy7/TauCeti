@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.HomDensity
 import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Compact
 import TauCeti.Combinatorics.DenseGraphLimits.Separation.Inverse
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Homomorphism densities as coordinates on graphon space

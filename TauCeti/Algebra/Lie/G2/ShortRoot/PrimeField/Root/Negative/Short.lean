@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
 import Mathlib.Tactic.ReduceModChar
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Nonsimple negative short-root spaces of the short-root G₂ carrier

@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Dilation
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Poisson.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Dilation
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Poisson.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
-public import TauCeti.Topology.Algebra.InfiniteSum.Group
+import TauCeti.Topology.Algebra.InfiniteSum.Group
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
 import TauCeti.Algebra.Group.Units.Countable
 import TauCeti.Algebra.Module.Equiv.Basic

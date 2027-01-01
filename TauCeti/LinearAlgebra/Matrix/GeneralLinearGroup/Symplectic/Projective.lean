@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
-public import TauCeti.LinearAlgebra.Projectivization.Action
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
+import TauCeti.LinearAlgebra.Projectivization.Action
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+public import Mathlib.LinearAlgebra.Projectivization.Action
 
 /-!
 # The faithful projective action of the symplectic group

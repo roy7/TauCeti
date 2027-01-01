@@ -22,6 +22,8 @@ import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.Topology.Order.LeftRightNhds
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The lower integral of a weight over a circle, and the length–area inequality

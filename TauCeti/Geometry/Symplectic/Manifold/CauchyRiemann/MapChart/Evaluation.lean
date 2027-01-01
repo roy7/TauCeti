@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Convergence
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Convergence
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.LocalModuli
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The evaluation map at a regular pseudoholomorphic curve

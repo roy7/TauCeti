@@ -9,6 +9,25 @@ public import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 public import TauCeti.Probability.Exchangeability.FiniteDeFinetti
 public import TauCeti.Probability.Exchangeability.PermutedPopulation
 import Mathlib.Tactic.NormNum
+import TauCeti.Probability.PopulationSampling.Distinct
+public import TauCeti.Probability.PopulationSampling.Finite
+import Mathlib.Probability.Moments.Variance
+import TauCeti.Probability.Exchangeability.SamplingWithoutReplacement
+import TauCeti.Probability.PopulationSampling.Ties
+import TauCeti.Probability.PopulationSampling.RepeatedValues
+import TauCeti.Probability.PopulationSampling.Map
+import TauCeti.Probability.PopulationSampling.OnePair
+import TauCeti.Probability.PopulationSampling.Discrepancy
+import TauCeti.Probability.PopulationSampling.Reindex
+import TauCeti.Probability.Distributions.Uniform.Permutation
+import TauCeti.Probability.Distributions.Uniform.Action
+import TauCeti.Probability.UniformSampling
+import TauCeti.Probability.Exchangeability.ExchangeableAtMonotone
+import TauCeti.MeasureTheory.Measure.TotalVariation.Map
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.Jordan
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # Worked examples: sampling deterministic populations and the exact collision bound

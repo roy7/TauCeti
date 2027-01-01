@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Generation.Quotient
+import TauCeti.NumberTheory.LocalField.Generation.Quotient
 public import TauCeti.NumberTheory.LocalField.Tame.Layer
-public import TauCeti.NumberTheory.LocalField.ClassModule.Basic
+import TauCeti.NumberTheory.LocalField.ClassModule.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Extension
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ClassModule
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Finite local Galois generators from the tame layer's class module

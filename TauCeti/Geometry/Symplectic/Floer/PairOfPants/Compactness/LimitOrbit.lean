@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of Floer pairs of pants breaks off a periodic orbit at each end

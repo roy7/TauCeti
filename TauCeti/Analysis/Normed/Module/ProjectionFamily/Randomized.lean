@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
+import TauCeti.Analysis.Normed.Module.ProjectionFamily.Multiplier
+import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
+public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
 
 /-!
 # Randomized tests for unconditional decompositions

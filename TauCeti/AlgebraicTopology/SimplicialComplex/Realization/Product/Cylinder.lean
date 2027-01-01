@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Homeomorph
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Sequence
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Product.Homeomorph
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Sequence
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.UnitInterval.Contractible
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Product
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Realizing finite simplicial cylinders

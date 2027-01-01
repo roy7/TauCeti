@@ -14,6 +14,8 @@ import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.LDU
 import TauCeti.LinearAlgebra.Matrix.MonoidAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+import Mathlib.Combinatorics.SimpleGraph.Basic
 
 /-!
 # The torus of a Chevalley group is its own centralizer

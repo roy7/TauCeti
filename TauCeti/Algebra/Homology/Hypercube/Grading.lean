@@ -11,6 +11,7 @@ public import Mathlib.Data.ZMod.Defs
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Data.Finset.Grade
+import TauCeti.LinearAlgebra.Pi.Map
 
 /-!
 # Gradings of hypercubes of chain complexes and of their transfer

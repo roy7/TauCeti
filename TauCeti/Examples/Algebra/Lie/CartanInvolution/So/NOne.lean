@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.RankOne
+import TauCeti.Algebra.Lie.Orthogonal.RankOne
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Check: the restricted roots of `𝔰𝔬(n, 1)`

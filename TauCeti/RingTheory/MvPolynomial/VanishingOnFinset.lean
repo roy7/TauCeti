@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.MvPolynomial.Finrank
 import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import TauCeti.Data.Nat.Choose.Bounds
 import TauCeti.LinearAlgebra.FiniteDimensional.Kernel
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Low-degree polynomials vanishing on a finite set

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import TauCeti.MeasureTheory.Integral.Entropy.Basic
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Moments.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.MeasureTheory.Integral.Entropy.Duality
 import TauCeti.Probability.Concentration.EntropyMethod.Herbst
 import TauCeti.Probability.Concentration.EntropyMethod.ModifiedLogSobolev
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # The exponential Efron–Stein inequality

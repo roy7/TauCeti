@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Presentation.GroupPresentation
-public import TauCeti.GroupTheory.IsPerfect
+import TauCeti.GroupTheory.IsPerfect
 public import TauCeti.GroupTheory.Presentation.ExponentSum
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness of two-generator presentations

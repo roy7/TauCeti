@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.CompleteBooleanAlgebra
+import TauCeti.Order.CompleteBooleanAlgebra
 public import TauCeti.SetTheory.Forcing.BName
 
 /-!

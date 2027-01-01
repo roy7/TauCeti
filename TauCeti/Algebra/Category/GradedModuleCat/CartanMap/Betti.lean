@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Resolution
 public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Betti
-public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
-public import TauCeti.CategoryTheory.Exact.Resolution.OfChainComplex
+import TauCeti.Algebra.Category.GradedModuleCat.Resolution
+import TauCeti.CategoryTheory.Exact.Resolution.OfChainComplex
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Cartan matrix times the Betti Poincaré matrix of finite resolutions

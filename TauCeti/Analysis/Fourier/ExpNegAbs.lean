@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import Mathlib.Basic.Real.Sign
-public import TauCeti.MeasureTheory.Integral.Exp.Decay
+import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.Analysis.Complex.Coordinates
 import TauCeti.Analysis.SpecialFunctions.Exp.Oscillation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fourier transform of the two-sided exponential

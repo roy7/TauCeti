@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.FiniteEtale.FiniteNormal
+import TauCeti.AlgebraicGeometry.FiniteEtale.FiniteNormal
 import TauCeti.AlgebraicGeometry.FiniteEtale.Lefschetz
 import TauCeti.RingTheory.IntegralClosure.GoingDown
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
@@ -16,6 +16,9 @@ import TauCeti.RingTheory.RegularLocalRing.Normal
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.RingTheory.RegularLocalRing.Purity
 import TauCeti.RingTheory.Unramified.Normal
+public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
+import Mathlib.RingTheory.KrullDimension.Regular
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Purity for regular local rings

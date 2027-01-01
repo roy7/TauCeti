@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.Basic
-public import TauCeti.RingTheory.LaurentSeries.Rescale
+import TauCeti.RingTheory.LaurentSeries.Rescale
 import TauCeti.Algebra.Ring.NegOnePow
 
 /-!

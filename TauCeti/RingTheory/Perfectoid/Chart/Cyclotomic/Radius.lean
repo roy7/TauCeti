@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.CongruenceSpan
 public import TauCeti.RingTheory.Perfectoid.Chart.BMaxPlus
-public import TauCeti.RingTheory.Perfectoid.Chart.Cyclotomic.BMaxPlus
+import TauCeti.RingTheory.Perfectoid.Chart.Cyclotomic.BMaxPlus
 
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
@@ -27,6 +27,10 @@ import TauCeti.RingTheory.PowerSeries.Matrix.Basic
 import TauCeti.RingTheory.PowerSeries.Matrix.CongruenceSpan
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The radius lemma

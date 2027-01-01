@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.InvariantMeasure
+import TauCeti.Dynamics.Billiard.ConvexTable.InvariantMeasure
 import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Dynamics.Billiard.ConvexTable.Jacobian
 import TauCeti.Dynamics.Billiard.ConvexTable.Smooth
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
+public import TauCeti.Dynamics.Billiard.ConvexTable.PhaseMeasure
+public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The billiard lift preserves `ds ⊗ sin δ dδ` on the strip

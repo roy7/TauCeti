@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.TrivialZMod
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.TrivialZMod
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Inflation
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialFp.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Degree-two inflation for local maximal pro-`p` Galois groups

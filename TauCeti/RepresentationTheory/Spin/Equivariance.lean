@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
 public import TauCeti.RepresentationTheory.Spin.Representation
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Clifford multiplication on the spinor module is Pin- and Spin-equivariant

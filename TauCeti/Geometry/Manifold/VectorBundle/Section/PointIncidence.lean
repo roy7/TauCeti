@@ -5,8 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.PointIncidence
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber.Complex
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.PointIncidence
+public import TauCeti.Topology.VectorBundle.Pi
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+public import TauCeti.Geometry.Manifold.Complex.Orientation
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The point insertion as a signed count of transverse incidence zeros

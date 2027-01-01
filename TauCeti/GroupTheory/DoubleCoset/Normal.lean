@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Refinement
+import TauCeti.GroupTheory.DoubleCoset.Refinement
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+public import TauCeti.GroupTheory.DoubleCoset.Map
 
 /-!
 # Class-set fibres at normal sublevels

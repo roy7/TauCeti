@@ -10,6 +10,7 @@ public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 public import Mathlib.Order.Filter.AtTopBot.Archimedean
 public import TauCeti.RingTheory.LaurentSeries.Ramified
 import TauCeti.RingTheory.LaurentSeries.RatFunc
+public import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The Puiseux series field

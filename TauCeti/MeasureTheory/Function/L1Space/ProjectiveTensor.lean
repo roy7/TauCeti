@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.SetToL1.L1
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Function.Lp.Indicator
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Bochner `L¹` as a completed projective tensor product

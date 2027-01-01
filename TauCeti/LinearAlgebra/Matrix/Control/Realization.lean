@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Block.Congruence
+import TauCeti.LinearAlgebra.Matrix.Block.Congruence
 public import TauCeti.LinearAlgebra.Matrix.Companion.Basic
 public import TauCeti.LinearAlgebra.Matrix.Control.Observability
 import TauCeti.LinearAlgebra.Matrix.SuperdiagonalShift

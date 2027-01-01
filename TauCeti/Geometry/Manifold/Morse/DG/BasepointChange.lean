@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.TopComponent
+import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.TopComponent
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.MarkedEvaluation
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Monodromy
-public import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
+import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.QuasiIso
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality of the DG Morse complex in the basepoint

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.Finite.Lemmas
 public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
-public import TauCeti.LinearAlgebra.RootSystem.Base.Exists
+import TauCeti.LinearAlgebra.RootSystem.Base.Exists
 public import TauCeti.LinearAlgebra.RootSystem.Finite.SimpleSystem
-public import TauCeti.LinearAlgebra.RootSystem.ProportionalRoot
+import TauCeti.LinearAlgebra.RootSystem.ProportionalRoot
 public import TauCeti.LinearAlgebra.RootSystem.Restrict
 import TauCeti.LinearAlgebra.RootSystem.Height
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # The indivisible roots of a root pairing

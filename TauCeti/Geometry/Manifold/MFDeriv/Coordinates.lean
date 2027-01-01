@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Topology.VectorBundle.Coordinates
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regularity of the differential in fixed tangent charts

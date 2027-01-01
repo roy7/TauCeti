@@ -10,6 +10,9 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
 public import Mathlib.Analysis.InnerProductSpace.Defs
 
 import TauCeti.RingTheory.TraceFunctional.Star
+import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The positive regular form of the type-A Hecke algebra

@@ -7,13 +7,15 @@ module
 
 public import Mathlib.RingTheory.WittVector.Teichmuller
 public import TauCeti.RingTheory.WittVector.Frobenius.Linear
-public import TauCeti.RingTheory.WittVector.Ramified.StrictLift.BaseChange
+import TauCeti.RingTheory.WittVector.Ramified.StrictLift.BaseChange
 
 import Mathlib.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Units
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RingTheory.WittVector.Ramified.StrictLift.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Ramified Witt vectors from `p`-typical Witt vectors

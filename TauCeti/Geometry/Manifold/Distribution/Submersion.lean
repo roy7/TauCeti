@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorField.Pullback
-public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Manifold.Distribution
 public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import Mathlib.Geometry.Manifold.Submersion
 
 /-!
 # The kernel distribution of a submersion

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.EtaleComparison
+public import Mathlib.Combinatorics.Quiver.Basic
 
 /-!
 # The big-to-small étale comparison with abelian coefficients

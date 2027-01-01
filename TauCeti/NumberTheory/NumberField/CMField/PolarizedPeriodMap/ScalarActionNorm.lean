@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap
-public import TauCeti.NumberTheory.NumberField.CMType.PeriodMap.Norm
+import TauCeti.NumberTheory.NumberField.CMType.PeriodMap.Norm
 
 /-!
 # The norm of multiplication by an element of the CM field on a polarized period map

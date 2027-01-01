@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Burkholder.Kernel
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Analysis.InnerProductSpace.Burkholder.Kernel
+import TauCeti.Probability.Martingale.Basic
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.OperatorField
+public import TauCeti.Analysis.SpecialFunctions.Integrals.Osekowski
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Osękowski kernels along simple martingales

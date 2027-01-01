@@ -9,7 +9,7 @@ public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 public import Mathlib.Topology.ContinuousMap.Bounded.Star
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
 import TauCeti.Analysis.InnerProductSpace.StrongUnitary.Basic
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Operator.Dense.Basic

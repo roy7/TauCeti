@@ -11,6 +11,7 @@ public import TauCeti.Probability.Process.SimpleCountingPath
 public import TauCeti.Probability.Process.SkorokhodSpace.Basic
 import TauCeti.Data.Set.Card
 import TauCeti.Topology.Order.Cadlag.Counting
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The counting path of a locally finite set of times

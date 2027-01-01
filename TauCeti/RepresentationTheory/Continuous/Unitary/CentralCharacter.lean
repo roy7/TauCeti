@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.Char.Twist
-public import TauCeti.RepresentationTheory.Continuous.Irreducible
+import TauCeti.RepresentationTheory.Continuous.Irreducible
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.Basic
 import TauCeti.RepresentationTheory.Irreducible

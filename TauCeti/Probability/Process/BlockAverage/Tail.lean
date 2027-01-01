@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.BlockAverage.Measurable
+import TauCeti.Probability.Process.BlockAverage.Measurable
 public import TauCeti.Probability.Process.Tail.Basic
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import Mathlib.MeasureTheory.Group.Arithmetic
 
 /-!
 # Future measurability of block averages

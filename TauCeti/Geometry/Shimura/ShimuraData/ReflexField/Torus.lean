@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Basic
 public import TauCeti.Geometry.Shimura.ShimuraData.Torus
 import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The reflex field of a torus datum

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Orthonormal
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import TauCeti.Analysis.InnerProductSpace.Parseval
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Orthonormal families converge weakly to zero

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality.Subgroup
 public import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation on explicit continuous cohomology in degrees one and two

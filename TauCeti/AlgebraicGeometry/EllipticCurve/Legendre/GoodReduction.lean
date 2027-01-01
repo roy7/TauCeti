@@ -7,13 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Equation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes
-public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import Mathlib.GroupTheory.Nilpotent
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Legendre parameters at primes of good reduction

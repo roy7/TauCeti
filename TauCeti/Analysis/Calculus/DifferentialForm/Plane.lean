@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Const
+import TauCeti.Analysis.Calculus.DifferentialForm.Const
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # Coordinate one-forms on the real plane

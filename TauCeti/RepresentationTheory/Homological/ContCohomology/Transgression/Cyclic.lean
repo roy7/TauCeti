@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.DiscreteTr
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCyclic
 
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.GroupTheory.OrderOfElement.Basic
 
 /-!
 # The transgression to a finite cyclic quotient with trivial coefficients

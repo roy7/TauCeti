@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Subfields
-public import TauCeti.RingTheory.RootsOfUnity.Fifth
+import TauCeti.RingTheory.RootsOfUnity.Fifth
 import TauCeti.NumberTheory.NumberField.IntegralSqrt
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.Tactic.NormNum.IsSquare

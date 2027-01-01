@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Basic
-public import TauCeti.Analysis.Calculus.Morse.GradientFlow
-public import TauCeti.Topology.OmegaLimit
+import TauCeti.Analysis.Calculus.Morse.GradientFlow
+import TauCeti.Topology.OmegaLimit
 -- Private: the gradient of `-f`, the mean value inequality, Heine--Cantor and monotone
 -- convergence are used only inside proofs; no declaration below exposes their APIs.
 import TauCeti.Analysis.Calculus.Gradient
@@ -15,6 +15,8 @@ import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Topology.Order.MonotoneConvergence
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Topology.Order.Monotone.Convergence
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Convergence of a negative gradient trajectory

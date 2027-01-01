@@ -10,9 +10,9 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 public import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
 import Mathlib.Algebra.Ring.Parity

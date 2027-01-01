@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Pullback
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Pullback
 public import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.BaseChange
 public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Affine
 public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Pullback.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 /-!

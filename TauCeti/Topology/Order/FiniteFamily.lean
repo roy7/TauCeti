@@ -9,6 +9,7 @@ public import Mathlib.Topology.Connected.Basic
 public import Mathlib.Topology.Order.OrderClosed
 import TauCeti.Data.Fintype.Sort
 import TauCeti.Topology.Order.IntermediateValue
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Locally ordering the distinct values of a finite family

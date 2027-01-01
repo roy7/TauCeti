@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
 public import TauCeti.KnotTheory.Grid.Stabilization.Basic
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
 
 /-!
 # Rectangles under grid-point insertion

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Representation
-public import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Common local values of the summands of a non-anisotropic orthogonal sum

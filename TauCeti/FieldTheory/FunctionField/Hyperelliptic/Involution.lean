@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
 -- Proof-only: ramification and different exponents of a radical extension of prime exponent.
 import TauCeti.FieldTheory.FunctionField.Different.Radical
@@ -15,6 +15,11 @@ import TauCeti.FieldTheory.Galois.SquareRoot.Basic
 import TauCeti.Algebra.Algebra.Equiv
 -- Proof-only: every automorphism fixes a totally ramified place.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The hyperelliptic involution fixes the branch places

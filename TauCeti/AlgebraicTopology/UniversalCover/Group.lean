@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.AlgebraicTopology.FundamentalGroup.TopologicalMonoid
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Covering
+import TauCeti.AlgebraicTopology.FundamentalGroup.TopologicalMonoid
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Covering
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
+public import Mathlib.Topology.Covering.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The universal covering group of a topological group

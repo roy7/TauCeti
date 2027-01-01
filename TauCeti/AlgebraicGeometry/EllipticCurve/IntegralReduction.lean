@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
+import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.AdicCompletion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.ZMod.QuotientRing

@@ -9,6 +9,9 @@ public import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measurability of the sign of a change of frame

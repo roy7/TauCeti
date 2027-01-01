@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Cubic23.Invariants
 import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
 import Mathlib.RingTheory.DedekindDomain.Factorization
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The prime 23 in the cubic field of discriminant −23

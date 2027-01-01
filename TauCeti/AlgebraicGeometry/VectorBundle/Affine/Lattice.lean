@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice.Prufer
+import TauCeti.Algebra.Module.Lattice.Prufer
 public import Mathlib.RingTheory.DedekindDomain.Basic
 import TauCeti.RingTheory.PruferDomain.Dedekind
-public import TauCeti.Algebra.Module.Lattice.Family
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.Algebra.Module.Lattice.Family
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import TauCeti.RingTheory.PruferDomain.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
+public import TauCeti.Algebra.Module.Submodule.Saturation
 
 /-!
 # Affine vector bundles from local lattices

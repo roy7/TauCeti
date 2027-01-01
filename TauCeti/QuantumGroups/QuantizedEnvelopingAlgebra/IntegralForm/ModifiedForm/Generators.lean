@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.NonUnitalSubalgebra
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.ModifiedForm.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Spanning
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generators of the modified form

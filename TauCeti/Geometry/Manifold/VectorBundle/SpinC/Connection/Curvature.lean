@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Character
-public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.FundamentalVectorField.Character
+import TauCeti.Geometry.Lie.Tangent.Bracket
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Naturality
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Naturality
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The determinant part of the curvature of a `Spinᶜ` connection

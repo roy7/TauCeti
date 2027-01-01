@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
 public import TauCeti.RepresentationTheory.Species.Tensor
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Uncurry
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Indecomposables with one-dimensional sink

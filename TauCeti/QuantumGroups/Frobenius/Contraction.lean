@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.Contraction.Basic
 public import TauCeti.QuantumGroups.Frobenius.ModifiedDatum
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
 import TauCeti.QuantumGroups.Frobenius.SerreRelation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.DividedPowerCommutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.DividedPower
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Lucas
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Frobenius contraction of a type-1 module

@@ -8,6 +8,10 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Idempotent
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cyclotomic divided-power induction

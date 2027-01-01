@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Procyclic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Procyclic
 public import TauCeti.NumberTheory.Padics.Cohomology.Basic
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # First continuous cohomology through a split coefficient projection

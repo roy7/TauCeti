@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.ComapDomain
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Sylow
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Defect.Sylow
 public import TauCeti.RepresentationTheory.GroupAlgebra.Brauer.Correspondent
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.NormalPSubgroup
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+import TauCeti.Algebra.GroupWithZero.Hom
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.GroupTheory.PGroup.FixedPointSum
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Block induction

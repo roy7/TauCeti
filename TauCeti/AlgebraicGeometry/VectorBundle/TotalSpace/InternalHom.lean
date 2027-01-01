@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Morphisms
 public import TauCeti.AlgebraicGeometry.VectorBundle.Sections
-public import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+import TauCeti.CategoryTheory.Monoidal.Closed.Curry
+public import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Basic
 
 /-!
 # Points of the total spaces of internal-Hom and dual bundles

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Real.Sqrt
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.PartialDiffeomorph
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.PartialDiffeomorph
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.CapCompactification.Seed
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Chern
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.Chern
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seed spheres of the capped manifold have first Chern number `2`

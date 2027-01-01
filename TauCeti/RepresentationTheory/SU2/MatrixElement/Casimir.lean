@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.MatrixElement.Infinitesimal
+import TauCeti.RepresentationTheory.SU2.MatrixElement.Infinitesimal
+public import TauCeti.RepresentationTheory.SU2.MatrixElement.Basic
+public import TauCeti.RepresentationTheory.SU2.Euler.Basic
 
 /-!
 # The two Casimir operators on SU(2)

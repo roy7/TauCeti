@@ -7,13 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClassifyingStack.Fiber
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 import TauCeti.AlgebraicGeometry.Geometrically.Connected
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsor.Henselian
 import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
 import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.AlgebraicGeometry.Fiber
 
 /-!
 # Torsors at the places of a function field

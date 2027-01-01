@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
 import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount.Map
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.IntersectionForm
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of Taubes's count under pseudoholomorphic diffeomorphisms

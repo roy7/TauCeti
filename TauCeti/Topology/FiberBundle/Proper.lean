@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
+public import Mathlib.Topology.FiberBundle.Basic
 
 /-!
 # Proper projections of bundles with compact fibre

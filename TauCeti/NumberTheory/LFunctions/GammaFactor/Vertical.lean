@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.VerticalStrip.Growth
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Archimedean
-public import TauCeti.NumberTheory.LFunctions.GammaFactor.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Archimedean
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Basic
 public import TauCeti.NumberTheory.LFunctions.Data.AnalyticConductor.Basic
 import Mathlib.Analysis.Asymptotics.Prod
 import TauCeti.Algebra.Order.BigOperators.Group.Multiset
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Asymptotics.VerticalStrip
 import TauCeti.Analysis.Normed.Ring.Multiset
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Vertical-strip asymptotics of archimedean gamma factors and dual gamma quotients

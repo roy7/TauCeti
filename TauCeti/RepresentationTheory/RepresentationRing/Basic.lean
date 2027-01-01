@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import TauCeti.CategoryTheory.Action.EssentiallySmall
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # The representation ring and its character homomorphism

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Torsion.Prod
 public import Mathlib.RingTheory.ClassGroup.Basic
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import TauCeti.RingTheory.ClassGroup.RelNorm
-public import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
+import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
 import TauCeti.Algebra.Exact.Pi
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.Exact

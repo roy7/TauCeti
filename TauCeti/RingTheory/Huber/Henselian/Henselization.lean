@@ -6,17 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.RingTheory.Henselization.Henselian
-public import TauCeti.RingTheory.Henselization.IndEtale
-public import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselization.IndEtale
+import TauCeti.RingTheory.Henselization.Lift
 public import TauCeti.RingTheory.Huber.Adic
-public import TauCeti.RingTheory.Huber.Henselian.Independence
-public import TauCeti.RingTheory.Huber.TensorProduct.Topology
+import TauCeti.RingTheory.Huber.Henselian.Independence
+import TauCeti.RingTheory.Huber.TensorProduct.Topology
 import TauCeti.RingTheory.Henselian.CommonIdeal
 import TauCeti.RingTheory.Henselian.Radical
 import TauCeti.RingTheory.Henselization.Quotient
 import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
 import TauCeti.RingTheory.IntegralOrder.LeftOrder
+public import TauCeti.RingTheory.Henselization.Algebra
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
+public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
 
 /-!
 # The henselization of a Huber ring

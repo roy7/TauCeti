@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.SquareClass
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The rank-one boundary of diagonal descent

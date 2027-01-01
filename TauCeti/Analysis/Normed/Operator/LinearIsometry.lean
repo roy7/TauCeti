@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
-public import TauCeti.Topology.Algebra.SeparationQuotient.Basic
+import TauCeti.Topology.Algebra.SeparationQuotient.Basic
 import TauCeti.Topology.Closure
 
 /-!

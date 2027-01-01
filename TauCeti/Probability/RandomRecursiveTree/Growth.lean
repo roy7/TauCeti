@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.RandomRecursiveTree.History
-public import TauCeti.Probability.Kernel.IonescuTulcea.Traj
-public import TauCeti.Probability.Kernel.PMF
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.PMF
 import TauCeti.MeasureTheory.Integral.Bochner.Fintype
+public import Mathlib.Order.Restriction
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The growth law of random recursive trees with affine attachment

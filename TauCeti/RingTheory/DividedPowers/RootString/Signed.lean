@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integral coefficients for signed length-two root strings

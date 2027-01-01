@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
+import TauCeti.GroupTheory.Perm.Basic
 public import TauCeti.LowDimTopology.Bordered.Generator
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.RefinedGrading
-public import TauCeti.LowDimTopology.Heegaard.Triple.Basic
+import TauCeti.LowDimTopology.Heegaard.Triple.Basic
 import Mathlib.Tactic.Abel
 import TauCeti.Algebra.BigOperators.Fin
+public import TauCeti.LowDimTopology.Heegaard.Domain
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Domains and provincial admissibility of bordered Heegaard diagrams

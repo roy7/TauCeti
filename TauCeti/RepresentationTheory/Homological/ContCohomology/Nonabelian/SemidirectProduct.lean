@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Semidirect.Equivariant
+import TauCeti.Topology.Algebra.Group.Semidirect.Equivariant
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
+public import TauCeti.GroupTheory.SemidirectProduct.Equivariant
+public import TauCeti.Topology.Algebra.Group.Semidirect.Product
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The equivariant semidirect product extension

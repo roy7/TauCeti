@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Equivariant
 import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.Overgroup
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+public import Mathlib.CategoryTheory.Monoidal.Mod
 
 /-!
 # Equivariant morphisms between quotients by overgroups of a Borel subgroup

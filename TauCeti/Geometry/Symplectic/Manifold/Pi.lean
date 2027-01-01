@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiff.Pi
-public import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.IsManifold.Pi
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Finite products of smooth two-forms

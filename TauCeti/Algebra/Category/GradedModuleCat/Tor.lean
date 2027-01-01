@@ -9,7 +9,7 @@ public import TauCeti.Algebra.Category.GradedModuleCat.Free
 public import TauCeti.Algebra.Category.GradedModuleCat.GradedObject
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Grading.Basic
-public import TauCeti.Algebra.Module.GradedModule.Opposite
+import TauCeti.Algebra.Module.GradedModule.Opposite
 import TauCeti.Algebra.Homology.Additive
 import TauCeti.CategoryTheory.Abelian.LeftDerived.Comp
 

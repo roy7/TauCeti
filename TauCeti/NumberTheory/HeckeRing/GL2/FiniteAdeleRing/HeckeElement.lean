@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.FiniteAdeleRing.SinglePlace
-public import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
+import TauCeti.NumberTheory.HeckeRing.GLn.FiniteAdeleRing.SinglePlace
+import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
 public import TauCeti.RepresentationTheory.HeckeOperator.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Product
+public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
+import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 
 /-!
 # The Hecke element `h_v` of `GL₂` over the finite adeles

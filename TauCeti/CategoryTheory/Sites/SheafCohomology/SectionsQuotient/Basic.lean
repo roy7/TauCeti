@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
+import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.GroupTheory.QuotientGroup.Basic
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.MayerVietoris
 
 /-!
 # First cohomology as a quotient of local sections

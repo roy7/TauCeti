@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Product
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents.Disk
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Product
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents.Disk
+public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Equivalence
 
 /-!
 # The fibre-evaluation maps of a Serre fibration over a CW complex are isomorphisms

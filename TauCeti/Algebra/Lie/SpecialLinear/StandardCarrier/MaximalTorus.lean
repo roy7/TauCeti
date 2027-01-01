@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
 
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Basic
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The type A weight torus and its maximality on field-valued points

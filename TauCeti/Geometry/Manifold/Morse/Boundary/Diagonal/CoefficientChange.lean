@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Bockstein
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Broken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Broken
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse cup product under a change of coefficients

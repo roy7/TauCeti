@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Positive.Basic
-public import TauCeti.Algebra.Lie.E7.Minuscule.PositiveSubsystem.Basic
+import TauCeti.Algebra.Lie.E7.Minuscule.PositiveSubsystem.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
+import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
 
 /-!
 # A Borel candidate in the generated E₇ minuscule group

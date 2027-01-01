@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.CATZero
-public import TauCeti.Topology.MetricSpace.Length.Dyadic
+import TauCeti.Topology.MetricSpace.Length.Dyadic
 
 /-!
 # CAT(0) spaces from points satisfying the CN inequality

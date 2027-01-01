@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.Compression
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import TauCeti.Analysis.InnerProductSpace.Trace.Basic
-public import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
+import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
 import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith

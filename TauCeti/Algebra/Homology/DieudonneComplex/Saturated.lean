@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
-public import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 public import TauCeti.Algebra.Homology.DieudonneComplex.Basic
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 

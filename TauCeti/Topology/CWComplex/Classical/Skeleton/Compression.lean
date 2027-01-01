@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Path
-public import TauCeti.Analysis.Convex.Radial.Push
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellDeformation
-public import TauCeti.Topology.Homotopy.AvoidPoint
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Analysis.Convex.Radial.Push
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.Topology.CWComplex.Classical.Skeleton.CellDeformation
+import TauCeti.Topology.Homotopy.AvoidPoint
+import TauCeti.Topology.Homotopy.Homotopic.Rel
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Compressing maps of low-dimensional compacta into skeleta

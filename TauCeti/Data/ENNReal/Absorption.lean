@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ENNReal.Inv
+import TauCeti.Data.ENNReal.Inv
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
+public import Mathlib.Basic.ENNReal.Basic
 
 /-!
 # Absorbing a loop of two estimates in `ℝ≥0∞`

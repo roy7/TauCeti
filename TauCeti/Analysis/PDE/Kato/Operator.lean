@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Accretive
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Accretive
 public import TauCeti.Analysis.PDE.EnergyForm.Complex
 import TauCeti.Analysis.Sobolev.W1p.Complex.WholeSpace
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.MaximalAccretive
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The operator `-div A∇` with complex coefficients

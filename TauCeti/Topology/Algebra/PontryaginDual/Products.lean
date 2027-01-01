@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.PontryaginDual.Functoriality
-public import TauCeti.Topology.Algebra.RestrictedProduct.PontryaginDual
+import TauCeti.Topology.Algebra.PontryaginDual.Functoriality
+import TauCeti.Topology.Algebra.RestrictedProduct.PontryaginDual
 import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+public import Mathlib.Topology.Algebra.PontryaginDual
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+public import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # Pontryagin duals of products and direct sums

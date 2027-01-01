@@ -9,6 +9,10 @@ public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.BaseCh
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMap.Basic
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMap.Surjectivity
 import TauCeti.RepresentationTheory.Lattice
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Scalar extension of the decomposition map

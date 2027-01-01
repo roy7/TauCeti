@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Compactification.Refinement
-public import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+import TauCeti.AlgebraicGeometry.Compactification.Refinement
+import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+public import TauCeti.AlgebraicGeometry.Compactification.Basic
 
 /-!
 # Compactifications form a cofiltered category

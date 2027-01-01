@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
+import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 import TauCeti.Analysis.Polynomial.SymmetricPower.Cons
 import TauCeti.Data.Fin.Sum
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Topology.Algebra.Module.Equiv.Pi
 import TauCeti.Topology.Sym.Cons
+public import TauCeti.Geometry.Manifold.SymmetricPower
+import TauCeti.Topology.Sym.Family
+import TauCeti.Geometry.Manifold.Immersion.Basic
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Adjoining a point to a symmetric power of a complex curve

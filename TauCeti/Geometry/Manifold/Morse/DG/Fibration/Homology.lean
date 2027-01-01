@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
 public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
-public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+import TauCeti.Geometry.Manifold.Morse.DG.Fibration
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Components
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Levels
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.Morse.DG.CriticalLevel.Representing
 import TauCeti.Geometry.Manifold.Morse.Stable.Existence
 import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.IntegralRepresenting
 import TauCeti.Topology.Homotopy.Extension.Finite
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Homology
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse homology with coefficients in a fibration is the homology of the total space

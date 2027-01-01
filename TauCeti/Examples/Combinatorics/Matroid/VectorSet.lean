@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.Rat
-public import TauCeti.Combinatorics.Matroid.Linear.Affine
-public import TauCeti.Combinatorics.Matroid.Linear.VectorSet
+import TauCeti.Combinatorics.Matroid.Linear.Affine
+import TauCeti.Combinatorics.Matroid.Linear.VectorSet
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import TauCeti.Combinatorics.Matroid.Flat.Geometric
+public import Mathlib.LinearAlgebra.AffineSpace.Homogenization
+public import TauCeti.Combinatorics.Matroid.Linear.Basic
 
 /-!
 # Examples: the geometric lattices of small sets of vectors and points

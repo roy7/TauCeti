@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ClassFormation
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TateNakayama
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TateNakayama
 public import Mathlib.RingTheory.Flat.Basic
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Tate–Nakayama isomorphism of a class formation

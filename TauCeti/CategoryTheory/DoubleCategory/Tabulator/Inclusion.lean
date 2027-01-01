@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.UnitPure
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.UnitPure
 public import TauCeti.CategoryTheory.DoubleCategory.Tabulator.Strong
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Inclusion
 
 /-!
 # Monomorphisms are inclusions in the presence of strong tabulators

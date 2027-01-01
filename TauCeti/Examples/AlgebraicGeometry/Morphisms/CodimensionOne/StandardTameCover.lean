@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.StandardTameCover
+import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.StandardTameCover
 
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import Mathlib.RingTheory.Polynomial.Ideal
+public import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Ramification
+public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Basic
 
 /-!
 # Test: the square root cover of the punctured line over `ℤ[1/2]`

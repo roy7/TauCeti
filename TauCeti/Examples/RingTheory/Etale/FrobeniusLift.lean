@@ -14,6 +14,10 @@ import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.RingTheory.DeltaRing.Completion
 import TauCeti.RingTheory.Etale.Idempotent
 import TauCeti.RingTheory.Ideal.Maps
+public import TauCeti.RingTheory.Etale.FrobeniusLift.Basic
+import TauCeti.RingTheory.Idempotents.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import TauCeti.Algebra.Algebra.Epi
 
 /-!
 # Checks for the completed étale Frobenius

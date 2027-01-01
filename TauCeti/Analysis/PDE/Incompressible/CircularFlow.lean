@@ -19,6 +19,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Geometry.Euclidean.Circle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circular flows in an oriented Euclidean plane

@@ -8,6 +8,9 @@ module
 public import Mathlib.Geometry.Convex.Cone.Dual
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Basic
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.RealDegree
+import TauCeti.AlgebraicGeometry.Curves.Image.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Nef real classes and their pullbacks

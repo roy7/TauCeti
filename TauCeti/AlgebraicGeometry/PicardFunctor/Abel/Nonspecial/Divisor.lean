@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus.Family
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Chart
+import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Chart
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Locus
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.StructureSheaf
 import TauCeti.AlgebraicGeometry.Curves.Nonspecial.Family
@@ -17,6 +17,15 @@ import TauCeti.AlgebraicGeometry.Hilbert.Sheaf
 import TauCeti.AlgebraicGeometry.PicardFunctor.Limit
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.LocalLift
 import TauCeti.AlgebraicGeometry.PicardFunctor.FpqcLocalKernel
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Abel map over the nonspecial locus of a family of curves

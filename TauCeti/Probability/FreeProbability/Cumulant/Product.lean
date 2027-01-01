@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.NoncrossingPartition.Comap
 public import TauCeti.Probability.FreeProbability.Cumulant.Basic
+import TauCeti.Data.Finset.Sort
 
 /-!
 # Free cumulants with products as arguments

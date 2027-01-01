@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Restrict
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateFamily
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Restrict
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateFamily
 public import TauCeti.NumberTheory.ModularForms.WeakForm.PrincipalPart
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.HopfAlgebroid
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Moduli
+public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.TateCurve
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.RingTheory.RootsOfUnity.Complex
 
 /-!
 # The analytic avatar of a weak arithmetic modular form

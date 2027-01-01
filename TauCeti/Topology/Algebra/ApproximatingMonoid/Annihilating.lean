@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.RepresentationTheory.Trace.Limit
+import TauCeti.RepresentationTheory.Trace.Limit
 public import TauCeti.Topology.Algebra.ApproximatingMonoid
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.RepresentationTheory.Semisimple
 
 /-!
 # Annihilating polynomials along approximating monoids

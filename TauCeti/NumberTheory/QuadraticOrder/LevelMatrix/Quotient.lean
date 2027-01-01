@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.QuadraticAlgebra.Discriminant
+import TauCeti.Algebra.QuadraticAlgebra.Discriminant
 public import TauCeti.Algebra.QuadraticAlgebra.UnitMatrix
 public import TauCeti.NumberTheory.QuadraticOrder.Reduction
 import Mathlib.Algebra.QuadraticAlgebra.Int

@@ -24,6 +24,7 @@ import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpanningColumns
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Factoring matrices through a column range

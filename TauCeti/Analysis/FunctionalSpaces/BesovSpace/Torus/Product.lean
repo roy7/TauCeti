@@ -12,6 +12,9 @@ public import TauCeti.Analysis.FunctionalSpaces.TimeWeighted
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Analysis.Fourier.Torus.ProductSpectrum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The product of periodic Besov elements of negative and positive regularity

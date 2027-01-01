@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.BraidWord.ClosingArcs
-public import TauCeti.KnotTheory.PDCode.Jones.Skein
-public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import TauCeti.KnotTheory.PDCode.Jones.Skein
+import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.Data.List.Rotate
+public import TauCeti.KnotTheory.PDCode.Oriented.CrossingInsertion
+import TauCeti.KnotTheory.PDCode.Oriented.Reconnect
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A braid letter as a crossing insertion

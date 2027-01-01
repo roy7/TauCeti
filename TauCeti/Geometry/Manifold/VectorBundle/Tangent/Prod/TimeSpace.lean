@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.ModelProd
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Time and space components of a tangent vector

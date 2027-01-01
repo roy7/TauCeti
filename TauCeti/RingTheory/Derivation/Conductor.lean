@@ -8,6 +8,11 @@ module
 public import TauCeti.RingTheory.Conductor
 import TauCeti.RingTheory.Derivation.Quotient.Unramified
 import TauCeti.RingTheory.Derivation.StableIdeal
+public import Mathlib.RingTheory.Unramified.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Derivations and the conductor

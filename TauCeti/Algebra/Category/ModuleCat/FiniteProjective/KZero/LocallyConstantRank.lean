@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Clopen
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.ScalarChange
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Semilocal
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Semilocal
 
 import TauCeti.Algebra.Module.Submodule.Pointwise
 import TauCeti.Order.Disjoint
@@ -20,6 +20,8 @@ import TauCeti.Topology.LocallyConstant.Algebra
 import TauCeti.Topology.LocallyConstant.CharFn
 import TauCeti.Topology.LocallyConstant.Connected
 import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Algebra.Module.Projective.Semilocal
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.StalkRank
 
 /-!
 # Reduced `K₀`, clopen section partitions, and semilocal / PID rank classifications

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PiTensorProduct
-public import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Congr
+import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Congr
 
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.LinearAlgebra.Multilinear.Basis
@@ -17,6 +17,7 @@ import TauCeti.GroupTheory.DoubleCoset.Pi
 import TauCeti.GroupTheory.Index.Pi
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Product
+public import TauCeti.NumberTheory.HeckeRing.Algebra
 
 /-!
 # The Hecke ring of a finite product of Hecke pairs

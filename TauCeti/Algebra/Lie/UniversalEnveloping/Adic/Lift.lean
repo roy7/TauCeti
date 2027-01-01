@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Adic.Completion
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
-public import TauCeti.RingTheory.AdicCompletion.Filtered
+import TauCeti.RingTheory.AdicCompletion.Filtered
 
 /-!
 # The universal property of the integral adic completed enveloping algebra

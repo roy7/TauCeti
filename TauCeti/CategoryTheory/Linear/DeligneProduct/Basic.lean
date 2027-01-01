@@ -8,10 +8,13 @@ module
 public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.LinearAlgebra.TensorProduct.Map
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 public import TauCeti.CategoryTheory.Linear.Mat
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
-public import TauCeti.CategoryTheory.Preadditive.Mat
+import TauCeti.CategoryTheory.Preadditive.Mat
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Deligne tensor product of linear categories

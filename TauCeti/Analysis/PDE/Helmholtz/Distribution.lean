@@ -14,6 +14,8 @@ import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Analysis.PDE.Helmholtz.Origin
 import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Helmholtz kernel is a fundamental solution

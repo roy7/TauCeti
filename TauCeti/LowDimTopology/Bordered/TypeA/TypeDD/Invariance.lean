@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.TypeA.Morphism
-public import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD.RowMatrix
+import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD.RowMatrix
+public import TauCeti.LowDimTopology.Bordered.TypeA.TypeDD
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of `M ⊠ N` in the type `DD` structure

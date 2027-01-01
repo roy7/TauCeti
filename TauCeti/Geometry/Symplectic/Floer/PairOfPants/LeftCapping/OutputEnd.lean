@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Translate
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.OfAeMem
 
 /-!
 # Gluing a cylinder operator into the output end of an operator on the capped surface

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Idempotents.AdditiveFunctor
-public import TauCeti.CategoryTheory.Idempotents.FunctorExtension
-public import TauCeti.CategoryTheory.Preadditive.Mat
+import TauCeti.CategoryTheory.Idempotents.AdditiveFunctor
+import TauCeti.CategoryTheory.Idempotents.FunctorExtension
+import TauCeti.CategoryTheory.Preadditive.Mat
+public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
+public import Mathlib.CategoryTheory.Idempotents.Basic
 
 /-!
 # Restriction of additive functors along a cover

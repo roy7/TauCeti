@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # The projective scheme of a homogeneous ideal of a polynomial ring

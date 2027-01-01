@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Probability.Independence.Process.Basic
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Probability.HasLaw
+import TauCeti.Probability.HasLaw
 import Mathlib.LinearAlgebra.Matrix.RowCol
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.Independence.Update
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Product laws and independence for random matrices

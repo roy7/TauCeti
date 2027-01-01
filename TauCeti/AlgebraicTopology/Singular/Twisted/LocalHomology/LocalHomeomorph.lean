@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.IsLocalHomeomorph
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.OpenEmbedding
-public import TauCeti.Topology.Category.TopCat.SubsetInclusion
+import TauCeti.Topology.Category.TopCat.SubsetInclusion
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 
 /-!
 # Local homology with local coefficients along local homeomorphisms

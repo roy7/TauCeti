@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import Mathlib.Order.Northcott
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
+import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # Spectral cutoffs of operators with compact resolvent

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Blocks
+import TauCeti.GroupTheory.Perm.Blocks
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 public import Mathlib.GroupTheory.Solvable
 import Mathlib.GroupTheory.SpecificGroups.Alternating.Simple
 import TauCeti.GroupTheory.GroupAction.Primitive.Socle
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.GroupTheory.Solvable.Basic
+public import Mathlib.GroupTheory.GroupAction.Primitive
 
 /-!
 # Imprimitivity gives a wreath product embedding

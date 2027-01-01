@@ -8,6 +8,28 @@ module
 import TauCeti.RingTheory.Huber.AdicHom.Completion
 import TauCeti.RingTheory.Huber.Padic.Field
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Adic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Examples of adic homomorphisms

@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Index
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Index
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Count.Support
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Monotone.SmallIndex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Basic
 
 /-!
 # Counting rigid Floer pairs of pants in a closed symplectic manifold

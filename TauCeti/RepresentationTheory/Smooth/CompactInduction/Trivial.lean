@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Permutation
-public import TauCeti.RepresentationTheory.Smooth.CompactInduction.AlgebraicInduction
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Smooth.CompactInduction.AlgebraicInduction
+public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Frobenius
 
 /-!
 # Compact induction of the trivial representation

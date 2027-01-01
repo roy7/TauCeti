@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cayley.Smooth
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
-public import TauCeti.Topology.VectorBundle.Complex.Intertwiner
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Topology.VectorBundle.Complex.Intertwiner
+public import TauCeti.Topology.VectorBundle.Complex.Clutching
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 
 /-!
 # The clutching number of a tame almost complex structure

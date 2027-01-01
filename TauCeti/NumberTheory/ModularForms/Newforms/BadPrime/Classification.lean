@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Basic
 public import TauCeti.NumberTheory.DirichletCharacter.PrimeToPart
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.AtkinLehner
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Ramified
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Vanishing
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Ramified
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Vanishing
 import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Primes
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import Mathlib.NumberTheory.DirichletCharacter.Bounds
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The bad-prime eigenvalues of a newform, by the conductor of its nebentypus

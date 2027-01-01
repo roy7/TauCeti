@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 public import TauCeti.Algebra.Lie.Filtration.Basic
 public import TauCeti.Algebra.Lie.InnerAutomorphism
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 import TauCeti.Algebra.Coalgebra.Convolution.Ideal
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
 
 /-!
 # Congruence tangent vectors

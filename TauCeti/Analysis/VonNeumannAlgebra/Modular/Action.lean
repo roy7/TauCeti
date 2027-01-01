@@ -5,8 +5,14 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Modular.TomitaTakesaki
-public import TauCeti.Analysis.VonNeumannAlgebra.SpatialAction
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.TomitaTakesaki
+import TauCeti.Analysis.VonNeumannAlgebra.SpatialAction
+import TauCeti.Analysis.VonNeumannAlgebra.Modular.Data
+public import TauCeti.Analysis.VonNeumannAlgebra.Modular.StandardOrbit
+public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Data
+public import TauCeti.Analysis.InnerProductSpace.StrongStarTopology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The modular action of a cyclic separating vector

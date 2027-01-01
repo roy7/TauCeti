@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Reverse
-public import TauCeti.Analysis.Polynomial.RealRoots.Normalization
+import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.Analysis.Polynomial.RealRoots.Normalization
 import TauCeti.Topology.Connected.FiniteFamily
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Algebra.Polynomial.Taylor
+import TauCeti.Analysis.Analytic.FiniteFamily
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Analytic real roots in reciprocal coordinates

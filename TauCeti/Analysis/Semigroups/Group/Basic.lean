@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.GrowthBound
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Strongly continuous one-parameter groups

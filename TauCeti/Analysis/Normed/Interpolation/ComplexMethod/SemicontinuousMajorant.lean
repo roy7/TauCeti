@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.HarmonicMajorant
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.HarmonicMajorant
 public import TauCeti.Analysis.Complex.VerticalStrip.CircleTransport
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Complex.Poisson.Approximation
 import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.CircleAverage
 import TauCeti.Topology.Semicontinuity.Approximation
 import TauCeti.MeasureTheory.Integral.GeometricMean
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+public import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Basic
+public import Mathlib.MeasureTheory.Integral.CircleAverage
 
 /-!
 # Semicontinuous harmonic majorants and the boundary bounds

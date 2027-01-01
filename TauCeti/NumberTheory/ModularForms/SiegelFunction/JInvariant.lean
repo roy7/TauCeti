@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Eta
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Eta
 import TauCeti.Algebra.Polynomial.Cubic.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 import TauCeti.NumberTheory.ModularForms.LevelOne.Invariant
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Ring.Parity
 
 /-!
 # Weber's cubic: the level-two Siegel functions and the modular invariant `j`

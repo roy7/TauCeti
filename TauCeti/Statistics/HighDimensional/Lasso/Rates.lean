@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Matrix.DesignCol
 public import TauCeti.Statistics.HighDimensional.Lasso.Basic
 public import TauCeti.Statistics.HighDimensional.SparseRecovery.RestrictedEigenvalue.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lasso on the noise event: the cone condition and rates

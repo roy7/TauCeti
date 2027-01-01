@@ -7,13 +7,19 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
-public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
+import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import TauCeti.Geometry.Manifold.Measure.Differentiable
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
 import TauCeti.Geometry.Manifold.RegularValue.Polynomial
 import TauCeti.Geometry.Manifold.Sard.Basic
 import TauCeti.MeasureTheory.Measure.Haar.Differentiable
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Analysis.MvPolynomial.Jacobian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generic hyperplanes are transverse to a smooth projective zero locus

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
-public import TauCeti.Analysis.Normed.Affine.HalfSpace
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Secant
+import TauCeti.Analysis.Normed.Affine.HalfSpace
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 
 /-!
 # Immersed simplices in charts

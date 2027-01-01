@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Bruhat.Basic
+import TauCeti.GroupTheory.DoubleCoset.Identity
 
 /-!
 # The identity Bruhat cell is disjoint from the other cells

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+import TauCeti.CategoryTheory.Limits.Shapes.SingleObj
+public import Mathlib.CategoryTheory.SingleObj
+public import Mathlib.CategoryTheory.Linear.LinearFunctor
 
 /-!
 # Linear functors preserve invariants of finite groups of invertible order

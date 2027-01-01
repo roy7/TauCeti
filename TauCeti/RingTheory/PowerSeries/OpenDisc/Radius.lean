@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Taylor
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Taylor
 public import TauCeti.RingTheory.PowerSeries.Radius
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+public import TauCeti.RingTheory.PowerSeries.Taylor
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
+public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
 
 /-!
 # Series on an open disc and the radius of convergence

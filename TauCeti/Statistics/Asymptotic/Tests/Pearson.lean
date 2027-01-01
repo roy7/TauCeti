@@ -9,7 +9,7 @@ public import TauCeti.Probability.Distributions.ChiSquared.Basic
 public import TauCeti.Probability.Distributions.Multinomial.Basic
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Probability.Moments.Covariance.Basic
 
 import TauCeti.Geometry.Convex.ConvexSpace.NNReal
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
@@ -17,6 +17,7 @@ import TauCeti.Probability.CentralLimitTheorem.Multivariate
 import TauCeti.Probability.Distributions.Multinomial.Gaussian
 import TauCeti.Probability.Distributions.Multinomial.Moments
 import TauCeti.Probability.Distributions.Multinomial.Sampling
+import TauCeti.Probability.Independence.ConvolutionPower
 
 /-!
 # Pearson's chi-squared theorem

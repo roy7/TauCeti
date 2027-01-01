@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Extension
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Primitives
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Primitives
 
 /-!
 # Taylor correspondence for coaugmentation-preserving coderivations

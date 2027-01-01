@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restr
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduction in stages at zero by a normal subgroup

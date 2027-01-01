@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite dominant homomorphisms to reduced groups

@@ -10,6 +10,8 @@ import TauCeti.Analysis.PDE.EnergyForm.Garding
 import TauCeti.Analysis.Sobolev.Poincare.WholeSpace
 import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Sobolev.Poincare.W1p0
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Energy-form lower bounds on slab- or ball-contained domains

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Sobolev
-public import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Sobolev
+import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
 import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 import TauCeti.Analysis.Sobolev.TestFunctionLp.Representation
 import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.Analysis.Distribution.TestFunction
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Mean-zero functions on a ball are divergences

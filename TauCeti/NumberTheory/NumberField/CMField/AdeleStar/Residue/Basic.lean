@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue
 
 /-!
 # Trivial reduction under conjugation of finite ideles

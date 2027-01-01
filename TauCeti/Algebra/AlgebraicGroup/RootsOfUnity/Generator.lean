@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Generator.Basic
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.AdjoinRoot
 import TauCeti.Algebra.Polynomial.XPow.SubC
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Norm.FullSetOfSections.AdjoinRoot
+public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Generators of `μ_N`

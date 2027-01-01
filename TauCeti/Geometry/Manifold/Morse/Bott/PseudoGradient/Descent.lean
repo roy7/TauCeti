@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Descent
 public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.VectorField.LocalDiffeomorph
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Morse–Bott pseudo-gradients descend along local diffeomorphisms

@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.RationalParabolic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.MaxCompact
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Scalar
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
@@ -23,6 +23,14 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Unimodular
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.AdelicIwasawa
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.LeviConj
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Integration modulo the stabilizer of an isotropic line in Iwasawa coordinates

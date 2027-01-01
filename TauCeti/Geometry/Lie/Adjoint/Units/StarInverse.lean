@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Star.SelfAdjoint
 public import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
 public import TauCeti.Geometry.Lie.Adjoint.Units.LieMap
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homomorphisms into a star algebra carrying an automorphism to the star-inverse

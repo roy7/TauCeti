@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Ergodic.Action.Basic
-public import TauCeti.MeasureTheory.Group.Action
-public import TauCeti.Dynamics.Ergodic.Action.AEInvariants
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Dynamics.Ergodic.Action.AEInvariants
 public import TauCeti.GroupTheory.Subgroup.OneParameterRange
 import Mathlib.Dynamics.Ergodic.Conservative
 import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Dense orbits of ergodic actions

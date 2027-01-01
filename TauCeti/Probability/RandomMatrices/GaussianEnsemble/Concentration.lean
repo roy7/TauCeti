@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargeDeviation
+import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivariate
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargeDeviation
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Concentration of the eigenvalues of the GOE and GUE

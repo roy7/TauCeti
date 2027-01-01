@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.Combinatorics.Brauer.Generator
+public import TauCeti.Combinatorics.Brauer.LoopCount
 
 /-!
 # Every Brauer diagram is built from cap-cup diagrams and a permutation diagram

@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.GroupAction.Linearization.Pullback
 public import TauCeti.CategoryTheory.Inserter.Preadditive
 public import TauCeti.CategoryTheory.Inserter.UniversalProperty
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linearized modules form a preadditive category

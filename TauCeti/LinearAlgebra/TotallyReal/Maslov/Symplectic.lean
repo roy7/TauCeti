@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Normed.Operator.DeterminantLoop
+import TauCeti.Analysis.Normed.Operator.DeterminantLoop
 public import TauCeti.Analysis.Normed.Operator.Rotation.Loop
 public import TauCeti.LinearAlgebra.TotallyReal.Graph
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Map
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Map
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
 
 /-!
 # The Maslov index of loops of linear symplectic maps through their graphs

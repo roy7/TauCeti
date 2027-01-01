@@ -9,12 +9,13 @@ public import Mathlib.Data.List.Cycle
 public import Mathlib.Data.Set.Card
 public import Mathlib.Data.Vector.Basic
 public import Mathlib.NumberTheory.Divisors
-public import TauCeti.Algebra.FreeMonoid.Basic
+import TauCeti.Algebra.FreeMonoid.Basic
 public import TauCeti.Algebra.Group.ProperPower
-public import TauCeti.Data.List.Commutation
+import TauCeti.Data.List.Commutation
 
 import Mathlib.Data.Int.CardIntervalMod
 import TauCeti.Data.List.Rotate
+public import Mathlib.Algebra.FreeMonoid.Basic
 
 /-!
 # Primitive words and the primitive root

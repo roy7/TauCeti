@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Geometry.Manifold.Degree.Boundaryless
-public import TauCeti.Geometry.Manifold.Degree.Global
-public import TauCeti.Geometry.Manifold.RegularValue.Fibre
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
+import TauCeti.Geometry.Manifold.Degree.Boundaryless
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.RegularValue.Fibre
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Smooth
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Geometry.Diffeomorphism.OrientationPreserving
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
@@ -21,6 +21,14 @@ import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.LinearEquiv
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Boundaryless
+import TauCeti.Geometry.Manifold.Sard.EqualDimension
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The smooth degree is the homological degree

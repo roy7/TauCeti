@@ -9,9 +9,9 @@ public import Mathlib.Algebra.QuadraticDiscriminant
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
 public import TauCeti.Analysis.RCLike.SesquilinearForm
-public import TauCeti.Analysis.Variational.DirectMethod
+import TauCeti.Analysis.Variational.DirectMethod
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
@@ -19,6 +19,10 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Algebra.Group.Subsemigroup.Pointwise
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+public import TauCeti.Analysis.Variational.BoundedSublevels
+import TauCeti.Analysis.Normed.Operator.Coercive
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+import TauCeti.Analysis.RCLike.Basic
 
 /-!
 # Quadratic energies, weak Euler--Lagrange equations, and coercive minimization

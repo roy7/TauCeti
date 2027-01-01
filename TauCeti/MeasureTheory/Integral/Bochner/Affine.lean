@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
-public import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.MeasureTheory.Integral.Bochner.Periodic
+public import TauCeti.Topology.Algebra.Module.Equiv.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Affine change of variables for Bochner integrals

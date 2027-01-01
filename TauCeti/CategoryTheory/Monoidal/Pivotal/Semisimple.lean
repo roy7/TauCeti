@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Functional
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Simple
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Functional
 public import TauCeti.CategoryTheory.Semisimple.Basic
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 
 /-!
 # Pivotal structures on finite semisimple categories

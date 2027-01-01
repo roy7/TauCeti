@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Int
+import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Int
 public import Mathlib.Probability.IdentDistrib
 import Mathlib.Probability.Independence.CharacteristicFunction
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # Inversion for sums of independent integer random variables

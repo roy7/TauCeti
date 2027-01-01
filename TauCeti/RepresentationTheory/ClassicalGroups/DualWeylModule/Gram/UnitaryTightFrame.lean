@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.TightFrame
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.CMField
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.TightFrame
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.CMField
 import TauCeti.Algebra.Star.Pi
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
+import TauCeti.LinearAlgebra.Matrix.Gram.TightFrame
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Moving the integral tight frame by a CM-field unitary

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Pullback.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Jet
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Jet
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
@@ -14,6 +14,12 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Calculus.SecondOrderExpansion
 import TauCeti.Analysis.Calculus.Taylor.Integral
 import TauCeti.LinearAlgebra.Multilinear.Polarization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Coordinates
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Uniform quadratic and cubic expansions of the exponential metric

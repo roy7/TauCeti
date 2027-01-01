@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.DoldKan.Degeneracies
 public import Mathlib.AlgebraicTopology.DoldKan.HomotopyEquivalence
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 import TauCeti.AlgebraicTopology.DoldKan.Degeneracies
 
 /-!

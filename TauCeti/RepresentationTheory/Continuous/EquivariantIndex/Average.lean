@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
-public import TauCeti.RepresentationTheory.Compact.Intertwiner.CompactOperator
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
+import TauCeti.RepresentationTheory.Compact.Intertwiner.CompactOperator
+public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
+public import TauCeti.RepresentationTheory.Continuous.GraphSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The equivariant index of averaged approximations

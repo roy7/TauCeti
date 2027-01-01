@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Finsupp
+import TauCeti.Analysis.Normed.Group.Finsupp
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+public import Mathlib.Analysis.Normed.Group.Defs
 
 /-!
 # Collecting the translation coefficients of glued theta data

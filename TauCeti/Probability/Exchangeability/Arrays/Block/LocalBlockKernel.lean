@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.Block.Independence
-public import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Exchangeability.Arrays.Block.Independence
+import TauCeti.Probability.Kernel.Randomization
 import TauCeti.Probability.Independence.Conditional
+public import TauCeti.Probability.Exchangeability.Arrays.Basic
+public import Mathlib.Probability.Kernel.CondDistrib
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # The local conditional law of a block of array entries

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Radical
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
+import TauCeti.Combinatorics.Quiver.BoundedPaths
 
 /-!
 # Admissible ideals and bound quiver algebras

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+public import TauCeti.AlgebraicGeometry.RelativeProj.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Affine charts of projective bundles via module sections

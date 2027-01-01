@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Basic
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Out
+import TauCeti.Geometry.Manifold.Flow.FlowOut
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The region bounded by a Liouville graph

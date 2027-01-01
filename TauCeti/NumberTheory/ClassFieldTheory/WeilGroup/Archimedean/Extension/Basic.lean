@@ -8,6 +8,8 @@ module
 public import TauCeti.GroupTheory.GroupExtension.Basic
 import TauCeti.GroupTheory.GroupExtension.Quotient.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Galois
+import TauCeti.GroupTheory.GroupExtension.Splitting
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The archimedean Weil groups as extensions of Galois groups

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
-public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Functional
 import TauCeti.Algebra.Coalgebra.Comodule.Transport
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
 
 /-!
 # Natural pairings on semi-invariants depend only on the matrix coefficient

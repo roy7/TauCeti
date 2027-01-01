@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Prod
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+import TauCeti.Geometry.Lie.Prod
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
 import TauCeti.Algebra.Group.Subgroup.Prod
 import TauCeti.Geometry.Lie.Subgroup.Immersed.Naturality
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Functor
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Connected immersed subgroups of a product of Lie groups

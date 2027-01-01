@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Lacunary
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Lacunary
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.Fourier.Torus.Translate
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Continuous
 import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The periodic Zygmund class `𝒞¹(𝕋ᵈ)` is larger than the Lipschitz functions

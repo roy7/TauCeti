@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.RealProjectivePlane
+import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.RealProjectivePlane
 public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.Morse.DG.Constant
-public import TauCeti.Geometry.Manifold.Morse.DG.Covering
+import TauCeti.Geometry.Manifold.Morse.DG.Constant
+import TauCeti.Geometry.Manifold.Morse.DG.Covering
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+import TauCeti.Geometry.Manifold.Morse.Boundary.NonorientableDuality
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.SphereCover
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse homology of the real projective plane

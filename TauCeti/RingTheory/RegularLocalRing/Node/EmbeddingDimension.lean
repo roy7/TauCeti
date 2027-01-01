@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
-public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.Node.Localization
-public import TauCeti.RingTheory.KrullDimension.Polynomial
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Node.Localization
+import TauCeti.RingTheory.KrullDimension.Polynomial
+public import TauCeti.RingTheory.Node.Basic
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Embedding dimension at a thick node

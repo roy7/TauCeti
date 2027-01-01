@@ -7,11 +7,13 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.Distributions.Gaussian.Real
-public import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
+import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.TruncatedMoment
 import TauCeti.Probability.CentralLimitTheorem.CharFun
 import TauCeti.Probability.Moments.Tail.Basic
+public import TauCeti.MeasureTheory.Integral.TruncatedMoment
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
 
 /-!
 # The central limit theorem under a slowly varying truncated second moment

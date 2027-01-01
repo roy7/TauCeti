@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.Mirabolic
+import TauCeti.NumberTheory.Padics.Measure.Mirabolic
+public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Translating measures on `ℤ_p`

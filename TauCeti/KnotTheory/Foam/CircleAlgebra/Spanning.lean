@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Foam.CircleAlgebra.Grading
-public import TauCeti.KnotTheory.Foam.CircleAlgebra.Nonequivariant
+import TauCeti.KnotTheory.Foam.CircleAlgebra.Grading
+import TauCeti.KnotTheory.Foam.CircleAlgebra.Nonequivariant
 import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
 import TauCeti.Algebra.Module.GradedModule.Span
+public import TauCeti.KnotTheory.Foam.CircleAlgebra.Schur
+import TauCeti.Combinatorics.Young.Rect.Partitions
+public import TauCeti.Combinatorics.Young.Rect.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rectangular Schur generators over the equivariant coefficient ring

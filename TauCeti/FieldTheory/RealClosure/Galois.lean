@@ -5,9 +5,10 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.FiniteExtension
+import TauCeti.FieldTheory.RealClosure.FiniteExtension
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.FieldTheory.IsRealClosed.Basic
 
 /-! # The Galois-theoretic reduction for real closed fields
 

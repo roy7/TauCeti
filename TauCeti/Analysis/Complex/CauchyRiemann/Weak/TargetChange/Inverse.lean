@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange
 import TauCeti.Analysis.Calculus.FDeriv.Equiv.Prod
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reversing a change of target coordinates depending on the source

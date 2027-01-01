@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Invariants
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The units of `ℚ(i)`

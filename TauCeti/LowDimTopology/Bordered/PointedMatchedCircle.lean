@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Data.Sym.Sym2
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching
-public import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import TauCeti.GroupTheory.Perm.SwapFactors
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Pointed matched circles

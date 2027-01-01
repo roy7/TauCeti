@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.Submodule.EqOn
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Existence
 import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.WeightBasis
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 
 /-!
 # Weakly admissible pairs with a central cocharacter

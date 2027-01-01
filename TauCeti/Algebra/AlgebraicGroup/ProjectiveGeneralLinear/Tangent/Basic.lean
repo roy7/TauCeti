@@ -6,10 +6,19 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
-public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Tangent
-public import TauCeti.LinearAlgebra.Matrix.Derivation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
+import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Tangent
+import TauCeti.LinearAlgebra.Matrix.Derivation
 import TauCeti.Algebra.Lie.GeneralLinear.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Lie algebra of the projective general linear group

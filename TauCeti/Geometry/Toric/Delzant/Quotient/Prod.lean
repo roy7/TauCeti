@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Toric.Delzant.Prod
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
 
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Delzant quotient of a product of polytopes

@@ -7,14 +7,17 @@ module
 
 public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 public import Mathlib.RingTheory.PowerSeries.GaussNorm
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
-public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
 public import TauCeti.RingTheory.PowerSeries.GaussNorm.FiniteSum
-public import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.PowerSeries.Restricted
 import Mathlib.Algebra.Order.GroupWithZero.Finset
 import Mathlib.Algebra.Order.Ring.IsNonarchimedean
 import Mathlib.Topology.Order.LiminfLimsup
 import Mathlib.RingTheory.Polynomial.GaussNorm
+public import Mathlib.RingTheory.PowerSeries.Restricted
+import TauCeti.Analysis.Asymptotics.Lemmas
+public import Mathlib.RingTheory.PowerSeries.Trunc
 
 /-!
 # The Gauss norm of restricted power series

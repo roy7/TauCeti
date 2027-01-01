@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.RicciFlow.Spacetime.Product.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Family
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.WarpedBilinear
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
 
 /-!
 # The Riemannian metric of an ordinary product spacetime

@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.Geometry.Symplectic.Duality
 
 /-!
 # The Floer equation as a gradient flow, and its reflection

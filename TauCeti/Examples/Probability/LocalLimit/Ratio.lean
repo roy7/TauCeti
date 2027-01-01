@@ -15,6 +15,7 @@ import TauCeti.Probability.Distributions.Levy.Gaussian
 import TauCeti.Probability.Distributions.Stable.Support
 import TauCeti.Probability.LocalLimit.Stable.PowerTail
 import TauCeti.Probability.RandomWalk.PassageTime
+public import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Examples of local limit theorems as uniform ratio limits

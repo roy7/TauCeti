@@ -7,13 +7,14 @@ module
 
 public import Mathlib.GroupTheory.Divisible
 public import Mathlib.Topology.Algebra.Algebra.Equiv
-public import TauCeti.RingTheory.LaurentSeries.Puiseux.Continuity
+import TauCeti.RingTheory.LaurentSeries.Puiseux.Continuity
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
 
 import TauCeti.GroupTheory.Divisible.Basic
 import TauCeti.RingTheory.LaurentSeries.Colimit
 import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 import TauCeti.RingTheory.LaurentSeries.Puiseux.Root
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
 
 /-!
 # Substitution and formal-coordinate lifts on the Puiseux field

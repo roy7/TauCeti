@@ -8,6 +8,9 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 public import TauCeti.Geometry.Hodge.Polarization
 public import TauCeti.Geometry.Hodge.RationalSubstructure
+import TauCeti.Geometry.Hodge.BilinearForm
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Orthogonal complements of rational Hodge substructures

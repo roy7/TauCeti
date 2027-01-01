@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Coordinates
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Coordinates
 import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Topology.VectorBundle.Section.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Finite almost complex structures in a tangent trivialization

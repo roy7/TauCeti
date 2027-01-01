@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Geometry.Lie.InvariantVectorField.Deriv
+import TauCeti.Geometry.Lie.InvariantVectorField.Deriv
 import TauCeti.Geometry.Lie.InvariantVectorField.ParametricIntegral
+import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
+public import TauCeti.Geometry.Lie.Adjoint.Basic
+public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Convolution with an integrable function on a Lie group

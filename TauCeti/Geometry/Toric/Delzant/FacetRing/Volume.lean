@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Face.Quotient
+import TauCeti.Geometry.Toric.Delzant.Face.Quotient
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
-public import TauCeti.Geometry.Toric.Delzant.Pyramid
+import TauCeti.Geometry.Toric.Delzant.Pyramid
 
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.RingTheory.Ideal.Colon
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+import TauCeti.LinearAlgebra.LinearIndependent.Quotient
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
 
 /-!
 # The volume identity in the facet ring of every Delzant polytope

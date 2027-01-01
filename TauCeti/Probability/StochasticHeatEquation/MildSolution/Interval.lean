@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Robin.IntervalKernel
 public import TauCeti.Probability.StochasticHeatEquation.MildSolution.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Holder
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mild solutions of the stochastic heat equation on an interval with Robin boundary conditions

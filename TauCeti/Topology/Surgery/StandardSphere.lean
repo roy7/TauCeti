@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.ProdLp.HemisphereGraph
-public import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
+import TauCeti.Analysis.Normed.Lp.ProdLp.HemisphereGraph
+import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
 public import TauCeti.Topology.Surgery.Basic
+public import Mathlib.Analysis.Normed.Lp.ProdLp
 
 /-!
 # Surgery on the standard sphere

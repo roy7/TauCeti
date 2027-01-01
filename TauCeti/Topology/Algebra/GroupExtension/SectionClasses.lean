@@ -7,9 +7,10 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.ActionOnSplittings
 public import TauCeti.GroupTheory.GroupExtension.NonabelianH1
-public import TauCeti.GroupTheory.GroupExtension.Splitting
+import TauCeti.GroupTheory.GroupExtension.Splitting
 public import TauCeti.Topology.Algebra.GroupExtension.Pullback
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous section classes: restriction, maps and the action of the middle group

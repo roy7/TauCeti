@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
 import Mathlib.Basic.Finite.Sigma
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # Retracts of finite biproducts of objects with a property

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.LocallyConvex.LatticeGauge.Basic
-public import TauCeti.Analysis.Normed.Group.Rounding
+import TauCeti.Analysis.Normed.Group.Rounding
 
 /-!
 # Discrete and scalar lattice gauges

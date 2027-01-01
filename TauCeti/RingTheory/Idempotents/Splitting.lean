@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Splitting a principal left ideal along a contracting homotopy

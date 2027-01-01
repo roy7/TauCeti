@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Solvable
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sylow
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Solvable
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sylow
 import Mathlib.GroupTheory.Nilpotent
 import TauCeti.GroupTheory.Solvable.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.InflationRestriction
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Reducing `H¹ = 0` and `#H² ∣ #G` to subquotients of prime order

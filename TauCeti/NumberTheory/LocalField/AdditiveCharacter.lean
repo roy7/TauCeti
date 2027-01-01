@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.DeepUnits.Coordinates
-public import TauCeti.NumberTheory.LocalField.Unramified.Character
+import TauCeti.NumberTheory.LocalField.DeepUnits.Coordinates
+import TauCeti.NumberTheory.LocalField.Unramified.Character
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Submodule
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.Algebra.Group.Hom.Instances
@@ -18,6 +18,13 @@ import TauCeti.NumberTheory.LocalField.Logarithm
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.NumberTheory.Padics.Module
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+public import TauCeti.NumberTheory.LocalField.Uniformizer
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Additive characters of the multiplicative group of a `p`-adic field

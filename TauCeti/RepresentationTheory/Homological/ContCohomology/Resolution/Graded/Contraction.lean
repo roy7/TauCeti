@@ -9,7 +9,9 @@ public import TauCeti.RepresentationTheory.Continuous.TopRep.GradedCochainComple
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cochain
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Contractions of graded representations and classes of homogeneous cocycles

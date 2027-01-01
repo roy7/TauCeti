@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.LinearRecurrence.ExponentialPolynomial
+import TauCeti.Algebra.LinearRecurrence.ExponentialPolynomial
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.Algebra.Group.Hom.Basic
+public import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-!
 # Extension of exponential polynomials

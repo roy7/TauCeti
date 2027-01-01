@@ -17,6 +17,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.FDeriv
 import TauCeti.Analysis.Calculus.FDeriv.Integrable.Lipschitz
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compact Lipschitz tests for a weak divergence inequality

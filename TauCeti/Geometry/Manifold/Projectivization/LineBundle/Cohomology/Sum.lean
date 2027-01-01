@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology
 public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Sum
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.Algebra.Category.ModuleCat.Finrank
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
 
 /-!
 # Čech cohomology of the split bundles `⨁ₗ 𝒪(k l)` on complex projective space

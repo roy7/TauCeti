@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IdealExtension
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IdealExtension
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Ideal classes of extended ideles

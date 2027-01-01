@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThueSiegel
+import TauCeti.NumberTheory.ThueSiegel
 
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Examples and sharpness of Thue–Siegel's lemma

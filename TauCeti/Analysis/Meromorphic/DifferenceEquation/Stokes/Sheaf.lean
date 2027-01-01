@@ -15,8 +15,9 @@ public import Mathlib.Topology.Algebra.Group.Quotient
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Stokes.Transition
 import Mathlib.Analysis.Normed.Ring.Units
 import TauCeti.Data.Matrix.Block
-public import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
-public import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import TauCeti.Analysis.Calculus.ContDiff.Matrix
+import TauCeti.Data.Set.Function
 
 /-!
 # The integral-slope Stokes sheaf

@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Generated.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Smooth
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Smoothness of the generated short-root type-F₄ subgroup after scalar extension

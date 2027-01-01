@@ -10,6 +10,7 @@ public import TauCeti.InformationTheory.Coding.Puncture.Basic
 import Mathlib.Combinatorics.Pigeonhole
 import TauCeti.InformationTheory.Coding.Bounds.Singleton
 import TauCeti.InformationTheory.Coding.MinimumDistance.Operations
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Residual codes

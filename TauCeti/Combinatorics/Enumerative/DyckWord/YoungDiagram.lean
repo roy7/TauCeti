@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Set.Card
 public import TauCeti.Combinatorics.Enumerative.DyckWord.AreaSequence
 public import TauCeti.Combinatorics.Young.Corner
-public import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Combinatorics.Enumerative.DyckWord.LevelCount
 
 /-!

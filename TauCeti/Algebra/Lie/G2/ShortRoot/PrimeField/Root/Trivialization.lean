@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Simple
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Intrinsic simple-root trivializations of the short-root G₂ carrier

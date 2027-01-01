@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.PositiveDegrees.Basic
-public import TauCeti.Geometry.Convex.PolyhedralComplex.AmbientSubdivision
+import TauCeti.Geometry.Convex.PolyhedralComplex.AmbientSubdivision
 import TauCeti.Analysis.Convex.Polyhedron.SignCell.Interior
 import TauCeti.Geometry.Convex.PolyhedralComplex.LocalSigns
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
 
 /-!
 # Bounded-degree hyperplane arrangements

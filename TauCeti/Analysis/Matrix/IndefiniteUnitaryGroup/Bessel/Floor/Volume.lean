@@ -13,6 +13,7 @@ import TauCeti.Data.Matrix.Mul
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Volume of the floors and of their hyperbolic bases

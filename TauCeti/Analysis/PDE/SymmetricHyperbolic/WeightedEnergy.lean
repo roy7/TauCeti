@@ -24,6 +24,7 @@ import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Invariant
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Weighted energies of symmetric hyperbolic systems

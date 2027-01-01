@@ -5,7 +5,9 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Jacobi.Generator
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Jacobi.Generator
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Bracket
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Leibniz identity of the quotient bracket

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Isomorphism
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
 
 /-!
 # Signless preprojective algebras under graph isomorphisms

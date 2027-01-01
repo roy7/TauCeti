@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Data.Finsupp.Weight
-public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 import Mathlib.RingTheory.Nilpotent.Basic
 import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Unipotent operators on tensor products of graded modules

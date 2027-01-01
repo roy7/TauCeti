@@ -8,8 +8,9 @@ module
 public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.CoordinateRotation
-public import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.CoordinateRotation
+import TauCeti.Topology.Algebra.OrthogonalGroup
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Centralizer
 
 /-!
 # Checks: disconnected centralizers and stabilizers in `SO(3)` and `O(2)`

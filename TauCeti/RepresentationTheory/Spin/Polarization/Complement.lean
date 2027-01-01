@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 public import TauCeti.RepresentationTheory.Spin.Polarization.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polarizations from complementary isotropic subspaces

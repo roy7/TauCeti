@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Complexification
-public import TauCeti.Analysis.Normed.Order.Lattice.Power.Complex
+import TauCeti.Analysis.Normed.Order.Lattice.Power.Complex
 import TauCeti.Algebra.Order.Module.Lattice
 import TauCeti.Analysis.Convex.Zonotope.Basic
 import TauCeti.Analysis.Normed.Order.Lattice.Basic
+public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Taylor norm and the lattice modulus

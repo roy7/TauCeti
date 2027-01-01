@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Annulus.MoserFlow
+import TauCeti.Geometry.Symplectic.Annulus.MoserFlow
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Group.FundamentalDomain
 import Mathlib.MeasureTheory.Integral.Prod
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Add
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Instances.AddCircle.Annulus
+public import TauCeti.Geometry.Symplectic.Area.StripMoser
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # The area of a lift of an annulus map and the area-preserving correction of an isotopy

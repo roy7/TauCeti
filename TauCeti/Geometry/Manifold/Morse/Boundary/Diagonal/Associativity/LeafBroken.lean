@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.RootBroken
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.RootBroken
 import TauCeti.Topology.Instances.Real.IcoScale
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.Boundary.LocalModels
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Transverse
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing metric flow trees broken at a leaf

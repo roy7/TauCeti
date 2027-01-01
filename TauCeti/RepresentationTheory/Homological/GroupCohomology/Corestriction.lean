@@ -8,10 +8,14 @@ module
 public import Mathlib.GroupTheory.PGroup
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.RepresentationTheory.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Shapiro.Basic
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro
+public import Mathlib.RepresentationTheory.FiniteIndex
+public import TauCeti.RepresentationTheory.RelativeNorm
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 
 /-!
 # Corestriction in group cohomology

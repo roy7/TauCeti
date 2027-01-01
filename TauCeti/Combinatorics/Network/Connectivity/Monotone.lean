@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Combinatorics.Network.Connectivity.Basic
 public import Mathlib.Data.Finset.Preimage
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.ENat.Lattice
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Directed connectivity under arrow maps and deletion

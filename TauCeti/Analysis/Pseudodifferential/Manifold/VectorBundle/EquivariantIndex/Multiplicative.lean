@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ExternalProduct.ProductAction
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum.HermitianSum
-public import TauCeti.MeasureTheory.Function.LpSection.Action.ContMDiff
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum.HermitianSum
+import TauCeti.MeasureTheory.Function.LpSection.Action.ContMDiff
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.DimensionZero
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum.Approximation
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Equivariant
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
+public import TauCeti.MeasureTheory.Group.Action
 
 /-!
 # Multiplicativity of the equivariant index

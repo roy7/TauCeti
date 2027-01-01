@@ -10,6 +10,9 @@ public import Mathlib.RingTheory.SimpleModule.Basic
 public import TauCeti.RepresentationTheory.Quiver.Radical
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.TrivialCoeff
 public import TauCeti.RingTheory.Semisimple.BasicAlgebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The semisimple quotient of a path algebra

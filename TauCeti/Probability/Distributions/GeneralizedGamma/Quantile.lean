@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedGamma.Cdf
+import TauCeti.Probability.Distributions.GeneralizedGamma.Cdf
 public import TauCeti.Probability.Distributions.Gamma.Quantile
 import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
 
 /-!
 # Generalized gamma quantiles

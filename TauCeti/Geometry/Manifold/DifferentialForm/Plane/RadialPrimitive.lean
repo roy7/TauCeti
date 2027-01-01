@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.PlanarRadialPrimitive
-public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator.StarConvex
+import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator.StarConvex
 public import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
 public import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Opens
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Convex.Star
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
 
 /-!
 # The homotopy operator of a planar straight-line contraction in coordinates

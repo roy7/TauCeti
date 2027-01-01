@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Local.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Completion.Locality
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locality of the local Sobolev classes

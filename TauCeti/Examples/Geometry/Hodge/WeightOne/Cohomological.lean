@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
+import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Cohomological
 public import TauCeti.Geometry.Hodge.WeightOne.Standard
+import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Homological
+public import TauCeti.Geometry.Hodge.WeightOne.Cohomological
+public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
 
 /-!
 # Homological and cohomological structures on the Gaussian lattice

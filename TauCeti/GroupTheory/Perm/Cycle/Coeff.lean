@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Cycle.Enumeration
-public import TauCeti.GroupTheory.Perm.SumCongr
+import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import TauCeti.GroupTheory.Perm.SumCongr
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!
 # Cycle coefficients and monodromy of a weighted permutation

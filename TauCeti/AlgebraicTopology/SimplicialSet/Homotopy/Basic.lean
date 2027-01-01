@@ -8,7 +8,8 @@ module
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
 public import Mathlib.AlgebraicTopology.SimplicialSet.SSetPair
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
-import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.OfEdge
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.OfEdge
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # Homotopies of simplicial sets and of pairs of simplicial sets

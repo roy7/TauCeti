@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.LinearAlgebra.Dual.Opposite.Basic
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 import Mathlib.LinearAlgebra.BilinearMap

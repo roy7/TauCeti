@@ -10,8 +10,8 @@ public import Mathlib.Analysis.Polynomial.CauchyBound
 public import Mathlib.Analysis.Analytic.Basic
 public import Mathlib.Topology.Algebra.Polynomial
 public import TauCeti.RingTheory.Polynomial.SymmetricPower
-public import TauCeti.Topology.Algebra.Polynomial.Basic
-public import TauCeti.Topology.Sym.Disjoint
+import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.Topology.Sym.Disjoint
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Analytic.Linear
@@ -21,6 +21,8 @@ import TauCeti.Analysis.Polynomial.Monic.RootBound
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Topology.Sym.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The elementary symmetric chart is a homeomorphism

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Squarefree
-public import TauCeti.NumberTheory.ModularForms.Newforms.AtkinLehner
-public import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Dichotomy
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Coefficient
+import TauCeti.NumberTheory.ModularForms.Newforms.AtkinLehner
+import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Dichotomy
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Coefficient
 public import TauCeti.NumberTheory.ModularForms.Newforms.QSupport
+public import TauCeti.NumberTheory.ModularForms.Newforms.Basic
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # The Main Lemma, per character

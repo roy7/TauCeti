@@ -11,8 +11,8 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Plus
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 public import Mathlib.CategoryTheory.Triangulated.TStructure.TExact
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!

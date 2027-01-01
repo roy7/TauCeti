@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hodge decomposition of functions

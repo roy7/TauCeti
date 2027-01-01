@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Gauge.Basic
+import TauCeti.Analysis.Convex.Gauge.Basic
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SubspaceLattice
 
 import TauCeti.LinearAlgebra.Dimension.BaseChange
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.CubeSlice
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
+public import Mathlib.Analysis.Convex.Body
+public import Mathlib.Analysis.Convex.Gauge
 
 /-!
 # Archimedean place decomposition and convex slices of a number-field subspace

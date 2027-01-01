@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Points
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Points
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Infinitesimal weights for reductive Lie algebras

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.ThetaLine.Basic
+import TauCeti.Analysis.Complex.ThetaLine.Basic
 public import TauCeti.Analysis.Complex.Theta.Sections
 import TauCeti.Analysis.Complex.Theta.Vanishing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unconditional translation invariance of the Hermitian norm on theta sections

@@ -7,14 +7,17 @@ module
 
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-public import TauCeti.LinearAlgebra.Unimodular
-public import TauCeti.RingTheory.Spectrum.Prime.Point
+import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.RingTheory.Spectrum.Prime.Point
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Derivation.Ideal
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Etale.Kaehler
+public import Mathlib.LinearAlgebra.Unimodular
+public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The conormal sequence of a formally smooth quotient

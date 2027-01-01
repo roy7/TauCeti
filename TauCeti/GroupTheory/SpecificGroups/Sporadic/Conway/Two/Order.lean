@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Transversal
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Transversal
 import TauCeti.Data.Nat.Bit.Pack
 import TauCeti.Data.Nat.Bitwise
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
 import TauCeti.GroupTheory.Perm.InvariantRelation
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Basic
 
 /-!
 # The order of the permutation model of the second Conway group

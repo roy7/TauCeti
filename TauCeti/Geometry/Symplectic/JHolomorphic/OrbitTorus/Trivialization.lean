@@ -23,6 +23,10 @@ import TauCeti.Geometry.Symplectic.AlmostComplex.Frame
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.Geometry.Symplectic.Complex.UnitaryLog
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Geometry.Symplectic.Finrank
+import TauCeti.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of an orbit torus in a unitary trivialization

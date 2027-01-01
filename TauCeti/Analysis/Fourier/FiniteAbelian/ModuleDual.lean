@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.RingTheory.Trace.Dual
 -- Private: used only inside the proof of `AddChar.sum_dual_apply_eq_ite`.
 import TauCeti.LinearAlgebra.Dual.Basis
+public import TauCeti.LinearAlgebra.Dual.Transfer
 
 /-!
 # The finite Fourier transform on a module and its dual

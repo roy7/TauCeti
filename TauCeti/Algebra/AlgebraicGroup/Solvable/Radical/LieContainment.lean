@@ -7,10 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Lie
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Lie
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Lie
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Lie
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Tangent
+import TauCeti.Algebra.Lie.Solvable.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # Normal subgroups with solvable Lie algebra

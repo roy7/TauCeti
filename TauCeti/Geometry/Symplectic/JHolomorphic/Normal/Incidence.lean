@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Nijenhuis
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign of an embedded pseudoholomorphic curve

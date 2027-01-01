@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
 public import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.LinearAlgebra.Dual.Chamber
 import TauCeti.LinearAlgebra.Eigenspace.Separation
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
+public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Regular elements of a maximal abelian subspace of `𝔭`

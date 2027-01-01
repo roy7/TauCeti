@@ -8,10 +8,13 @@ module
 public import Mathlib.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.RelativeNorm
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
 import TauCeti.Algebra.Module.NatInt
+import TauCeti.RepresentationTheory.Coset
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # The averaging projector onto the invariants of a compact group

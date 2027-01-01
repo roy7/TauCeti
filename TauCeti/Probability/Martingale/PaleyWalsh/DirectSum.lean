@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.LpSeminorm.DirectSum
+import TauCeti.MeasureTheory.Function.LpSeminorm.DirectSum
 public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Paley–Walsh transform bounds on ℓᵖ direct sums

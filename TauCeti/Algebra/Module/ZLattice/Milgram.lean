@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Level
-public import TauCeti.LinearAlgebra.IntegralLattice.TwoElementary
+import TauCeti.LinearAlgebra.IntegralLattice.TwoElementary
 
 /-!
 # Even lattices of level dividing two

@@ -5,16 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 public import TauCeti.Analysis.Fourier.STFT.Basic
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
 public import TauCeti.Analysis.HeisenbergModel.Schroedinger
 public import TauCeti.Analysis.HeisenbergModel.StoneVonNeumann
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
-import TauCeti.Analysis.Fourier.Archimedean.PontryaginDual
+public import TauCeti.Analysis.Fourier.Archimedean.PontryaginDual
 import TauCeti.Analysis.Fourier.STFT.Moyal
 import TauCeti.Analysis.HeisenbergModel.VacuumVector
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Schrödinger model of the Fock datum

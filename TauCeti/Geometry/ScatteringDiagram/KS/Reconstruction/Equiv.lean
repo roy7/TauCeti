@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Completion
-public import TauCeti.Geometry.ScatteringDiagram.KS.Transport
+import TauCeti.Geometry.ScatteringDiagram.KS.Transport
+public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.PathProduct
 
 /-!
 # Consistent KS diagrams are classified by their chamber transport

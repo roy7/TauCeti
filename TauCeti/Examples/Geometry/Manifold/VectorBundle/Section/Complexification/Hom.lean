@@ -8,6 +8,29 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Complexification.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.VectorBundle.BaseSetChart
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.LinearAlgebra.Complex.RealForm
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Topology.PartialHomeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.ExtChartAt.ExtendTrans
+import TauCeti.Analysis.RCLike.Basic
+import TauCeti.LinearAlgebra.Submodule.Compl
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Prod
 
 /-!
 # Native density-valued Hom test coefficients

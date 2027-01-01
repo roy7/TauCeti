@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Coordinates
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Coordinates
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.FacePoints
+public import TauCeti.Topology.Algebra.Module.ExtendByZero
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.Topology.Homeomorph.SetCongr
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Descending PL maps through vertex relabelings

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Action
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Generators
 public import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Functoriality of Lipschitz groups

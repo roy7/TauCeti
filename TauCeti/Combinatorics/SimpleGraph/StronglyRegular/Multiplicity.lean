@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Multiplicity
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.RestrictedEigenvalues
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.RestrictedEigenvalues
 
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Imprimitive
+public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Spectrum
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 /-!
 # Eigenvalue multiplicities of strongly regular graphs

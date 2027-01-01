@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.PressureReconstruction
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.PressureReconstruction
 import Mathlib.Geometry.Euclidean.Volume.MeasureSimplex
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.Analysis.Real.Sqrt
@@ -13,6 +13,12 @@ import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Moments
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Smoothing
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.Divergence.Lift
 import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.PressureJump
+public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Adjoint
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniformly bounded commuting projections for the divergence

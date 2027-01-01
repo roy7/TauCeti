@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.AdjointAction.ExpAdSubgroup
-public import TauCeti.Algebra.Lie.Killing.AdNilpotent
-public import TauCeti.Algebra.Lie.Sl2.Morozov
+import TauCeti.Algebra.Lie.Killing.AdNilpotent
+import TauCeti.Algebra.Lie.Sl2.Morozov
 import TauCeti.Algebra.Lie.AdjointAction.CentralizerFiltration
 import TauCeti.Algebra.Lie.AdjointAction.Regular
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Sl2.RangeKer
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # The Jacobson–Morozov theorem and conjugacy of `sl₂` triples

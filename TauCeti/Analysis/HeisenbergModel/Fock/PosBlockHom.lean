@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 public import TauCeti.LinearAlgebra.Matrix.Minor
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.OrthogonalSum
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # The positive block homomorphism `U(m) → U(m, l)`

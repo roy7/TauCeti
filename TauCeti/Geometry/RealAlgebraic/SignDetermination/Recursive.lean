@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Adapted
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Adapted
 import Mathlib.Data.Fin.Tuple.Basic
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Recursive sign determination with adapted queries
 

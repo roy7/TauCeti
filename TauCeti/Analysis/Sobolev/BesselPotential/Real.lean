@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Sobolev
-public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+import TauCeti.Analysis.Distribution.Sobolev
+import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 public import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import Mathlib.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Sobolev.BesselPotential.Conjugation
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 
 /-!
 # The real elements of the Bessel-potential space `H^s`

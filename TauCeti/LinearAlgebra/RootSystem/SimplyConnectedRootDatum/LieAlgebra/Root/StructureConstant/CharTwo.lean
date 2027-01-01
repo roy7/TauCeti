@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.CharP.Two
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 
 /-!
 # Structure constants of the pinned Chevalley system in characteristic two

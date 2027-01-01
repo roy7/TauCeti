@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Order.Archimedean.Basic
 public import Mathlib.Algebra.Order.Monovary
-public import TauCeti.Algebra.Order.BigOperators.Fin
+import TauCeti.Algebra.Order.BigOperators.Fin
 import TauCeti.Topology.Algebra.Order.QuadraticDiscriminant
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
+public import Mathlib.Data.Fintype.Basic
 
 /-!
 # Monovarying sums force an affine relation

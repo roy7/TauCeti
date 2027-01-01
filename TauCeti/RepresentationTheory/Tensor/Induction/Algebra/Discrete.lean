@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Algebra
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
-public import TauCeti.RepresentationTheory.Tensor.Induction.Algebra.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Tensor.Induction.Algebra.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.Ring.Discrete
 import TauCeti.RingTheory.PiTensorProduct.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth tensor-induced algebras and cup-product compatibility

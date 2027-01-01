@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.FiniteRank
+import TauCeti.Analysis.Fredholm.FiniteRank
 public import TauCeti.Analysis.Normed.Operator.CompletelyContinuous
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 import Mathlib.Analysis.Normed.Operator.Banach
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Fredholm alternative for completely continuous operators

@@ -14,6 +14,7 @@ import TauCeti.Probability.Process.Filtration.Natural
 import TauCeti.Probability.Process.Poisson.Existence
 import TauCeti.Probability.Process.Poisson.Regularization
 import TauCeti.Probability.RandomMeasure.Independence
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Bernoulli thinning of Poisson processes relative to filtrations

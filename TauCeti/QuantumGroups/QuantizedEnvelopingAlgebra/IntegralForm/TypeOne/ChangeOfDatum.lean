@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Functoriality
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Category
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
 
 /-!
 # Change of root datum for the categories `Rep_q(G)`

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The equation of a cutoff of a weak solution

@@ -23,6 +23,16 @@ import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.AlgebraicGeometry.TangentSpace.Affine
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Cartier's theorem

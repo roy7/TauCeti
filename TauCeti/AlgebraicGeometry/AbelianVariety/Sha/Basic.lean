@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Exponent
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.Galois
 public import TauCeti.NumberTheory.NumberField.Global.Places.Completion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TateShafarevich
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TateShafarevich
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Sha
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
 
 /-!
 # The Tate–Shafarevich group of an abelian variety

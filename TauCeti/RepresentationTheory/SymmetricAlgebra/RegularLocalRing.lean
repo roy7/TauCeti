@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
+import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
 import TauCeti.RingTheory.GradedAlgebra.RegularLocalRing
 import TauCeti.RingTheory.GradedAlgebra.Subalgebra
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # Polynomial invariants from regularity at the vertex

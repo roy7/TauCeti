@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.Seminorm
+import TauCeti.NumberTheory.Height.LatticeOverPairs.Seminorm
 public import Mathlib.RepresentationTheory.Basic
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentCoefficients
 import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Basic
 
 /-!
 # Short generators of a projected twisted lattice

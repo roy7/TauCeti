@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sol.Height
+import TauCeti.Geometry.Manifold.Riemannian.Sol.Height
 
 import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
+public import TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
 
 /-!
 # Vertical lines under isometries of Sol

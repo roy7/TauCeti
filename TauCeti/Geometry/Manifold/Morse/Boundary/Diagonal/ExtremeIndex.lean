@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Unit
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ExtremeIndex
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse diagonal at critical points of extreme index

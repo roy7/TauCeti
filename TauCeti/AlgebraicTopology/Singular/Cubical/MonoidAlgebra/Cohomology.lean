@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
-public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
+import TauCeti.Algebra.Homology.DG.Module.Right.Cohomology
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
-public import TauCeti.Algebra.Homology.Embedding.HomEquiv
+import TauCeti.Algebra.Homology.Embedding.HomEquiv
+public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Cohomology
+public import Mathlib.Algebra.Homology.Embedding.Restriction
 
 /-!
 # The cohomology of the DG module of cubical chains is cubical homology

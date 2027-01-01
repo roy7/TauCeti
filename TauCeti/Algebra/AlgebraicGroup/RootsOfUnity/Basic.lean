@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 import TauCeti.Data.ZMod.MonoidHomEquiv
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # The roots-of-unity group scheme

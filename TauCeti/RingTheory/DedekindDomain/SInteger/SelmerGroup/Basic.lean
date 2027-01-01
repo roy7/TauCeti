@@ -7,9 +7,13 @@ module
 
 public import Mathlib.GroupTheory.FiniteAbelian.Basic
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.NthRoot
-public import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
 import TauCeti.RingTheory.DedekindDomain.SInteger.Power
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.RingTheory.DedekindDomain.SInteger.Spectrum
+public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.ValuationOfNeZero
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 
 /-!
 # The fundamental exact sequence of the Selmer group, and its finiteness

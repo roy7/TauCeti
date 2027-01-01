@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ConeDefect
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ConeDefect
 import TauCeti.Analysis.Calculus.ContDiff.Compact
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.ComplexLineCone
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Freezing the base point of the normal linearization

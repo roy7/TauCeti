@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import TauCeti.Geometry.Manifold.Distribution.Annihilator
 import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Existence
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
 
 /-!
 # Flat connections and local parallel trivializations

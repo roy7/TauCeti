@@ -7,6 +7,7 @@ module
 
 import TauCeti.RingTheory.Idempotented.Unital
 import Mathlib.Algebra.Algebra.Unitization
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Checks for nondegenerate modules over a unital algebra

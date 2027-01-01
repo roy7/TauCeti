@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Complete
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Complete
 public import Mathlib.MeasureTheory.Function.Holder
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.ProductSpectrum
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.LpReconstruction
 import TauCeti.Analysis.SpecificLimits.BilateralGeometric
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
+public import TauCeti.Analysis.Distribution.TemperedDistribution.VanishingAtLowFrequencies
 
 /-!
 # Products in homogeneous Besov spaces

@@ -16,6 +16,7 @@ import TauCeti.Probability.BrownianMotion.Martingale
 import TauCeti.Probability.Finance.SimpleStrategy.Approximation
 import TauCeti.Probability.Process.SimpleProcess.Martingale
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
+import TauCeti.Probability.Finance.SimpleStrategy.Energy
 
 /-!
 # Elementary values of the completed Brownian integral

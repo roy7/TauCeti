@@ -7,13 +7,15 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Examples.Cospan.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.Opposite
+import TauCeti.CategoryTheory.FiberedCategory.Opposite
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.BinaryProducts
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono
 public import Mathlib.CategoryTheory.Limits.Types.Coproducts
 public import Mathlib.CategoryTheory.Limits.Types.Pushouts
 import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
+public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Companions, conjoints, restrictions, and extensions in cospans

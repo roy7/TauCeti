@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
+import TauCeti.Analysis.Distribution.TestFunction.ExtDeriv
 public import TauCeti.Analysis.Distribution.TestFunction.IntegrationCurrent
-public import TauCeti.Geometry.Manifold.Current.Boundary
-public import TauCeti.Analysis.Distribution.Mass.Measure
+import TauCeti.Geometry.Manifold.Current.Boundary
+import TauCeti.Analysis.Distribution.Mass.Measure
 public import TauCeti.Analysis.Distribution.Mass.Normal
 public import TauCeti.Geometry.Manifold.Current.Measure
 public import TauCeti.Geometry.Manifold.Current.Normal

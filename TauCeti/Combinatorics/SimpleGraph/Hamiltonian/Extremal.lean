@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fintype.Fin
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Sorted
-public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
+import TauCeti.Data.Fintype.Fin
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Sorted
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
 import TauCeti.Data.Fintype.Sort
+public import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Chvatal
 
 /-!
 # Chvátal's extremal non-Hamiltonian graphs

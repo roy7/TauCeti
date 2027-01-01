@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.NilHecke.Restriction.Composition
 public import TauCeti.Algebra.NilHecke.GradedSimple
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded composition layers of the last-strand restriction

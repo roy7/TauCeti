@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.Enumerative.CombinatorialClass.Basic
-import TauCeti.Combinatorics.SimpleGraph.Acyclic.Dissymmetry
+public import TauCeti.Combinatorics.SimpleGraph.Acyclic.Dissymmetry
 
 /-!
 # Unlabelled trees and the dissymmetry theorem

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.DirectSum.Decomposition
 public import TauCeti.LinearAlgebra.FreeProduct.Star
-public import TauCeti.Data.List.Chain
-public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.Data.List.Chain
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
 import TauCeti.Algebra.Star.BigOperators
 import Mathlib.Data.List.OfFn
 import Mathlib.LinearAlgebra.Dual.Lemmas

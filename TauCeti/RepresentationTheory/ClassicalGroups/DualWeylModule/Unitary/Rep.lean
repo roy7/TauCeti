@@ -8,10 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DominantWeight
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.DominantWeight
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.InnerProduct
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Tensor.Product
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Tensor.Product
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Adjoint

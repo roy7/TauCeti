@@ -9,11 +9,12 @@ public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 public import Mathlib.RingTheory.Valuation.RamificationGroup
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CocycleCount
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Comparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CocycleCount
+import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
 
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.AffineAction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Basic
 
 /-!
 # Selmer groups of a number field

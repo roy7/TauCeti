@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.Convex.Strong
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
 
 /-!
 # Klein-type trace inequalities

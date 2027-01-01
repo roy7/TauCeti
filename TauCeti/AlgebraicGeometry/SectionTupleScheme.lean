@@ -7,8 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.WidePullbacks
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
-public import TauCeti.AlgebraicGeometry.BaseChangeSection
-public import TauCeti.CategoryTheory.Limits.Shapes.WidePullback.Basic
+import TauCeti.AlgebraicGeometry.BaseChangeSection
+import TauCeti.CategoryTheory.Limits.Shapes.WidePullback.Basic
+public import Mathlib.AlgebraicGeometry.Limits
 
 /-!
 # The scheme of tuples of sections

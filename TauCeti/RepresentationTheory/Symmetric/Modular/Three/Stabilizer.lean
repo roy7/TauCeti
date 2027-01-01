@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LinearCharacter.OrderTwo
+import TauCeti.RepresentationTheory.LinearCharacter.OrderTwo
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 

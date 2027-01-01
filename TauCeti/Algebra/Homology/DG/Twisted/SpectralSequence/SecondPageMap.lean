@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Continuation
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Classical
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 import TauCeti.Algebra.Homology.SpectralSequence.Basic
 import TauCeti.CategoryTheory.CommSq

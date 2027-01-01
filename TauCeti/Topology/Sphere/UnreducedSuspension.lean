@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
+import TauCeti.Analysis.Normed.Lp.ProdLp.Sphere
 public import TauCeti.Analysis.Normed.Module.Normalize
 public import TauCeti.Topology.Constructions.UnreducedSuspension.Basic
 

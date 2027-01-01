@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Serre
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
+public import TauCeti.LinearAlgebra.CoordinateLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard Chevalley datum of type `A_r`

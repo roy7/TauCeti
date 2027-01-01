@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Basic
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Smooth
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Connected
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.GeometricallyReduced
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Smooth
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Connected
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # The positive subgroup generated over a field in the E₇ minuscule carrier

@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Matrix
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.ProjectiveCover
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.LinearResolution
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Matrix
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.ProjectiveCover
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.LinearResolution
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Matrix
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.Basic
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The graded Cartan matrix and the diagonal Ext Poincaré matrix

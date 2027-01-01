@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.ProP
+import TauCeti.NumberTheory.LocalField.UnitFiltration.ProP
 public import TauCeti.NumberTheory.LocalField.Units.Decomposition
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
 import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Commutative
 import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.Algebra.CharP.LocalRing
+import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The maximal pro-p quotient of the integral units

@@ -7,14 +7,19 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Degree
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Torus.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Torus.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.SphereMap
 import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Divisor
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Torus
 import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Weierstrass `℘` function as a degree-two map from a torus to the sphere

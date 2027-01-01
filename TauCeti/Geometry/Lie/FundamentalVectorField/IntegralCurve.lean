@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 import TauCeti.Geometry.Lie.Interior
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # Integral curves tangent to the orbits of a Lie group action

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowerAlgebra.Grading
-public import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
-public import TauCeti.LinearAlgebra.PiTensorProduct.Decomposition
+import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
+import TauCeti.LinearAlgebra.PiTensorProduct.Decomposition
 import TauCeti.RingTheory.PowerSeries.DividedPowerSequence
+public import TauCeti.LinearAlgebra.PiTensorProduct.Slot.Sum
+public import TauCeti.RingTheory.PiTensorProduct.Map
 
 /-!
 # Divided powers of finite direct sums

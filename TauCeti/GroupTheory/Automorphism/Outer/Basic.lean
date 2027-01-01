@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Equiv.Opposite
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.GroupTheory.Subgroup.Center
-public import TauCeti.Algebra.Group.End
+import TauCeti.Algebra.Group.End
 public import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 

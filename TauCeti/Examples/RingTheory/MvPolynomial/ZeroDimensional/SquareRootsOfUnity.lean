@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
+import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
 public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
 import Mathlib.FieldTheory.Separable

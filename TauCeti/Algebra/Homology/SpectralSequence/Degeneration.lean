@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.SpectralObject.HasSpectralSequence
-public import TauCeti.Algebra.Homology.SpectralSequence.SerreClass
+import TauCeti.Algebra.Homology.SpectralSequence.SerreClass
 public import TauCeti.Algebra.Homology.SpectralSequence.Tower
 
 /-!

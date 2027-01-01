@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.CharacterModule.Torsion
+import TauCeti.Algebra.Module.CharacterModule.Torsion
 public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Continuous characters of adic modules

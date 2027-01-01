@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.LivesOver
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.LivesOver
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classes living over the fundamental class, read on the DG Morse complex

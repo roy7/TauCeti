@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.FiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.FiniteDimensional
 
 /-!
 # Finite-dimensional global holomorphic sections and degree-zero Čech cohomology

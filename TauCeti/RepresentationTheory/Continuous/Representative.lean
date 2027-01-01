@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.Character
-public import TauCeti.RepresentationTheory.Continuous.Conjugate
-public import TauCeti.RepresentationTheory.Continuous.TensorProduct
-public import TauCeti.RepresentationTheory.Continuous.Transport
-public import TauCeti.LinearAlgebra.Span.FiniteRange
+import TauCeti.RepresentationTheory.Continuous.Conjugate
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.RepresentationTheory.Continuous.Transport
+import TauCeti.LinearAlgebra.Span.FiniteRange
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.RepresentationTheory.Continuous.WithLpProd
 

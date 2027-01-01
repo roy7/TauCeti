@@ -7,8 +7,11 @@ module
 
 public import Mathlib.RingTheory.Unramified.Finite
 public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Basic
-public import TauCeti.RingTheory.Grassmannian.StableIsotropic.Field
+import TauCeti.RingTheory.Grassmannian.StableIsotropic.Field
 import TauCeti.LinearAlgebra.BilinearForm.Isotropic
+public import TauCeti.RingTheory.Grassmannian.StableIsotropic.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The stable isotropic Grassmannian

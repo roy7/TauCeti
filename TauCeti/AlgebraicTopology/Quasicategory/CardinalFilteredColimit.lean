@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.CardinalFiltered
 import Mathlib.Data.Set.Finite.Lattice
 import TauCeti.SetTheory.Cardinal.AlephOne
+import TauCeti.CategoryTheory.Presentable.IsCardinalFiltered
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
 
 /-!
 # Cardinal filtered colimits in quasicategories

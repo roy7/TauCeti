@@ -8,10 +8,12 @@ module
 public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import TauCeti.RingTheory.LocalRing.Herbrand.Basic
 public import Mathlib.RingTheory.Henselian
-public import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.RingTheory.Valuation.Ramification.Group
 import TauCeti.FieldTheory.Galois.FiniteLevel
 import TauCeti.RingTheory.Valuation.Henselian
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import Mathlib.FieldTheory.Galois.GaloisClosure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The absolute upper ramification filtration relative to a valuation subring

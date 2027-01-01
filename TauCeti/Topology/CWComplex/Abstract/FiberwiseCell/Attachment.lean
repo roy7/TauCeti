@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.Topology.Category.TopCat.Pushout
 import TauCeti.Topology.Category.TopCat.OpenEmbedding
 import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Topology.Homotopy.Trans
+public import Mathlib.Topology.Category.TopCat.Sphere
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Attaching families of cells over a parameter space

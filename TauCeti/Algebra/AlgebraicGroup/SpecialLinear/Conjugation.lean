@@ -8,10 +8,15 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Projective
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Projective
 import TauCeti.Algebra.Polynomial.Laurent.Symmetric
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Center.FinTwo
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Determinant
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Conjugation from the special linear group to the projective general linear group

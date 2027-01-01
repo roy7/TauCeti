@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.Basic
 -- at a fixed measurable set, in the `ℝ≥0∞` and `.toReal` forms.
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Ext
 import TauCeti.Probability.Moments.FiniteAverage
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # Conditional moment identities and the empirical-frequency rate

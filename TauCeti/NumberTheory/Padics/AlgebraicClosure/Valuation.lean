@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.Valuation.NormNormalization
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Values of the normalized valuation on the algebraic p-adic field

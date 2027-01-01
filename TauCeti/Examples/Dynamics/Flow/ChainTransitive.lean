@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Analysis.Complex.ClosedAnnulus
-public import TauCeti.Dynamics.Flow.ChainTransitive
+import TauCeti.Dynamics.Flow.ChainTransitive
 public import TauCeti.Dynamics.Flow.ConstantVelocity
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Dynamics.Flow.OmegaLimit
+public import TauCeti.Dynamics.PseudoOrbit.Chain.Transitive
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks: internally chain transitive sets

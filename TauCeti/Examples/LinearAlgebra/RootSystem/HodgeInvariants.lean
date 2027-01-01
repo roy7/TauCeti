@@ -11,6 +11,7 @@ import Mathlib.RingTheory.ZMod
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Dominance
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.FundamentalGroup
 import TauCeti.LinearAlgebra.LinearMap.Ker
+import TauCeti.RepresentationTheory.Coinvariants
 
 /-!
 # Checks for the Hodge invariants of a cocharacter

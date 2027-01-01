@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.GradedAlgebra.Quotient
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The graded pieces of the facet ring of a Delzant polytope

@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Jacobi.Legendre
 import TauCeti.RingTheory.Polynomial.Jacobi.Gegenbauer.GeneratingFunction
 import TauCeti.RingTheory.Polynomial.ShiftedLegendre.Rodrigues
 import TauCeti.RingTheory.PowerSeries.Primitive
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The formal generating function of the Legendre polynomials

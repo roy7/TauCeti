@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.MeasurableSpace
 public import TauCeti.Analysis.Matrix.SpectralMeasure.TraceMoments
-public import TauCeti.Probability.FreeProbability.Law.AdditiveConvolution
+import TauCeti.Probability.FreeProbability.Law.AdditiveConvolution
 public import TauCeti.Probability.FreeProbability.Law.MultiplicativeConvolution
 import TauCeti.Probability.RandomMatrices.HaarConjugation.AsymptoticFreeness
 import TauCeti.Probability.RandomMatrix.SpectralMeasure.Moments

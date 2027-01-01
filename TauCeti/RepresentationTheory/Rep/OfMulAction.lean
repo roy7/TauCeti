@@ -10,8 +10,8 @@ public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.LinearAlgebra.Finsupp.SumProd
 public import Mathlib.RepresentationTheory.Rep.Iso
 public import Mathlib.RepresentationTheory.Rep.Res
-public import TauCeti.GroupTheory.QuotientGroup.Basic
-public import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.RepresentationTheory.FreeOfBasis
 import TauCeti.Algebra.MonoidAlgebra.Basis
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.GroupTheory.GroupAction.Free

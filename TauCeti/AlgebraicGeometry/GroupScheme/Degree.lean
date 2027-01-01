@@ -7,11 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
-public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
-public import TauCeti.AlgebraicGeometry.GroupScheme.Rank
+import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Rank
 import TauCeti.AlgebraicGeometry.GroupScheme.KilledByRank
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.Basic
 
 /-!
 # The degree of a finite locally free homomorphism of group schemes

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Pointwise.Set.Finite
-public import TauCeti.Algebra.Lie.InvariantForm.CartanInteger
+import TauCeti.Algebra.Group.Pointwise.Set.Finite
+import TauCeti.Algebra.Lie.InvariantForm.CartanInteger
 public import TauCeti.LinearAlgebra.BilinearForm.Coroot
-public import TauCeti.Algebra.Lie.InvariantForm.Reflection
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
+import TauCeti.Algebra.Lie.InvariantForm.Reflection
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Center
 public import Mathlib.LinearAlgebra.RootSystem.Basic
 import TauCeti.LinearAlgebra.Dual.Basic
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
+public import TauCeti.LinearAlgebra.BilinearForm.Basic
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # The root pairing of a compact Lie algebra

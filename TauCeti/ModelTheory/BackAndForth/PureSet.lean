@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Unary
+import TauCeti.ModelTheory.BackAndForth.Unary
+public import TauCeti.ModelTheory.BackAndForth.Equivalence
+public import Mathlib.Data.Set.Card
 
 /-!
 # Back-and-forth equivalence of pure sets

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.Pi
-public import TauCeti.Algebra.Homology.Contraction.Perturbation.Triangular
+import TauCeti.Algebra.Homology.Contraction.Perturbation.Triangular
 public import TauCeti.Geometry.Manifold.Morse.Bott.Complex
 public import TauCeti.LinearAlgebra.Pi.Blocks
 public import Mathlib.Algebra.Homology.Homotopy
 import TauCeti.LinearAlgebra.Pi.Idempotent
+public import TauCeti.Algebra.Homology.Contraction.Perturbation
+import TauCeti.LinearAlgebra.Pi.Map
 
 /-!
 # Reducing the Bott complex to the homology of its components

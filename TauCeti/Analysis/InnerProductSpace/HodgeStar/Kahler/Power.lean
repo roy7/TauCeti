@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Mass
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.CalibratedFrame
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Wedge
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Wedge
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+public import TauCeti.Geometry.Symplectic.Orientation
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Alternating
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Normalized powers of the Kähler form and the Wirtinger inequality

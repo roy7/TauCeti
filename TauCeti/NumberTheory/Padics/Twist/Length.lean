@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Twist.Exceptions
-public import TauCeti.NumberTheory.Padics.TwistCentres
+import TauCeti.NumberTheory.Padics.TwistCentres
 import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import TauCeti.RingTheory.Length.PrimePower
 import TauCeti.RingTheory.Length.SMulTop
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Uniform cokernel length bounds for cyclotomic twists

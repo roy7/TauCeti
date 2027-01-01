@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
-public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Charts
+import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Charts
 public import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Comparison
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.ProjectiveSpace.Transition
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
 
 /-!
 # Toric projective space is biholomorphic to complex projective space

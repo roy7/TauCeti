@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Pi
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion.Places
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CosetExpansion.Places
 
 import TauCeti.Topology.Algebra.Support
 import TauCeti.Topology.LocallyConstant.Algebra
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalCoset
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.CosetDecomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Finprod
 
 /-!
 # Schwartz–Bruhat functions on `𝔸_K^ι` as tensors over the places

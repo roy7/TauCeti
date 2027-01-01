@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Naturality
 import Mathlib.Algebra.FiveLemma
 import TauCeti.Algebra.Module.SnakeLemma
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Exact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regularity of curves in the fibres of a pseudoholomorphic map

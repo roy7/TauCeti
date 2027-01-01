@@ -8,12 +8,15 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.PolynomialGaloisGroup
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
 import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Reduction.ResidueAction
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Extension
 import TauCeti.RingTheory.Invariant.GeometricPoint
 import TauCeti.RingTheory.Polynomial.IsIntegral
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.RingTheory.Invariant.Basic
 
 /-!
 # The mod `n` Galois image at a place of good reduction

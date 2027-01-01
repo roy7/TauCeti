@@ -19,6 +19,10 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.EpsilonRegularit
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.BoundaryPuncture
 import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity.CurvedBoundary
 import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity.HalfPlane
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Removal of boundary punctures at a curved totally real boundary

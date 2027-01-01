@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.AdditiveMaps
-public import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.FieldTheory.Finite.AdditiveMaps
+import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.Finite.PowNeOne
 import TauCeti.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import Mathlib.Algebra.Polynomial.Taylor
+public import Mathlib.Data.Int.ModEq
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Borel resonances for symmetric powers of a plane

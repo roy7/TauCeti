@@ -7,9 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Monad.Limits
 public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
-public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.HomotopyCategory.Coproduct
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle

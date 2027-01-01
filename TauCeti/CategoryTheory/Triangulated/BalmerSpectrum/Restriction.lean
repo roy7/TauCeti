@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Dense
-public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Quotient
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Dense
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Quotient
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.SupportedOn
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Quotient
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 import TauCeti.CategoryTheory.Monoidal.Shift
 import TauCeti.CategoryTheory.ObjectProperty.Map
+public import TauCeti.CategoryTheory.Triangulated.Karoubi.Monoidal
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Braided
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Restriction of the Balmer spectrum

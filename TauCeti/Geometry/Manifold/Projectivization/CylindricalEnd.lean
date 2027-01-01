@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Instances.Sphere.CylindricalEnd
 public import TauCeti.Geometry.Manifold.Projectivization.SphereLineQuotient
 public import TauCeti.Geometry.Manifold.Projectivization.StereographicBall
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
+import TauCeti.Analysis.Normed.Module.Ball
 
 /-!
 # Cutting the cylindrical end of punctured real projective space

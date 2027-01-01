@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
-public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Basis
+import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Basis
 import TauCeti.Algebra.Polynomial.BigOperators
 
 /-!

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SpectralObject.Abutment
-public import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
 public import TauCeti.Algebra.Homology.SpectralObject.Zero
 public import TauCeti.Algebra.Homology.SpectralSequence.Tower
+import TauCeti.Algebra.Homology.SpectralObject.Basic
+import TauCeti.Algebra.Homology.SpectralObject.EpiMono
 
 /-!
 # Convergence bounds of a spectral object

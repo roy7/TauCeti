@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.Riemannian
-public import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Topology.VectorBundle.Smul
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-!

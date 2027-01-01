@@ -13,6 +13,7 @@ import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Etale.SimultaneousRoots
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Units
 import TauCeti.RingTheory.WeilRestriction.Etale
+import TauCeti.RingTheory.WeilRestriction.Smooth
 
 /-!
 # Étale-local `n`-th roots of integral units

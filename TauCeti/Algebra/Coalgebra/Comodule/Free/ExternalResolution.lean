@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Full
-public import TauCeti.Algebra.Coalgebra.Comodule.Free.ExternalTensor
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict.Full
+import TauCeti.Algebra.Coalgebra.Comodule.Free.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.Free.Resolution
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Split
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Map
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Bounded
@@ -18,6 +18,7 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ExternalTensor
 import TauCeti.Algebra.Coalgebra.Hom
 import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness
+public import TauCeti.Algebra.Coalgebra.Comodule.ExternalTensor
 
 /-!
 # Resolutions by external tensor products

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
-public import TauCeti.AlgebraicGeometry.LineBundle.Cube.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Cube.Basic
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 import Mathlib.Tactic.Abel
 

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Rat
-public import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Projective
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Checks: a projective principal idempotent ideal that is not free

@@ -9,7 +9,10 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.RingTheory.Smooth.Flat
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.AllRootSubgroups.Basic
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.SpecialLinear
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.SpecialLinear
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 
 /-!
 # Integral comparison of the type A carrier with the special linear group

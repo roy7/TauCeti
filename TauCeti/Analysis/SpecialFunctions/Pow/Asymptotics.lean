@@ -6,14 +6,15 @@ Authors: Codex
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-public import TauCeti.Analysis.Asymptotics.Lemmas
-public import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Analysis.SpecificLimits.Normed
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
 
 /-!
 # Power-law asymptotics

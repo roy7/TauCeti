@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.Topology.Algebra.Group.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RepresentationTheory.Tensor.Invariants
 
 /-!

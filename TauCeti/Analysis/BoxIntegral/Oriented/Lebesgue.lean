@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Oriented.Measurable
+import TauCeti.Analysis.BoxIntegral.Oriented.Measurable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable
+public import TauCeti.Analysis.BoxIntegral.Oriented.Basic
 
 /-!
 # The Henstock–Kurzweil integral and the Lebesgue integral

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
-public import TauCeti.Analysis.Matrix.Normal
+import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
+import TauCeti.Analysis.Matrix.Normal
 public import TauCeti.LinearAlgebra.Matrix.Krylov
 import TauCeti.Algebra.Polynomial.DivX
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Minimal residual iterates

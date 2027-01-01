@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 public import TauCeti.LinearAlgebra.Complex.Conjugation
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Complexification of real-valued smooth forms

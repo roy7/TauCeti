@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Recognition
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Recognition
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Recognizing standards from triangular projective presentations

@@ -8,11 +8,13 @@ module
 public import Mathlib.Topology.Algebra.Module.LocallyConvex
 public import Mathlib.Topology.Metrizable.Basic
 public import TauCeti.Algebra.Group.Subgroup.BiInvariant
-public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+public import TauCeti.Topology.LocallyConstant.CompactSupport
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Functions with prescribed support and two-sided level

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Group.Pow
-public import TauCeti.GroupTheory.CrossedCocycle.DenseExtension
+import TauCeti.GroupTheory.CrossedCocycle.DenseExtension
 import TauCeti.GroupTheory.CrossedCocycle.Continuous
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Discretization
-public import TauCeti.NumberTheory.LocalField.Tame.Discrete.Inertia
+import TauCeti.NumberTheory.LocalField.Tame.Discrete.Inertia
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
 
 /-!
 # Cocycles on the discretized Weil group that extend to the Weil group

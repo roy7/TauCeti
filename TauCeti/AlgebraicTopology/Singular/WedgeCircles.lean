@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.WedgeSum
+import TauCeti.AlgebraicTopology.FundamentalGroup.WedgeSum
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
-public import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
+import TauCeti.GroupTheory.FreeGroup.Abelianization.Basic
+public import TauCeti.Topology.WedgeSum
+public import TauCeti.Topology.Circle.Degree
 
 /-!
 # The first homology of a wedge of circles

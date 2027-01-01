@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 public import TauCeti.Analysis.Normed.Lp.ProdLp
 
 import TauCeti.LinearAlgebra.Prod
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import TauCeti.LinearAlgebra.Quotient.Prod
 
 /-!
 # Products of Fredholm operators

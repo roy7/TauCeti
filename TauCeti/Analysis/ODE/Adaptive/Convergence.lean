@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.Adaptive.Run
-public import TauCeti.Analysis.ODE.OneStep.Convergence
-public import TauCeti.Analysis.ODE.OneStep.Consistency
+import TauCeti.Analysis.ODE.OneStep.Convergence
+import TauCeti.Analysis.ODE.OneStep.Consistency
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Convergence of adaptive one-step methods with a vanishing step cap

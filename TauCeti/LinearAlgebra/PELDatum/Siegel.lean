@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.PELDatum.Basic
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Siegel
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The principal Siegel datum

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Functor.TwoSquare
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
 public import Mathlib.CategoryTheory.Monoidal.Braided.Reflection
-public import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.CategoryTheory.Adjunction.Mates
 public import TauCeti.CategoryTheory.Monoidal.Functor
 -- Non-public: the invertibility of whiskered two-squares, the mate through the identity adjunctions
 -- and the invertibility of precomposing an internal Hom with an isomorphism are used only inside

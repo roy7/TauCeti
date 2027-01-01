@@ -11,6 +11,8 @@ import TauCeti.Analysis.InnerProductSpace.Positive.Definite
 import TauCeti.Analysis.InnerProductSpace.SchurHorn
 import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Basic
 import TauCeti.RingTheory.Polynomial.Vieta
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Ky Fan's majorization of the real parts of eigenvalues

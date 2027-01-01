@@ -27,6 +27,8 @@ import TauCeti.RepresentationTheory.Finsupp
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Invariants of group representations

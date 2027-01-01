@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The part of the pair of pants beyond the circle `s = 0` of the end at `0`

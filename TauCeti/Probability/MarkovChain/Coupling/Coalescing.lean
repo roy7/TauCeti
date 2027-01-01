@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Probability.MarkovChain.Coupling.Basic
 import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Coalescing Markovian couplings

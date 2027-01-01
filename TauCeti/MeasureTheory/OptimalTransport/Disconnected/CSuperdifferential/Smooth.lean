@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.MeasureTheory.OptimalTransport.Disconnected.CSuperdifferential.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Disconnected.CSuperdifferential.Basic
 
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.MeasureTheory.Measure.WithDensity.Smooth
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
 
 /-!
 # Smooth positive densities admitting no continuous optimal transport map

@@ -7,12 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 public import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Basic
-public import TauCeti.Dynamics.Ergodic.IsomorphicModNull
+import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 public import TauCeti.Dynamics.Ergodic.SuspensionFlow.Eigenfunction
-public import TauCeti.Dynamics.Ergodic.SuspensionFlow.Measure
+import TauCeti.Dynamics.Ergodic.SuspensionFlow.Measure
 import TauCeti.Dynamics.Ergodic.Action.Eigenfunction
 import TauCeti.Dynamics.Ergodic.Action.WeakMixing.Diagonal
 import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks: suspension flows with constant roofs

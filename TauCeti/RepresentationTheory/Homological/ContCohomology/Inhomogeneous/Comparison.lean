@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inhomogene
 import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 import TauCeti.Topology.Algebra.Monoid
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Continuous inhomogeneous cochains compute continuous cohomology

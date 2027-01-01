@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.AddCircle
 public import TauCeti.Geometry.Manifold.Sheaf.Smooth.Exponential
 public import TauCeti.Topology.Sheaves.LocallyConstant.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The constant and the smooth exponential sequences

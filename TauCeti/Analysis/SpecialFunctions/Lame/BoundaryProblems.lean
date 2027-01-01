@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Hill.Reflection
+import TauCeti.Analysis.ODE.Hill.Reflection
 public import TauCeti.Analysis.SpecialFunctions.Lame.Polynomial
 
 /-!

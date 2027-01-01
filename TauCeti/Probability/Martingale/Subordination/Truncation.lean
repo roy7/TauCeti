@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.LpSeminorm.RadialRetraction
-public import TauCeti.Probability.Martingale.Convergence.Backward
+import TauCeti.MeasureTheory.Function.LpSeminorm.RadialRetraction
+import TauCeti.Probability.Martingale.Convergence.Backward
+import TauCeti.Analysis.Normed.Module.Ball.Retraction.Measurable
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.Analysis.Normed.Module.Ball.Retraction
 
 /-!
 # Backward cutoffs with subordinate initial values

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
+import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.LocalCoefficients
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Monodromy of the local system on a classifying space

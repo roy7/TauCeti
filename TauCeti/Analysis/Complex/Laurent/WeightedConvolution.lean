@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Laurent.Expansion
+import TauCeti.Analysis.Complex.Laurent.Expansion
 public import TauCeti.Analysis.Normed.Lp.WeightedConvolution
 import TauCeti.Analysis.Complex.Annulus.Basic
 import TauCeti.Analysis.Normed.Module.InfiniteSum
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+public import TauCeti.Analysis.Complex.Laurent.Series
 
 /-!
 # Laurent evaluation of weighted matrix convolution

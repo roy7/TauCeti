@@ -5,18 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
+import TauCeti.AlgebraicTopology.Cellular.RealProjective.Homology
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
-public import TauCeti.Geometry.Manifold.Morse.FundamentalGroup
-public import TauCeti.Geometry.Manifold.Morse.Inequalities
-public import TauCeti.Geometry.Manifold.Morse.Polynomial
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.Torus.AddCircle
+import TauCeti.Geometry.Manifold.Morse.FundamentalGroup
+import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Polynomial
 public import TauCeti.Geometry.Manifold.Morse.Projectivization
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Morse.Torus.Basic
 import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.FundamentalGroup.Classification
 import TauCeti.Geometry.Manifold.Morse.BettiNumber
+public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.Geometry.Manifold.IsManifold.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Perfect Morse functions

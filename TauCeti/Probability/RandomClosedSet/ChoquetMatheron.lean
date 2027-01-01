@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Constructions.Pi.InclusionExclusion
 import TauCeti.MeasureTheory.Measure.AESubset
 import TauCeti.Topology.Compactness.LocallyCompact
 import TauCeti.Topology.Separation.Basic
+import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 
 /-!
 # The Choquet–Matheron theorem

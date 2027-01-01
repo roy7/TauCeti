@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
+import TauCeti.Algebra.Module.ProjectiveLattice.AwayNatCast
 public import TauCeti.Algebra.Module.ProjectiveLattice.Quotient
 public import TauCeti.RingTheory.FittingIdeal.Basic
 

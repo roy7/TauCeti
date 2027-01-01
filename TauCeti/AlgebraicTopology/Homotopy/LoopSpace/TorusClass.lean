@@ -7,14 +7,20 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Spherical
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FreeLoop
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
-public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Complex
+import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Complex
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Comparison
 public import TauCeti.Topology.PathSpace.Moore.Rotation
 public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
 
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Sign
 import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.Topology.MappingSpace.HomotopyGroup
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Cubical.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Chains
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Torus classes of loops of free loops

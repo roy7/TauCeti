@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge.Stabilization
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DiscCharge.Stabilization
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.SmoothApprox.ClosedBall
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Degree
@@ -14,6 +14,14 @@ import TauCeti.Topology.Circle.Degree.Disc
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.VectorBundle.Contractible
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
+public import TauCeti.Analysis.InnerProductSpace.TwoDim
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.EMetricSpace.Paracompact
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Framed charges of continuous discs for Hermitian lines

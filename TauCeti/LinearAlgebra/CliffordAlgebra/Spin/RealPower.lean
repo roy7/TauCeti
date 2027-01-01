@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.LeftMulMatrixRpow
-public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Adjoint
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Complexification
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Adjoint
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Complexification
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real powers of positive Spin elements

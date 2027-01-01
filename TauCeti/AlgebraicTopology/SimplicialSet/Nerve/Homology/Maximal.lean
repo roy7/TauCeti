@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Additivity
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Additivity
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Vanishing
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Homotopy
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 
 /-!
 # Attaching maximal elements to a partially ordered set

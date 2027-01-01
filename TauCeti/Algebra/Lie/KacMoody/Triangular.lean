@@ -13,6 +13,10 @@ import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.Graded.Sign
 import TauCeti.Algebra.Lie.Presentation.Serre.Triangular
 import TauCeti.Algebra.Lie.Subalgebra.Automorphism
+import TauCeti.Algebra.Lie.Presentation.Serre.Integrable
+import TauCeti.Algebra.Lie.Subalgebra.LieSpan
+import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.EngelSubalgebra
 
 /-!
 # Triangular decomposition and Chevalley involution of a Kac–Moody presentation

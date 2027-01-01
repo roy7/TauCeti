@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Centered
-public import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.Probability.Independence.Centered
+import TauCeti.MeasureTheory.Function.Lp.Basic
 import Mathlib.Topology.Order.MonotoneConvergence
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Uniqueness of independent centered coefficient expansions

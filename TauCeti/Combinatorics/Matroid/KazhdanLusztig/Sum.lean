@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Matroid.KazhdanLusztig.Existence
-public import TauCeti.Combinatorics.Matroid.Sum
+import TauCeti.Combinatorics.Matroid.Sum
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Flats
 import TauCeti.Combinatorics.Matroid.CharacteristicPolynomial.Sum
 import TauCeti.Combinatorics.Matroid.Flat.Sum
 import TauCeti.Combinatorics.Matroid.KazhdanLusztig.ConstantCoeff
 import TauCeti.Combinatorics.Matroid.Loop
+import TauCeti.Combinatorics.Matroid.Flat.Interval
+public import Mathlib.Combinatorics.Matroid.Sum
 
 /-!
 # Kazhdan–Lusztig polynomials of direct sums and of free matroids

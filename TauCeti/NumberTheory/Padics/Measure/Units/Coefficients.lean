@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Clopen
+import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Clopen
 public import TauCeti.NumberTheory.Padics.Measure.Units.Basic
+public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coefficient extension on the p-adic unit group

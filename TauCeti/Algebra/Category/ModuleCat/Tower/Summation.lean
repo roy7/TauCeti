@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Ring
-public import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 
 /-!

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.D4
-public import TauCeti.InformationTheory.Coding.Hexacode.WeightEnumerator
+import TauCeti.InformationTheory.Coding.Hexacode.WeightEnumerator
+public import TauCeti.InformationTheory.Coding.Hexacode.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The hexacode in the `D₄` discriminant alphabet

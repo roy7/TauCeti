@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Formation
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Character
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Formation
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Character
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 
 /-!
 # The character formula on carry classes

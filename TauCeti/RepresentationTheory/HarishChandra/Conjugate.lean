@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Adjunction.Unique
 public import TauCeti.RepresentationTheory.HarishChandra.Basic
-public import TauCeti.RepresentationTheory.Induction.InnerConjugation
+import TauCeti.RepresentationTheory.Induction.InnerConjugation
+public import TauCeti.RepresentationTheory.Induction.Conjugate
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Harish-Chandra induction and restriction for conjugate parabolic subgroups

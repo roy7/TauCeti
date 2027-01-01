@@ -10,6 +10,7 @@ public import TauCeti.Probability.Distributions.MarchenkoPastur.Silverstein.Basi
 import TauCeti.Analysis.Complex.OneAddOfRealMul.Basic
 import TauCeti.MeasureTheory.Integral.OneAddOfRealMul.WeakConvergence
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Stability of Silverstein's equation, and existence without moments

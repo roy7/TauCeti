@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.ScaleBounds
 import TauCeti.NumberTheory.FrobeniusRiesz.Top.Comparison
 import TauCeti.NumberTheory.FrobeniusRiesz.Translate.Average
 import TauCeti.NumberTheory.MulChar.Lemmas
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The error bracket from Frobenius Riesz sums on translates

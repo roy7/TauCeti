@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
-public import TauCeti.Algebra.Module.Torsion.Snake
-public import TauCeti.Algebra.Module.Rat
+import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.Algebra.Module.Rat
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Torsion of a commutative Lie group and its exponential lattice

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.PullFunctor
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Fpqc descent of quasi-coherent sheaves along descended morphisms

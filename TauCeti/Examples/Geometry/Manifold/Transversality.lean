@@ -8,6 +8,25 @@ module
 public import TauCeti.Geometry.Manifold.Transversality.Basic
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Calculus.Incidence.FiniteDimensional
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Analysis.Fredholm.LevelSet.FiniteDimensional
+import TauCeti.Analysis.Fredholm.LevelSet.Parametric
+import TauCeti.Analysis.Fredholm.LevelSet.Tangent
+import TauCeti.Analysis.Fredholm.LevelSet.Smooth
+import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Examples: transversality of a map to a map

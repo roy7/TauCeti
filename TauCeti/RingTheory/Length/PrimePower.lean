@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.End.ReduceModIdeal
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.SMulTop
 import TauCeti.RingTheory.QuotSMulTop
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Cokernel length along prime-power iterates

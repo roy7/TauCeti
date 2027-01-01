@@ -11,6 +11,17 @@ public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.Flat.Basic
 import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.RingTheory.FormalGlueing.Lifting
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The category of formal glueing data

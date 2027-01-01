@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Adjunction
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal.Rank
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal.Rank
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Cotangent.Sequence
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Transport
 import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Adjunction.BaseChange
 import TauCeti.AlgebraicGeometry.Pullback.Immersion
 import TauCeti.CategoryTheory.Abelian.DiagramLemmas.CokernelComp
+import TauCeti.CategoryTheory.Monoidal.TensorIso
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Conormal.Tower
 
 /-!
 # The adjunction line bundle does not depend on the embedding

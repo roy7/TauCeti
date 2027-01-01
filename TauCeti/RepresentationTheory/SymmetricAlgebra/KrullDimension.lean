@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Height
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
+import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.KrullDimension.Integral
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # The invariant ring of a finite linear group at its vertex

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Deformation.FirstOrder
+import TauCeti.RingTheory.Deformation.FirstOrder
 public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 import TauCeti.RingTheory.Polynomial.Truncated.Derivative
 import TauCeti.RingTheory.PowerSeries.Matrix.Jet
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
+import TauCeti.RingTheory.PowerSeries.Matrix.Basic
+public import TauCeti.RepresentationTheory.OfGL
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The constancy criterion for power-series deformations

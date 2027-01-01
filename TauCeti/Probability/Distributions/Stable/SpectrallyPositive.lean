@@ -6,12 +6,13 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Probability.Distributions.Stable.PDF
-public import TauCeti.Probability.Distributions.Stable.Laplace
+import TauCeti.Probability.Distributions.Stable.Laplace
 import TauCeti.Analysis.SpecialFunctions.Gamma.IntegralComplexRate
 import TauCeti.Analysis.SpecialFunctions.Pow.NhdsZero
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.NegInvariant
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.Stable.Operations
+import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 /-!
 # The spectrally positive stable law with Laplace exponent `λ ^ α`

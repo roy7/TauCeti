@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.LaplaceTransform.TwoSided
 public import TauCeti.GroupTheory.SpecificGroups.HyperbolicMotionGroup
 public import TauCeti.RepresentationTheory.Multiplier.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The hyperbola model of `ISO(1,1)`

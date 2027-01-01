@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.ShortRootSubgroup
-public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.TorusAction
+import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.TorusAction
 public import TauCeti.LinearAlgebra.QuadraticForm.Split
 
 /-!

@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.DetGraded.Lift
 public import TauCeti.Algebra.TemperleyLieb.Category.Rigid
 public import TauCeti.Algebra.TemperleyLieb.Category.TensorPow
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.Two
+import TauCeti.CategoryTheory.Monoidal.TensorPow.Two
 import TauCeti.CategoryTheory.Monoidal.EqToHom
 
 /-!

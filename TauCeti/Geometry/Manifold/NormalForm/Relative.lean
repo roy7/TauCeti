@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
-public import TauCeti.Geometry.Manifold.NormalForm.Basic
+import TauCeti.Geometry.Manifold.NormalForm.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocallyFlat.ExtendAlongCompl
 import TauCeti.Geometry.Manifold.NormalForm.Theorem
+public import TauCeti.Analysis.Calculus.NormalForm.Abstract
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The relative normal form

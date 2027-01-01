@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.RingTheory.PowerSeries.Restricted
-public import TauCeti.RingTheory.MvPowerSeries.Primitive.GaussNorm
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.MvPowerSeries.Primitive.GaussNorm
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+public import TauCeti.RingTheory.MvPowerSeries.Primitive.Basic
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # The Monsky–Washnitzer algebra of overconvergent power series

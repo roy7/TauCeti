@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.Slicing.OfHeart
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.Basic
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!
 # The slicing of a bounded t-structure

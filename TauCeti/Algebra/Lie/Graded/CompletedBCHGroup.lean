@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.BCHGroup
-public import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
+import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
 public import TauCeti.GroupTheory.CompletedGroup.OrderedProduct
 
 /-!

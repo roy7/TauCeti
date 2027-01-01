@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular.Count
+import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular.Count
 import Mathlib.Tactic.NormNum.Prime
 
 /-!

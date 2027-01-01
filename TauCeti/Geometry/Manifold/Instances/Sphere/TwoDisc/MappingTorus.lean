@@ -5,9 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Sphere.TwoDisc.Cylinder
+import TauCeti.Geometry.Manifold.Instances.Sphere.TwoDisc.Cylinder
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.IntervalChart
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Attaching
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.DiscComplement
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # Comparing the two-disc sphere complement with a mapping-torus interval cut

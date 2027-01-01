@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Matrix
+import TauCeti.AlgebraicGeometry.AbelianVariety.End.Matrix
 public import TauCeti.RingTheory.Discriminant.Regular
 import TauCeti.RingTheory.Discriminant.Equiv
 import TauCeti.RingTheory.Discriminant.Matrix
+public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Product
 
 /-!
 # Endomorphism discriminants of powers of abelian varieties

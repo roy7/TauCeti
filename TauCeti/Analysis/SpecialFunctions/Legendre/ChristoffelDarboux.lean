@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Legendre.Derivative
-public import TauCeti.Analysis.SpecialFunctions.Jacobi.Legendre
+import TauCeti.Analysis.SpecialFunctions.Legendre.Derivative
+import TauCeti.Analysis.SpecialFunctions.Jacobi.Legendre
+public import Mathlib.RingTheory.Polynomial.ShiftedLegendre
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The Christoffel–Darboux formula for the Legendre polynomials

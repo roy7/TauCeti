@@ -6,7 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PowerRayTower.UnitKernel
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Ray
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Ray
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Congruence
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Reduction.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Topology.Algebra.Group.Neighborhood
 
 /-!
 # Local units in the ray class tower

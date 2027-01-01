@@ -12,6 +12,8 @@ import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Rank.UnitKernel
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Negative lines in frame stabilizers

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Fiberwise
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Transport
+import TauCeti.Geometry.Symplectic.Hamiltonian.Transport
 import Mathlib.Analysis.Calculus.FDeriv.Pow
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+public import TauCeti.Geometry.Symplectic.Rescale
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian vector fields on the cotangent space and the two sign conventions

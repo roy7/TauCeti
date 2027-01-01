@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Ideal.Cotangent.Relative
 public import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 import Mathlib.LinearAlgebra.Dimension.Finite
 import TauCeti.RingTheory.MvPowerSeries.Cotangent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The relative cotangent space of a formal power series ring

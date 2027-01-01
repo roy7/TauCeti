@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.List.CyclicGaps
-public import TauCeti.Probability.Process.EmpiricalMeasure
+import TauCeti.Probability.Process.EmpiricalMeasure
 import Mathlib.Data.Multiset.Fintype
 import TauCeti.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.MeasureTheory.Measure.Dirac
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The normalized spacing measure of a multiset of angles

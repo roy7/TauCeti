@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Kernel.Randomization
 public import Mathlib.Probability.Independence.Conditional
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.Prod
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Randomizing conditionally independent variables

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Koszul
+import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Koszul
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ThickClosure.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.HomogeneousPower
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Projective
+public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
+public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Basic
 
 /-!
 # Symmetric powers in the thick tensor hull of the exterior powers

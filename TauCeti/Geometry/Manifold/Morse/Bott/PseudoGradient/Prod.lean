@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Prod
+import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Prod
 public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Basic
 import TauCeti.Geometry.Manifold.Flow.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Geometry.Manifold.VectorField.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Morse–Bott pseudo-gradients on a product manifold

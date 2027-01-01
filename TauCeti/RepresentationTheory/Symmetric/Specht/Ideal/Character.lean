@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsAlgebraHom
-public import TauCeti.RepresentationTheory.QuasiIdempotent
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Comparison
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.QuasiIdempotent
+import TauCeti.RepresentationTheory.Symmetric.Specht.Comparison
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
 import TauCeti.RepresentationTheory.Character.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+import TauCeti.LinearAlgebra.Trace.Idempotent
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Specht character from the coefficients of a Young symmetrizer

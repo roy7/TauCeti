@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Morse.Stable.Unstable.Param
 public import TauCeti.Topology.OpenPartialHomeomorph.Ball
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Topology.Frontier
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The local model of a pseudo-gradient near a critical point

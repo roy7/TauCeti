@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.LowerBound
+import TauCeti.Analysis.PDE.Yamabe.LowerBound
 import Mathlib.Topology.Order.DenselyOrdered
 import TauCeti.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Geometry.Manifold.ContMDiff.Sqrt
@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.AbsRpow
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Analysis.PDE.Yamabe.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Positive smooth test functions for the Yamabe quotient

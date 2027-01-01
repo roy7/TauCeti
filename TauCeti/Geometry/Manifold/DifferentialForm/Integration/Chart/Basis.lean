@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Bochner.Alternating
+import TauCeti.MeasureTheory.Integral.Bochner.Alternating
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basic
+public import TauCeti.LinearAlgebra.Orientation.Basis
 
 /-!
 # Basis independence of signed chart integrals

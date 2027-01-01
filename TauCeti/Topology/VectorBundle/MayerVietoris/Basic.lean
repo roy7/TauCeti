@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
-public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
-public import TauCeti.Topology.VectorBundle.Thom.Class
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Singular.ProdThomPair
+import TauCeti.Topology.VectorBundle.Thom.Class
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Pair
 import TauCeti.Topology.VectorBundle.ModelFiber
+public import TauCeti.Topology.VectorBundle.EulerClass
 
 /-!
 # The Thom pair over finite unions of trivializing open sets

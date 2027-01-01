@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.LensSpace.Basic
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
-public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+import TauCeti.Geometry.Diffeomorphism.Sphere
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Lens spaces are analytic manifolds

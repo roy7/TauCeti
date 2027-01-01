@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Equality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Equality
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.DegreeOne
 import Mathlib.AlgebraicGeometry.Gluing
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Equality of projective morphisms on a degree-one chart

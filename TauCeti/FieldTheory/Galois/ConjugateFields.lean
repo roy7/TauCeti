@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Conjugates
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.Algebra.Group.Subgroup.Conjugates
+import TauCeti.FieldTheory.Galois.FixedField
 public import TauCeti.FieldTheory.IntermediateField.ConjugateFields
 public import TauCeti.FieldTheory.IntermediateField.SubfieldMultiset
 import Mathlib.FieldTheory.Galois.Infinite
+import TauCeti.FieldTheory.IntermediateField.Adjoin.PrimitiveElement
 
 /-!
 # Conjugate intermediate fields

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.MulAut
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
+import TauCeti.Algebra.Module.ZMod.MulAut
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Rank
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Quotient
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Continuous automorphisms of a free pro-`p` group and `GL_n(𝔽_p)`

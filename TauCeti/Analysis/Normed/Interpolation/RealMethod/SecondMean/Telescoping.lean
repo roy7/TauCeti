@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
 import TauCeti.Analysis.Normed.Interpolation.Exponent
 import TauCeti.Analysis.SpecialFunctions.Log.Floor
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Telescoping mean representations

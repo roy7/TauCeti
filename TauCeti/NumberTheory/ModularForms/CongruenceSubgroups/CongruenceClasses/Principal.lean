@@ -10,6 +10,11 @@ public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceCl
 import TauCeti.Data.Nat.GCD
 import TauCeti.NumberTheory.Modular.Abelianization
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Principal
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Congruence classes of `Γ(N)` with coefficients prime to `6 N`

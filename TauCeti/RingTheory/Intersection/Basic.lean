@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.RingTheory.KrullDimension.LocalRing
-public import TauCeti.RingTheory.KrullDimension.Regular
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.KrullDimension.LocalRing
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.OrderOfVanishing.Basic
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The length of a quotient by two equations

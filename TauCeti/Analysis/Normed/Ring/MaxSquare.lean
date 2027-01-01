@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Analysis.Normed.Ring.CompatibleNorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A compatible norm without multiplicative small units

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Legendrian.Normal
-public import TauCeti.Geometry.Contact.OneJet
+import TauCeti.Geometry.Contact.Legendrian.Normal
+import TauCeti.Geometry.Contact.OneJet
 import TauCeti.Geometry.Contact.Interpolation
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Contact.StrictMoser.Interpolation
@@ -18,6 +18,16 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+public import TauCeti.Geometry.Contact.Contactization
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Differential
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.LocalAtTarget
 
 /-!
 # The strict Legendrian neighbourhood theorem

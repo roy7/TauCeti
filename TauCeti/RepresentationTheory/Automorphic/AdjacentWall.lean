@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Basis.NonnegRepr.Facet
 public import TauCeti.RepresentationTheory.Automorphic.CorootDenominator
 import TauCeti.LinearAlgebra.Basis.Triangular
+import TauCeti.Algebra.Module.ZLattice.Haar
 
 /-!
 # Arthur's coroot denominators across an adjacent wall

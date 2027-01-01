@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Comap
 public import TauCeti.Topology.GTopology.SlightlyFiner
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The strong classical affinoid G-topology

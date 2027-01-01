@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
 import TauCeti.Analysis.Sobolev.WeakDeriv.Connected
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Sobolev maps with vanishing weak differential

@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Covering.DisjointCover
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
 import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
 import TauCeti.Topology.EMetricSpace.CurveLength
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The area formula for curves in a Riemannian manifold

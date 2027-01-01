@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.CoefficientWitness
-public import TauCeti.NumberTheory.Padics.DerivativeGrowth
+import TauCeti.RingTheory.PowerSeries.CoefficientWitness
+import TauCeti.NumberTheory.Padics.DerivativeGrowth
 import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.NumberTheory.Padics.Factorial
+public import TauCeti.RingTheory.MvPowerSeries.CoefficientWitness
+public import TauCeti.RingTheory.PowerSeries.MaxDerivNorm
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # A p-adic rate for products of rescaled copies

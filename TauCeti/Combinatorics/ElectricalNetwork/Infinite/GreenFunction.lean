@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Transience
+import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Transience
+public import TauCeti.Combinatorics.ElectricalNetwork.Infinite.Basic
+public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.MarkovChain.Visits
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Green function of an infinite network

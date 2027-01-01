@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.Postcomp
-public import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
+import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
+public import Mathlib.Analysis.Distribution.TestFunction
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # Top-degree test forms and scalar tests

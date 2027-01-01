@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.NumberTheory.NumberField.CMType.GaussianRationals.Basic
-public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.CMType
+import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.CMType
+public import TauCeti.Geometry.Shimura.ShimuraData.CMType
+public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Shimura datum of the Gaussian torus

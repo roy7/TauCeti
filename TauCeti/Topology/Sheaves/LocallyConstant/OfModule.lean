@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
-public import TauCeti.Topology.Sets.CompactOpens
+import TauCeti.Topology.Sets.CompactOpens
 public import TauCeti.Topology.Sheaves.LocallyConstant.GlobalSections
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The sheaf attached to a module over locally constant functions

@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Field.Subfield.Basic
 public import Mathlib.RingTheory.Localization.Integer
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
-public import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.HahnSeries.Map
 import Mathlib.RingTheory.Int.Basic
 import TauCeti.Algebra.Field.Subfield.Basic
+public import Mathlib.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Bounded denominators of Hahn and Laurent series

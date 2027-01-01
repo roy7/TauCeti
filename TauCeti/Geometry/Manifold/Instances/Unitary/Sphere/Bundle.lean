@@ -16,6 +16,9 @@ import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.Matrix.UnitaryGroup.Householder
 import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Action
 import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Topology.Algebra.UnitaryGroup
 
 /-!
 # The smooth sphere bundle `SU(n) → SU(1 + n) → S^(2n+1)`

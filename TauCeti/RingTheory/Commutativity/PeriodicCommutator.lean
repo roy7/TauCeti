@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.Algebra.Algebra.ZMod
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
-public import TauCeti.RingTheory.Commutativity.FiniteSubring
+import TauCeti.RingTheory.Commutativity.FiniteSubring
 public import TauCeti.Algebra.Group.Pow
 import Mathlib.Algebra.Algebra.Unitization
 import Mathlib.Tactic.NoncommRing

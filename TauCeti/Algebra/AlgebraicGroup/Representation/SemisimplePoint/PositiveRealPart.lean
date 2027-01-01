@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Positive
-public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Diagonalizable
+import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Diagonalizable
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightPattern
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
@@ -20,6 +20,8 @@ import TauCeti.LinearAlgebra.Charpoly.Roots
 import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.LinearAlgebra.Eigenspace.Split
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The positive real part of a semisimple complex point

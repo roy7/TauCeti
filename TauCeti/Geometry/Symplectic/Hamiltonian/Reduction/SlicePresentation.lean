@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.Bibundle
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice.InvariantForm
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Manifold.SliceChart
+public import TauCeti.Geometry.Manifold.Category.InvariantForm
+public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced symplectic form on the slice presentation of a locally free level

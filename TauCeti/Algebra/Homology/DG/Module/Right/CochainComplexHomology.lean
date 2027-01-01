@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
+import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
+public import TauCeti.Algebra.Homology.DG.Module.Right.Hom.Cohomology
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The homology of the cochain complex of a DG right module

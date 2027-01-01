@@ -10,7 +10,11 @@ public import TauCeti.Topology.Grassmannian.Infinite.Tautological
 public import TauCeti.Topology.VectorBundle.WeightedCoordinates
 public import Mathlib.Topology.Homotopy.Basic
 import TauCeti.Topology.FiberBundle.Pullback
-import TauCeti.Topology.VectorBundle.TrivialEmbedding
+public import TauCeti.Topology.VectorBundle.TrivialEmbedding
+import TauCeti.Topology.VectorBundle.Countable
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Finsupp.Supported
 
 /-!
 # Classifying coordinates for finite-rank vector bundles

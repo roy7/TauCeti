@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Flag
 import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Cover
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Standard flags on labelled projective covers

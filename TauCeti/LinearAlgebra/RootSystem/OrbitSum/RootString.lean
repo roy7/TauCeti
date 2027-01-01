@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.LinearAlgebra.RootSystem.Height
+public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Basic
 
 /-!
 # Root strings between roots in one orbit of a based automorphism

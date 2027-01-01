@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.PiTensorProduct.Map
 import TauCeti.LinearAlgebra.PiTensorProduct.Slot.Basic
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Irreducible.Density
+public import Mathlib.LinearAlgebra.PiTensorProduct.Dual
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # External tensor products over finite families

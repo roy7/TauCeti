@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.Index.Map
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Conjugation
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.InnerConjugation
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Corestriction is invariant under conjugation

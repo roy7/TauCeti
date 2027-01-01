@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Fractions
-public import TauCeti.Algebra.Homology.HomotopyCategory.Product
+import TauCeti.Algebra.Homology.HomotopyCategory.Product
 import TauCeti.Algebra.Homology.ShortComplex.Limit
 import TauCeti.CategoryTheory.Localization.Coproducts
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # Products in the derived category

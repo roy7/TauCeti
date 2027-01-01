@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Distribution.SchwartzSpace.Dilation
 import TauCeti.Analysis.Distribution.SchwartzSpace.Convolution.SquareFunction
 import TauCeti.Analysis.Distribution.SchwartzSpace.MaximalFunction
 import TauCeti.Analysis.Fourier.LittlewoodPaley.MeanZero
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 /-!
 # The `L²` bound of a dyadic paraproduct

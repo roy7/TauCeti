@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Topology
-public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.Matrix
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Topology
+import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.Basic
+import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.Matrix
 public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.OuterAction
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Topology
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of reductive homomorphisms and character varieties

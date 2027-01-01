@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Extreme
-public import TauCeti.GroupTheory.PositiveDefinite.Basic
+import TauCeti.GroupTheory.PositiveDefinite.Basic
 import TauCeti.Analysis.Convex.Extreme
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # The convex sets `P₁(G)` and `P≤1(G)` of functions of positive type

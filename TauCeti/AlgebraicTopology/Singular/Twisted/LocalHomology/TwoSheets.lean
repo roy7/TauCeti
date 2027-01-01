@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.LocalHomeomorph
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.MayerVietoris
 import TauCeti.Topology.IsLocalHomeomorph.Lifting
+import TauCeti.Topology.Category.TopCat.SubsetInclusion
 
 /-!
 # Local homology along a fibre of two points of a local homeomorphism

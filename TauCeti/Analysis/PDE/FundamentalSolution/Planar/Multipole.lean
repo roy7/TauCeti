@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.LogNorm
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Taylor
 import TauCeti.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The exterior multipole expansion of the planar Newtonian kernel

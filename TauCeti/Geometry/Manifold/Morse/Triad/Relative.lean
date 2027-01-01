@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Family
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Family
 public import TauCeti.Geometry.Manifold.Morse.Triad.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # A uniform interior for paths of relative triad functions

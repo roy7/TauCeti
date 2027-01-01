@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.FlagMinor
-public import TauCeti.RingTheory.MvPolynomial.SAGBI.Presentation
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Presentation
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.MvPolynomial.Monomial.Quadratic
+import TauCeti.RingTheory.MvPolynomial.SAGBI.Criterion
+public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
+public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # The flag-minor algebra of the generic `3 × 3` matrix

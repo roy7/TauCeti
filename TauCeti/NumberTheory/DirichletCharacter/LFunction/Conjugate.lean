@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
-public import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.LSeries.Conjugate
 public import TauCeti.Analysis.Meromorphic.ZeroFree
 import TauCeti.Analysis.Meromorphic.Conj
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.NumberTheory.MulChar.Lemmas
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Reflection of continued Dirichlet L-functions

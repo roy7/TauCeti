@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Digraph.ArrowWalk
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Merging parallel arrows of an arrow family

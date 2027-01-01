@@ -7,8 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.LeftExact
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.AlgebraicGeometry.Modules.Biprod
 import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Finite colimits of coherent formal modules

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Algebra.SkewMonoidAlgebra.Lift
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
+public import Mathlib.GroupTheory.SemidirectProduct
 
 /-!
 # The algebra of a semidirect product

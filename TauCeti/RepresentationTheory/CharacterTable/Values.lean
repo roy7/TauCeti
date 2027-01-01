@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.FiniteOrder
+import TauCeti.LinearAlgebra.End.FiniteOrder
 public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
 public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 public import Mathlib.RepresentationTheory.Character
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.LinearAlgebra.End.FiniteOrder.Cyclotomic
+public import Mathlib.LinearAlgebra.Semisimple
+public import Mathlib.Analysis.Complex.Norm
 
 /-!
 # The arithmetic of character values

@@ -18,6 +18,14 @@ import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Met
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
 import TauCeti.Geometry.Symplectic.Manifold.Orientation
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Translate
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Uniqueness of the canonical solution at large parameter

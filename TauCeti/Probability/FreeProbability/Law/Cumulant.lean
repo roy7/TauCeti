@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Probability.FreeProbability.Cumulant.Series
 public import TauCeti.Probability.FreeProbability.Law.AdditiveConvolution
-public import TauCeti.Probability.FreeProbability.Semicircular.Law
+import TauCeti.Probability.FreeProbability.Semicircular.Law
 import TauCeti.MeasureTheory.Function.EssSup.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.FreeProbability.Cumulant.Exponential
 import TauCeti.Probability.Moments.Basic
 import TauCeti.Probability.Moments.Bounded
 import TauCeti.Probability.Moments.CompactDeterminacy
+import TauCeti.Probability.FreeProbability.Law.Realization
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # Free cumulants of a measure

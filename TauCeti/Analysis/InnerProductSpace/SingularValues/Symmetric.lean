@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import Mathlib.Data.Fin.Tuple.Sort
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Singular values of a symmetric operator

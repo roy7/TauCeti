@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Frobenius.Perfect
 public import TauCeti.AlgebraicGeometry.Scheme.IterateColimit
 public import TauCeti.AlgebraicGeometry.Scheme.WittVector.Basic
-public import TauCeti.RingTheory.WittVector.Defs
+import TauCeti.RingTheory.WittVector.Defs
 public import TauCeti.RingTheory.WittVector.Frobenius.Inverted
 
 /-!

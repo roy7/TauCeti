@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.WeakDifferential.Atlas
+import TauCeti.Geometry.Manifold.Sobolev.WeakDifferential.Atlas
+public import TauCeti.Geometry.Manifold.Sobolev.WeakDifferential
 
 /-!
 # Example: the weak differential read in the chart `x ↦ 2x`

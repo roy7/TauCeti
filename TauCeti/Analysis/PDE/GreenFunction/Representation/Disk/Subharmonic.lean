@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Poisson.Integral
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.RieszMeasure
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution
+import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.RieszMeasure
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution
 public import TauCeti.Analysis.PDE.GreenFunction.Disk
 public import TauCeti.Analysis.PDE.GreenFunction.Greenian
 import TauCeti.Analysis.Complex.Poisson.Approximation
@@ -19,6 +19,10 @@ import TauCeti.Analysis.PDE.GreenFunction.Representation.Jensen
 import TauCeti.Analysis.PDE.GreenFunction.Representation.PlanarL1
 import TauCeti.Analysis.PDE.GreenFunction.Representation.Pointwise
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
+import TauCeti.Analysis.PDE.GreenFunction.Greenian.Disk
+public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
+public import TauCeti.Analysis.InnerProductSpace.Harmonic.WeaklySubharmonic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Riesz representation of a subharmonic function on a disc

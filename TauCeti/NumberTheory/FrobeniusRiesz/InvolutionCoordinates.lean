@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Subgroup.Lattice
 public import TauCeti.NumberTheory.FrobeniusRiesz.ThickLetterOrbit
 import Mathlib.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Group.Subgroup.SplitKernel
-import TauCeti.Data.ZMod.MonoidHomEquiv
+public import TauCeti.Data.ZMod.MonoidHomEquiv
 import TauCeti.Data.ZMod.Two
 
 /-!

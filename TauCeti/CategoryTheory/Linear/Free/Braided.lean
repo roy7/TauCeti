@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import TauCeti.CategoryTheory.Linear.Free.Monoidal
+public import TauCeti.CategoryTheory.Linear.Free
 
 /-!
 # Braiding on the free linear category

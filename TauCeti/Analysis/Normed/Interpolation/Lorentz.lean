@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.L1Linfty
+import TauCeti.Analysis.Normed.Interpolation.L1Linfty
 public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
 public import TauCeti.MeasureTheory.Function.Lorentz
 import TauCeti.Analysis.SpecialFunctions.Pow.Integral
 import TauCeti.MeasureTheory.Integral.Hardy
+public import TauCeti.Analysis.Normed.Interpolation.Lebesgue
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Real interpolation of `(L¹, L^∞)` and Lorentz classes

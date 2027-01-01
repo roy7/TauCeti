@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealCokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealCokernel
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.SmoothDensity
 import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Surjectivity of real elliptic operators

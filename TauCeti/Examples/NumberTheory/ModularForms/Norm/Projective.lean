@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.Norm.Projective
 import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import TauCeti.Analysis.Complex.ModularForms.LevelOne.OrderOfVanishing
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # Checks for the projective valence formula: `Δ`, `Γ(3)`, irregular cusps, `E₄` and `E₆`

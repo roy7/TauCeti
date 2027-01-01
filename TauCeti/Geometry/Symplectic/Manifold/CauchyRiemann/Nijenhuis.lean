@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
 public import TauCeti.Geometry.Symplectic.Manifold.Nijenhuis
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann linearization in manifold charts and the Nijenhuis tensor

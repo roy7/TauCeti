@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.Monoidal.Ideal.Generated
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FactorThrough
 public import TauCeti.QuantumGroups.QuantumInteger.QuantumOrder
 import TauCeti.Algebra.TemperleyLieb.Category.Augmentation
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl
+public import TauCeti.Algebra.TemperleyLieb.Category.Trace
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Tensor ideals of the Temperley–Lieb category

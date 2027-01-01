@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Representation.Injective.Envelope
-public import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Representation.Injective.Envelope
+import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Representation.Injective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Classification of indecomposable injective quiver representations

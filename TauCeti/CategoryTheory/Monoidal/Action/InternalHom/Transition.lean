@@ -8,7 +8,9 @@ module
 public import Mathlib.CategoryTheory.Adjunction.Mates
 public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.RightMod
 public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorStrength
-public import TauCeti.CategoryTheory.Monoidal.Mod.Comap
+import TauCeti.CategoryTheory.Monoidal.Mod.Comap
+public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import Mathlib.Tactic.SetLike
 
 /-!
 # Comparing the internal Homs out of two objects

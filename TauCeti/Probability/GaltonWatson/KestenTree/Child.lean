@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.MeasurableSpace.Projection
 import TauCeti.MeasureTheory.Measure.Restrict.Partition
 import TauCeti.Probability.GaltonWatson.BranchingProperty
 import TauCeti.Probability.GaltonWatson.GenerationSize
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The subtree at a child of the root of Kesten's tree

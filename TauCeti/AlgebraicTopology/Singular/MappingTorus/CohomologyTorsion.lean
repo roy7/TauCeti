@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Ext.QuotientRange
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Torsion
+import TauCeti.Algebra.Category.ModuleCat.Ext.QuotientRange
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Torsion
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
 public import Mathlib.RingTheory.Ideal.Int
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The torsion of the second cohomology of a mapping torus

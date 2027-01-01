@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Exact.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Determinant
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Determinant
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.TensorProduct
 import TauCeti.Algebra.Coalgebra.Subcomodule.Multiplication
 import TauCeti.LinearAlgebra.LinearMap.Coprod
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
 
 /-!
 # The Clebsch–Gordan sequence of the binary forms

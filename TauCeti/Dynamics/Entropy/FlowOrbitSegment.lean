@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Dynamics.Flow.Basic
 public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 import TauCeti.Dynamics.TopologicalEntropy.Basic
+public import Mathlib.Dynamics.Flow
 
 /-!
 # Zero entropy on flow orbit segments

@@ -7,11 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.PlaneCurve.Smooth
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
 
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.FieldTheory.FunctionField.PlaneCurve.Projective
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus of a smooth projective plane curve

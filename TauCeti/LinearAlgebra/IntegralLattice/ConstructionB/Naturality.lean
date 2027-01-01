@@ -7,6 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Basic
 public import TauCeti.InformationTheory.Coding.Additive.Equivalence
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Signed coordinate changes in Construction B

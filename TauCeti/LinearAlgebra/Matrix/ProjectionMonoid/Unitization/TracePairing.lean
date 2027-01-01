@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.TracePairing
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Trace pairings on the nonunital `K₀`-group, through the unitization

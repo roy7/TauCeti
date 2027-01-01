@@ -5,9 +5,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.Degree.Cartier
-public import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.ProjectiveSections
+import TauCeti.AlgebraicGeometry.Hilbert.Degree.Cartier
+import TauCeti.AlgebraicGeometry.LineBundle.CompleteLinearSystem.ProjectiveSections
 import TauCeti.AlgebraicGeometry.Cohomology.Trivial
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+public import Mathlib.LinearAlgebra.Projectivization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Field-valued complete linear systems on curves

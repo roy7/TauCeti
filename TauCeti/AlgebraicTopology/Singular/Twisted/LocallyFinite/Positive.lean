@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Reindex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Positive-degree Borel–Moore homology of totally disconnected spaces

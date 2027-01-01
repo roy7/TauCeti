@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
-public import TauCeti.Algebra.Module.PseudoCoherent.ChainComplex
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.Algebra.Module.PseudoCoherent.ChainComplex
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+public import Mathlib.Algebra.Homology.SingleHomology
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import Mathlib.Algebra.Homology.QuasiIso
+public import TauCeti.Algebra.Module.PseudoCoherent.Basic
 
 /-!
 # Pseudo-coherent modules on a scheme

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
-public import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.RingTheory.Huber.Uniform
+public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 
 /-!
 # Uniform normed rings and the square bound

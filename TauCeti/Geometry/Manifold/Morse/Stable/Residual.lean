@@ -8,12 +8,15 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Stable.ConnectingMap
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FixedLocus
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 public import Mathlib.Topology.GDelta.Basic
 import TauCeti.Geometry.Manifold.Morse.Exhaustion
 import TauCeti.Geometry.Manifold.Morse.Stable.Density
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Metric
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.OpenCondition
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Generic metrics are Morse–Smale

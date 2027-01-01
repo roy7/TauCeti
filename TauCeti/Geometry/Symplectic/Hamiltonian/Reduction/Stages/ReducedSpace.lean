@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.DirectReductionData
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.ClosedNormal
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Normal
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.Normal
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reduction in stages at zero for the Marsden–Weinstein–Meyer reduced spaces

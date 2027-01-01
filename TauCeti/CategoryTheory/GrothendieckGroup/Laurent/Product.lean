@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Exact.Graded.Product
 public import TauCeti.CategoryTheory.GrothendieckGroup.Laurent.Basic
-public import TauCeti.CategoryTheory.GrothendieckGroup.Product.Basic
+import TauCeti.CategoryTheory.GrothendieckGroup.Product.Basic
+import TauCeti.Algebra.Group.Prod
 
 /-!
 # Laurent Grothendieck groups of product categories

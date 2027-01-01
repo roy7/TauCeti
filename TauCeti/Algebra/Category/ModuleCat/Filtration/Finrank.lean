@@ -7,12 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.LinearAlgebra.Dimension.RankNullity
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.Exact
-public import TauCeti.Algebra.Category.ModuleCat.Finrank
-public import TauCeti.CategoryTheory.Filtration.Concentrated
-public import TauCeti.CategoryTheory.Filtration.Finite
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Exact
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import TauCeti.CategoryTheory.Filtration.Concentrated
+import TauCeti.CategoryTheory.Filtration.Finite
 import TauCeti.CategoryTheory.Filtration.Additive
+public import TauCeti.CategoryTheory.Filtration.Decreasing
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Dimensions of filtered modules

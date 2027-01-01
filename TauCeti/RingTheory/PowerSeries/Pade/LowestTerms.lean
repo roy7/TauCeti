@@ -9,6 +9,9 @@ public import TauCeti.FieldTheory.RatFunc.Defect
 public import TauCeti.RingTheory.PowerSeries.Pade.Basic
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.FieldTheory.RatFunc.NumDenom
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The Padé approximant in lowest terms

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
-public import TauCeti.Analysis.HeisenbergModel.Fock.Moment
+import TauCeti.Analysis.HeisenbergModel.Fock.Moment
 public import Mathlib.Algebra.MvPolynomial.Supported
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Determinant vectors in the Fock model of a dual pair

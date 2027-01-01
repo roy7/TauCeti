@@ -11,6 +11,7 @@ public import TauCeti.Probability.Process.PathLaw.Joint
 -- Non-public: mixing-law uniqueness is used only inside the proof of
 -- `ConditionallyIIDWith.jointPathLaw_eq_of_pathLaw_eq`.
 import TauCeti.Probability.Exchangeability.MixedIID.Mixture
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # The full-path joint disintegration

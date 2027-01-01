@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.OuterFactors
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.OuterFactors
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Corner
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+import TauCeti.RingTheory.Idempotents.TensorProduct
 
 /-!
 # Tensor factors of the zigzag vertex bimodule

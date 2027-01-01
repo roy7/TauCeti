@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.SecondCohomology
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.SecondCohomology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The second cohomology of a Demushkin group with twisted coefficients

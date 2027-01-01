@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
-public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OneOne
+import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.OneOne
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.RootsOfUnity
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.RootsOfUnity
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.FullCover.Real.OneOne
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.GroupTheory.NoncommCoprod

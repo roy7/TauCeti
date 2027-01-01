@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Basic
 import TauCeti.FieldTheory.Kummer.Degree
 import TauCeti.RingTheory.Frobenius.PowerResidue
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
 
 /-!
 # Frobenius action on radicals

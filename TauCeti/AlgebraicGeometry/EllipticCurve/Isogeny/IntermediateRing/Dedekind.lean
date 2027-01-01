@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
 -- Proof-only: the separability-free Dedekind route for an integral closure, used in the proof.
 import TauCeti.RingTheory.DedekindDomain.IntegralClosure
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # The intermediate ring is a Dedekind domain

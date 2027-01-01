@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Restricted.TwoSidedSeries.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.DiscreteConvolution
+import TauCeti.Topology.Algebra.Nonarchimedean.DiscreteConvolution
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Convolution of two-sided restricted series

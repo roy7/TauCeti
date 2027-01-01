@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Classification
+import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Classification
 public import Mathlib.Algebra.Group.Subgroup.Basic
 public import Mathlib.Algebra.Group.Subgroup.Actions
 public import Mathlib.Algebra.Group.Action.End
 public import Mathlib.GroupTheory.GroupAction.Defs
+public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The automorphism group of the complex unit disc

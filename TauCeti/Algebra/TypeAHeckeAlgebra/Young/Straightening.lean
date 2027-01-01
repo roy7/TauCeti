@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Garnir
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Normalization
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Length
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Shuffle
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Garnir
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Normalization
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Length
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Shuffle
+public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Basic
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Straightening of Dipper–James vectors and Murphy elements

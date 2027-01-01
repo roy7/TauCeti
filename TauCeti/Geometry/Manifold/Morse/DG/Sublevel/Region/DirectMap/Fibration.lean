@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.CellHomotopy
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.CellHomotopy
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing.Homotopy
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Fibration
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region.Track
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Contractible
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Contractible
 public import TauCeti.Topology.PathSpace.Moore.Track.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation maps between saturated regions and maps of homotopy pullbacks

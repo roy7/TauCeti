@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.LinearAlgebra.Matrix.MaxPlus.Cyclicity
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
 
 /-!
 # Examples for max-plus eigenvalues

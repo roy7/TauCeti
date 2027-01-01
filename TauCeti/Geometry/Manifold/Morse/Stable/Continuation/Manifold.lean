@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
-public import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
 public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Basic
 import TauCeti.Geometry.Manifold.LinearSlice
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
@@ -16,6 +16,14 @@ import TauCeti.Geometry.Manifold.Morse.PseudoGradient.DimensionZero
 import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Manifold
 import TauCeti.Geometry.Manifold.TangentCone.Diffeomorph
 import TauCeti.Geometry.Manifold.TangentCone.Preimage
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Continuation trajectories along a transverse map or homotopy form a manifold

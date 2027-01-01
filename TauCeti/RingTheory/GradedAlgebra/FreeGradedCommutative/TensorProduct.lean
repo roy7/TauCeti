@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
-public import TauCeti.Data.Finsupp.Sum
+import TauCeti.Data.Finsupp.Sum
 public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
 public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
 import TauCeti.Algebra.GradedFunLike

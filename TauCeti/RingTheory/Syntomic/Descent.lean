@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Spectrum.Prime.Point
 import TauCeti.RingTheory.Syntomic.Fiber.Basic
 import TauCeti.RingTheory.Syntomic.KrullDimension
 import TauCeti.RingTheory.Syntomic.LocalCriterion
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of standard syntomic algebras

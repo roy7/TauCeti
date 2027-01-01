@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
 import TauCeti.NumberTheory.ClassFieldTheory.Local.LubinTate
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+public import TauCeti.NumberTheory.LocalField.Unramified.Coordinate
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
 
 /-!
 # Coordinates on the abelianized absolute Galois group of a local field

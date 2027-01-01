@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
-public import TauCeti.Analysis.InnerProductSpace.L2.Product
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
+import TauCeti.Analysis.InnerProductSpace.L2.Product
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.L2
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
-public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Eigenbasis
+import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
 
 /-!
 # The eigenfunction expansion of the Laplacian of a closed product

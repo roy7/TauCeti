@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.ODE.DysonSeries
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
 import TauCeti.Geometry.Symplectic.ConleyZehnder
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index of a constant orbit in a Hermitian space

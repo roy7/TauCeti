@@ -8,10 +8,11 @@ module
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.Algebra.Algebra.Tower
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RingTheory.CompositionSeries.Additivity
 import TauCeti.RingTheory.CompositionSeries.AdditiveFunctions
 import TauCeti.RingTheory.CompositionSeries.Finrank
 import TauCeti.RingTheory.SimpleModule.Basic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # The inclusion matrix of a homomorphism of finite-dimensional algebras

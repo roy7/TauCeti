@@ -7,7 +7,10 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
 public import TauCeti.NumberTheory.EffectiveBounds.UnitHeight
-public import TauCeti.NumberTheory.NumberField.Units.FundamentalSystem
+import TauCeti.NumberTheory.NumberField.Units.FundamentalSystem
+import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Explicit lower bounds for number-field regulators

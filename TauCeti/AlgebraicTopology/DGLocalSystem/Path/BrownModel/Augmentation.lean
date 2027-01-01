@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Augmentations in a Brown model, and the cocycle with one generator of index zero

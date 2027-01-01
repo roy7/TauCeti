@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Continuous.Restriction
-public import TauCeti.RepresentationTheory.FDRep.External
+import TauCeti.RepresentationTheory.FDRep.Continuous.Restriction
+import TauCeti.RepresentationTheory.FDRep.External
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.RepresentationTheory.Irreducible.ExternalTensor
 import TauCeti.RepresentationTheory.Simple.Basic
+public import TauCeti.RepresentationTheory.FDRep.Continuous
+public import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The external tensor product of continuous finite-dimensional representations

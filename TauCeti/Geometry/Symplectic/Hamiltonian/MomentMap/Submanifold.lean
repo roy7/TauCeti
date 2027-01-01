@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Open
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Manifold.RegularValue.Level.Open
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regular levels of moment maps as embedded submanifolds

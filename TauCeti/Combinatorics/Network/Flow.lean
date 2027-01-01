@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Order.Filter.Extr
-public import TauCeti.Algebra.Order.Group.ZMultiples
+import TauCeti.Algebra.Order.Group.ZMultiples
 public import TauCeti.Combinatorics.Network.Residual
 import TauCeti.Combinatorics.Network.Shift
+import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
 
 /-!
 # Bounded terminal assignments, flows, and weak duality

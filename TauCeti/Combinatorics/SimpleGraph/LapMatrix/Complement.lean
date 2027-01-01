@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Eigenvalues
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Laplacian eigenvalues of the complement

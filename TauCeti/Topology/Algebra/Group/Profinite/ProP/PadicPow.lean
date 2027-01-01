@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.Subgroup
-public import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.GroupAction.TypeTags
+import TauCeti.Topology.Algebra.GroupAction.TypeTags
 public import Mathlib.Topology.Separation.Connected
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Exponentiation of a pro-`p` group by the `p`-adic integers

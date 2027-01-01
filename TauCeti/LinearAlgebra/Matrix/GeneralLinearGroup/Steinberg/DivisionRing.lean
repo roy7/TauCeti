@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Permutation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Permutation
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Bruhat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Monomial
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Monomial
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol
 
 /-!
 # The Steinberg kernel of a division ring is monomial

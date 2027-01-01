@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.RepresentationRing.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.FDRep
 import TauCeti.RepresentationTheory.Maschke
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Exact
 
 /-!
 # The Green ring and exact Grothendieck ring in the Maschke case

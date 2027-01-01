@@ -13,6 +13,9 @@ import TauCeti.Algebra.HopfAlgebra.Module.Dual.Simple
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.TwoRho
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Invariance
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Pivotal
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Duals of the simple type-1 modules in finite type

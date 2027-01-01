@@ -5,19 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.Geometry.Manifold.Quotient.Descent
-public import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import TauCeti.Geometry.Manifold.Quotient.Descent
+import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
 public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
-public import TauCeti.Geometry.Symplectic.Manifold.Quotient
-public import TauCeti.Topology.FiberBundle.Countable
-public import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Symplectic.Manifold.Quotient
+import TauCeti.Topology.FiberBundle.Countable
+import TauCeti.Topology.FiberBundle.Separation
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import Mathlib.Topology.Instances.ZMultiples
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.Translate
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The quotient of a cotangent bundle by the lattice of a coframe

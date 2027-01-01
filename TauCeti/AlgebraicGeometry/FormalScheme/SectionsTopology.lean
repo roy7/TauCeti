@@ -7,13 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.HomEquiv
-public import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Restrict
+import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Restrict
 
 import TauCeti.Geometry.RingedSpace.LocallyRingedSpace.Basic
 import TauCeti.Topology.Algebra.LinearTopology
 import TauCeti.Topology.Algebra.Ring.Basic
 import TauCeti.Topology.Discrete
 import TauCeti.CategoryTheory.Thin
+public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Restrict
 
 /-!
 # Canonical section topologies on formal schemes

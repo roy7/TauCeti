@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Hyperfunction.Plemelj
+import TauCeti.Analysis.Hyperfunction.Plemelj
+public import TauCeti.Analysis.Hyperfunction.CauchyTransform
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Distributions as one-dimensional hyperfunctions on relatively compact open sets

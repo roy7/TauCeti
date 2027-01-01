@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Equiv.Pi
-public import TauCeti.RingTheory.Etale.Torsor.Tensor
-public import TauCeti.RingTheory.Etale.Torsor.Trivial
-public import TauCeti.RingTheory.PiTensorProduct.Equiv
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.RingTheory.Etale.Torsor.Tensor
+import TauCeti.RingTheory.Etale.Torsor.Trivial
+import TauCeti.RingTheory.PiTensorProduct.Equiv
 public import TauCeti.RingTheory.PiTensorProduct.MulSemiringAction
 
 import TauCeti.Algebra.Group.Pi.Lemmas
+public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 /-!
 # Finite tensor products of finite étale torsors

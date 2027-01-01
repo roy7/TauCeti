@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Transfer
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 public import TauCeti.GroupTheory.TransversalWord
 public import TauCeti.GroupTheory.Coset.Basic
 

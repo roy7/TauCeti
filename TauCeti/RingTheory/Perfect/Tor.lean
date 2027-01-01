@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Quotient
-public import TauCeti.RingTheory.Ideal.Radical
-public import TauCeti.RingTheory.Perfect.TensorProduct
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.RingTheory.Ideal.Radical
+import TauCeti.RingTheory.Perfect.TensorProduct
 public import Mathlib.FieldTheory.PerfectClosure
 
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.RingTheory.Perfect.PerfectClosure
+public import TauCeti.RingTheory.Perfect.FrobeniusRootIdeal
+public import Mathlib.CategoryTheory.Monoidal.Tor
+import TauCeti.RingTheory.Perfect.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+public import Mathlib.RingTheory.RingHom.Flat
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tor independence of perfect rings

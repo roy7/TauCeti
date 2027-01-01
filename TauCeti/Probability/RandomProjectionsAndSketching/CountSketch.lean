@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 public import Mathlib.Probability.Moments.Variance
 import Mathlib.Probability.Independence.Integration
 import TauCeti.Algebra.BigOperators.Finset.OffDiagonal

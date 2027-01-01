@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Minimal
+import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Minimal
 import TauCeti.Algebra.Module.AuslanderReiten.Inverse
 import TauCeti.Algebra.Module.AuslanderReiten.Isomorphism
 import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
 import Mathlib.RingTheory.HopkinsLevitzki
+public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
+import TauCeti.Algebra.Module.AuslanderReiten.Indecomposable
+import TauCeti.Algebra.Module.AuslanderReiten.ProjectiveSummand
+import TauCeti.Algebra.Module.AuslanderReiten.FinitePresentation
+public import TauCeti.Algebra.Module.AuslanderReiten.Translate
+import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Recovering a module from the transpose of its transpose

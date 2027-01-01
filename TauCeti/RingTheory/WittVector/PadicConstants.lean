@@ -9,9 +9,9 @@ public import Mathlib.Algebra.Polynomial.Lifts
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.WittVector.Compare
-public import TauCeti.FieldTheory.Finite.FrobeniusFixed
+import TauCeti.FieldTheory.Finite.FrobeniusFixed
 public import TauCeti.RingTheory.WittVector.Frobenius.Basic
-public import TauCeti.RingTheory.WittVector.Ideal.Basic
+import TauCeti.RingTheory.WittVector.Ideal.Basic
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.WittVector.Ideal.ConstantCoeff

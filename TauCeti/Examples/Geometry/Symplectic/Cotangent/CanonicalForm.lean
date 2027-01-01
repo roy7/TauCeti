@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Translation
+import TauCeti.Geometry.Lie.FundamentalVectorField.Translation
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
 
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.ModelSpace
 import TauCeti.Geometry.Symplectic.Cotangent.SignConvention
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
+public import TauCeti.Geometry.Manifold.Algebra.TypeTags
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: the sign of the canonical form of `T*ℝ`

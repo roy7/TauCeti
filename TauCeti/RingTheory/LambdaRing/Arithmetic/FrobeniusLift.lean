@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.PNat.PrimesLift
+import TauCeti.Data.PNat.PrimesLift
 public import TauCeti.RingTheory.DeltaRing.Basic
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.Basic
 

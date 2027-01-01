@@ -8,6 +8,8 @@ module
 public import TauCeti.KnotTheory.Grid.Homology.NonTorsion
 public import TauCeti.KnotTheory.Grid.Stabilization.Homology
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The stabilization map on the `X`-marking state

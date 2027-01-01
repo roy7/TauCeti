@@ -14,6 +14,7 @@ import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Weighted
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Interlacing
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hoffman's bound on the chromatic number

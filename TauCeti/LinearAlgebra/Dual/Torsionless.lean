@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.Algebra.Module.Submodule.Saturation
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.LinearAlgebra.Dual.Basic
+import Mathlib.RingTheory.Noetherian.Basic
 
 /-!
 # Finiteness of torsionless modules

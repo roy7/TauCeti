@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Product
-public import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Product
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
 public import TauCeti.RingTheory.ClassGroup.ElementaryTwoQuotient
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
 import TauCeti.Data.Nat.Squarefree
+import TauCeti.NumberTheory.NumberField.Quadratic.RamifiedPrimesClassGroup
+import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+import TauCeti.Algebra.BigOperators.Finset.SymmDiff
 
 /-!
 # The ramified primes of an imaginary quadratic field span exactly `2 ^ (t - 1)` classes

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.TemperedDistribution
-public import TauCeti.Analysis.Distribution.ComplexPairing
-public import TauCeti.Analysis.Distribution.Restriction
-public import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Analysis.Distribution.ComplexPairing
+import TauCeti.Analysis.Distribution.Restriction
+import TauCeti.Analysis.Distribution.SmulLeft
 public import TauCeti.Analysis.Distribution.TemperedDistribution.Conjugation
-public import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
+import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv

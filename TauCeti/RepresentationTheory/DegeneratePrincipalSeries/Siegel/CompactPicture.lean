@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Coinduced.Supplement
 public import TauCeti.RepresentationTheory.DegeneratePrincipalSeries.Siegel
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The compact picture of the Siegel degenerate principal series

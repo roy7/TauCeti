@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Order
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Order
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Smoothed.Basic
 import TauCeti.Algebra.Ring.Int.Parity
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Normalized.Basic
 import TauCeti.LinearAlgebra.Matrix.RationalVector
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.ModularUnit
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Transform
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 
 /-!
 # Smoothed Siegel units on `X(N)` and their orders at the cusps

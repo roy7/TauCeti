@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Linearization
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Symplectic.JHolomorphic.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann linearization of a reparametrized curve

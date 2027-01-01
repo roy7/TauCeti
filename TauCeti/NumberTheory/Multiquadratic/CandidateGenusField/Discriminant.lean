@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Compositum
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Compositum
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # The discriminant and the ramified primes of the candidate genus field

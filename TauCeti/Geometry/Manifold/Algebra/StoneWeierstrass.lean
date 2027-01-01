@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
+import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
 public import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 

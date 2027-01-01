@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.GraphOfGroups.SpanningTree
 import TauCeti.GroupTheory.GraphOfGroups.BaseVertex
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # Change of maximal tree for the fundamental group of a graph of groups

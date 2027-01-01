@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.MultipleZeta.Basic
-public import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.Data.Rat.NumDenDvd
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 
 /-!

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Smul
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Perturbation
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Smul
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Perturbation
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
 public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+public import TauCeti.Geometry.Manifold.Morse.Bott.Chart.Smul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pseudo-gradients of a positive multiple of a Morse function

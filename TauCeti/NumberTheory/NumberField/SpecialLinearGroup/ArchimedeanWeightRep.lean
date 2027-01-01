@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.PiTensorProduct.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
 import TauCeti.LinearAlgebra.PiTensorProduct.Sigma
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
 
 /-!
 # The algebraic coefficient systems as representations of `∏_v SL₂(F_v)`

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Torus
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Torus
 -- Non-public, used only in the proofs: `ZMod.card_units`, the evaluation of the first isomorphism
 -- theorem on a class, and the local ring homomorphism `PadicInt.toZMod`.
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Torus
 
 /-!
 # The Iwahori level subgroups `Iw(f) ⊇ Iw⁺(f)` of the symplectic similitude group

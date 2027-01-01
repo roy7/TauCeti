@@ -7,8 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.EvalMulLeft
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
-public import TauCeti.Topology.ContinuousMap.UltrametricStoneWeierstrass
+import TauCeti.Topology.ContinuousMap.UltrametricStoneWeierstrass
 import TauCeti.Algebra.DirectSum.Supported
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 
 /-!
 # Multipliers of dual Weyl modules evaluated along a family of matrices

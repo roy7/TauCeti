@@ -7,9 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.Topology.Convenient.Category
-public import TauCeti.Topology.Convenient.CompactlyGenerated
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Topology.Convenient.Category
+import TauCeti.Topology.Convenient.CompactlyGenerated
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.Topology.Convenient.Category
+public import TauCeti.Topology.Convenient.GeneratedBy
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Singular chains and generated topologies

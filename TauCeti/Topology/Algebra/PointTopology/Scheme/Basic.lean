@@ -9,11 +9,12 @@ public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.RingTheory.DualNumber
 public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
 public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
-public import TauCeti.Topology.Algebra.PointTopology.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
 
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # The chart topology on scheme-valued points

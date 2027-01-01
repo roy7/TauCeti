@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Lie
+import TauCeti.Geometry.Manifold.Etale.Lie
+public import TauCeti.Geometry.Manifold.Groupoid.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Proper étale Lie groupoids

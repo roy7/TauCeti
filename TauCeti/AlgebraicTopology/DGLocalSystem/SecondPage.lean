@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
+import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
 public import TauCeti.AlgebraicTopology.DGLocalSystem.RankOne
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Map
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Classical
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Classical
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The classical complex with local coefficients

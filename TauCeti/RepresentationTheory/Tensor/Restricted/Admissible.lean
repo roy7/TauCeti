@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Admissible
-public import TauCeti.RepresentationTheory.Tensor.Pi.Invariants
+import TauCeti.RepresentationTheory.Tensor.Pi.Invariants
 public import TauCeti.RepresentationTheory.Tensor.Restricted
 import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Basic
 import TauCeti.Topology.Algebra.RestrictedProduct.ProductLevel
+public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
 
 /-!
 # Invariants and admissibility of restricted tensor products

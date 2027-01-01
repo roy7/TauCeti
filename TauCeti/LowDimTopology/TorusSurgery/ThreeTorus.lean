@@ -9,9 +9,10 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
 public import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Topology.Algebra.Module.Matrix
+import TauCeti.Topology.Algebra.Module.Matrix
 import Mathlib.Tactic.FinCases
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 
 /-!
 # Integral linear maps of the three-torus

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.OrbitType
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Prescribed
 
 import TauCeti.Geometry.Lie.Subgroup.Conjugate
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.Topology.Covering.BalancedProduct.RightTranslation
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Orbit types of proper actions

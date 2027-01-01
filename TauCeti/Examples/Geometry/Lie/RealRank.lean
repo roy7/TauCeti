@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
-public import TauCeti.Geometry.Lie.SpecialLinear.RealRank
-public import TauCeti.RepresentationTheory.SU2.LieGroup
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+import TauCeti.Geometry.Lie.SpecialLinear.RealRank
+import TauCeti.RepresentationTheory.SU2.LieGroup
 import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Geometry.Lie.RealRank
+import TauCeti.Geometry.Lie.SpecialLinear.Basic
+public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
+public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Real ranks of some Lie groups

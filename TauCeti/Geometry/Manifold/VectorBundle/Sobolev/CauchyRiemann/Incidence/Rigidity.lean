@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incid
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
 import TauCeti.Topology.VectorBundle.FiberNorm
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Rigidity of real Cauchy–Riemann operators with injective incidence operator

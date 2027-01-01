@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Functors
-public import TauCeti.RingTheory.Morita.Corner.Induction
+import TauCeti.RingTheory.Morita.Corner.Induction
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Induction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic induction and Frobenius reciprocity

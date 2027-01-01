@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Matched.Limit
+import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Matched.Limit
 import TauCeti.MeasureTheory.Group.Displacement
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Domain
+public import TauCeti.MeasureTheory.Group.TranslationStabilizer
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Component symmetries from shearing limits

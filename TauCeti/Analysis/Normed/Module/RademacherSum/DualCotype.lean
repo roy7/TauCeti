@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Duality
+import TauCeti.Analysis.Normed.Module.RademacherSum.Duality
 import TauCeti.Analysis.Normed.Lp.Dual.Family
+public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
 
 /-!
 # Dual cotype from primal type

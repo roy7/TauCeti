@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Lagrangian.MaslovIndex
 import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Negating the symplectic form negates the Robbin–Salamon index

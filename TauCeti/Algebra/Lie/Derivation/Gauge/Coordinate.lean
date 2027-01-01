@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Derivation.Gauge.Pullback
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Form
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Changes of coordinate for connections on the punctured disc

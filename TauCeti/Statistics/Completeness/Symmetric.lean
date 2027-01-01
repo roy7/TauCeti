@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
+import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 /-!
 # Completeness of symmetric statistics

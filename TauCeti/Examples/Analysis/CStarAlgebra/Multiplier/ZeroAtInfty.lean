@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.Analysis.CStarAlgebra.Multiplier.ZeroAtInfty.Strict
+import TauCeti.Analysis.CStarAlgebra.Multiplier.ZeroAtInfty.Strict
 public import TauCeti.Topology.Order.Interval.LocallyCompact
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.ZeroAtInfty.Basic
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology
+import Mathlib.Analysis.CStarAlgebra.Spectrum
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Multipliers of `C₀((0, 1])`

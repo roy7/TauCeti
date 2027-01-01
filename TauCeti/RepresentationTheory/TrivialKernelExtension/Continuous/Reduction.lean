@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.TrivialKernelExtension.Continuous.Universal
 public import TauCeti.RepresentationTheory.TrivialKernelExtension.Reduction
 import Mathlib.RingTheory.Nakayama
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 /-!
 # Universal continuous extensions and their finite reductions

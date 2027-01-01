@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.Rat
-public import TauCeti.RingTheory.Isocrystal.SemistableComplex
+import TauCeti.RingTheory.Isocrystal.SemistableComplex
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.Tactic.NormNum
+public import Mathlib.Algebra.Algebra.Basic
 
 /-!
 # Checks for the semistable complex

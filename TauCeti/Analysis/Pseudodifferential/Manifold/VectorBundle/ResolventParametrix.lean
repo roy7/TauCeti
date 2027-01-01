@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.SeeleyParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.SeeleyParametrix
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section.Complexification
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
 import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.LowerBound
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.DifferentialOperator
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LaplaceType
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Seeley's resolvent parametrix of an operator of Laplace type on a vector bundle

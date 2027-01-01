@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.KProjective
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
+import TauCeti.AlgebraicTopology.Singular.Twisted.EquivariantMap
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
-public import TauCeti.RepresentationTheory.Homological.CoinvariantsTensor
+import TauCeti.RepresentationTheory.Homological.CoinvariantsTensor
+public import TauCeti.AlgebraicTopology.Singular.Twisted.GroupHomology
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Relative twisted chains of the base of a quotient cover of pairs

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Restrict
+import TauCeti.Geometry.RingedSpace.PresheafedSpace.Restrict
+public import Mathlib.Geometry.RingedSpace.OpenImmersion
 
 /-!
 # Gluing morphisms out of a presheafed space with a sheaf structure presheaf

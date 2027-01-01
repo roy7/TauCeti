@@ -12,6 +12,11 @@ import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.Polynomial.Reverse.Truncation
 import TauCeti.Combinatorics.Enumerative.Composition.FirstPart
 import TauCeti.Combinatorics.Enumerative.Composition.Refinement
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.Enumerative.Composition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Kazhdan–Lusztig polynomials in the lattice-path polynomials of compositions

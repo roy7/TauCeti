@@ -12,6 +12,8 @@ import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Chart derivatives are bounded by derivatives along a frame

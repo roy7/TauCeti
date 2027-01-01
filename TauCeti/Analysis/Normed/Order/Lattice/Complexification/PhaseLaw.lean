@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpOrder
-public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Basic
+import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Basic
 public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
 import TauCeti.Probability.Distributions.Steinhaus.Projection
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Analysis.Normed.Order.Lattice.Power.Complex
+public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
+public import TauCeti.Analysis.Normed.Module.Complexification
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The constant `π / 2` between the Taylor and lattice norms is sharp

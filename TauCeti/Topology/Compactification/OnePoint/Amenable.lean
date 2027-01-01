@@ -12,6 +12,9 @@ import TauCeti.GroupTheory.Amenable.Affine
 import TauCeti.GroupTheory.Amenable.Abelian
 import TauCeti.GroupTheory.Amenable.Extension
 import TauCeti.Topology.Compactification.OnePoint.Stabilizer
+import TauCeti.GroupTheory.Amenable.Subgroup
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Amenable stabilizers on the projective line

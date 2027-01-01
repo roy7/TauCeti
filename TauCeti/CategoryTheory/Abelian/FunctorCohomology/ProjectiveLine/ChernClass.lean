@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.Grp.KummerSequence
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.ProjectiveLine.O1Class
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # The first Chern class `η` of `𝒪(1)` on the projective line

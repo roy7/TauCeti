@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Fractional.Epigraph
+import TauCeti.Analysis.Sobolev.Fractional.Epigraph
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
@@ -19,6 +19,12 @@ import TauCeti.MeasureTheory.Function.Lp.OfMeasureLE
 import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Topology.ContinuousMap.BoundedCompactlySupported
+import TauCeti.Analysis.Sobolev.Fractional.ChangeOfVariables
+public import TauCeti.Analysis.Sobolev.Fractional.Basic
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Extension of fractional Sobolev functions from bounded Lipschitz domains

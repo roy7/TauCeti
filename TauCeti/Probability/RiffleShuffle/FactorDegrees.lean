@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Irreducible.CycleType
+import TauCeti.FieldTheory.Finite.Irreducible.CycleType
 public import TauCeti.Probability.RiffleShuffle.Basic
 import TauCeti.GroupTheory.Perm.Partition
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 
 /-!
 # Riffle shuffles and factor degrees

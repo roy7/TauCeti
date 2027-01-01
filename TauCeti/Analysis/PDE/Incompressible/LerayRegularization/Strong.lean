@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Bounds
+import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Bounds
 import TauCeti.Analysis.ODE.Gronwall.Integrable
 import TauCeti.Analysis.PDE.HeatKernel.WeakHessian
 import TauCeti.Analysis.PDE.Incompressible.Convective.Planar
@@ -13,6 +13,10 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.RestrictIoo
+public import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Solution
+import TauCeti.Analysis.Sobolev.Ladyzhenskaya.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Regularized solutions with initial values in `H¹`

@@ -12,6 +12,7 @@ import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.ODE.DiracSystem.Constant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Weyl function of a constant potential

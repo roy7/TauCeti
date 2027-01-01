@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.TypeTwo.Basic
+import TauCeti.Computability.TypeTwo.Basic
+public import Mathlib.Topology.Constructions
+public import Mathlib.Algebra.GroupWithZero.Nat
 
 /-!
 # Regression examples: joins, prefix codes and the continuity criterion

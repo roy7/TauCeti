@@ -5,14 +5,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LocalEquality
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LocalEquality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 public import TauCeti.RingTheory.MvPolynomial.HomogeneousLocalization
-public import TauCeti.RingTheory.TensorProduct.Generators
-public import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
+import TauCeti.RingTheory.TensorProduct.Generators
+import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
 public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
-public import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Restrict
 public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Naturality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # The Segre closed immersion

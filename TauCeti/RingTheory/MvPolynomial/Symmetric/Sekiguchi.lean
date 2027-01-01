@@ -14,6 +14,11 @@ import TauCeti.Algebra.CharZero.NatCast
 import TauCeti.Data.Fin.Basic
 import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.AlternantQuotient
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sekiguchi's differential operators

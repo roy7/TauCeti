@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Scalar pairs acting on the space of maps

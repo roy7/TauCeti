@@ -8,6 +8,8 @@ module
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Almost.Pure.Basic
 import TauCeti.RingTheory.Almost.ValuationRing
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of almost pure maps

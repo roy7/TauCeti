@@ -7,13 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Unique
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Defs
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
 public import TauCeti.LinearAlgebra.Matrix.Idempotent.Monoid
 
 import TauCeti.Algebra.Category.ModuleCat.CartanMap.Morita
 import TauCeti.RingTheory.GrothendieckRing
 import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import TauCeti.LinearAlgebra.Matrix.Idempotent.RightRange
 
 /-!
 # The idempotent monoid and projective `K₀`

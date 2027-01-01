@@ -9,7 +9,7 @@ public import Mathlib.Topology.CompactOpen
 public import Mathlib.Topology.Connected.LocallyPathConnected
 public import Mathlib.Topology.Connected.PathConnected
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.Homotopic.Rel
 
 /-!
 # The wedge sum of a family of pointed spaces

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Extend
 public import TauCeti.AlgebraicTopology.Cellular.Covering
-public import TauCeti.RepresentationTheory.Rep.Free
+import TauCeti.RepresentationTheory.Rep.Free
 
 /-!
 # The based cellular chain complex of a regular cover over the group ring

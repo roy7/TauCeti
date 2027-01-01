@@ -7,7 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
-public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
+public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Monoidal natural transformations on a split simple family

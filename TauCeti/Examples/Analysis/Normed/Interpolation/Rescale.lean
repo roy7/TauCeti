@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.Rescale
+import TauCeti.Analysis.Normed.Interpolation.Rescale
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Checks for interpolation of a rescaled couple

@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.MotionGroup.Realization
 import TauCeti.Analysis.Fourier.Monomial
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Circle
+public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Polar
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Infinitesimal translations of the circle model

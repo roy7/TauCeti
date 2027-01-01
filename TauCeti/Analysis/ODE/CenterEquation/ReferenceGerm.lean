@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Bilinear
-public import TauCeti.Analysis.ODE.CenterEquation.LpSection
-public import TauCeti.Analysis.ODE.CenterEquation.TailWeight
-public import TauCeti.Analysis.ODE.CenterEquation.Truncation
+import TauCeti.Analysis.ODE.CenterEquation.LpSection
+import TauCeti.Analysis.ODE.CenterEquation.TailWeight
+import TauCeti.Analysis.ODE.CenterEquation.Truncation
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
@@ -19,6 +19,7 @@ import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.Calculus.Deriv.ZPow
 import TauCeti.MeasureTheory.Integral.Asymptotics
+public import TauCeti.Analysis.ODE.CenterEquation.WeightedSpace
 
 /-!
 # The polynomial reference germ of a degenerate end

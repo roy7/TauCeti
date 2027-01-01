@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Comparison
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
 public import TauCeti.AlgebraicTopology.Disk.SupBall
 
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+public import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The coordinate cube, disk and sup-ball classes

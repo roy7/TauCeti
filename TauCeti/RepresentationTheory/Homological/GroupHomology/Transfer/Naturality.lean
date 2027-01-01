@@ -5,13 +5,16 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
 public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
 import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
 import TauCeti.RepresentationTheory.Induction.DimensionShift
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # The transfer along group isomorphisms

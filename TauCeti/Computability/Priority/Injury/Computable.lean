@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Priority.Injury.Basic
-public import TauCeti.Computability.RE
+import TauCeti.Computability.RE
 import Mathlib.Computability.Reduce
+public import Mathlib.Computability.RE
 
 /-!
 # Effectivity of the injury objects

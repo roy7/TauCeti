@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.CompletedBaseChange.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete.RestrictScalars
+import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete.RestrictScalars
 import TauCeti.CategoryTheory.Equivalence.Trans
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.HabiroComplete
 
 /-!
 # Habiro-complete objects over polynomials and over Laurent polynomials

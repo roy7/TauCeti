@@ -8,7 +8,8 @@ module
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Algebra.Polynomial.IterateComp
+import TauCeti.Algebra.Polynomial.IterateComp
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 
 /-!
 # Iterates and primitive factors of the Lubin–Tate binomial

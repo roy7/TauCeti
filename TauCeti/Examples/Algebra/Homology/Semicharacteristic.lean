@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Semicharacteristic
+import TauCeti.Algebra.Homology.EulerCharacteristic.Semicharacteristic
 public import Mathlib.Data.Rat.Init
 import Mathlib.Algebra.Field.Rat
 import Mathlib.LinearAlgebra.Dimension.DivisionRing

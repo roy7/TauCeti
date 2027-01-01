@@ -13,6 +13,10 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.YOne.Holomorphic
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.One
+public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import Mathlib.RingTheory.PicardGroup
+public import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # The uniformisation of `Y₁(N)` is a biholomorphism

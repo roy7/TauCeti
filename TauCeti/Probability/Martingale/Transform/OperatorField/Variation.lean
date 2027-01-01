@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
 import TauCeti.Data.Int.Interval
 import TauCeti.MeasureTheory.Function.LpSeminorm.OperatorField.Apply
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 
 /-!
 # The variation estimate for martingale transforms

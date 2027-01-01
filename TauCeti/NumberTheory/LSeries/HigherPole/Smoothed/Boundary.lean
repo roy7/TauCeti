@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Exp.Undamping
-public import TauCeti.NumberTheory.LSeries.HigherPole.SmoothedModel
+import TauCeti.MeasureTheory.Integral.Exp.Undamping
+import TauCeti.NumberTheory.LSeries.HigherPole.SmoothedModel
+public import TauCeti.NumberTheory.LSeries.HigherPole.DelangeWeight
+public import TauCeti.NumberTheory.LSeries.HigherPole.SquaredSinc
 
 /-!
 # Removing the time damping in Delange's smoothing argument

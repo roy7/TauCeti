@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Zonal.Fischer
+import TauCeti.Analysis.SpecialFunctions.Zonal.Fischer
 public import TauCeti.Geometry.Euclidean.SphericalCode.Basic
+public import TauCeti.Analysis.SpecialFunctions.Zonal.Polynomial
 
 /-!
 # The linear programming bound for spherical codes

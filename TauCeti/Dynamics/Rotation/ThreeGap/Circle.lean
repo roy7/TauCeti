@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
-public import TauCeti.MeasureTheory.Measure.AddCircle
+import TauCeti.MeasureTheory.Measure.AddCircle
+public import TauCeti.Topology.Instances.AddCircle.GapAfter
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Data.Finset.Sort
 
 /-!
 # The three-gap theorem on the circle

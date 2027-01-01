@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Residual
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Representable
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Adding relative effective Cartier divisors

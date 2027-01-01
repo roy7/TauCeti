@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.BigPowers
-public import TauCeti.GroupTheory.FreeGroup.CSA
-public import TauCeti.GroupTheory.FreeGroup.Discrimination
-public import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.Discrimination
+import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
 public import TauCeti.GroupTheory.GroupAlgGeom.Domain
 public import TauCeti.GroupTheory.MalcevEquation
 import TauCeti.GroupTheory.FreeGroup.MaximalExponent
 import TauCeti.GroupTheory.FreeGroup.Vaught
+public import TauCeti.GroupTheory.BigPowers
+import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
+public import TauCeti.Algebra.Group.ProperPower
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # Residually free and fully residually free groups

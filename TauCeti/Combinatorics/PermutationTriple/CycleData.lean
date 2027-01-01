@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.PermutationTriple.Basic
 public import TauCeti.Data.Sym.Basic
 public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
 public import TauCeti.GroupTheory.Perm.ComputedCycleType
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cycle data of permutation triples

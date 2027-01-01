@@ -8,6 +8,8 @@ module
 public import Mathlib.LinearAlgebra.Multilinear.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Iterated integral cup products with coefficients in `ULift ℤ`

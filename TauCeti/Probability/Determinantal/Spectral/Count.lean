@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.GeneratingFunction
-public import TauCeti.Probability.Determinantal.Restrict
-public import TauCeti.Probability.Determinantal.SecondMoment
-public import TauCeti.Probability.Determinantal.Spectral.Fredholm
+import TauCeti.Probability.Determinantal.GeneratingFunction
+import TauCeti.Probability.Determinantal.Restrict
+import TauCeti.Probability.Determinantal.SecondMoment
+import TauCeti.Probability.Determinantal.Spectral.Fredholm
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import TauCeti.Probability.GeneratingFunction
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import TauCeti.Probability.Determinantal.Spectral.Form
+public import TauCeti.Probability.Determinantal.PointProcess
+public import Mathlib.Probability.Moments.Variance
 
 /-!
 # The count of a determinantal point process on a window with a spectral form

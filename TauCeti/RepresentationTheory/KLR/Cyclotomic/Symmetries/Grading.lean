@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
-public import TauCeti.RepresentationTheory.KLR.Symmetries.Grading
+import TauCeti.RepresentationTheory.KLR.Symmetries.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading of the cyclotomic anti-involution

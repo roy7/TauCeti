@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Cluster.Seed.PairExchange.Basic
 import TauCeti.Algebra.Cluster.Seed.Homogeneous
 import TauCeti.Algebra.Cluster.Seed.Replacement
 import TauCeti.Algebra.Cluster.TwoExchange
+import TauCeti.RingTheory.Subring.Basic
 
 /-!
 # The local chart intersection for interacting exchanges

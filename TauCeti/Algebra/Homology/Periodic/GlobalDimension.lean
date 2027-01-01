@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Cycles
-public import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.Cycles
+import TauCeti.Algebra.Homology.Split
 public import TauCeti.Algebra.Homology.Periodic.HomotopicallyProjective
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Periodic complexes of projectives in finite global dimension

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
-public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.SchottkyDouble.Basic
+import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import Mathlib.Topology.Order.IntermediateValue
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 /-!
 # Native Schottky sheet and boundary examples
 

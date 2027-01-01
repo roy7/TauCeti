@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ODE.Basic
-public import TauCeti.Analysis.ODE.OneStep.Consistency
+import TauCeti.Analysis.ODE.OneStep.Consistency
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Analysis.ODE.UniformTime
+import TauCeti.Analysis.ODE.OneStep.Stability
+public import TauCeti.Analysis.ODE.OneStep.Basic
+import TauCeti.Analysis.ODE.Gronwall.Discrete
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Euler polygons in a Lipschitz rectangle

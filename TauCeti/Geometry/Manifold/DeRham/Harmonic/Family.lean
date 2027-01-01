@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Green
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family.Closed
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family.Closed
 public import TauCeti.Geometry.Manifold.DifferentialForm.Vertical
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Continuity
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric.Slice
+public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Harmonic projections of smooth families of forms

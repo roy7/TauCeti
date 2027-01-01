@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Group.AddChar.Bilinear
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
 import TauCeti.LinearAlgebra.BilinearForm.OfPartial
 import TauCeti.LinearAlgebra.Dual.LinearIndependent
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariant forms on the weight lattice of a Cartan datum

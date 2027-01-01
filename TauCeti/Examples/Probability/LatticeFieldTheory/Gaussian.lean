@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LatticeFieldTheory.Gaussian
+import TauCeti.Probability.LatticeFieldTheory.Gaussian
+public import TauCeti.Probability.LatticeFieldTheory.SingleSite
+public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
 
 /-!
 # Gaussian lattice fields on one and two sites

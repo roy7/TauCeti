@@ -10,6 +10,7 @@ public import TauCeti.Probability.OrnsteinUhlenbeck.Generator
 import TauCeti.Analysis.Calculus.MeanValue.PolynomialGrowth
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Dirichlet form of the Ornstein–Uhlenbeck generator

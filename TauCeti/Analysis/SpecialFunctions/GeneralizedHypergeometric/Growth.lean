@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Shift
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Shift
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Basic
 
 /-!
 # Growth of the regularized `ₚF_p` on the complex plane

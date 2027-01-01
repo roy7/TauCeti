@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Centralizer
-public import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.ProperPower
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
+public import TauCeti.Algebra.Group.ProperPower
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+public import Mathlib.GroupTheory.Subgroup.Centralizer
 
 /-!
 # Maximal roots in free groups

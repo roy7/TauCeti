@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.BranchTuple.Hurwitz.Basic
+public import TauCeti.Algebra.Group.Conj
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fibres of Hurwitz spaces and their braid representations

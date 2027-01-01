@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
-public import TauCeti.NumberTheory.NumberField.CMType.PrescribedCounts
+import TauCeti.NumberTheory.NumberField.CMField.PadicEmbedding
+import TauCeti.NumberTheory.NumberField.CMType.PrescribedCounts
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import TauCeti.NumberTheory.NumberField.CMType.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # CM types with prescribed counts at the places over `p`

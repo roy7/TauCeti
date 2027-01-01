@@ -8,7 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.Lorentz
 import TauCeti.MeasureTheory.Measure.Restrict.Exhaustion
 public import TauCeti.Probability.Martingale.OnCover
-public import TauCeti.Probability.Process.RunningMax
+import TauCeti.Probability.Process.RunningMax
 import TauCeti.Probability.Martingale.OnCover.Stopping
 
 /-!

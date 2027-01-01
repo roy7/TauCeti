@@ -5,9 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
-public import TauCeti.Analysis.Calculus.Deriv.Matrix
-public import TauCeti.LinearAlgebra.Matrix.Trace.Riccati
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Analysis.Calculus.Deriv.Matrix
+import TauCeti.LinearAlgebra.Matrix.Trace.Riccati
 public import Mathlib.Analysis.Calculus.Deriv.Abs
 public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Tactic.FieldSimp

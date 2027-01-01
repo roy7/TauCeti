@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Shimura.ShimuraData.PointTopology
-public import TauCeti.Topology.Algebra.GroupAction.ConnectedComponents
+import TauCeti.Topology.Algebra.GroupAction.ConnectedComponents
 import TauCeti.Topology.Algebra.PointTopology.RealComponents
+public import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Topology.ConnectedComponents
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The connected components of the domain of a Shimura datum

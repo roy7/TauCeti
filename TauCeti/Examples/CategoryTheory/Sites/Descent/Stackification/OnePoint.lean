@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Spaces
-public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.MaximalCovers
+import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.MaximalCovers
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor
+public import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Stackification of a constant pseudofunctor on the one-point space

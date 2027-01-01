@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.STree.Binary
-public import TauCeti.Combinatorics.Tree.Plane.STree.FussCatalan
-public import TauCeti.Combinatorics.Tree.Plane.STree.Path
+import TauCeti.Combinatorics.Tree.Plane.STree.Binary
+import TauCeti.Combinatorics.Tree.Plane.STree.FussCatalan
+import TauCeti.Combinatorics.Tree.Plane.STree.Path
+public import TauCeti.Combinatorics.Tree.Plane.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Examples of encodings of plane `S`-trees

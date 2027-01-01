@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Basic
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Independence.ConvolutionPower
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Irwin–Hall distributions

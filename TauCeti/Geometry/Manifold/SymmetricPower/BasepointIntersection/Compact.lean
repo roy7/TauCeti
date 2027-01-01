@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Basic
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Basic
 import TauCeti.Topology.Sym.Cons
 import Mathlib.Topology.Compactness.Compact
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Compact sets of basepoint-divisor intersections

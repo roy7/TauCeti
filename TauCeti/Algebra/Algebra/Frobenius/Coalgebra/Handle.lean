@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Basic
-import Mathlib.LinearAlgebra.Contraction
+public import Mathlib.LinearAlgebra.Contraction
 
 /-!
 # Converse perfectness, dual-basis expansions, and the handle element

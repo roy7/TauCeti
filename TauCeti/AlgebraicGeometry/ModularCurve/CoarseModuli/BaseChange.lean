@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Glue
+import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Glue
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Representable
+import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Quotient
+public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Atlas
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
+public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+import TauCeti.AlgebraicGeometry.ResidueField
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Base change of coarse moduli schemes

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Tilt
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.ContinuousMap
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.ContinuousMap
 import Mathlib.Topology.ContinuousMap.LocallyConstant
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.LocallyConstant
 import TauCeti.Topology.ContinuousMap.Algebra
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.Topology.ContinuousMap.Algebra
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Continuous functions with values in an integral perfectoid ring

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.MarginMatrix
-public import TauCeti.Data.Matrix.LineSum.Decomposition
+import TauCeti.Data.Matrix.LineSum.Decomposition
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+public import TauCeti.Data.Matrix.LineSum.Component
 
 /-!
 # Counting matrices with constant line sums by their irreducible components

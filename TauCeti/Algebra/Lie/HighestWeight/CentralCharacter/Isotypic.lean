@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Basic
 public import TauCeti.Algebra.Lie.Isotypic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.CenterEigenspace
+import TauCeti.Algebra.Lie.UniversalEnveloping.CenterEigenspace
 import Mathlib.Algebra.Lie.CartanExists
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.Algebra.Lie.HighestWeight.Decomposition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The centre of `U(L)` on isotypic components

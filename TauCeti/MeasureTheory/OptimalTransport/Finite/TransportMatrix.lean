@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.Matrix.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.Probability.ProbabilityMassFunction.Finite
+import TauCeti.Probability.ProbabilityMassFunction.Finite
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
 
 /-!
 # Finite transport plans as matrices

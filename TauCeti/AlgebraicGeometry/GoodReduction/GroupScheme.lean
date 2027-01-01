@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicGeometry.Group.Affine
 public import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
 import TauCeti.AlgebraicGeometry.GoodReduction.Sections
 import TauCeti.AlgebraicGeometry.GroupScheme.SectionValues
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Good reduction of a point of a group scheme and its inverse

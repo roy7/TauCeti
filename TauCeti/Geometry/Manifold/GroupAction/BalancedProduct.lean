@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
 public import TauCeti.Topology.Covering.BalancedProduct.Basic
-public import TauCeti.Algebra.GroupAction.DiagonalOrbits
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Algebra.GroupAction.DiagonalOrbits
+import TauCeti.Topology.Algebra.ProperAction.Basic
 
 import TauCeti.Geometry.Manifold.Diffeomorph.Prod
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.Submersion.Split
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The smooth structure of a balanced product `P ×_K Z`

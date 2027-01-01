@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
-public import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Cap products with a homology class and the cup pairing over a field

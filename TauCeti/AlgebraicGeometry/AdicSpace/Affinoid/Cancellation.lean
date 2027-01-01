@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.GlobalSections
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cancelling a morphism to the adic spectrum of a field

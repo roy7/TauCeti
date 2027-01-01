@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Equivalence
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Equivalence
+import TauCeti.CategoryTheory.Action.EssentiallySmall
+public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Descending invariants of finite representations to the group-algebra Grothendieck group

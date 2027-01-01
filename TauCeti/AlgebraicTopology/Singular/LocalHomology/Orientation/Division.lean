@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Point
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Model
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Model
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
 import TauCeti.Geometry.Manifold.CoordinateBall
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 
 /-!
 # Dividing an orientation of a product by an orientation of a factor

@@ -15,6 +15,10 @@ import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.MarkovChain.HaltingState
 import TauCeti.Probability.MarkovChain.StrongStationaryTime.Duality
+import TauCeti.Probability.MarkovChain.Filtered.Randomized
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Refreshing the coordinates of a product space one at a time

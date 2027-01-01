@@ -10,6 +10,11 @@ public import TauCeti.FieldTheory.FunctionField.CoherentSheaf.Basic
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
 import TauCeti.Algebra.Module.Equiv.Units
 import TauCeti.CategoryTheory.Aut.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Filtration
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Line bundles on the curve of a function field

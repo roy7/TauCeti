@@ -8,12 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Complex.Orientation
 public import Mathlib.RingTheory.AlgebraTower
 public import TauCeti.Algebra.Star.Basic
-public import TauCeti.LinearAlgebra.Basis.Semilinear
-public import TauCeti.LinearAlgebra.Complex.Determinant
+import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.LinearAlgebra.Complex.Determinant
 public import TauCeti.LinearAlgebra.Complex.Finrank
-public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.Complex.Module
 public import TauCeti.LinearAlgebra.Complex.Realification
 public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The canonical real orientation of a complex vector space

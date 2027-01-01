@@ -12,6 +12,7 @@ import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 import TauCeti.Analysis.Contour.Cycle.Circle
 import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 
 /-!
 # The classical residue theorem for an arbitrary null-homologous cycle

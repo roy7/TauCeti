@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
+import TauCeti.MeasureTheory.Measure.Interval
 
 /-!
 # Cumulative distribution functions

@@ -15,6 +15,8 @@ import TauCeti.Analysis.LaplaceTransform.Basic
 import TauCeti.Analysis.SpecialFunctions.ExpIntegral.Series
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Transforms
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Integrals of the generalized exponential integral

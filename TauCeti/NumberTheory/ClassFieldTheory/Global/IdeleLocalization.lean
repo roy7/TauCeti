@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Coefficients
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.InvariantSum
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.FiniteAdele
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.InfiniteAdele
 import Mathlib.RingTheory.DedekindDomain.Different
@@ -18,6 +18,13 @@ import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.FieldTheory.GaloisCohomology.EmbeddingIndependence
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.DegreeTwoDescent
+import TauCeti.FieldTheory.Galois.GaloisClosure
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The localization of idele cohomology at the places of `K`

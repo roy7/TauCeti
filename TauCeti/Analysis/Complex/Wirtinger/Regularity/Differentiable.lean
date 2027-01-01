@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Regularity.Linear
+import TauCeti.Analysis.Complex.Wirtinger.Regularity.Linear
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Green.Directional
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pointwise differentiable solutions of `\bar∂` equations

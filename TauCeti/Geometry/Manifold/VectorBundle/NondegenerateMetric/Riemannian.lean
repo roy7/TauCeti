@@ -6,7 +6,8 @@ Authors: jcguu95
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Family
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Section
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Riemannian slices of a positive smooth metric family

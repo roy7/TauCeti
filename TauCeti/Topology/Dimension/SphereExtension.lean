@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.Analysis.Normed.Module.Normalize
 public import TauCeti.Topology.ContinuousMap.StableValue
 public import TauCeti.Topology.Dimension.Covering
 public import Mathlib.Analysis.Normed.Module.FiniteDimension

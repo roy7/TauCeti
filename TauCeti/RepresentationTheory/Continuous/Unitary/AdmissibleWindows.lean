@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Admissible windows for square-integrable representations

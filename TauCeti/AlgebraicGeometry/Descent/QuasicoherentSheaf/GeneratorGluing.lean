@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Sites.Big.Module
 import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.HomGluing
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing along free generators

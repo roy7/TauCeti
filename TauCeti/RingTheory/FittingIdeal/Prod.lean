@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Prod
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.LinearAlgebra.Quotient.Prod
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Multilinear.Span
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The zeroth Fitting ideal of a product

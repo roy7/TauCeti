@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FiniteKernel
+import TauCeti.Analysis.PDE.Vortex.FiniteKernel
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.FDeriv.Truncation
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
@@ -13,6 +13,11 @@ import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Exp
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Integral.Lebesgue.Truncation
+import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay of the kernel of the gauge-fixed vortex operator

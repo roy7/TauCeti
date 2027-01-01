@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.RepresentationTheory.RankTwo
+import TauCeti.RepresentationTheory.RankTwo
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 

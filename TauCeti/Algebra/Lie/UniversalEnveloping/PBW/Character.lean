@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.Character
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Subalgebra
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Decomposition
+import TauCeti.Algebra.Lie.UniversalEnveloping.Subalgebra
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Cyclic
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
@@ -17,6 +17,11 @@ import TauCeti.Algebra.Lie.Subalgebra.Character
 import TauCeti.Algebra.Module.Submodule.FilteredIntersection
 import TauCeti.Data.Finsupp.MapDomain
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.LeadingTerm
+import TauCeti.Data.Finsupp.Multiset
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.LocalRing.Basic
+public import Mathlib.Data.Finsupp.Weight
 
 /-!
 # Modules induced from a character of a Lie subalgebra

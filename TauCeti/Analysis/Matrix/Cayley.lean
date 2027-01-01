@@ -8,8 +8,8 @@ module
 public import TauCeti.Algebra.Ring.CayleyChart
 public import Mathlib.Analysis.Matrix.Spectrum
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.Analysis.Matrix.Spectrum
-public import TauCeti.Analysis.SpecialFunctions.Complex.Arctan
+import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.SpecialFunctions.Complex.Arctan
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Cayley
@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 import TauCeti.Topology.Algebra.Ring.CayleyChart
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The Cayley transform of a Hermitian matrix

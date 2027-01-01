@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cech.QuasiIso
 public import TauCeti.AlgebraicTopology.SimplicialObject.RestrictAugmentation
+public import TauCeti.AlgebraicTopology.Singular.Cech.SmallChains
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Čech augmentation over a singular subcomplex

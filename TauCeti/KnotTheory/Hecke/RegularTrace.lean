@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Polynomial
-public import TauCeti.KnotTheory.Hecke
+import TauCeti.KnotTheory.Hecke
 
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.KnotTheory.Hecke.Trace
+import TauCeti.KnotTheory.Markov.Skein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Regularized Ocneanu braid invariant

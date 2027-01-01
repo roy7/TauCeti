@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
 
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Hamiltonian dynamics on reduced spaces

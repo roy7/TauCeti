@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.DirectedUnion
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.DirectedUnion
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
 
 import TauCeti.Order.SupClosed
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Vanishing of cohomology with compact supports on unions of open sets

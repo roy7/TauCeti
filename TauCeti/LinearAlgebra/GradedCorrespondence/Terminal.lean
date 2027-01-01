@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.LinearAlgebra.GradedCorrespondence.Basic
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
 
 /-!
 # Terminal resolutions for graph correspondences

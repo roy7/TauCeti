@@ -7,7 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
 public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The projective general linear group scheme as automorphisms of a matrix algebra

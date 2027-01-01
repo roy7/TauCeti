@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Contour.Cauchy.PrincipalValue.On
-public import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
+import TauCeti.MeasureTheory.Integral.CurveIntegral.Reparam
 import Mathlib.Analysis.Calculus.Deriv.CompMul
 import Mathlib.Analysis.Calculus.Deriv.Shift
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Principal values under absolutely continuous reparametrizations

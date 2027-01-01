@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothRadius
+import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothRadius
+import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
 
 /-!
 # Shrinking tubular neighbourhoods inside the normal bundle

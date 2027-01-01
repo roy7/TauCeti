@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of bipartite maps and quadrangulations

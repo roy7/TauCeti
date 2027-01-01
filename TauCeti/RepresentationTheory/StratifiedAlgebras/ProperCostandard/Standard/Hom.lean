@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Maps from standards to proper costandards

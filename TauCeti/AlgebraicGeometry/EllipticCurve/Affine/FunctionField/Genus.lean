@@ -11,6 +11,11 @@ public import TauCeti.FieldTheory.FunctionField.Elliptic.Basic
 import Mathlib.RingTheory.Polynomial.DegreeLT
 -- Proof-only: `algebraMap_smul_eq_mul`, moving `F[X]`-scalars into the function field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The function field of an elliptic curve has genus one

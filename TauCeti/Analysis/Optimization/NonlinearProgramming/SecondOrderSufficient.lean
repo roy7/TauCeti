@@ -8,6 +8,11 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.Optimization.NonlinearProgramming.Lagrangian
 import TauCeti.Analysis.Calculus.LocalExtr.QuadraticGrowth
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quadratic growth on the feasible set of a nonlinear program

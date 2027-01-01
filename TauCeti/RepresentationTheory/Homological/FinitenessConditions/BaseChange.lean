@@ -10,6 +10,8 @@ import TauCeti.Algebra.MonoidAlgebra.ScalarExtension
 import TauCeti.Algebra.Module.FiniteFreeResolution.IsBaseChange
 import TauCeti.Algebra.Module.PseudoCoherent.IsBaseChange
 import TauCeti.RepresentationTheory.AsAlgebraHom
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Change of coefficients for the finiteness types of a group

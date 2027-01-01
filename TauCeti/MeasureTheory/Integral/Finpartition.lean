@@ -7,8 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Measure.Prod
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 import Mathlib.Order.Setoid.Partition
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Integrals split by finite measurable partitions

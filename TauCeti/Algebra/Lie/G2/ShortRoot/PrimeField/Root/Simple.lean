@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Short
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Exhaustion
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Short
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Exhaustion
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Positive
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
 
 /-!
 # The intrinsic simple roots of the short-root G₂ carrier

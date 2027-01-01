@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.EigenFromPrimes
-public import TauCeti.NumberTheory.ModularForms.Petersson.Normal
+import TauCeti.NumberTheory.ModularForms.Newforms.EigenFromPrimes
+import TauCeti.NumberTheory.ModularForms.Petersson.Normal
 import Mathlib.Analysis.InnerProductSpace.JointEigenspace
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.NumberTheory.ModularForms.SturmBound
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.AtkinLehner
 
 /-!
 # A simultaneous eigenbasis for the good Hecke operators

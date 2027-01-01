@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.InformationTheory.KullbackLeibler.Basic
-public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
-public import TauCeti.Probability.Distributions.VonMisesFisher.Basic
+import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+import TauCeti.Probability.Distributions.VonMisesFisher.Basic
 public import TauCeti.Probability.Distributions.VonMisesFisher.Moments
 import TauCeti.InformationTheory.KullbackLeibler.Tilted
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Maximum entropy of the von Mises--Fisher law

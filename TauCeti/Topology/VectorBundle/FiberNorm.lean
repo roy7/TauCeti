@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 public import Mathlib.Topology.VectorBundle.Riemannian
-public import TauCeti.Analysis.Normed.Module.Seminorm.Comparison
+import TauCeti.Analysis.Normed.Module.Seminorm.Comparison
 public import TauCeti.Topology.VectorBundle.Riemannian.Basic
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.Trivialization
 import TauCeti.Topology.Compactness.Compact
 
 /-!

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Candidate
-public import TauCeti.GroupTheory.TitsSystem.NormalSubgroup
-public import TauCeti.GroupTheory.TitsSystem.RankOne
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Candidate
+import TauCeti.GroupTheory.TitsSystem.NormalSubgroup
+import TauCeti.GroupTheory.TitsSystem.RankOne
 public import Mathlib.GroupTheory.Nilpotent
 
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Center
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Perfect
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Torus
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Basic
+public import TauCeti.GroupTheory.TitsSystem.Coxeter
 
 /-!
 # The Suzuki groups are simple

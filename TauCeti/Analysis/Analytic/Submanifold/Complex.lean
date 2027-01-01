@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Analysis.Analytic.Submanifold.Transport
 public import TauCeti.Analysis.Complex.CoordinateRealification
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 
 /-!
 # Realification of complex analytic submanifolds in coordinate spaces

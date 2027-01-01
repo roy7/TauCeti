@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.Algebra.Algebra.Unipotent
+import TauCeti.Algebra.Algebra.Unipotent
 import TauCeti.Geometry.Lie.Exponential.Units.Trotter
 import TauCeti.Algebra.Group.NormalizerQuotient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periods of exponentials modulo a normalized subgroup

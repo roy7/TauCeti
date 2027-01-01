@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm
 public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
 
 import Mathlib.RingTheory.TensorProduct.Maps

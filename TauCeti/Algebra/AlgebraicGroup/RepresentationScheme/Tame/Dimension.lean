@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.GroupAction.TwistedInertia
 import TauCeti.AlgebraicGeometry.Over
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver.Sections
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The dimension of the scheme of representations of the tame group

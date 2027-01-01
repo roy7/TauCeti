@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Volume
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Volume
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
 import TauCeti.GroupTheory.GroupAction.FixedBy
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Basic
+public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Topology.Algebra.Group.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Subgroup
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.GroupTheory.Commensurable
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fundamental domains, covolume, and cofinite Kleinian groups

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.FiniteSupport
 import TauCeti.MeasureTheory.Measure.Dirac
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 
 /-!
 # Separability of the finite-moment Wasserstein space

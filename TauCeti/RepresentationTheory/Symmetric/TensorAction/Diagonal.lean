@@ -8,9 +8,10 @@ module
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Invariants
 public import TauCeti.RepresentationTheory.SymmetricPower
 public import TauCeti.RepresentationTheory.Tensor.External
-public import TauCeti.RepresentationTheory.Tensor.Pi.Basic
+import TauCeti.RepresentationTheory.Tensor.Pi.Basic
 public import TauCeti.LinearAlgebra.PiTensorProduct.TensorProduct
 public import Mathlib.LinearAlgebra.TensorPower.Basic
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # Symmetric powers of external tensor products

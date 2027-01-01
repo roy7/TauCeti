@@ -7,6 +7,10 @@ module
 
 import TauCeti.RingTheory.DeltaRing.Division
 import TauCeti.RingTheory.Prismatic.Orientation
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Checks for division by a distinguished element

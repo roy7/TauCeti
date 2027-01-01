@@ -13,6 +13,7 @@ import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Radical
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Extensions of number fields with full local degrees at prescribed places

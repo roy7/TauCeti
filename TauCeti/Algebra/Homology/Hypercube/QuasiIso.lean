@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Hypercube.HomotopyEquiv
-public import TauCeti.Algebra.Homology.Hypercube.MappingCone
+import TauCeti.Algebra.Homology.Hypercube.MappingCone
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-isomorphisms of hypercubes of chain complexes

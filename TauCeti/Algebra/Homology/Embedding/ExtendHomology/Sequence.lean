@@ -6,7 +6,9 @@ Authors: Claude
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Basic
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
+public import Mathlib.Algebra.Homology.HomologySequence
 
 /-!
 # The homology sequence of an extended short exact sequence

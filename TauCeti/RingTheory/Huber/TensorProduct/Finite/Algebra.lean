@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.Topology.Algebra.Algebra
 import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Completed base change of finite algebras

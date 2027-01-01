@@ -9,6 +9,12 @@ public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Basis.Basic
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.PPolynomial
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The coordinates of the Kazhdan–Lusztig basis

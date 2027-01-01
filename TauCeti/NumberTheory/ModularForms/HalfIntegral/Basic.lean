@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.BoundedAtCusp
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cubic
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.SqrtTwoCubic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Modular forms of half-integral weight

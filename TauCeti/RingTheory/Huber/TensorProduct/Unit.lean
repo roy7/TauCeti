@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Finite.Algebra
+import TauCeti.RingTheory.Huber.TensorProduct.Finite.Algebra
 public import TauCeti.RingTheory.Huber.TensorProduct.Pair
 import Mathlib.RingTheory.TensorProduct.Finite
+import Mathlib.LinearAlgebra.TensorProduct.Projective
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unit of the completed tensor product

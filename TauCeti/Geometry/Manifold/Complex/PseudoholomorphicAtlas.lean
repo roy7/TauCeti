@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex atlases from pseudoholomorphic charts

@@ -7,7 +7,12 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt.Fibers
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Pi
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Pi
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Pi
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import TauCeti.Topology.Bases
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The unitary group over the completions at finitely many places along fibres

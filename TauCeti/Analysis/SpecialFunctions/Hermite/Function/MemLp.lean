@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
 public import TauCeti.RingTheory.Polynomial.Hermite.Real
-public import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
+import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Moments
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Integrability, `L²` membership, and normalization of the Hermite functions

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.AwayConductor.Basic
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Basic
+import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
 
 /-!
 # The Picard group of an order as a quotient of a ray class group

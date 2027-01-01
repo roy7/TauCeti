@@ -7,8 +7,8 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.Chart.AdicBasis
 public import TauCeti.RingTheory.Perfectoid.Chart.Frobenius
-public import TauCeti.RingTheory.Perfectoid.AMax.Contraction
-public import TauCeti.RingTheory.AdicCompletion.SaturatedExtension.Endomorphism
+import TauCeti.RingTheory.Perfectoid.AMax.Contraction
+import TauCeti.RingTheory.AdicCompletion.SaturatedExtension.Endomorphism
 public import TauCeti.Algebra.Algebra.Subalgebra.LmulCentralizer
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.AdicCompletion.Algebra
@@ -18,6 +18,10 @@ import TauCeti.RingTheory.Perfectoid.Chart.Invariance
 import TauCeti.RingTheory.Perfectoid.Chart.ShiftedTheta
 import TauCeti.RingTheory.Perfectoid.AMax.Theta
 import TauCeti.RingTheory.WittVector.Primitive.FrobeniusUnits
+import TauCeti.RingTheory.Perfectoid.AMax.Reduction
+public import TauCeti.RingTheory.Perfectoid.AMax
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extension of `S`-linear maps of `A_inf` to `B⁺_max`, and the ring `S_B` of a chart

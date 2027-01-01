@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.Basic
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Splitting
-public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Simple
-public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Frobenius
+import TauCeti.Algebra.Category.FiniteIsocrystal.Splitting
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.Simple
+import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Frobenius
 import TauCeti.RingTheory.Isocrystal.DecentBasis.LaurentSeries
 import TauCeti.RingTheory.LaurentSeries.Basic
+public import TauCeti.RingTheory.LaurentSeries.CoefficientFrobenius
+public import Mathlib.CategoryTheory.Simple
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Equal-characteristic isocrystals

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.RingTheory.Normal.Flat
+import TauCeti.RingTheory.Normal.Flat
 
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import TauCeti.RingTheory.AdicCompletion.Algebra
@@ -18,6 +18,9 @@ import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.Ideal.Quotient.QuotientMap
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # Normality of base changes with smooth generic fibre

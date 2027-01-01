@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Orientation
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Residual.SameSide
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Residual.TerminalMixed
-public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Sum
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Orientation
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Residual.SameSide
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Residual.TerminalMixed
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Sum
 import TauCeti.Algebra.CharP.Two
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.PentagonTerminal.Mixed
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.LeftRight.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Sum
+public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Mixed.RightLeft.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.TurnCut
+public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Assembly of terminal pentagon--rectangle overlap terms

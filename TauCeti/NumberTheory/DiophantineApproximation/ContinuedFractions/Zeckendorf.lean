@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Ostrowski.Basic
 public import Mathlib.Data.Nat.Fib.Zeckendorf
 public import Mathlib.Data.Finset.Sort
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Tactic.ENatToNat
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Golden-ratio Ostrowski digits and Zeckendorf representations

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Topology.ContinuousMap.Ascoli
 
 import Mathlib.Topology.MetricSpace.UniformConvergence
+public import Mathlib.Topology.CompactOpen
+public import Mathlib.Topology.EMetricSpace.Lipschitz
 
 /-!
 # Lipschitz maps with values in a compact set

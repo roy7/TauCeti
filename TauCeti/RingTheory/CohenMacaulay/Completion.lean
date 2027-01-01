@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Ideal.GoingDown
 public import TauCeti.RingTheory.CohenMacaulay.Big
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.KrullDimension.Fiber
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Balanced big Cohen–Macaulay modules over flat local extensions and completions

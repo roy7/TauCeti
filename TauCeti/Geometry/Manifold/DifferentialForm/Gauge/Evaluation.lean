@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Stabilizer
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Stabilizer
 import TauCeti.Geometry.Manifold.DifferentialForm.LinearUniqueness
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Action
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Parallel sections and based gauge transformations are determined by one value

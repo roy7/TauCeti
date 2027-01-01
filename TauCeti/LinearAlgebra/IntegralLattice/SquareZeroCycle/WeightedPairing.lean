@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.SquareZeroCycle.Quotient
-public import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Saturation
 import TauCeti.LinearAlgebra.LinearMap.Cardinality
 import TauCeti.LinearAlgebra.LinearMap.Ker
@@ -14,6 +14,9 @@ import Mathlib.Algebra.Exact.Basic
 import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.Data.ZMod.Cyclic
 import TauCeti.Data.ZMod.Torsor
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The weighted pairing and discriminant quotient of a square-zero cycle

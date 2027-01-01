@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.DoubleCoset
 
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.DoubleCoset.Basic
-import TauCeti.GroupTheory.GroupAction.Quotient.Hom
+public import TauCeti.GroupTheory.GroupAction.Quotient.Hom
 
 /-!
 # Maps between double-coset quotients

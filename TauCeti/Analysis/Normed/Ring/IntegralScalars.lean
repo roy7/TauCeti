@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Valued.NormedValued
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.Analysis.Normed.Ring.CoordinateIntegral
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # The integral scalars of a place of a field

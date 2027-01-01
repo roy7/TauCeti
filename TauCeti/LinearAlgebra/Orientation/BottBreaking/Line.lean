@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Orientation.BottBreaking.Basic
 public import TauCeti.LinearAlgebra.Orientation.FiberProduct.Line
 import TauCeti.Algebra.Ring.Parity
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Coefficient transports at broken Morse–Bott trajectories

@@ -13,6 +13,7 @@ import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Topology
 import TauCeti.Algebra.AlgebraicGroup.IntegralModel.GenericFiber
 import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Topology
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.NeatLevel.OnePrime
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Principal levels of the finite adelic points of a group with an integral model

@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.NovikovModule.KernelMap
 public import TauCeti.RingTheory.NovikovSeries.Topology
 public import Mathlib.LinearAlgebra.Matrix.ToLin
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Novikov-linear maps given by matrices of Novikov series

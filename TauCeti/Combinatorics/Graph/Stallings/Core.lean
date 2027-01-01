@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Core
-public import TauCeti.Combinatorics.Graph.Stallings.Morphism
+import TauCeti.Combinatorics.Graph.Stallings.Morphism
+public import TauCeti.Combinatorics.Graph.Stallings.Folded
 
 /-!
 # Based cores preserve accepted subgroups

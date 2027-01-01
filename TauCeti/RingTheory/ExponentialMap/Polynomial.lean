@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.ExponentialMap.Invariants
-public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import TauCeti.Algebra.Polynomial.AdditivePolynomial
 import TauCeti.Algebra.Polynomial.AlgebraMap
 
 /-!

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.TensorProduct.Basic
-public import TauCeti.Geometry.Hodge.Tate.Basic
+import TauCeti.Geometry.Hodge.Tate.Basic
 public import TauCeti.Geometry.Hodge.Tate.Twist
 
 /-!

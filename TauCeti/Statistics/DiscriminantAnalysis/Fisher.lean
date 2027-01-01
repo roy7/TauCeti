@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Scatter
-public import TauCeti.LinearAlgebra.Matrix.PosDef.CauchySchwarz
+import TauCeti.LinearAlgebra.Matrix.PosDef.CauchySchwarz
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Analysis.InnerProductSpace.OrthonormalSplitting

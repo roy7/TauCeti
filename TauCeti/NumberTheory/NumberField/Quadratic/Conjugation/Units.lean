@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
-public import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
 import Mathlib.GroupTheory.CosetCover
 import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Norm
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.NumberField.TotallyPositive
 
 /-!
 # Units and quadratic conjugation

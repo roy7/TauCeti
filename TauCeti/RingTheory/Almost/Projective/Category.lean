@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.CategoryTheory.Preadditive.Projective.Internal
 public import TauCeti.RingTheory.Almost.Closed
 public import TauCeti.RingTheory.Almost.Projective.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Internal projectivity of almost modules

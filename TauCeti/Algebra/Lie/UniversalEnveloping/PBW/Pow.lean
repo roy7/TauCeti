@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basic
 -- `L`, and the bialgebra structure of `U(L)`, used only in the proofs.
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Embedding
+import TauCeti.Algebra.WordFiltration.Domain
+import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
 
 /-!
 # Powers of a generator in the PBW filtration

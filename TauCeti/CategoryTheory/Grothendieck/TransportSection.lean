@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.CategoryTheory.Grothendieck.Basic
+import TauCeti.CategoryTheory.Grothendieck.Basic
 public import TauCeti.CategoryTheory.Grothendieck.Section
 public import Mathlib.Algebra.Category.Grp.Limits
 public import Mathlib.CategoryTheory.Endomorphism

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Category.FGModuleCat.Projective
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # Grothendieck groups of finite-dimensional vector spaces

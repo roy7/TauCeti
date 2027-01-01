@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
 
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.NumberTheory.GeometryOfNumbers.Covolume.Completion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Auxiliary vectors of a twisted lattice

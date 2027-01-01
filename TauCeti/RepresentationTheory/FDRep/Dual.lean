@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Rep.Dual
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Rep.Dual
 
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.CategoryTheory.Abelian.ShortExact
 import TauCeti.LinearAlgebra.Exact
+public import Mathlib.RepresentationTheory.FDRep
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Duals of finite-dimensional representations

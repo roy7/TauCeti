@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.ExitTime.Level
+import TauCeti.Dynamics.Flow.ExitTime.Level
+public import TauCeti.Dynamics.Flow.ExitTime
 
 /-!
 # Checks: the flow of `-∂ₜ` stopped at its exit from `[0, 1]`

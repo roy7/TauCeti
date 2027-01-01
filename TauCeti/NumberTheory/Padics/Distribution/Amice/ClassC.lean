@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Transform
-public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Derivative
+import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Derivative
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Polynomial
 public import TauCeti.NumberTheory.Padics.MahlerBasis.ClassC.Derivative
+import TauCeti.NumberTheory.Padics.Distribution.Amice.Mahler
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Locally analytic functions are of class `C^r`

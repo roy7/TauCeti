@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Center
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Center
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
 import TauCeti.Algebra.Group.AddChar.Equiv
 import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.LinearAlgebra.RootSystem.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Centre of a Chevalley group

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.AbelianImages
 public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Abelian
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.FlatPullback
-public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Gluing
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.FlatPullback
+import TauCeti.AlgebraicGeometry.AdicThickeningSystem.CoherentFormalModule.Gluing
 
 /-!
 # Kernels of coherent formal modules glue, and the abelian category on a noetherian completion

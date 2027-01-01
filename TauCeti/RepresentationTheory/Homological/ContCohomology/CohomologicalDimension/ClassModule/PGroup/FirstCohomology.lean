@@ -12,6 +12,8 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDime
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Cyclic.FirstCohomology
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Inflation
 import TauCeti.Topology.Algebra.Group.Quotient.PGroup
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vanishing of `H¹` of the pro-p class module for p-group quotients

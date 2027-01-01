@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.Enumeration.Serialization
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 public import TauCeti.Data.Nat.Bit.Indices.Basic
 import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # Removing pauses from serialized enumerations

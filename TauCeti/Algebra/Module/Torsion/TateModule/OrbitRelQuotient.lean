@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.TateModule.Snake
+import TauCeti.Algebra.Module.Torsion.TateModule.Snake
+public import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
+public import TauCeti.Algebra.Module.Torsion.TateModule
+import TauCeti.Algebra.Module.Torsion.Snake
+public import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
 
 /-!
 # The Tate module of a torus

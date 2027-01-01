@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Hom
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Order.Interval.Set.OrderIso
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # Restriction and transport of incidence functions

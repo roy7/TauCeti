@@ -15,6 +15,13 @@ import TauCeti.Algebra.Module.Injective.DivisionRing
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
 import TauCeti.RingTheory.Idempotents.Matrix
 import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Algebra.Module.Submodule.Essential
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Nakayama module of the first column of the upper triangular algebra

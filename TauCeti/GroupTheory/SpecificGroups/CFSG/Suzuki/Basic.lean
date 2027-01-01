@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.SpecialIsogeny
 public import TauCeti.GroupTheory.FixedPointCandidate
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.HalfFrobenius
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
+import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Suzuki.Index
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Two.Basic
 

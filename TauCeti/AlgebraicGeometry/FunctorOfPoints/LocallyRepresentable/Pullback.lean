@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.LocallyRepresentable.Subfunctor
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.LocallyRepresentable.Subfunctor
 import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.LocallyRepresentable.Basic
 
 /-!
 # Fibre products of FOP schemes

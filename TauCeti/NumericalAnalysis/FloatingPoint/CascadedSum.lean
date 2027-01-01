@@ -10,6 +10,8 @@ public import TauCeti.NumericalAnalysis.FloatingPoint.TwoSum
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import TauCeti.Data.List.TakeDrop
 import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.StandardModel
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.RelativeError
+import TauCeti.NumericalAnalysis.FloatingPoint.Rounding.SumError
 
 /-!
 # Cascaded summation

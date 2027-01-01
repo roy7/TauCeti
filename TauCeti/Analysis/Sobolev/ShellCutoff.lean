@@ -13,6 +13,7 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.Embedding
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+import TauCeti.Data.ENNReal.Holder
 
 /-!
 # The cutoff error at the critical Sobolev exponent

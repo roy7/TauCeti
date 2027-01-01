@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.Algebra.Module.ProjectiveCover.Simple
+import TauCeti.Algebra.Module.ProjectiveCover.Simple
 
 import TauCeti.RingTheory.Jacobson.TNilpotent
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.Algebra.Module.LinearMap.EndQuotient
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tops of indecomposable projective modules

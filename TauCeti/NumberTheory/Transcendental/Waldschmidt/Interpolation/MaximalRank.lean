@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.ShiftedPolynomial
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.ZeroEstimate
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.ShiftedPolynomial
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.ZeroEstimate
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Residual
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Matrix
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The interpolation matrix of the rank argument has maximal rank

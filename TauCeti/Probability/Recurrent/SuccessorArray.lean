@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.LastExit
 public import TauCeti.Probability.Recurrent.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Recurrence and successor arrays

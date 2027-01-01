@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.SpectralObject.Tower.Continuity
 public import TauCeti.Examples.Algebra.Homology.SpectralObject.Tower.NonExhaustive
 public import Mathlib.CategoryTheory.Limits.Constructions.EventuallyConstant
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
+import TauCeti.Algebra.Homology.SpectralObject.Basic
 
 /-!
 # Continuity at `⊤` with a colimit map that is onto but not injective

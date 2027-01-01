@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Mutation
+import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Mutation
 
 import TauCeti.Algebra.BigOperators.Fin.CyclicArc
 import TauCeti.Algebra.BigOperators.Perm
@@ -16,6 +16,7 @@ import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.QuasiCartan.Basic
 
 /-!
 # Preservation of chordless-cycle orientation under mutation

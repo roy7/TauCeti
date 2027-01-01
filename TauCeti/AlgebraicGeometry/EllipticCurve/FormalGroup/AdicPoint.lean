@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.PairEval
 -- Public: `AddGroup.ofLeftAxioms` is an `abbrev`, so the group instance's exposed body names it
 -- and a private import would not make it available.
 public import Mathlib.Algebra.Group.MinimalAxioms
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Points of a Weierstrass formal group in an adic ideal

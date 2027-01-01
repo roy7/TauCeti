@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.AuxiliaryIdeles
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.AuxiliaryPlaces
-public import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.AuxiliaryIdeles
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.AuxiliaryPlaces
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Surjective
-public import TauCeti.NumberTheory.NumberField.Kummer.LocalDegree
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Surjective
+import TauCeti.NumberTheory.NumberField.Kummer.LocalDegree
 import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Tower
-import TauCeti.NumberTheory.NumberField.Kummer.Unramified
+public import TauCeti.NumberTheory.NumberField.Kummer.Unramified
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Ideles
+public import TauCeti.NumberTheory.NumberField.Units.LocalPowerClass
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Kummer idele subgroups contained in norm groups

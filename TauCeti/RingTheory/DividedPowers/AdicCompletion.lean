@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.SubDPIdeal
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.DividedPowers.SubDPIdeal
+import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.RingTheory.DividedPowers.SubDPIdeal
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Divided powers on an adic completion

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.OreLocalization.OreSet
-public import TauCeti.Algebra.OreExtension.Division
-public import TauCeti.GroupTheory.OreLocalization.OreSet
+import TauCeti.Algebra.OreExtension.Division
+import TauCeti.GroupTheory.OreLocalization.OreSet
+public import TauCeti.Algebra.OreExtension.Basic
 
 /-!
 # Left Ore sets in Ore extensions

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.ArtinCoefficient
-public import TauCeti.GroupTheory.Perm.FinThree.Subgroup
+import TauCeti.GroupTheory.Perm.FinThree.Subgroup
 import Mathlib.Data.Finite.Perm
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
 
 /-!
 # Artin coefficients of the symmetric group on three points

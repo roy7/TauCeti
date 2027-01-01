@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.Curve.Endpoint.Prod
 import TauCeti.Geometry.Manifold.Lorentzian.Curve.Lipschitz.Graph
 import TauCeti.Geometry.Manifold.Lorentzian.Curve.Lipschitz.Minkowski
 import TauCeti.Geometry.Manifold.Lorentzian.Curve.Minkowski
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Inextendible causal curves in Minkowski space

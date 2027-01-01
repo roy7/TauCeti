@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
+import TauCeti.Analysis.PDE.Vortex.Kernel.Dimension
 public import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Meromorphic.PrincipalPart
@@ -18,6 +18,10 @@ import TauCeti.RingTheory.Polynomial.PartialFractions
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.Algebra.Polynomial
+public import TauCeti.Analysis.PDE.Vortex.TranslationKernel
+import Mathlib.Topology.Algebra.Module.Cardinality
+import TauCeti.Algebra.Polynomial.BigOperators
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel of the vortex operator as the tangent space of the divisor space

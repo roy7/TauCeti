@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Spectrum
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.RootRepresentation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The spectrum of a line graph

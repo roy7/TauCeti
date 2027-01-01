@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
-public import TauCeti.Algebra.Lie.Killing.Quotient
+import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
+import TauCeti.Algebra.Lie.Killing.Quotient
 import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Quotient
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Levi complements of abelian ideals

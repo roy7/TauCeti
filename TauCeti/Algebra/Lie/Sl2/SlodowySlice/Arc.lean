@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Regular
+import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Regular
 public import TauCeti.RingTheory.JetAlgebra.Slice
 import TauCeti.Algebra.Lie.Killing.Basic
+import TauCeti.RingTheory.JetAlgebra.MvPolynomial
+import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Basic
+public import TauCeti.Algebra.Lie.AdjointAction.Regular
+public import Mathlib.Algebra.Lie.Sl2
+public import Mathlib.Algebra.Lie.Killing
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Invariants on arcs and the Kostant slice

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Tensor.Generator
-public import TauCeti.CategoryTheory.Monoidal.SubquotientHull
-public import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
+import TauCeti.CategoryTheory.Monoidal.SubquotientHull
+import TauCeti.CategoryTheory.Semisimple.SplitSimpleFamily
 import TauCeti.CategoryTheory.Monoidal.Rigid.Exact
 import TauCeti.CategoryTheory.Semisimple.Object
 import TauCeti.CategoryTheory.Simple.Biproduct
+public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
+public import TauCeti.CategoryTheory.Semisimple.Basic
+public import TauCeti.CategoryTheory.Monoidal.SumOfUnits
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # Families of simple objects closed under Cartan products

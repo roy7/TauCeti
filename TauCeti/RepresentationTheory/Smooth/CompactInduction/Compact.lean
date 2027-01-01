@@ -20,6 +20,10 @@ import TauCeti.RepresentationTheory.Smooth.Invariants.Inflation
 import TauCeti.RepresentationTheory.Smooth.Res.Exact
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.Quotient.Compact
+import TauCeti.RepresentationTheory.Smooth.Colimits
+import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
+import Mathlib.Algebra.Category.ModuleCat.AB
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Compactness of the compact induction of the trivial representation

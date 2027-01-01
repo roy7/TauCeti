@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.PermutationOrbit
-public import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Wielandt
-public import TauCeti.Analysis.InnerProductSpace.KyFan
+import TauCeti.Analysis.Convex.PermutationOrbit
+import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.Wielandt
+import TauCeti.Analysis.InnerProductSpace.KyFan
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Algebra.BigOperators.Finset.PartialSum
 
 /-!
 # Lidskii's theorem

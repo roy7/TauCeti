@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Weight
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Conductor
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.InfinityType
+public import TauCeti.NumberTheory.NumberField.CMType.IdeleWeight
 
 /-!
 # The base change of a character with a weight at the infinite ideles

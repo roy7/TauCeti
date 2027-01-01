@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MaximalAbelian
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Geometry.Lie.Subgroup.Conjugation
 import TauCeti.Geometry.Lie.Subgroup.Torus.Centralizer.Units
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.OfReal
 import TauCeti.Topology.Algebra.Group.Units.Conjugation
 import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # The centralizer in `K⁰` of a regular element

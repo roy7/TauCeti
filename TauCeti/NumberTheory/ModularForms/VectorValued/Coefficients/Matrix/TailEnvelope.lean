@@ -5,7 +5,8 @@ Authors: Jin-Cheng Guu
 -/
 module
 public import TauCeti.NumberTheory.ModularForms.VectorValued.Coefficients.Matrix.Transport
-public import TauCeti.LinearAlgebra.Matrix.MulVec.Bounds
+import TauCeti.LinearAlgebra.Matrix.MulVec.Bounds
+import Mathlib.Analysis.Complex.Trigonometric
 /-!
 # Sign certificates after finite matrix action
 

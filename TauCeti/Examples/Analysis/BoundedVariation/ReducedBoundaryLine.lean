@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.ReducedBoundary
+import TauCeti.Analysis.BoundedVariation.OneDimensional.ReducedBoundary
 import TauCeti.Analysis.BoundedVariation.ReducedBoundary.LowDimension
+import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
+import TauCeti.MeasureTheory.Covering.EssentialBoundary.Real
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
 
 /-!
 # The reduced boundary of two intervals

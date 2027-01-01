@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Component
+import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Component
+public import TauCeti.Algebra.Cluster.RootSystem.Bipartite.Orbit
+import TauCeti.LinearAlgebra.RootSystem.Component.Coefficients
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 
 /-!
 # The compatibility degree on almost-positive roots

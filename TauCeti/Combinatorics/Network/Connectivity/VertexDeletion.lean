@@ -8,6 +8,10 @@ module
 public import Mathlib.Data.Set.Card
 public import TauCeti.Combinatorics.Network.Connectivity.Basic
 public import TauCeti.Combinatorics.Network.InducedWalk
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.ENat.Lattice
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Directed vertex connectivity after deleting vertices

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Pointwise.Stabilizer
 public import Mathlib.Algebra.Ring.GeomSum
-public import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.FrobeniusElement
 import TauCeti.RingTheory.Valuation.ResidueCharacteristic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Decomposition groups, inertia groups and Frobenius elements at a place of a fixed closure

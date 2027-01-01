@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
-public import TauCeti.LinearAlgebra.Charpoly.Nilpotent
-public import TauCeti.NumberTheory.NewtonPolygon.InitialSegment
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
+import TauCeti.LinearAlgebra.Charpoly.Nilpotent
+import TauCeti.NumberTheory.NewtonPolygon.InitialSegment
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite factors and initial segments of the Fredholm polygon

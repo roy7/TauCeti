@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.Involution
-public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
+import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 public import TauCeti.RingTheory.Norm.Units
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.Algebra.GroupWithZero.Units.CardPowEq

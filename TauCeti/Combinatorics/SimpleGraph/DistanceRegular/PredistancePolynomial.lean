@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OrthogonalPolynomials.Basic
-public import TauCeti.Analysis.OrthogonalPolynomials.KernelPolynomial
+import TauCeti.Analysis.OrthogonalPolynomials.Basic
+import TauCeti.Analysis.OrthogonalPolynomials.KernelPolynomial
 public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Regular
 public import TauCeti.Combinatorics.SimpleGraph.Spectrum.SpectralMeasure
 import TauCeti.Analysis.OrthogonalPolynomials.Zeros
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.DistinctEigenvalues
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
+public import TauCeti.Analysis.OrthogonalPolynomials.ChristoffelDarboux
+public import Mathlib.Combinatorics.SimpleGraph.Metric
 
 /-!
 # The predistance polynomials of a graph

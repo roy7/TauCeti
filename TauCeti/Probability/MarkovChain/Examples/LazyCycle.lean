@@ -8,9 +8,9 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.LinearAlgebra.Matrix.Circulant
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.Kernel.Posterior
-public import TauCeti.Probability.MarkovChain.Coupling.Coalescing
-public import TauCeti.Probability.MarkovChain.Coupling.Mixing
+import TauCeti.Probability.Kernel.Posterior
+import TauCeti.Probability.MarkovChain.Coupling.Coalescing
+import TauCeti.Probability.MarkovChain.Coupling.Mixing
 public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.Algebra.BigOperators.Field
@@ -20,6 +20,10 @@ import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Kernel.Reversibility
 import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+public import TauCeti.Probability.MarkovChain.Coupling.Basic
+public import Mathlib.Probability.Kernel.Posterior
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The lazy walk on the cycle

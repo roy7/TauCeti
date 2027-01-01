@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Comma.Over.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.NormedField
-public import TauCeti.RingTheory.Huber.Pair.PowerBounded
+import TauCeti.RingTheory.Huber.Pair.PowerBounded
 public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 import TauCeti.Algebra.Algebra.Hom
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Pointed morphisms between adic spectra of field extensions

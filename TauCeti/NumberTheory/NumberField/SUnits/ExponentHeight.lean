@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Basic
-public import TauCeti.NumberTheory.NumberField.SUnits.Lattice
+import TauCeti.NumberTheory.NumberField.SUnits.Lattice
 import TauCeti.Analysis.AbsoluteValue.FiniteOrder
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+import TauCeti.NumberTheory.NumberField.SUnits.Height
+import TauCeti.NumberTheory.Height.SInteger
+public import Mathlib.NumberTheory.Height.NumberField
+public import TauCeti.NumberTheory.NumberField.SUnits.LogEmbedding
 
 /-!
 # Exponents in a finitely generated group of S-units are bounded by heights

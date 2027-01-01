@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Section.Degree
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Section.Degree
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+public import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of `𝒪(k)` on the Riemann sphere

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.AlgebraHom
+import TauCeti.Geometry.Lie.AlgebraHom
 public import TauCeti.Algebra.Lie.Subalgebra.RestrictScalars
 public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Complex.Basic
 public import TauCeti.RepresentationTheory.Spin.Representation

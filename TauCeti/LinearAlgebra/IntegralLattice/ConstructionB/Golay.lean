@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Golay.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Minimum
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionB.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Construction B lattice of the extended binary Golay code

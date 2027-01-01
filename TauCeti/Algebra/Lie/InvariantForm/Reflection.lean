@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RankOne
-public import TauCeti.Algebra.Lie.InvariantForm.Exponential
+import TauCeti.Algebra.Lie.InvariantForm.RankOne
+import TauCeti.Algebra.Lie.InvariantForm.Exponential
+public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Topology.Instances.Matrix
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Root reflections of a compact Lie algebra

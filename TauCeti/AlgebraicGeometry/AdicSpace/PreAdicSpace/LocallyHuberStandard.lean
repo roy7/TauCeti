@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Analytic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Analytic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyNoetherian
-public import TauCeti.RingTheory.Huber.NoetherianType.HuberStandard
+import TauCeti.RingTheory.Huber.NoetherianType.HuberStandard
 
 import TauCeti.RingTheory.Huber.LocalizationTopology.Noetherian
 import TauCeti.RingTheory.Huber.NoetherianType.Tate
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Adic spaces locally of Huber's standing class

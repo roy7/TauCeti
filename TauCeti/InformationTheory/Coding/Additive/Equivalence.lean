@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Group.Subgroup.Map
 public import TauCeti.InformationTheory.Coding.Reindex
-public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Permutation equivalence of additive codes

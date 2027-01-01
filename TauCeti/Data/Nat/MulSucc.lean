@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # A growth inequality in the natural numbers

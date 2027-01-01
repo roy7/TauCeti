@@ -19,6 +19,7 @@ import TauCeti.Dynamics.Ergodic.MeasureEntropy.InducedMap
 import TauCeti.MeasureTheory.Group.Prod
 import TauCeti.MeasureTheory.Measure.AddCircle
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import TauCeti.Dynamics.Ergodic.InducedMap.Kac
 
 /-!
 # Abramov's formula for suspension flows

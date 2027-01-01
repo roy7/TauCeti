@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
 
 /-!
 # Complex conjugation in quadratic fields

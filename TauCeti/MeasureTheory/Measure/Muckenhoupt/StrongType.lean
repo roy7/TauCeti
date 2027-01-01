@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Integral.Marcinkiewicz.InfiniteEndpoint
 import TauCeti.MeasureTheory.Measure.Muckenhoupt.Necessity
 import TauCeti.MeasureTheory.Measure.Muckenhoupt.Openness
 import TauCeti.MeasureTheory.Measure.Muckenhoupt.WeakType
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Strong-type maximal inequalities for Muckenhoupt weights

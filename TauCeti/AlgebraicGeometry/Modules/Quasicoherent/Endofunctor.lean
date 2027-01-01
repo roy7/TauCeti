@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # Functors of modules that preserve quasi-coherence

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDigonHomotopy
-public import TauCeti.Geometry.Manifold.Morse.Stable.ParametricFrame
+import TauCeti.Geometry.Manifold.Morse.Stable.ParametricFrame
 public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Manifold
-public import TauCeti.LinearAlgebra.Orientation.ParameterKernel
+import TauCeti.LinearAlgebra.Orientation.ParameterKernel
+public import TauCeti.LinearAlgebra.Orientation.ShortExact
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Orientations of the parametrized intersections of a family of pairs

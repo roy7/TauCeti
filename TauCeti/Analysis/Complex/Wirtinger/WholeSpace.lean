@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.PowerSeries.Polydisc
 import TauCeti.Analysis.Complex.UniformLimit
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Analysis.Complex.Wirtinger.Polydisc
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 
 /-!
 # The `bar∂`-Poincaré lemma on `ℂⁿ` and holomorphic gauges

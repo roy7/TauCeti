@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Fpqc.Cover
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
-public import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Fpqc.Cover
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
+import TauCeti.CategoryTheory.MorphismProperty.Limits
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 public import Mathlib.RingTheory.TensorProduct.Maps
 import TauCeti.AlgebraicGeometry.Descent.Etale.Basic
@@ -18,6 +18,11 @@ import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
 import TauCeti.CategoryTheory.MorphismProperty.Representable.Diagonal
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 
 /-!
 # Separated morphisms of algebraic spaces

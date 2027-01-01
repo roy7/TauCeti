@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LocalRing.Herbrand.Basic
-public import TauCeti.RingTheory.LocalRing.RamificationGroup.ResidueDegree
+import TauCeti.RingTheory.LocalRing.RamificationGroup.ResidueDegree
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.GroupTheory.Index.Basic
+public import TauCeti.RingTheory.LocalRing.FixedPoints.Basic
+public import TauCeti.RingTheory.LocalRing.RingHom.Subalgebra
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # The integral formula for the transition function of a subgroup

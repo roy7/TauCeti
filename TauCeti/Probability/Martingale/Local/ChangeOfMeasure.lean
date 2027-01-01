@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Function.ConditionalExpectation.WithDensity
 import TauCeti.Probability.Martingale.DensityProcess.Stopping
 import TauCeti.Probability.Process.LocalProperty.ChangeOfMeasure
 import TauCeti.Probability.Process.Progressive
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Local martingales under a change of measure

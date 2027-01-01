@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Principal.AtiyahBundle.Coord
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Maps.LocalSections
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Atiyah bundle of a principal bundle

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PrincipalIdealDomain.Cyclic
-public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.PrincipalIdeal
+import TauCeti.RingTheory.PrincipalIdealDomain.Cyclic
+import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.PrincipalIdeal
 public import TauCeti.NumberTheory.NewtonPolygon.SkewLaurent.Basic
 import TauCeti.LinearAlgebra.Quotient.SpanSingleton
+import TauCeti.Algebra.SkewMonoidAlgebra.NoZeroDivisors
 
 /-!
 # Newton polygon invariants for cyclic skew Laurent presentations

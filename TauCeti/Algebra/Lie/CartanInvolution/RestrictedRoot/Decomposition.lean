@@ -12,6 +12,7 @@ public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.Basic.Real.Basic
 import TauCeti.Algebra.Lie.AdjointAction.Basic
 import TauCeti.Algebra.Lie.CartanInvolution.Spectral
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 /-!
 # The restricted root space decomposition

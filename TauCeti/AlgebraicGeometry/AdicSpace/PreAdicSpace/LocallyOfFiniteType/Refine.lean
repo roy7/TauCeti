@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyOfFiniteType.Basic
-public import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
+import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Refining finite-type charts by opens of the source

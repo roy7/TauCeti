@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.RingTheory.Ideal.Cotangent
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
-public import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
+import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
 import TauCeti.Algebra.Algebra.Tower
 
 /-!

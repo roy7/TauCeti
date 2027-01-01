@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.CauchyIntegral
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
-public import TauCeti.Geometry.Symplectic.JHolomorphic.AdaptedChart
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
+import TauCeti.Geometry.Symplectic.JHolomorphic.AdaptedChart
 import Mathlib.Topology.DerivedSet
 import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Accumulating coincidences of pseudoholomorphic discs

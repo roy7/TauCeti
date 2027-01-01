@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
-public import TauCeti.Topology.CWComplex.Abstract.AttachCells
+import TauCeti.Topology.CWComplex.Abstract.AttachCells
 public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
-public import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
-public import TauCeti.Topology.CWComplex.Abstract.Hausdorff
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.CWComplex.Abstract.Hausdorff
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
 import TauCeti.Topology.CWComplex.Abstract.OpenCell
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Attaching cells: homotopy groups below their dimension, and killing `π_n`

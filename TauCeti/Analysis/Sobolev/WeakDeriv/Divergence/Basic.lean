@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
 import Mathlib.Analysis.Distribution.Distribution
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
@@ -13,6 +13,8 @@ import Mathlib.MeasureTheory.Measure.OpenPos
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Distribution.TestFunction.Gradient
 import TauCeti.Analysis.Distribution.TestFunction.Inner
+public import TauCeti.Analysis.Distribution.TestFunction.Divergence
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # Weak divergence and solenoidal fields

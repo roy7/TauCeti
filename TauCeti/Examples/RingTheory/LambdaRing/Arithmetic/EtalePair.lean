@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.StandardEtale
-public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.BaseChange
+import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.BaseChange
 public import TauCeti.RingTheory.LambdaRing.Arithmetic.EtalePair.Completion
-public import TauCeti.RingTheory.LambdaRing.Arithmetic.MvPolynomial
+import TauCeti.RingTheory.LambdaRing.Arithmetic.MvPolynomial
 
 import TauCeti.RingTheory.DeltaRing.Completion
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for étale algebras over `Λ`-rings

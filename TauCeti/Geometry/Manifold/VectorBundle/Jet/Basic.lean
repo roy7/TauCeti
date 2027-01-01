@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Jet.Symmetric
+import TauCeti.Analysis.Calculus.Jet.Symmetric
 public import TauCeti.Geometry.Manifold.FiberBundle.Jet
-public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The bundle of `r`-jets of a vector bundle

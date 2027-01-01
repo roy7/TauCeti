@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Algebra.Lie.SemiDirect.Basic
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.SemiDirect.Basic
+public import Mathlib.Algebra.Lie.SemiDirect
 
 /-!
 # Adjoint nilpotence in a split ideal extension

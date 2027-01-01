@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Faithful
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Faithful
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Reduced
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Smooth.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.Character
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Geometric unipotence under base change

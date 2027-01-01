@@ -5,13 +5,17 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Soliton.Surface.Basic
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import TauCeti.Geometry.RicciFlow.Soliton.Surface.Basic
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic.Bounds
 import TauCeti.Geometry.Manifold.Morse.Connected
 import TauCeti.Geometry.Manifold.Morse.Reeb
 import TauCeti.Geometry.Manifold.Riemannian.CriticalHessian
 import TauCeti.Geometry.RicciFlow.Soliton.Regularity
+public import TauCeti.Geometry.RicciFlow.Soliton.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Critical points of surface shrinking solitons

@@ -8,7 +8,11 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Holder.CauchyPotential
 public import TauCeti.Analysis.PDE.Parabolic.Holder.DuhamelPotential.Basic
 public import TauCeti.Analysis.PDE.Parabolic.Holder.InitialData
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The heat equation as an initial-data isomorphism

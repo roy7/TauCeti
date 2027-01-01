@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
+import TauCeti.LinearAlgebra.CliffordAlgebra.CartanDieudonne
 -- Private: the graded centre, the scalar units of the Lipschitz group, and unit lifting are used
 -- only inside the proof.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Generators
 import TauCeti.Algebra.Group.Units.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # The Lipschitz group as the twisted-conjugation stabiliser of the vectors

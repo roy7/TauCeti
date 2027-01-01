@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.OneParameter
 import TauCeti.Geometry.Lie.Subgroup.Torus.Centralizer
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import Mathlib.RepresentationTheory.Stabilizer
 
 /-!
 # Connected adjoint and coadjoint stabilizers of compact connected Lie groups

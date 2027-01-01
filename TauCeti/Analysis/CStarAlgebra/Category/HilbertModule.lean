@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.Basic
-public import TauCeti.Analysis.CStarAlgebra.Module.Basic
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
+public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 
 /-!
 # Hom spaces of a C*-category as Hilbert C*-modules

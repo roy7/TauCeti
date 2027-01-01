@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.ModularForms.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.ModularGroup
 import TauCeti.NumberTheory.ModularForms.Primitive
 import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.NumberTheory.ModularForms.ResToImagAxis
 
 /-!
 # Integrals along geodesics between cusps, and their additivity

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.Supercritical
 import TauCeti.Analysis.Sobolev.Local.Multiplication.HalfDisc.Bound
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local bounds for products on half-discs for `kp > 2`, including `p ≤ 2`

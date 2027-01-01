@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Probability.PointProcess.Poisson.Construction
 public import TauCeti.Probability.StochasticOrder.UpperSets
-public import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Prod
 public import TauCeti.MeasureTheory.Measure.NNReal
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.Topology.UnitInterval.NNReal
 import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 
 /-!

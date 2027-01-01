@@ -7,10 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Universal
-public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Comp
 import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.FlatBaseChange
+import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
 
 /-!
 # Higher direct images on a flat cover of the base

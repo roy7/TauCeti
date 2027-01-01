@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.LinearRecurrence.Inequality
-public import TauCeti.Algebra.Algebra.RelationDimension
+import TauCeti.Algebra.LinearRecurrence.Inequality
+import TauCeti.Algebra.Algebra.RelationDimension
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The Golod–Shafarevich inequality for finite-dimensional algebras

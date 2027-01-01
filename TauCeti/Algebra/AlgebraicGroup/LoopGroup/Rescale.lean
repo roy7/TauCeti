@@ -12,6 +12,9 @@ public import Mathlib.RingTheory.PowerSeries.Substitution
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 import TauCeti.RingTheory.Idempotents.Connected.Polynomial
 import TauCeti.RingTheory.PowerSeries.Rescale
+public import TauCeti.Algebra.HopfAlgebra.DirectLimit
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # Rescaling positive loops

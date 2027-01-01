@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Reduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Determinant
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Determinant
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Torsion
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Frobenius on torsion

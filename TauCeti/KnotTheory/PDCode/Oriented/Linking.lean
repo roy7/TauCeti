@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Component
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Over-linking numbers of oriented PD-codes

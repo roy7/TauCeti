@@ -7,10 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import TauCeti.Analysis.HeisenbergModel.SelfDualLattice
-public import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
+import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Subspace
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
@@ -19,6 +19,12 @@ import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Instances.Matrix.DenseRange
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The rational vectors of a hermitian space with an adelic frame

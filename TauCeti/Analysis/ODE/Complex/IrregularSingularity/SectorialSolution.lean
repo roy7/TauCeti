@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Complex.IrregularSingularity.ExponentialFlatness
+import TauCeti.Analysis.ODE.Complex.IrregularSingularity.ExponentialFlatness
 public import TauCeti.Analysis.ODE.Complex.IrregularSingularity.Family
 public import Mathlib.Topology.Instances.Matrix
 import TauCeti.Analysis.Asymptotics.Gevrey.Poincare
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Calculus.Deriv.Matrix
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.ODE.Complex.ScalarLinear
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Rotation
+public import TauCeti.Analysis.ODE.Complex.IrregularSingularity.FundamentalSolution
+public import TauCeti.Analysis.Asymptotics.Gevrey.Sector
+public import TauCeti.Analysis.Asymptotics.Expansion.Sectorial
 
 /-!
 # Sectorial solutions at an irregular singular point and their uniqueness

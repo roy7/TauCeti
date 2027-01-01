@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Character.Twist
-public import TauCeti.RepresentationTheory.Induction.Basic
-public import TauCeti.RepresentationTheory.Induction.Projection
+import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Induction.Projection
+public import Mathlib.RepresentationTheory.Induced
 
 /-!
 # Induction and twisting by a linear character

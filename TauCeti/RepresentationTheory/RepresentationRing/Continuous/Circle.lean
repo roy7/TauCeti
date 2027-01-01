@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Polynomial.Laurent
 public import TauCeti.RepresentationTheory.Compact.Circle
-public import TauCeti.RepresentationTheory.RepresentationRing.Compact
+import TauCeti.RepresentationTheory.RepresentationRing.Compact
 import TauCeti.Algebra.MonoidAlgebra.CharEval.Pairing
 import TauCeti.Topology.Instances.AddCircle.DiscontinuousCharacter
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous
+import TauCeti.Analysis.Fourier.AddCircle
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The representation ring of the circle group is the ring of Laurent polynomials

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Duality
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Duality
 public import TauCeti.Probability.Martingale.Transform.LpCLM
 import TauCeti.MeasureTheory.Function.Lp.BochnerDual.OperatorNorm
+public import TauCeti.MeasureTheory.Function.Holder
 
 /-!
 # Duality of finite deterministic martingale transforms

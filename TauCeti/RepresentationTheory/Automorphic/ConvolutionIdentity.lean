@@ -18,6 +18,7 @@ import TauCeti.Geometry.Lie.RealReductive.Polar
 import TauCeti.Geometry.Lie.TestFunction.MeanValue
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Functions finite under `K` and the centre are convolutions

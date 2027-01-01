@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
 import TauCeti.Algebra.Algebra.Tower
+import TauCeti.RingTheory.Idempotents.Module
 
 /-!
 # Isotypic components after extension of coefficients

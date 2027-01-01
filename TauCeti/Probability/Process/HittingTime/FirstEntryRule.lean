@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.Process.HittingTime.Basic
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
+public import Mathlib.Dynamics.HittingTime
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # First entry under history-dependent tests

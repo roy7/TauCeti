@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.TateModule.Snake
+import TauCeti.Algebra.Module.Torsion.TateModule.Snake
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
 import TauCeti.Algebra.Module.Rat
+public import TauCeti.Algebra.Module.Torsion.TateModule
+import TauCeti.Algebra.Module.Torsion.Snake
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Torsion and Tate modules of a uniformised group

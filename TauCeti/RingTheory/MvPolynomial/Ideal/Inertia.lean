@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.Ideal.Colon
+import TauCeti.RingTheory.Ideal.Colon
+public import Mathlib.RingTheory.Ideal.Colon
 
 /-!
 # Inertia forms and the resultant ideal

@@ -19,6 +19,8 @@ import TauCeti.Analysis.Contour.Cycle.Fubini
 import TauCeti.Analysis.Contour.Winding.Number.Rectangle
 import TauCeti.MeasureTheory.Integral.Circle.Integral
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Analysis.Complex.Rectangle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cauchy boundary integral identities on rectangles and L-shaped half-strips

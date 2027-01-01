@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.DetLine
 import TauCeti.LinearAlgebra.Determinant.DirectSum.Bijective
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Kernel
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing.BandChart.DetLine
 
 /-!
 # The glued orientation along the pre-glued PSS plane, read through the kernels

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
 
 /-!
 # Functoriality of the PBW Rees algebra

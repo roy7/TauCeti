@@ -7,8 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.ConstantExtension
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Symmetry
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.FixedField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FixedField
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Automorphism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Extending the base field of an elliptic cyclic cover

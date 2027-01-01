@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
 public import TauCeti.LinearAlgebra.Matrix.ColumnBasis
 import TauCeti.Topology.Algebra.Module.AddSMul
 import Mathlib.Topology.Baire.Lemmas
+import TauCeti.LinearAlgebra.Matrix.NonnegSolution
 
 /-!
 # Basis cones and chambers of vector partition functions

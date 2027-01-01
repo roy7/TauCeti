@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.SingleObj
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
-public import TauCeti.RingTheory.Etale.Limits
+import TauCeti.RingTheory.Etale.Limits
 
 /-!
 # Finite colimits of finite étale schemes over an affine base

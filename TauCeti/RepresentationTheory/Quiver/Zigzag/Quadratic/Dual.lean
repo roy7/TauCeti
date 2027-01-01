@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Quadratic.Dual
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Opposite
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Opposite
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Relations
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Opposite.Basic
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
 
 /-!
 # The quadratic dual of a zigzag algebra

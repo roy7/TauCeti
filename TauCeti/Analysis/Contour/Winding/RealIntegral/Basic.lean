@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Contour.Winding.Number.Basic
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.EndpointRatio
 import TauCeti.Analysis.Contour.Winding.PrincipalValueRealIntegral
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 
 /-!
 # The real formula for the winding number

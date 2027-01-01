@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.NormalCone.Regular.NormalBundle
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
-public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Bidual
-public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.AffineSpace
+import TauCeti.AlgebraicGeometry.NormalCone.Regular.NormalBundle
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Semilocal
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Bidual
+import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.AffineSpace
+public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.AffineSpace
+public import TauCeti.AlgebraicGeometry.Morphisms.RegularImmersion
+public import TauCeti.AlgebraicGeometry.NormalCone.Basic
 
 /-!
 # The normal cone of a regular immersion with a semilocal affine source

@@ -13,6 +13,7 @@ import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Adjoint
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Centralizer
 import TauCeti.LinearAlgebra.Dual.Transpose
 import TauCeti.RingTheory.Smooth.QuotientLift
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 
 /-!
 # Smooth centralizers and equivariant retractions of the differential

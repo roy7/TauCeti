@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RingTheory.Polynomial.Cyclotomic.Completion.ValuationClass
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Expansion
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Expansion
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.ValuationClass
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.ValuationClass
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Localization.Int
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Two projectors in `2`-adic valuation: Taylor collections and digits

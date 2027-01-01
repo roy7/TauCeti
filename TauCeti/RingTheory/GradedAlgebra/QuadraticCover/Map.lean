@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Grading
-public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.LowDegree
+import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.LowDegree
 
 /-!
 # Functoriality of the quadratic cover

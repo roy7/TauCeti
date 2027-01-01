@@ -10,7 +10,7 @@ public import TauCeti.Algebra.Category.PhiNLatticeModule.Filtration
 public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Tower
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
-public import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
+import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
 
 /-!
 # Filtered `(φ, N)`-modules over `ℂ_p`

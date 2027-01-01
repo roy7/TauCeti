@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Reindex
+import TauCeti.Analysis.HeisenbergModel.Fock.Reindex
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Reindex
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Renumbering the maximal compact subgroup of `U(ε)`

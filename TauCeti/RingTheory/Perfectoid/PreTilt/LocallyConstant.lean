@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Algebra.ZMod
 public import Mathlib.FieldTheory.Finite.Basic
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.AlgHom
+import TauCeti.RingTheory.Perfection
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Locally constant functions into `ModP` and `PreTilt`

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
-public import TauCeti.Analysis.PDE.Regularity.Interior.Basic
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.Regularity.Interior.Basic
 public import TauCeti.Analysis.PDE.Regularity.Interior.Localization
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -23,6 +23,10 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Classical
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Interior `Hᵏ` regularity for coefficients with bounded weak derivatives

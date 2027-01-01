@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.ParameterFace
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.ParameterFace
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Prescribed
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gluing prescriptions that agree on overlaps for seam-compatible families

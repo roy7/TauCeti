@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Data.Matrix.Mul
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.AutomorphyFactor
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
 import TauCeti.Analysis.Normed.Group.Ultra
+import TauCeti.Analysis.Normed.Ring.MulUnit
+public import TauCeti.Analysis.Normed.Monoid.MulUnit
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Möbius transformations of the closed unit polydisc

@@ -9,6 +9,119 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Class
 public import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Basic
 public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
+import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
+import TauCeti.CategoryTheory.Core
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.TensorProduct.Closure
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Associator
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Identity
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.Basic
+import TauCeti.CategoryTheory.Monoidal.Skeleton
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalDuality
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Pushforward
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Hom
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Projective
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Flat
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Functor.Restriction
+import TauCeti.CategoryTheory.Retract.Whiskering
+import TauCeti.CategoryTheory.Shift.CommShift.Basic
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.TensorProduct.Stalk.Equiv
+import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.CategoryTheory.Limits.ConcreteCategory.ZeroObjects
+import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExtensionByZero
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Adjunction.Mates
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.IsMonoidalW
+import TauCeti.CategoryTheory.MorphismProperty.Colimits
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.LocallyConstant.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
+public import TauCeti.CategoryTheory.Monoidal.EqToHom
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
+public import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+public import TauCeti.CategoryTheory.Core
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.TensorProduct.Closure
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Associator
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Pullback.Identity
+public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+public import TauCeti.CategoryTheory.Monoidal.Action.Basic
+public import TauCeti.CategoryTheory.Monoidal.Skeleton
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalDuality
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.FiniteLocallyFree
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+public import TauCeti.CategoryTheory.Linear.Endomorphism
+public import TauCeti.AlgebraicGeometry.Modules.InternalHom.GlobalSections
+public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Pushforward
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Hom
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Projective
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Flat
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Biprod
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
+public import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
+public import TauCeti.CategoryTheory.Monoidal.Functor.Restriction
+public import TauCeti.CategoryTheory.Retract.Whiskering
+public import TauCeti.CategoryTheory.Shift.CommShift.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.TensorProduct.Stalk.Equiv
+public import TauCeti.Topology.Sheaves.Stalks
+public import TauCeti.CategoryTheory.Limits.ConcreteCategory.ZeroObjects
+public import TauCeti.CategoryTheory.Sites.CoverLifting
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExtensionByZero
+public import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import TauCeti.CategoryTheory.Functor.RingEquivEnd
+public import TauCeti.CategoryTheory.Endomorphism
+public import TauCeti.CategoryTheory.Adjunction.Mates
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+public import TauCeti.CategoryTheory.Limits.Lattice
+public import TauCeti.Topology.Sheaves.DisjointGluing
+public import TauCeti.Algebra.Category.ModuleCat.Presheaf.IsMonoidalW
+public import TauCeti.CategoryTheory.MorphismProperty.Colimits
+public import TauCeti.CategoryTheory.Skeletal
+public import TauCeti.Topology.LocallyConstant.Fiber
+public import TauCeti.Topology.LocallyConstant.Basic
 
 /-!
 # The normalized Mumford line bundle
@@ -142,7 +255,7 @@ private def mumfordLineBundleSndEvaluation (L : InvertibleSheaf G.left) :
     eqToIso (mumfordSndAxisFactors G L) ≪≫
     (Iso.refl _ ⊗ᵢ (β_ _ _)) ≪≫ mumfordAxisEvaluation G L
 
-open AlgebraicGeometry.Scheme.Modules
+open _root_.AlgebraicGeometry.Scheme.Modules
 
 /-- The rigidification along `x ↦ (x, 1)` pairs `L` and its fibre at the unit with
 their respective duals. -/

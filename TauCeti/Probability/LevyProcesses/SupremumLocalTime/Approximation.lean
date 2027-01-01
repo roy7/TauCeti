@@ -9,6 +9,7 @@ public import TauCeti.Probability.Process.Occupation.Approximation
 public import TauCeti.Probability.Process.SkorokhodSpace.Concat
 public import TauCeti.Probability.Process.SkorokhodSpace.RunningSup
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # The occupation approximation of the local time at the supremum

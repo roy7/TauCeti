@@ -8,7 +8,7 @@ module
 public import TauCeti.Topology.Algebra.Group.PValuation
 public import Mathlib.Algebra.Module.ZMod
 public import TauCeti.Algebra.Lie.Graded.DirectSum
-import TauCeti.GroupTheory.Commutator.Basic
+public import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.GroupTheory.QuotientGroup.Basic
 
 /-!

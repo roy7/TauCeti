@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.RootsFactor
+import TauCeti.LinearAlgebra.Eigenspace.RootsFactor
 public import TauCeti.NumberTheory.WeilNumber.Mixed
 public import TauCeti.NumberTheory.WeilNumber.TwistClass.Basic
 public import TauCeti.NumberTheory.WeilNumber.Weight.IotaDecomposition

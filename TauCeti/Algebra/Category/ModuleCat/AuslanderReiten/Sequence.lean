@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Formula
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Formula
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Translate
 public import TauCeti.CategoryTheory.AlmostSplit.Sequence
 import TauCeti.Algebra.Category.ModuleCat.Ext.FiniteLength
@@ -13,6 +13,14 @@ import TauCeti.Algebra.Category.ModuleCat.ULift
 import TauCeti.CategoryTheory.AlmostSplit.Equivalence
 import TauCeti.CategoryTheory.AlmostSplit.Minimal
 import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
+public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.MatlisDualTranspose
+import TauCeti.Algebra.Module.AuslanderReiten.FinitePresentation
+import TauCeti.Algebra.Module.MinimalProjectivePresentation.Finite
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.RingTheory.Artinian.FiniteLength
 
 /-!
 # Existence of almost-split sequences over an Artin algebra

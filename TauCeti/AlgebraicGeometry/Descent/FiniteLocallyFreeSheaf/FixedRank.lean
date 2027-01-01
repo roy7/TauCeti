@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Groupoid.Discrete
-public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
-public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 public import TauCeti.CategoryTheory.Bicategory.Functor.Core
 import TauCeti.CategoryTheory.Core
 import TauCeti.CategoryTheory.EqToHom
+public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Basic
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Fpqc
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
+public import TauCeti.CategoryTheory.Sites.Descent.ObjectProperty
+public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-!
 # The fpqc stack of vector bundles of fixed rank

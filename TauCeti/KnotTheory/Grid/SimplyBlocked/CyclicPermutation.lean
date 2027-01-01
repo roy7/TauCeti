@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Differential.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cyclic permutations of the simply blocked grid complex

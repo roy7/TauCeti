@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Bernoulli.UniqueSuccess
+import TauCeti.Probability.Distributions.Bernoulli.UniqueSuccess
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Data.Fin.Parity
+public import Mathlib.Probability.Distributions.Bernoulli
 
 /-!
 # Marked tiles of Bernoulli-selected tops

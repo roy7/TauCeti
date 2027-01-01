@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Comparison
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Model
-public import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Injective.Model
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Free
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coincidence of curved acyclic classes in finite graded global dimension

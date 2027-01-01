@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.InformationTheory.PartitionEntropy.Mixture
+import TauCeti.InformationTheory.PartitionEntropy.Mixture
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 
 /-!
 # Entropy of mixtures of invariant probabilities

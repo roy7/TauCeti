@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.TateZeta.Continuation
+import TauCeti.NumberTheory.LocalField.TateZeta.Continuation
 public import TauCeti.NumberTheory.LocalField.TateZeta.Eigendistribution
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.NumberTheory.LocalField.Unramified.Character
 import TauCeti.RingTheory.Valuation.ValuativeRel.ResidueCard
+import TauCeti.NumberTheory.LocalField.TateZeta.Nonarchimedean
+public import TauCeti.NumberTheory.LocalField.Units.Haar.Basic
+import TauCeti.NumberTheory.LocalField.Haar.Character
+public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The normalized zeta distributions `z₀(s, ω)` over a nonarchimedean local field

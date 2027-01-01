@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.DivisionField
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Tower
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Tower
 -- Proof-only: the identification of `G_L` with the subgroup of `G_K` fixing `σ(L)`.
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.EmbeddingIndependence
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction to an embedded extension as restriction to a fixing subgroup

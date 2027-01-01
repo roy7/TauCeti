@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
-public import TauCeti.Analysis.SpecialFunctions.ExpIntegral.Series
+import TauCeti.Analysis.SpecialFunctions.ExpIntegral.Series
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.MellinTransform.UpperTail
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
+public import TauCeti.Analysis.SpecialFunctions.ExpIntegral.Generalized
 
 /-!
 # Derivatives of the exponential integrals in the order

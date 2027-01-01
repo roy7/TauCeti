@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
-public import TauCeti.RingTheory.Nilpotent.ChevalleyCommutator
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.RingTheory.Nilpotent.ChevalleyCommutator
+public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # Integral exponential relations from Lie brackets

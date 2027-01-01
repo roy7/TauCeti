@@ -8,15 +8,18 @@ module
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 public import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
-public import TauCeti.Algebra.MonoidAlgebra.Localization
-public import TauCeti.Algebra.MonoidAlgebra.Supported
-public import TauCeti.AlgebraicGeometry.MonoidAlgebra.BaseChange
+import TauCeti.Algebra.MonoidAlgebra.Localization
+import TauCeti.Algebra.MonoidAlgebra.Supported
+import TauCeti.AlgebraicGeometry.MonoidAlgebra.BaseChange
 public import TauCeti.Geometry.Toric.Algebraic.DenseTorus
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.Algebra.MonoidAlgebra.UniqueFactorization
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Face
+public import TauCeti.Geometry.Convex.Cone.Face.Exposed
+public import TauCeti.Geometry.Toric.Algebraic.Regular
 
 /-!
 # Affine toric charts over an arbitrary commutative ring

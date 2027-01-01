@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Subring.Basic
-public import TauCeti.RingTheory.DividedPowers.Induced
+import TauCeti.RingTheory.DividedPowers.Induced
+public import Mathlib.RingTheory.DividedPowers.DPMorphism
 
 /-!
 # Sub-divided-power rings

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Positive
 public import TauCeti.Geometry.Hodge.WeightOne.ComplexTorus
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Riemann forms of complex tori from Appell–Humbert data

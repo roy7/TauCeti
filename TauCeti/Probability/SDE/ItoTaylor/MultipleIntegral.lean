@@ -13,6 +13,9 @@ import TauCeti.Probability.Process.Indistinguishable
 import TauCeti.Probability.Process.Filtration.Progressive
 import TauCeti.Probability.Process.TimeIntegral
 import TauCeti.Probability.Process.Version
+import TauCeti.Probability.BrownianMotion.Integral.Ito.L2
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 
 /-!
 # Multiple Itô integrals

@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Galois.Decomposition
 public import Mathlib.CategoryTheory.Galois.IsFundamentalgroup
-public import TauCeti.CategoryTheory.Galois.Connected
-public import TauCeti.CategoryTheory.Galois.Topology
+import TauCeti.CategoryTheory.Galois.Connected
+import TauCeti.CategoryTheory.Galois.Topology
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Supplement
 
 /-!

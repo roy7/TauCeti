@@ -7,7 +7,10 @@ module
 
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Smooth unipotent affine group schemes

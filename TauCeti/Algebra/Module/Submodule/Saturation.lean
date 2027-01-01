@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.GroupTheory.Index
 public import Mathlib.RingTheory.Spectrum.Maximal.Defs
 import TauCeti.Algebra.Module.Submodule.LocalGlobal
-public import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Saturation of a submodule by a submonoid

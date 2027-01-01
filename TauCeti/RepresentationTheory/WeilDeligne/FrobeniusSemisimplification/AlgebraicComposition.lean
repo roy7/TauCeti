@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.JordanChevalley.Matrix
 public import TauCeti.RepresentationTheory.WeilDeligne.AlgebraicComposition.Product
 public import TauCeti.RepresentationTheory.WeilDeligne.FrobeniusSemisimplification.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation.JordanDecomposition
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frobenius semisimplification commutes with algebraic representations

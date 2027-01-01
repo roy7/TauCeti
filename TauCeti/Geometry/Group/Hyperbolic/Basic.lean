@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Cayley.WordMetric
+import TauCeti.Combinatorics.SimpleGraph.Cayley.WordMetric
 public import TauCeti.Geometry.Group.WordMetric.Space
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Graph
+import TauCeti.Geometry.Group.WordMetric.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Cayley
 
 /-!
 # Hyperbolic groups

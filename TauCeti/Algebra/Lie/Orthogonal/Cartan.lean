@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
 public import TauCeti.Algebra.Lie.Orthogonal.Basic
 import TauCeti.Algebra.Lie.Orthogonal.Killing
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+public import TauCeti.Algebra.Lie.Matrix.NegConjTranspose
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The Cartan involution of the indefinite orthogonal Lie algebras

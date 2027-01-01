@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Free
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Basic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Free
+import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Basic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded-projective resolutions of curved right modules

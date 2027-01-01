@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 public import TauCeti.Topology.Algebra.Module.FGContinuous.Compacts
 import TauCeti.Algebra.Coalgebra.Convolution.Points
-import TauCeti.Algebra.Group.End
+public import TauCeti.Algebra.Group.End
+public import Mathlib.RingTheory.FiniteType
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Condensed families of points of an affine group

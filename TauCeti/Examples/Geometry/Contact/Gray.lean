@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Gray.Perturbation
+import TauCeti.Geometry.Contact.Gray.Perturbation
 public import TauCeti.Geometry.Contact.Sphere
-public import TauCeti.Geometry.Contact.Volume
+import TauCeti.Geometry.Contact.Volume
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: Gray stability for perturbations of the contact form of a sphere

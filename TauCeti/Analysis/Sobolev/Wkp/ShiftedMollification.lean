@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
+import TauCeti.Analysis.Sobolev.Wkp.Local.Approximation
 import TauCeti.Analysis.Calculus.Gradient.Affine
 import TauCeti.Analysis.Normed.Group.Pointwise
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.LocalApproximateIdentity
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Shifted mollification up to the boundary

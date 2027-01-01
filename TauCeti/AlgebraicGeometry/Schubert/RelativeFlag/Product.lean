@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Pi
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-!
 # The flag bundle in the product of relative Grassmannians

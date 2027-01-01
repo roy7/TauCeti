@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
+import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Markov
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.Moments.GrowingOrder
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Upper spectral bounds from growing trace moments

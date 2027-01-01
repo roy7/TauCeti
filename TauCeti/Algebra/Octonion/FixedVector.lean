@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Octonion.Idempotent
+import TauCeti.Algebra.Octonion.Idempotent
 public import TauCeti.Algebra.Octonion.Representation
-public import TauCeti.RepresentationTheory.InvariantForm.Invariants
+import TauCeti.RepresentationTheory.InvariantForm.Invariants
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphisms into `Aut(𝕆)` with a fixed imaginary octonion

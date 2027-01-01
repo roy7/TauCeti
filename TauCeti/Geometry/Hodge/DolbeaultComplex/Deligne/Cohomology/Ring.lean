@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.DirectSum.Ring
-public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Associativity
+import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Associativity
 public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Cohomology.Basic
 import TauCeti.LinearAlgebra.Quotient.Lift
+public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Product
 
 /-!
 # The Deligne cohomology ring of a real Dolbeault algebra

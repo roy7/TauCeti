@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Character-weighted sums of normalised translates

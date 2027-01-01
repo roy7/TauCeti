@@ -7,7 +7,10 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.KleinFour
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Dyadic.RankTwo.Basic
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.KleinFour
+import TauCeti.LinearAlgebra.FiniteBilinearModule.KleinFour
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Alternating quadratic modules on the Klein four-group

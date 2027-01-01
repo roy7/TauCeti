@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.IntervalRing.Presentation
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.RadiusRing
+import TauCeti.RingTheory.WittVector.IntervalRing.Presentation
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.RadiusRing
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
 import TauCeti.Topology.Algebra.OpenMapping.Complete
+public import TauCeti.RingTheory.WittVector.IntervalRing.Radius
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+public import TauCeti.RingTheory.Huber.StronglyNoetherian
+import TauCeti.RingTheory.Huber.Completion.Basic
+public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.RingTheory.Valuation.Integers
+public import Mathlib.RingTheory.MvPowerSeries.Restricted
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The interval rings `B^I` are strongly noetherian

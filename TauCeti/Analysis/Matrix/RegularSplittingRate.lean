@@ -12,6 +12,8 @@ import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Comparison
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.NeumannSeries
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Nonnegative
+import Mathlib.LinearAlgebra.Matrix.DotProduct
 
 /-!
 # The rate of a regular splitting

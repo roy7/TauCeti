@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.BlowUp
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Metric
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Blowing up a metric in normal coordinates

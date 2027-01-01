@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
 public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
 public import TauCeti.Analysis.PDE.Incompressible.OseenKernel.Convolution
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 import Mathlib.Analysis.Normed.Lp.SmoothApprox
 import TauCeti.Analysis.PDE.Incompressible.OseenKernel.LerayProjection
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Matrix
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The adjoint of convolution with the Oseen kernel

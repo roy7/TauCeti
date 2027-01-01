@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
@@ -13,6 +13,10 @@ import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 import TauCeti.RepresentationTheory.Semisimple.TraceForm
 import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.RingTheory.FiniteType.PointSeparation
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Complete reducibility of a comodule and the trace form

@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Classification
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Classification
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Differential
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 
 /-!
 # Adjoint roots, root spaces, and root-subgroup differentials of `SLₙ`

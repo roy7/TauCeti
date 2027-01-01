@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
-public import TauCeti.Analysis.Convex.PolygonalRange
-public import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Convex.PolygonalRange
+import TauCeti.Data.Fin.Basic
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
 
 /-!
 # The Schwarz--Christoffel compactified boundary is polygonal

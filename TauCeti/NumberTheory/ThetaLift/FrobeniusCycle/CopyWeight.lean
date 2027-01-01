@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Basic
 import TauCeti.Data.ZMod.Basic
 import TauCeti.Data.ZMod.Periodic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Copy weights along Frobenius products

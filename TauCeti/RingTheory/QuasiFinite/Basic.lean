@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.QuasiFinite.Basic
 public import Mathlib.RingTheory.Spectrum.Maximal.Defs
-public import TauCeti.RingTheory.LocalRing.Localization
+import TauCeti.RingTheory.LocalRing.Localization
 import Mathlib.Algebra.Ring.Hom.InjSurj
 import Mathlib.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.Localization.BaseChange

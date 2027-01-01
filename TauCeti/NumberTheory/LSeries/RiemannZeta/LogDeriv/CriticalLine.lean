@@ -11,6 +11,7 @@ import Mathlib.NumberTheory.Harmonic.ZetaAsymp
 import TauCeti.Analysis.SpecialFunctions.Gamma.Conjugation
 import TauCeti.Analysis.SpecialFunctions.Gamma.SectorialDigamma
 import TauCeti.NumberTheory.LSeries.RiemannZeta.FunctionalEquation
+import TauCeti.Analysis.Complex.Conformal.Reflection.LogDeriv
 
 /-!
 # The real part of the logarithmic derivative of zeta on the critical line

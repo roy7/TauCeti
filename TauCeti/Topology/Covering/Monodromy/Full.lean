@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Covering.Monodromy.Basic
-public import TauCeti.Topology.Homotopy.Monodromy.Full
+import TauCeti.Topology.Homotopy.Monodromy.Full
 
 /-!
 # Fullness of covering-space monodromy

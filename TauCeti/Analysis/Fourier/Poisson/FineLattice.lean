@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Poisson.Lattice
+import TauCeti.Analysis.Fourier.Poisson.Lattice
 import TauCeti.Analysis.Distribution.SchwartzSpace.Dilation
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.Poisson.Remainder
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sums of Schwartz functions over fine lattices

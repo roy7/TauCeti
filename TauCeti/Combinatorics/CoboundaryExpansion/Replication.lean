@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
-public import TauCeti.Combinatorics.Optimization.Replication
+import TauCeti.Combinatorics.Optimization.Replication
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Invariance
+import TauCeti.Data.Fintype.BigOperators
+public import Mathlib.Order.Prod.Lex.Basic
 
 /-!
 # Balanced replication of cochains on the complete complex

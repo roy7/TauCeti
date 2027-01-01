@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.Action
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
 
 import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 import Mathlib.Topology.MetricSpace.ProperSpace
@@ -19,6 +19,16 @@ import TauCeti.MeasureTheory.Group.Action
 import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Topology.Compactification.OnePoint.Amenable
+import TauCeti.GroupTheory.Amenable.Subgroup
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.GroupTheory.Amenable.Foelner
+import TauCeti.GroupTheory.Amenable.Finite
+public import TauCeti.GroupTheory.Amenable.Basic
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+public import Mathlib.Topology.Algebra.Group.Matrix
+import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Invariant measures on the projective line and Furstenberg's lemma

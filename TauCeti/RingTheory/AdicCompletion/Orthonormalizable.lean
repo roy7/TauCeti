@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.FreeModule.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Map
 public import Mathlib.RingTheory.AdicCompletion.Completeness
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.RingTheory.AdicCompletion.Bijective
+import TauCeti.RingTheory.AdicCompletion.Bijective
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.TensorProduct.Free
 import TauCeti.Algebra.Module.Submodule.Quotient.Basic

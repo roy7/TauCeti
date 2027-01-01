@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.LieRinehartAlgebra.Defs
-public import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
 import TauCeti.Data.Finsupp.Order
 import TauCeti.RingTheory.Derivation.MapCoeffs
+public import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-!
 # The PBW representation of a Lie–Rinehart algebra on a polynomial algebra

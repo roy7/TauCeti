@@ -15,6 +15,9 @@ import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Compression.Equivariance
 import TauCeti.RepresentationTheory.ProjectionLoss
 import TauCeti.RepresentationTheory.Unitary
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Near isometries from the second moment of a compression residual

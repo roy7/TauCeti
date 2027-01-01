@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Invariants
-import TauCeti.RepresentationTheory.Stabilizer
+public import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Invariants under conjugation

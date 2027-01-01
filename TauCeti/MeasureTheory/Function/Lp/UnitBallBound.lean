@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.Analysis.Normed.Operator.HomogeneousBound
+import TauCeti.Analysis.Normed.Operator.HomogeneousBound
 
 /-!
 # Unit-ball bounds of linear maps on `Lᵖ` spaces

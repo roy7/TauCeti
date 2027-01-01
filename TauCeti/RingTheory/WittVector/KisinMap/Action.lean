@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.WittVector.Action
 public import TauCeti.RingTheory.WittVector.KisinMap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Actions fixing the image of the Kisin map

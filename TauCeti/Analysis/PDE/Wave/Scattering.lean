@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Analysis.PDE.Wave.Sobolev.EnergyGroup
 import TauCeti.Analysis.Sobolev.Homogeneous.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier profiles and scattering for the wave equation

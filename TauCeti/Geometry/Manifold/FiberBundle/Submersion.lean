@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Basic
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import TauCeti.Geometry.Manifold.RegularValue
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The projection of a smooth fibre bundle with manifold fibre is a submersion

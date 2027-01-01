@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.LinearAlgebra.Complex.Realification.Index
+import TauCeti.LinearAlgebra.Complex.Realification.Index
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
+public import TauCeti.LinearAlgebra.Complex.Realification
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orthonormal coordinates

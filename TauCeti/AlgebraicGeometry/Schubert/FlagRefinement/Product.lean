@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.BundleGaps
-public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.ChartProduct
+import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.ChartProduct
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Family
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.CategoryTheory.Comma.Over.Pullback

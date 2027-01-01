@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.ZLattice.Covolume
 public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.ConvexBody
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MixedImage
 import Mathlib.Algebra.FiniteSupport.Basic
 import Mathlib.NumberTheory.NumberField.ProductFormula

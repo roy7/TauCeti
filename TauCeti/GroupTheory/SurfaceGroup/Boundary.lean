@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Data.Int.Cast.Lemmas
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.GroupTheory.SurfaceGroup.Free
+import TauCeti.GroupTheory.SurfaceGroup.Free
 import Mathlib.GroupTheory.Perm.Fin
 import TauCeti.GroupTheory.FreeGroup.Centralizer
 import TauCeti.GroupTheory.SurfaceGroup.LowGenus
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
 
 /-!
 # Boundary elements of surface groups have infinite order

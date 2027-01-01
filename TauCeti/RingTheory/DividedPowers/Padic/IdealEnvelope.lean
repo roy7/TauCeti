@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.Padics.FractionField
 import TauCeti.RingTheory.DividedPowers.DPMorphism
 import TauCeti.RingTheory.DividedPowers.Subring
 import TauCeti.RingTheory.DividedPowers.Padic.PrincipalEnvelope.Map
+import TauCeti.RingTheory.DividedPowers.Induced
 
 /-!
 # The Fontaine envelope of an ideal

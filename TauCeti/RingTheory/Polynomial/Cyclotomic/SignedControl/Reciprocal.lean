@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.Ideal.Maps
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.SignedControl.Basic
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Reflect
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Signed control polynomials in reciprocal coordinates

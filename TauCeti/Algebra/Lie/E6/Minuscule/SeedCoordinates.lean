@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.MinusculeWeight
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Recovering E₆ torus coordinates from six minuscule weights

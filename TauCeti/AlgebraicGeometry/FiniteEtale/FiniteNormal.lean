@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Extension
+import TauCeti.AlgebraicGeometry.FiniteEtale.Extension
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
 import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
@@ -16,6 +16,10 @@ import TauCeti.RingTheory.CohenMacaulay.Normal
 import TauCeti.RingTheory.Japanese
 import TauCeti.RingTheory.IntegralClosure.ReducedArtinian
 import TauCeti.RingTheory.Localization.Integral
+public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Finite normal algebras and covers of the punctured spectrum

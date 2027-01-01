@@ -20,6 +20,11 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Semilocal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.ValuationPair
 import TauCeti.Topology.Algebra.Support.LeftInverse
 import TauCeti.Topology.LocallyConstant.CompactSupport.WeightedRestriction
+public import TauCeti.Topology.LocallyConstant.CompactSupport.OpenClosed
+import TauCeti.Data.Matrix.Block
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Same-section pairs

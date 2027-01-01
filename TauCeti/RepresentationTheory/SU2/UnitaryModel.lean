@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
-public import TauCeti.RepresentationTheory.Continuous.Transport
+import TauCeti.RepresentationTheory.Continuous.Transport
 public import TauCeti.RepresentationTheory.SU2.Exhaustion
 public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
 import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Form
 import TauCeti.RepresentationTheory.Continuous.Unitary.Equivalence
 import TauCeti.RepresentationTheory.SU2.Polynomial
+import TauCeti.RepresentationTheory.Continuous.Intertwining
 
 /-!
 # The unitary model of `Symᵈ(ℂ²)` and the unitary dual of `SU(2)`

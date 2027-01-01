@@ -5,9 +5,11 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.Mertens.Basic
+import TauCeti.NumberTheory.Chebyshev.Mertens.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+public import Mathlib.NumberTheory.PrimeCounting
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Total served colength in a theta chain

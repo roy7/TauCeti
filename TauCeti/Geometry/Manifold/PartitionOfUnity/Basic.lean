@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Topology.PartitionOfUnity.Basic
+import TauCeti.Topology.PartitionOfUnity.Basic
 import Mathlib.Geometry.Manifold.Algebra.Structures
 
 /-!

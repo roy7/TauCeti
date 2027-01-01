@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Restrict
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Rat
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.RealParity
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The presentation conductor, primitive reduction, and norm-power Grossencharacters

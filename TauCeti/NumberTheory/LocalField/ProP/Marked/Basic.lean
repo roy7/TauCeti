@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.EvenDegree
-public import TauCeti.NumberTheory.LocalField.ProP.QInvariant
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Marked
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.EvenDegree
+import TauCeti.NumberTheory.LocalField.ProP.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Marked
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import TauCeti.NumberTheory.Padics.TwistedUnits
+import Mathlib.NumberTheory.Padics.LocalField
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Marked presentations of local maximal pro-`p` Galois groups

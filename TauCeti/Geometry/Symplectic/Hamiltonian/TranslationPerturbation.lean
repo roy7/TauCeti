@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Flow
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
-public import TauCeti.Dynamics.PeriodicPts.FixedPointIndex
+import TauCeti.Dynamics.PeriodicPts.FixedPointIndex
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.FDeriv.Comp
 import TauCeti.Analysis.Calculus.Sard.EqualDimension
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Dynamics.PeriodicPts.LocalPerturbation
 import Mathlib.Topology.MetricSpace.Thickening
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making periodic points nondegenerate by Hamiltonian translations

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
-public import TauCeti.NumberTheory.NumberField.Frobenius.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.Inertia
+import TauCeti.NumberTheory.NumberField.Frobenius.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.RingTheory.Frobenius
+public import Mathlib.RingTheory.Frobenius
+import TauCeti.FieldTheory.Galois.FixedField
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Contracting a Frobenius fiber to the fixed field

@@ -5,11 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
-public import TauCeti.Geometry.Manifold.Riemannian.Killing.Flow
-public import TauCeti.Geometry.Manifold.Flow.FlowOut
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
+import TauCeti.Geometry.Manifold.Riemannian.Killing.Flow
+import TauCeti.Geometry.Manifold.Flow.FlowOut
 public import TauCeti.Geometry.Manifold.Flow.LevelProduct
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Killing.Basic
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Potential translation along unit-gradient flows

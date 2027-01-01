@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Birational.RationalMap
-public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
 import TauCeti.AlgebraicGeometry.Gluing.Pushout
 import TauCeti.AlgebraicGeometry.Morphisms.UnderlyingMap
 

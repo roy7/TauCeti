@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.GaloisSet.Finite
-public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
+import TauCeti.FieldTheory.Galois.GaloisSet.Finite
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SubfieldCount
+public import TauCeti.FieldTheory.Galois.GaloisSet.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.Main
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+public import TauCeti.NumberTheory.LocalField.Henselian
 
 /-!
 # Finitely and infinitely many Galois sets over a local field

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Descriptive.LusinN
+import TauCeti.Analysis.BoxIntegral.Descriptive.LusinN
 import Mathlib.Topology.Connected.HausdorffMeasure
 import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
 import TauCeti.MeasureTheory.Function.MetricDerivative.Variation
@@ -14,6 +14,9 @@ import TauCeti.Order.Interval.Set.OrdConnected
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.EMetricSpace.JordanDecomposition
+public import TauCeti.Analysis.BoxIntegral.Descriptive.RestrictedVariation
+public import TauCeti.MeasureTheory.Function.LusinN.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # ACG* is VBG* together with property (N)

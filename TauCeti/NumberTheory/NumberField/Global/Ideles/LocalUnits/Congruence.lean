@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.IntegralUnits
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Reduction.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.IntegralUnits
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Reduction.Basic
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Product
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Congruences for local units at a product modulus

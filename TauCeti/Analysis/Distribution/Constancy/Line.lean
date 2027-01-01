@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Analysis.Distribution.LocalConstancy
-public import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
+import TauCeti.Analysis.Distribution.LocalConstancy
+import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
 import TauCeti.Analysis.Distribution.Constancy.Basic
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+public import Mathlib.Analysis.Distribution.Distribution
 
 /-!
 # Constancy of distributions on the real line

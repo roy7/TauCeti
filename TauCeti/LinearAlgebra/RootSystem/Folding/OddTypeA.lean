@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DynkinType
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
 import TauCeti.Data.Fin.Rev
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.SimplyLaced
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.NumberOfRoots
 import TauCeti.LinearAlgebra.RootSystem.Folding.Reversal
+public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.SimplyLaced
+public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Realization
 
 /-!
 # Folding the odd type-A chain by reversal

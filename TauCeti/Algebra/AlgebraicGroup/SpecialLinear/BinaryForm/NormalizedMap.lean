@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Determinant
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Dual
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Fixed
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Determinant
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Fixed
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.BinaryForm.Basic
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Dual
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 
 /-!
 # The normalized map from the dual binary forms to the binary forms

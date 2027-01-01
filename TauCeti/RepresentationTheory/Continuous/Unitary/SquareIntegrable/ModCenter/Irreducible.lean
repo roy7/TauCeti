@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable.M
 import TauCeti.Analysis.Normed.Group.NormSqProduct
 import TauCeti.RepresentationTheory.Continuous.Unitary.Schur.SquareIntegral
 import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Irreducible representations that are square integrable modulo a central subgroup

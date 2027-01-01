@@ -12,6 +12,7 @@ import Mathlib.Data.Fintype.Fin
 import TauCeti.Algebra.Order.BigOperators.Group.Finset
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import TauCeti.RingTheory.Polynomial.GaussianBinomial.Subsets
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The principal specialization of `e_r`, `h_r` and `p_r`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.EigenQuotient
 public import TauCeti.RepresentationTheory.PeriodRing.Admissible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Admissibility of eigenquotients

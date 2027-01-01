@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.Basic
-public import TauCeti.RingTheory.GradedAlgebra.FiniteType
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.RingTheory.GradedAlgebra.FiniteType
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Veronese subrings of finitely generated graded algebras

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finsupp.Defs
-public import TauCeti.Analysis.LaplaceTransform.Mellin
+import TauCeti.Analysis.LaplaceTransform.Mellin
+public import TauCeti.Analysis.LaplaceTransform.Basic
 
 /-!
 # Mellin transforms of weighted real parts

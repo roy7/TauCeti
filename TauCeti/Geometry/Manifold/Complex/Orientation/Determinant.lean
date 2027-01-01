@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Complex.Orientation
 
 import Mathlib.Tactic.TypeStar
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Determinant criteria for the canonical complex orientation

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralDomain
-public import TauCeti.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo
+import TauCeti.FieldTheory.IsAlgClosed.AlgebraicClosure
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo
+public import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-!
 # Finite subgroups of `SO(2)` are cyclic

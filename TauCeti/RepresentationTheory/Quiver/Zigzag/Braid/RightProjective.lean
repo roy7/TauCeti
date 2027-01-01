@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors, Wentao Li
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Factors
-public import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Factors
+import TauCeti.RingTheory.Idempotents.Projective
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
 
 /-!
 # Right-projective terms of the zigzag braid complexes

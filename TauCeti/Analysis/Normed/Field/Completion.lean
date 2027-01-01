@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Completion
 public import Mathlib.FieldTheory.IntermediateField.Basic
-public import TauCeti.Topology.Algebra.UniformRing
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # Completions of normed fields

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
 public import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Geometry.Manifold.RegularValue.Fibre
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuation trajectories into a maximum count its fibre

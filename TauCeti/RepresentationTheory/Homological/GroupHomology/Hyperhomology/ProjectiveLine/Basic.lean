@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Hyperhomology.Configuration
 import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!
 # The spectral sequence of `GL₂` acting on configurations of points of the projective line

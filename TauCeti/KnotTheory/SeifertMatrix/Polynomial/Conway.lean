@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.SeifertMatrix.Polynomial.Basic
+import TauCeti.KnotTheory.SeifertMatrix.Polynomial.Basic
 public import TauCeti.KnotTheory.SeifertMatrix.Conway
-public import TauCeti.KnotTheory.SeifertMatrix.Alexander
-public import TauCeti.Algebra.Polynomial.Laurent.Injective
+import TauCeti.KnotTheory.SeifertMatrix.Alexander
+import TauCeti.Algebra.Polynomial.Laurent.Injective
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import Mathlib.Algebra.Polynomial.Expand
+public import TauCeti.KnotTheory.SeifertMatrix.SEquivalence
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The canonical Conway polynomial of a Seifert matrix

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.Representation
+import TauCeti.Probability.InfinitelyDivisible.Representation
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.MeasureTheory.Measure.LevyConvergence
@@ -17,6 +17,9 @@ import TauCeti.MeasureTheory.Measure.Portmanteau
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.InfinitelyDivisible.Affine
 import TauCeti.Probability.InfinitelyDivisible.Existence
+public import TauCeti.Probability.InfinitelyDivisible.Uniqueness
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Convergence of infinitely divisible laws through their triplets

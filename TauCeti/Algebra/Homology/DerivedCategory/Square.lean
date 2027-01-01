@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
+import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
 public import Mathlib.CategoryTheory.Functor.TwoSquare
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 /-!
 # Squares of exact functors on derived categories

@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.Algebra.Module.LocalizedModule.Sequential
-public import TauCeti.RingTheory.Flat.Balanced.BassModule
+import TauCeti.Algebra.Module.LocalizedModule.Sequential
+import TauCeti.RingTheory.Flat.Balanced.BassModule
+public import TauCeti.Algebra.Module.BassModule
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Bass modules of sequences of denominators

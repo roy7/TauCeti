@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.Dyadic.Weight
-public import TauCeti.Analysis.PDE.HeatKernel.Fourier
+import TauCeti.Analysis.PDE.HeatKernel.Fourier
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
-public import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
+import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
 import TauCeti.Analysis.PDE.HeatKernel.HomogeneousSobolev
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
+import TauCeti.Analysis.Fourier.LpSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Dyadic heat energies and the homogeneous seminorms of order `1/2` and `3/2`

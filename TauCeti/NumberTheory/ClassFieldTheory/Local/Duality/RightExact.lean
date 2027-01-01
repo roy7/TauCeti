@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Perfect
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ComparisonDegreeTwo
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Perfect
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ComparisonDegreeTwo
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 import TauCeti.Algebra.Module.ZMod.Extend
 import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+public import TauCeti.FieldTheory.GaloisCohomology.DiscreteGalRep
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Right exactness of local second cohomology

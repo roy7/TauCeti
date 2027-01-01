@@ -11,6 +11,7 @@ public import TauCeti.GroupTheory.WildInertialParameter.Basic
 
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.GroupTheory.GroupExtension.Splitting
 
 /-!
 # Twisted centralizers of wild inertial parameters

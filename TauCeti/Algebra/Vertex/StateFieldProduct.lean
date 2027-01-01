@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Axioms
-public import TauCeti.Algebra.Vertex.Dong
+import TauCeti.Algebra.Vertex.Dong
+public import TauCeti.Algebra.Vertex.NthProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # State–field correspondence for integer products

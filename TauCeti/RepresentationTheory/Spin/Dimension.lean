@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
 -- Private: `CliffordAlgebra.finrank_even` and `CliffordAlgebra.finrank_evenOdd` are used only
 -- inside proofs; they are not named by an exported statement.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The dimensions of the half-spin summands

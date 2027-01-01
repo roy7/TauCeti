@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.HitBefore
-public import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
 import TauCeti.Probability.MarkovChain.ClosedClass
+import TauCeti.Probability.MarkovChain.HitBefore
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Escape probabilities

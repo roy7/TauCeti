@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Discrete
-public import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Group
+import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Group
 public import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.Basic
 public import TauCeti.RepresentationTheory.Tensor.Pi.TrivialF2
-public import TauCeti.RingTheory.PiTensorProduct.Surjective
+import TauCeti.RingTheory.PiTensorProduct.Surjective
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Trivial F₂ coefficients in the tensor-induction Mackey formula

@@ -14,6 +14,8 @@ import TauCeti.RingTheory.Polynomial.DegreeLT
 import TauCeti.RingTheory.PowerSeries.Algebraic.Basic
 import TauCeti.RingTheory.PowerSeries.Algebraic.Weierstrass
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Basic
 
 /-!
 # The diagonal of a rational power series in two variables is algebraic

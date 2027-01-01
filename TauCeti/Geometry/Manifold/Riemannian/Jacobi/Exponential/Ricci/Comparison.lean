@@ -5,10 +5,19 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Ricci.Basic
-public import TauCeti.Analysis.ODE.Jacobi.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Ricci.Basic
+import TauCeti.Analysis.ODE.Jacobi.Comparison
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Transverse
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.RadialFrame
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.NormDet
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Sturm
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import TauCeti.Analysis.InnerProductSpace.Compression
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Upper comparison for exponential density under a Ricci lower bound

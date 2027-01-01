@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Polygon
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.SidePairing
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.SidePairing
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Conj
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.DirichletDomain
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.Finite
@@ -18,6 +18,15 @@ import TauCeti.Analysis.Complex.Fuchsian.Systole
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.GaussBonnet
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.ParabolicCycle
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Presentation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # Dirichlet polygons of cofinite Fuchsian groups

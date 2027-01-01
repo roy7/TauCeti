@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Compactification.FinitePresentation
+import TauCeti.AlgebraicGeometry.Compactification.FinitePresentation
 public import TauCeti.AlgebraicGeometry.Compactification.Strict
-public import TauCeti.AlgebraicGeometry.Limits.OpenImmersion
-public import TauCeti.AlgebraicGeometry.Limits.Proper
+import TauCeti.AlgebraicGeometry.Limits.OpenImmersion
+import TauCeti.AlgebraicGeometry.Limits.Proper
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.Limits.BaseChange
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Cofiltered
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finitely presented compactifications over a cofiltered limit

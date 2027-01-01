@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Matrix.RowCol
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The orbit of the isotropic frame of a splitting

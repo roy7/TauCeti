@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Analysis.Sobolev.GraphStep.Map
 public import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changes of trivialization of the trajectory operator over a common domain

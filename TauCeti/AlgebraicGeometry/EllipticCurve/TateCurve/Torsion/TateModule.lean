@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Galois
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Galois
 public import TauCeti.RingTheory.RootsOfUnity.PadicTateTwist
 import TauCeti.Algebra.Algebra.Units.Action
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
 
 /-!
 # The cyclotomic submodule of a Tate curve

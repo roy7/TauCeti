@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.HabiroRing.Component
+import TauCeti.RingTheory.Etale.HabiroRing.Component
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+public import TauCeti.RingTheory.Etale.HabiroRing.Orders
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.OrderComponent
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Checks for the components of the arithmetic Habiro ring

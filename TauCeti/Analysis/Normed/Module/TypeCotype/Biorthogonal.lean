@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Normed.Module.TypeCotype.Mask
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Basic
 import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
 import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Product
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Cotype and mask inequalities from biorthogonal tests

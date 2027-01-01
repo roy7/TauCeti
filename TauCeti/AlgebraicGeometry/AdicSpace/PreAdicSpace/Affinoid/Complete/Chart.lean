@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ChartLocally
-public import TauCeti.RingTheory.Huber.LocalizationTopology.BaseChange
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
+import TauCeti.RingTheory.Huber.LocalizationTopology.BaseChange
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Pair
 import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Completed presentations via `{1} / 1`

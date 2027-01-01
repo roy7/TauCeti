@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.LogVariation
+import TauCeti.Analysis.PDE.Vortex.LogVariation
 public import TauCeti.Analysis.PDE.Vortex.PrincipalPart
 public import TauCeti.Analysis.PDE.Vortex.TranslationKernel
 import TauCeti.Analysis.Meromorphic.PrincipalPart
@@ -13,6 +13,11 @@ import TauCeti.Analysis.PDE.Vortex.Kernel.Existence
 import TauCeti.Analysis.Complex.Wirtinger.DolbeaultLemma
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.Zeros
+import TauCeti.Analysis.Complex.ContinuousLog.ArgumentPrinciple
+import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dimension of the kernel of the gauge-fixed operator at a plane vortex

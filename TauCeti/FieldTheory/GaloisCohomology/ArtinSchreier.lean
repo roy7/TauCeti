@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
-public import TauCeti.FieldTheory.GaloisCohomology.AdditiveHilbert90
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Serre
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Inflation
+import TauCeti.FieldTheory.GaloisCohomology.AdditiveHilbert90
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Serre
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
 import TauCeti.Algebra.CharP.ArtinSchreier
 import TauCeti.FieldTheory.ArtinSchreier.Basic
 import TauCeti.FieldTheory.IsSepClosed
 import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Presentation
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import TauCeti.Topology.Algebra.GroupAction.ForcedDiscrete
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Witt's theorem: `H²(G_K, 𝔽_p) = 0` in characteristic `p`

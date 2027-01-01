@@ -15,6 +15,7 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.InnerProductSpace.StrictCauchySchwarz
 import TauCeti.Analysis.InnerProductSpace.TwoDim
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The generating function of a billiard as a cotangent generating function

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
-public import TauCeti.Analysis.BoundedVariation.Real
+import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Analysis.BoundedVariation.Real
 import Mathlib.Algebra.Order.Interval.Set.Group
 
 /-!

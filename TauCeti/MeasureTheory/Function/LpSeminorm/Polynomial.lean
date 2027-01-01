@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.Analysis.Polynomial.AtInfinity
 public import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import Mathlib.Algebra.Polynomial.Degree.Defs
 
 /-!
 # Polynomial moments over finite measures

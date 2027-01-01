@@ -8,6 +8,12 @@ module
 public import TauCeti.GroupTheory.RationalGroup
 import TauCeti.Data.Setoid.Basic
 import TauCeti.Data.ZMod.CoprimeInverse
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Data.ZMod.Units
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Divisions of a group

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Components
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.DerivedTensor
+public import TauCeti.Algebra.Homology.DG.Bimodule.OfHom
 
 /-!
 # Brown models over a space that is not path connected

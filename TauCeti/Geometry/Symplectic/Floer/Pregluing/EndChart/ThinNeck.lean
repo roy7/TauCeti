@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.EndChart.APriori
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform neck and end bounds along end charts of maps converging to a broken configuration

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.IntermediateField.Quadratic
+import TauCeti.FieldTheory.IntermediateField.Quadratic
 public import Mathlib.Analysis.Real.Sqrt
+import TauCeti.Algebra.Field.Subfield.Quadratic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 
 /-!
 # Square-class descent in multiquadratic towers

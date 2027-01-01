@@ -5,11 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.OfMatrixGrid
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.UnitIntervalModel
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Density
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.UnitIntervalEmbedding
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.OfMatrixGrid
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.UnitIntervalModel
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Density
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.UnitIntervalEmbedding
 import TauCeti.Algebra.Order.Archimedean.Basic
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Density
+public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Basic
 
 /-!
 # Graphon space is totally bounded

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Strip
-public import TauCeti.Geometry.Symplectic.JHolomorphic.StripSobolev.W1p
+import TauCeti.Geometry.Symplectic.JHolomorphic.StripSobolev.W1p
+public import TauCeti.Geometry.Symplectic.JHolomorphic.StripSobolev
 
 /-!
 # The linearized Floer operator at a constant strip

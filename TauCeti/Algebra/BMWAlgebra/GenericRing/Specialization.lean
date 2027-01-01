@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.BMWAlgebra.GenericRing.Basic
 public import Mathlib.Data.Int.Interval
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Specializations of the generic ring of the Birman–Murakami–Wenzl algebras

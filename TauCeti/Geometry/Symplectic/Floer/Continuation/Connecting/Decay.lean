@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder.W1p
-public import TauCeti.Analysis.Sobolev.Strip.Jet
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Analysis.Sobolev.Cylinder.W1p
+import TauCeti.Analysis.Sobolev.Strip.Jet
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Connecting
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Analysis.Sobolev.Strip.ExpWeight
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.En
 import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Ends
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Decay
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+public import TauCeti.Analysis.Sobolev.Cylinder
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential decay of continuation cylinders

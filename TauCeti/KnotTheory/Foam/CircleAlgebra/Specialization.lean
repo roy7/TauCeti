@@ -9,6 +9,12 @@ public import TauCeti.KnotTheory.Foam.CircleAlgebra.Schur
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.DifferenceSchur
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
 public import Mathlib.RingTheory.TensorProduct.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Specialization of the equivariant circle presentation

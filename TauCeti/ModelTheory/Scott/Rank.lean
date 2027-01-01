@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.AllLevels
+import TauCeti.ModelTheory.BackAndForth.AllLevels
 public import TauCeti.ModelTheory.Scott.Stabilization
 
 /-!

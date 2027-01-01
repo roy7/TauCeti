@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.LambdaRing.SymmetricPower
 public import TauCeti.RingTheory.PowerSeries.Witten.Series
 import TauCeti.RingTheory.PowerSeries.CoeffProd
 import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.PiTopology
 
 /-!
 # The series `Θ_q` of the Witten genus

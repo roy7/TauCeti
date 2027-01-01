@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
 public import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.GradedAlgebra.Artinian
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveBasis
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
 
 /-!
 # Graded indecomposable projectives from primitive idempotents of degree zero

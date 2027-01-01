@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Cons
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Cons
+public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Number
 
 /-!
 # The basepoint multiplicities of the spheres in the symmetric powers of the Riemann sphere

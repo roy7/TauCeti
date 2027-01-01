@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
-public import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.Newforms.Decomposition
+import TauCeti.NumberTheory.ModularForms.SturmBound
 public import Mathlib.FieldTheory.AlgebraicClosure
 
 import TauCeti.LinearAlgebra.Span.IntegralDescent
@@ -16,6 +16,9 @@ import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 import TauCeti.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
 import Mathlib.RingTheory.Algebraic.Denominator
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Bounded denominators for modular forms with algebraic `q`-expansion

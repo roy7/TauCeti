@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.HessianEquation
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 import TauCeti.Analysis.Complex.LeviForm.MaximumPrinciple
 import TauCeti.Analysis.PDE.FullyNonlinear.SpectralLinearization
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.Chart
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.Comparison
 import Mathlib.Topology.Order.Compact
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Uniqueness for complex Hessian equations

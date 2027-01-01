@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 public import TauCeti.Algebra.Star.Projection.Idempotent
-public import TauCeti.Algebra.Ring.Idempotent.Units
-public import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.Algebra.Ring.Idempotent.Units
+import TauCeti.Algebra.Star.SelfAdjoint
 
 /-!
 # Idempotents and their range projections

@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPowerSeries.Order
-public import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
+import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
+public import TauCeti.RingTheory.FormalGroup.LazardRing.Indecomposable
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Leading terms of the Lazard coordinates

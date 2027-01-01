@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Normalization
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BasicOpen
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.BasicOpen
 import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Flat
 import TauCeti.AlgebraicGeometry.Normalization.Proper
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
 
 /-!
 # Flatness over the base of the normalization of a projective bundle in a scheme

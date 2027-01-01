@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.DeltaRing.PadicInt
 public import TauCeti.RingTheory.DeltaRing.PerfectComplete
 
 import TauCeti.RingTheory.WittVector.Defs
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for Witt vector reconstruction of perfect `δ`-rings

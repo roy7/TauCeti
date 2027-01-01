@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
 public import Mathlib.CategoryTheory.Sites.CartesianMonoidal
 import Mathlib.CategoryTheory.Sites.RegularEpi
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Basic
 
 /-!
 # Reductions of the trivial torsor

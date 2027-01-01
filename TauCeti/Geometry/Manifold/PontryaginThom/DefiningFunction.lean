@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.PontryaginThom.EulerClass
+import TauCeti.Geometry.Manifold.PontryaginThom.EulerClass
 public import TauCeti.Geometry.Manifold.PontryaginThom.NormalFraming
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Level
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.LevelTrivialization
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Geometry.Manifold.PontryaginThom.ZeroClass
+public import TauCeti.Geometry.Manifold.PontryaginThom.Cap
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.LinearAlgebra.Complex.Orientation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Framed tubes from defining functions

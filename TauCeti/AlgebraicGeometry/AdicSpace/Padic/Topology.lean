@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Padic.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.PadicInt
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.PadicInt
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.DiscreteValuationRing
+public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The topology of the pre-adic space of the p-adic integers

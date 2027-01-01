@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.TorusLink.Rectangle
-public import TauCeti.KnotTheory.Grid.TorusLink.Alexander
+import TauCeti.KnotTheory.Grid.TorusLink.Rectangle
+import TauCeti.KnotTheory.Grid.TorusLink.Alexander
 public import TauCeti.KnotTheory.Grid.Homology.NonTorsion
+public import TauCeti.KnotTheory.Grid.TorusLink.Basic
 
 /-!
 # The non-torsion class of a torus knot grid

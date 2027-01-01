@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Completion
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.ExponentialSpecialization
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The exponential specialization on the completion of the symmetric functions

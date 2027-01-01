@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
 public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations and determinant lines of direct sums

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Affine
-public import TauCeti.Probability.Distributions.NoncentralChi.Gaussian
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Affine
+import TauCeti.Probability.Distributions.NoncentralChi.Gaussian
+public import TauCeti.Probability.Distributions.NoncentralChi.Basic
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Rice moduli of proper complex Gaussian coordinates

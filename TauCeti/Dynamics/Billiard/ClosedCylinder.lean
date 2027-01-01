@@ -12,6 +12,7 @@ import TauCeti.Dynamics.Billiard.Continuous
 import TauCeti.Dynamics.Billiard.GeneratingFunction
 import TauCeti.Topology.Constructions.SumProd
 import TauCeti.Topology.Instances.AddCircle.Coe
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map on the closed cylinder

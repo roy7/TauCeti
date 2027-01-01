@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
-public import TauCeti.AlgebraicGeometry.Blowup.Ramification
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Ramification
+import TauCeti.AlgebraicGeometry.Blowup.Ramification
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Ramification
 
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Canonical
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Regular
 
 /-!
 # The canonical bundle of a blowup

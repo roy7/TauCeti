@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
-public import TauCeti.RingTheory.ClassGroup.ProjectiveLine
+import TauCeti.RingTheory.ClassGroup.ProjectiveLine
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Commensurable
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Index
+public import Mathlib.LinearAlgebra.Projectivization.Action
+public import Mathlib.RingTheory.ClassGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finitely many cusps for the congruence level `K₀(I)` and the component groups `Γ₀(𝔫, 𝔞)`

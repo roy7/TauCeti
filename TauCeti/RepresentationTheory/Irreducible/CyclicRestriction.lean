@@ -15,6 +15,9 @@ import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RepresentationTheory.Irreducible.Absolute.Restriction
 import TauCeti.RepresentationTheory.LinearCharacter.Extension
 import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction in dimension two across a cyclic quotient

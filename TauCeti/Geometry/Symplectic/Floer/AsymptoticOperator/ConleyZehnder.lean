@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.ConleyZehnder.Crossing
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Crossing
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Crossing
 
 import TauCeti.Algebra.Order.Group.Pointwise.Interval
 import TauCeti.Geometry.Symplectic.ConleyZehnder.Homotopy
+import TauCeti.Analysis.ODE.DysonSeries.Parameter
+public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # The Conley–Zehnder index of the weighted asymptotic operators

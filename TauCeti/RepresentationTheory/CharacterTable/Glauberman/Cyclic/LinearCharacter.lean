@@ -10,6 +10,8 @@ import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Dual
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Element
 import TauCeti.RepresentationTheory.Cyclic.VirtualCharacter
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Sign
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Glauberman's restriction formula off a subgroup

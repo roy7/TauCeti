@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.DiscreteValuation
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.NumberTheory.LocalField.DiscreteValuation
+import TauCeti.NumberTheory.LocalField.InertiaDegree
 public import TauCeti.NumberTheory.NewtonPolygon.Factorization
-public import TauCeti.NumberTheory.NewtonPolygon.Minpoly
-public import TauCeti.NumberTheory.NewtonPolygon.Ramification
+import TauCeti.NumberTheory.NewtonPolygon.Minpoly
+import TauCeti.NumberTheory.NewtonPolygon.Ramification
 import TauCeti.NumberTheory.LocalField.NormedField
+public import TauCeti.RingTheory.Valuation.Discrete.HasExtension
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import TauCeti.NumberTheory.LocalField.RamificationIndex
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 
 /-!
 # Newton polygons over nonarchimedean local fields

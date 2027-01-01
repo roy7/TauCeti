@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.Normed.Group.Continuity
 public import TauCeti.Analysis.Matrix.EnergyNorm
-public import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Analysis.Normed.Group.Pi
 import TauCeti.Analysis.Matrix.DotProduct
 
 /-!

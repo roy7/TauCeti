@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.Probability.QueueingNetwork.GordonNewell
 import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
+import TauCeti.Data.Fin.Tuple.NatAntidiagonal
 
 /-!
 # Normalising constants, the arrival theorem and mean values of a closed network

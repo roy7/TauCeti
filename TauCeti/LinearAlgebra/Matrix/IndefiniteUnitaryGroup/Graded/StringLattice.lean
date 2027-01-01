@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.Group
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Bessel.StringMap
 import TauCeti.LinearAlgebra.Matrix.Triangular.TwoSided
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The string map on graded lattices

@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Field.IsAlgClosed
 import TauCeti.Analysis.Normed.Field.TopologicalTrdeg.Basic
 import TauCeti.Analysis.Normed.Ring.WithAbs
 import TauCeti.FieldTheory.IsAlgClosed.ULift
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 
 /-!
 # Topological transcendence degree of the completed algebraic closure

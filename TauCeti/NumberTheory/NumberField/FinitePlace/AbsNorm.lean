@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The norm of a finite place

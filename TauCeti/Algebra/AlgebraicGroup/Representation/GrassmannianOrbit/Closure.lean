@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.Basic
-public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
-public import TauCeti.AlgebraicGeometry.Grassmannian.Projective
+import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
+import TauCeti.AlgebraicGeometry.Grassmannian.Projective
 public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Basic
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Section
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
+import TauCeti.AlgebraicGeometry.Grassmannian.Proper
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # Orbit closures in Grassmannian schemes

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Equivalence
-public import TauCeti.CategoryTheory.Exact.ExtensionClosed
+import TauCeti.CategoryTheory.Exact.ExtensionClosed
 public import TauCeti.CategoryTheory.Exact.Projective
 import TauCeti.CategoryTheory.Exact.Resolution.Extension
 

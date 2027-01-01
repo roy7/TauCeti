@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Group.Conj
 public import Mathlib.Order.SuccPred.Nat
-public import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.Algebra.Group.Hom.Defs
 
 /-!
 # Proper powers in monoids

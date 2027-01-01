@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
-public import TauCeti.CategoryTheory.EquivalenceRelation
+import TauCeti.CategoryTheory.EquivalenceRelation
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Map
 import Mathlib.CategoryTheory.Sites.PreservesLimits
 import Mathlib.CategoryTheory.Sites.Subcanonical

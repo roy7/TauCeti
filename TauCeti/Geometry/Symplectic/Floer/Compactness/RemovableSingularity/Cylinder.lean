@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Integral.Bochner.PeriodicStrip
 import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Topology.Codiscrete
 import TauCeti.Topology.UniformSpace.UniformConvergence.Congr
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Removal of finite-energy punctures of a Floer cylinder in a closed manifold

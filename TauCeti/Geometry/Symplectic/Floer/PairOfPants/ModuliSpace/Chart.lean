@@ -11,6 +11,13 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Index
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ModuliSpace.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Charts along a Floer pair of pants with uniform coefficients

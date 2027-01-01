@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminants
-public import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
+import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminants
+import TauCeti.NumberTheory.Multiquadratic.MultiquadraticSplitting
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Prime-discriminant splitting in multiquadratic fields

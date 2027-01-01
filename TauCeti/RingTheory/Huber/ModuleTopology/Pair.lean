@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RingHom.Etale
-public import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
 public import TauCeti.RingTheory.Huber.Pair
 import Mathlib.Topology.Algebra.Algebra
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The Huber pair of a finite algebra

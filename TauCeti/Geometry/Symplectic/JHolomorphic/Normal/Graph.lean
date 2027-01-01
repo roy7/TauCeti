@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Model
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 import TauCeti.Geometry.Symplectic.JHolomorphic.ComplexDifferentiable
+import TauCeti.Analysis.Complex.Conformal.LocalDegree
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # Curves of the normal model that project injectively are graphs

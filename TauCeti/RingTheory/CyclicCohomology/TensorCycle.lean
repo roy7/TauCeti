@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.CyclicCohomology.Cycle
 public import TauCeti.RingTheory.CyclicCohomology.Periodicity.Cochain
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of cycles

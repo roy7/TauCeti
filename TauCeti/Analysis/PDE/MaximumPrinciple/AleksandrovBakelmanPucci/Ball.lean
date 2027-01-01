@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic
+import TauCeti.Analysis.PDE.MaximumPrinciple.AleksandrovBakelmanPucci.Basic
 public import TauCeti.Analysis.PDE.TorsionFunction.Ball
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Analysis.PDE.MaximumPrinciple.ContactSet
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # The equality case of the Aleksandrov–Bakelman–Pucci estimate on the unit ball

@@ -5,9 +5,14 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The higher cross effects of group homology vanish

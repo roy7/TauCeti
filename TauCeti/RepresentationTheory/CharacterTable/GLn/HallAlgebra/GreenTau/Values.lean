@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.GreenT
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Values
 import TauCeti.RingTheory.Polynomial.Nilpotent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Values of Green's cuspidal functions `τ_P` at primary classes

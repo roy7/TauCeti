@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.WeakSpace.SeqCompact
-public import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
+import TauCeti.Analysis.Normed.Module.WeakSpace.SeqCompact
+import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded
 public import TauCeti.Topology.Semicontinuity.Sequences
 import TauCeti.Analysis.Normed.Operator.Norming
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.LocallyConvex.Mazur
 import TauCeti.Topology.Sequences.Basic
+public import Mathlib.Analysis.Normed.Module.DoubleDual
 
 /-!
 # The Eberlein–Šmulian theorem

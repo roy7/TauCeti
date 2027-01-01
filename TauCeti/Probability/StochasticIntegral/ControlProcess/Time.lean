@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.LevelLocalizer
+import TauCeti.Probability.Process.LevelLocalizer
 public import TauCeti.Probability.StochasticIntegral.SqNormIntegral
 import TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative
 import TauCeti.Probability.Process.HittingTime.Monotone
+public import Mathlib.Probability.Process.LocalProperty
+public import Mathlib.Dynamics.HittingTime
 
 /-!
 # Localizing times of a control process

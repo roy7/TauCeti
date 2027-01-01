@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Adjoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change and adjoint semisimple affine groups

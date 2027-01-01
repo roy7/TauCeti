@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumot
 public import TauCeti.RingTheory.Jacobson.Semilocal
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Semilocal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The symbol homomorphism of a semilocal ring is surjective

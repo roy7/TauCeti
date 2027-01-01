@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Coordinates
+import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Coordinates
+public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Basic
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 
 /-!
 # The fan of affine space

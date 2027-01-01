@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Cast.IsUnit
+import TauCeti.Data.Nat.Cast.IsUnit
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Torsion
+public import TauCeti.Algebra.AddCircle
 
 /-!
 # The local invariant on roots-of-unity cohomology

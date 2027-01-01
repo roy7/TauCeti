@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.IteratedGradient.Basic
-public import TauCeti.Analysis.Sobolev.Local.Basic
-public import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
-public import TauCeti.MeasureTheory.Function.MemLpLoc.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
+import TauCeti.MeasureTheory.Function.MemLpLoc.ChangeOfVariables
 
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Change of variables in local Sobolev classes on planar sets

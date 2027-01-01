@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Positive
-public import TauCeti.Analysis.CStarAlgebra.Trace.LowerSemicontinuous
+import TauCeti.Analysis.CStarAlgebra.Trace.LowerSemicontinuous
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Topology.UrysohnsLemma
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Cutdown
 import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.OfRealDual
+public import TauCeti.Analysis.CStarAlgebra.Trace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Combes's theorem for traces

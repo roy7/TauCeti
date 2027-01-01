@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
+public import Mathlib.Analysis.Normed.Group.Ultra
 
 /-!
 # Summation of ultrametric null families

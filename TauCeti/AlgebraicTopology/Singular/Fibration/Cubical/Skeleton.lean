@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.QuasiIso
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Cells
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Cells
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
+public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
 
 /-!
 # The quotients of the skeletal filtration of the chains of a Serre fibration

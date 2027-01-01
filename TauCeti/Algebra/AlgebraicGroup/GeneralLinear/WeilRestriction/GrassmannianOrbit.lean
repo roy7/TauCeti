@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.Closure
+import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.Closure
 public import TauCeti.AlgebraicGeometry.Grassmannian.Congr
 public import TauCeti.RingTheory.TensorProduct.Pi
+public import TauCeti.Algebra.AlgebraicGroup.Representation.GrassmannianOrbit.Basic
 
 /-!
 # Orbits of `Res_{B/R} GLₙ` on the submodules of `Bⁿ`

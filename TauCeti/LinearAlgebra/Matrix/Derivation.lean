@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.Algebra.Lie.AdjointAction.Basic
-public import TauCeti.Algebra.Lie.Derivation.Basic
+import TauCeti.Algebra.Lie.AdjointAction.Basic
+import TauCeti.Algebra.Lie.Derivation.Basic
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Derivations of a matrix algebra are inner

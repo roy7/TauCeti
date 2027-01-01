@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.SchneiderLang.Vanishing
+import TauCeti.NumberTheory.Transcendental.SchneiderLang.Vanishing
 import Mathlib.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.ExpPolynomial.Growth
 import TauCeti.NumberTheory.Transcendental.Baker.TaylorCoeff
+public import TauCeti.NumberTheory.Transcendental.Baker.MDeriv
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The extrapolation step of the Schneider–Lang criterion

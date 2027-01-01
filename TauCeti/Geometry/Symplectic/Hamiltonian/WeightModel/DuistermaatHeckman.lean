@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
-public import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
+import TauCeti.MeasureTheory.Measure.Lebesgue.HalfSqRadius
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.Weighted.Orthant
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman measure of the weight model

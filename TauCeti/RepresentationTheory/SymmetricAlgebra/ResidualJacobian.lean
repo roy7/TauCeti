@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Dual
 public import TauCeti.RepresentationTheory.Pseudoreflection
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 public import Mathlib.Algebra.MvPolynomial.PDeriv
@@ -15,6 +15,8 @@ import TauCeti.RepresentationTheory.SymmetricAlgebra.Inertia
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.Invariant.Derivation
 import TauCeti.RingTheory.MvPolynomial.Jacobian.Derivation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Jacobian of the residual quotient is a unit

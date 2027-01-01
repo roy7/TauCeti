@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.DiscreteTime.Superhedging
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # One-period markets

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Correspondence
+import TauCeti.RepresentationTheory.Induction.Clifford.Correspondence
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Induction.LiesOver
+import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
+public import TauCeti.RepresentationTheory.Induction.Inertia
+import TauCeti.RepresentationTheory.Simple.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Injectivity in the Clifford correspondence

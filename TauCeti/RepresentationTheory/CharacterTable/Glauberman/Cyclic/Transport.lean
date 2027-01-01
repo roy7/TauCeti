@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Correspondence
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.GroupAction.FixedPoints
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 
 /-!
 # Transport of the cyclic Glauberman correspondence

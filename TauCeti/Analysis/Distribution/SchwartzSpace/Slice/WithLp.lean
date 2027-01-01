@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.ProdLp
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
+import TauCeti.Analysis.Distribution.SchwartzSpace.Slice
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Slices of Schwartz functions on `Lᵖ` products

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Addition
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 
 /-!
 # Subtraction of fixed-degree effective Weil divisors

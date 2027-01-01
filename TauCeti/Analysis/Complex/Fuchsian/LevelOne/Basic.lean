@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Covolume
 public import TauCeti.NumberTheory.Modular
-public import TauCeti.NumberTheory.Modular.Stabilizer
+import TauCeti.NumberTheory.Modular.Stabilizer
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 
 /-!
 # The level-one modular group as a cofinite Fuchsian group

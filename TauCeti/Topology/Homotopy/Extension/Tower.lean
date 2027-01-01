@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.OfSequence
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
-public import TauCeti.Topology.Category.TopCat.Limits.Homotopy
-public import TauCeti.Topology.Coherent
-public import TauCeti.Topology.Homotopy.Extension.HomotopyEquivRel
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.Limits.Homotopy
+import TauCeti.Topology.Coherent
+import TauCeti.Topology.Homotopy.Extension.HomotopyEquivRel
+import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Limits.IsLimit
 
 /-!
 # Homotopy equivalences of towers of cofibrations

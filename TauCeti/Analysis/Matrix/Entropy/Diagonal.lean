@@ -9,6 +9,7 @@ public import Mathlib.InformationTheory.KullbackLeibler.Basic
 public import TauCeti.Analysis.Matrix.Entropy
 import TauCeti.InformationTheory.KullbackLeibler.Finite
 import TauCeti.LinearAlgebra.Matrix.MulVec.Kernel
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 
 /-!
 # The relative entropy of diagonal matrices

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Exponential
-public import TauCeti.Algebra.Lie.F4.ShortRoot.TorusAction
+import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Exponential
+import TauCeti.Algebra.Lie.F4.ShortRoot.TorusAction
 public import TauCeti.Algebra.AlgebraicGroup.ConstantMultiplication.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Action
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The bracket tensor of the modular F₄ short-root ideal

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Presentation.Perfect
+import TauCeti.GroupTheory.Presentation.Perfect
+public import TauCeti.GroupTheory.Presentation.GroupPresentation
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # The ATLAS presentation of the Tits group

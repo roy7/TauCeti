@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
-public import TauCeti.Topology.Homotopy.Affine
+import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
+import TauCeti.Topology.Homotopy.Affine
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Bi-Lipschitz convex charts for Riemannian manifolds with corners

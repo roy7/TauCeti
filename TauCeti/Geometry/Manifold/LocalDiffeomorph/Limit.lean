@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
-public import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Partial diffeomorphisms from differentiable limits

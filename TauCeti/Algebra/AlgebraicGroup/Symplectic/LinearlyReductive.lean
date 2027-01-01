@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
+import TauCeti.Algebra.AlgebraicGroup.Representation.CompleteReducibility
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 public import Mathlib.Algebra.Lie.Killing
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Connected
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Tangent.Basic
 import TauCeti.Algebra.Lie.Symplectic.Killing
+import Mathlib.RingTheory.RegularLocalRing.Defs
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
+public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complete reducibility for symplectic groups in characteristic zero

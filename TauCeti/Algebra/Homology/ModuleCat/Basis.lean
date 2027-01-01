@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.LinearAlgebra.Basis.Exact
+import TauCeti.LinearAlgebra.Basis.Exact
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Bases of the cycles and of the homology of complexes of modules

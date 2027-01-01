@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.EulerClass
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
-public import TauCeti.Geometry.Symplectic.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+import TauCeti.Geometry.Symplectic.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Geometry.Manifold.VectorField.AddCircle
+import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a symplectic suspension

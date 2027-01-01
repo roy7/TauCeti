@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Affine transport of admissible polygonal paths

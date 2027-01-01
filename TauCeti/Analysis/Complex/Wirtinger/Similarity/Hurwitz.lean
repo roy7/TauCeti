@@ -10,6 +10,7 @@ import TauCeti.Analysis.Complex.Conformal.Hurwitz
 import TauCeti.Analysis.Complex.HolomorphicFunctions.Montel.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Similarity.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Basic
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # Hurwitz's theorem for nearly holomorphic sections

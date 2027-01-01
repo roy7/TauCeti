@@ -10,6 +10,7 @@ public import TauCeti.Topology.Homotopy.HomotopyGroup.Conjugation.Basic
 import TauCeti.Topology.Homotopy.Path
 import TauCeti.Topology.Path.Map
 import TauCeti.Topology.PathSpace.Loop
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Conjugating a concatenation of loops

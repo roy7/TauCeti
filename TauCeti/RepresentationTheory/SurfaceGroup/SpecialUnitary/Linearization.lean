@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
 public import TauCeti.Algebra.Lie.Unitary.Special
-public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
+import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 import TauCeti.Algebra.Star.Basic
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
+public import TauCeti.GroupTheory.Commutator.Product
 
 /-!
 # The linearized commutator relation in `SU(r)`

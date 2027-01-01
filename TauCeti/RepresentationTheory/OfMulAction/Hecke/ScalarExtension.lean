@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.OfMulAction.Hecke.OrbitBasis
 public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scalar extension of permutation Hecke algebras

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Pro.LevelRepresentation
+import TauCeti.CategoryTheory.Pro.LevelRepresentation
 public import Mathlib.Algebra.Category.Grp.EpiMono
 public import Mathlib.CategoryTheory.MorphismProperty.Basic
+import TauCeti.CategoryTheory.Pro.Hom
+public import TauCeti.CategoryTheory.Pro.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Monomorphisms and epimorphisms of pro-objects

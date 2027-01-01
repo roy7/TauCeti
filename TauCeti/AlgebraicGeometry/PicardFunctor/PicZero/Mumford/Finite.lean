@@ -6,9 +6,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Mumford.Represented
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Finite
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Ample
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Finite
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Ample
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Finiteness of the represented Mumford morphism for ample bundles

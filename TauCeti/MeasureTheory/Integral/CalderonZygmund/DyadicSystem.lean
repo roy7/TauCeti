@@ -10,6 +10,7 @@ import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.InfiniteSum
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # The Calderón–Zygmund decomposition on a doubling space

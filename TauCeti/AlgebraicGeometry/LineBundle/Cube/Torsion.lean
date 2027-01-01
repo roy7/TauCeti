@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Point
-public import TauCeti.AlgebraicGeometry.LineBundle.Cube.Pullback
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Point
+import TauCeti.AlgebraicGeometry.LineBundle.Cube.Pullback
 import TauCeti.Data.Int.MulPred
+public import TauCeti.AlgebraicGeometry.LineBundle.Cube.Basic
 
 /-!
 # Restrictions of cube-trivial classes to torsion

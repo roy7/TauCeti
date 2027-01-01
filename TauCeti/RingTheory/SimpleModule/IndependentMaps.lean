@@ -10,6 +10,12 @@ public import Mathlib.RingTheory.SimpleModule.Basic
 import TauCeti.LinearAlgebra.Finsupp.Supported
 import TauCeti.RingTheory.SimpleModule.CentralAction
 import TauCeti.RingTheory.SimpleModule.Isotypic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.Noetherian.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Linearly independent maps out of a simple module

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
 public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.Multiplicity
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Kostant's multiplicity formula

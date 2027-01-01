@@ -7,11 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Inertia
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Restrict
-public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.Aut.Representable
 import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Functoriality of representing schemes

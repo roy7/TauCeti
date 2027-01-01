@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.DiscreteLaplace.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative probabilities of discrete Laplace laws

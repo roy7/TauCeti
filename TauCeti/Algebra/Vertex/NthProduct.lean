@@ -14,6 +14,7 @@ import TauCeti.Data.Nat.Choose.Sum
 import TauCeti.RingTheory.Binomial
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NormNum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Integer residue products of vertex operators

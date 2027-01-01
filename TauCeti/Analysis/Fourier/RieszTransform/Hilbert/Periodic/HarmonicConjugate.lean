@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
-public import TauCeti.Analysis.Fourier.Uniqueness
+import TauCeti.Analysis.Fourier.Uniqueness
+import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Real harmonic conjugates on the circle

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Cohomology.StandardComplex.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symbol
-public import TauCeti.RingTheory.KoszulComplex.BaseChange
+import TauCeti.RingTheory.KoszulComplex.BaseChange
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 import Mathlib.RingTheory.Flat.Basic
 import TauCeti.Algebra.Module.Filtration.Exact

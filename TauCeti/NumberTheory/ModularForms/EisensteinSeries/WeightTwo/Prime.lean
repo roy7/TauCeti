@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.Prime
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
+import TauCeti.NumberTheory.ModularForms.Cusps.Prime
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.ConstantTerm
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Squarefree
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Basic
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weight-two cusp–Eisenstein decomposition at prime level

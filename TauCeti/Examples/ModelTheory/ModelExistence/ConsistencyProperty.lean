@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.ModelExistence.ConsistencyProperty
+import TauCeti.ModelTheory.ModelExistence.ConsistencyProperty
+import TauCeti.ModelTheory.Term.Constants
+public import TauCeti.ModelTheory.Infinitary.Semantics
 
 /-!
 # Regression examples: the consistency property of satisfiable instances

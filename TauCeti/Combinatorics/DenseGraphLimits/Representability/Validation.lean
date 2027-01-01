@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.DenseGraphLimits.Representability.Moebius
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Dissociated
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import TauCeti.Algebra.BigOperators.Finset.Powerset
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.SimpleGraph.Finite
 
 /-!
 # Adversarial checks of the Möbius calculus and the dissociation bridge

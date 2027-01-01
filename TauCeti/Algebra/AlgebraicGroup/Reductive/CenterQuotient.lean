@@ -6,13 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Image
-public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Center.ReductiveQuotient
 import TauCeti.Algebra.AlgebraicGroup.Center.FaithfullyFlat
 import TauCeti.Algebra.AlgebraicGroup.Center.Functoriality
 import TauCeti.Algebra.AlgebraicGroup.Derived.Image
 import TauCeti.Algebra.AlgebraicGroup.Derived.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Derived
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
+public import TauCeti.Algebra.AlgebraicGroup.Adjoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The adjoint group of a reductive group

@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.QuantumGroups.HalfAlgebra.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation.Flat
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Separation of tensors by the skew derivatives of the half algebra

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
 public import TauCeti.AlgebraicGeometry.EllipticCurve.NodePolynomial
 
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.AddPolynomial

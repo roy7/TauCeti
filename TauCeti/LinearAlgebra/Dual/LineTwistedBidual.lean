@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.RingTheory.PicardGroup.Contraction
+public import Mathlib.LinearAlgebra.Contraction
 
 /-!
 # Bidual evaluation twisted by a line

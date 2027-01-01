@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.FundamentalMatrix
-public import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean hitting times through the fundamental matrix

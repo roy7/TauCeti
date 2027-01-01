@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Yu.LowerBound
+import TauCeti.NumberTheory.Transcendental.Yu.LowerBound
 
 import TauCeti.NumberTheory.Padics.Factorial
+public import TauCeti.NumberTheory.Transcendental.Yu.Depth
+import Mathlib.NumberTheory.Height.Projectivization
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Yu's Proposition 2.1 with explicit stage inequalities

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Hom
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Symmetrizable
+import TauCeti.LinearAlgebra.Matrix.Cartan.Symmetrizable
 public import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 

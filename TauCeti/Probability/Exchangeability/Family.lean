@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Probability.Exchangeability.MixedIID.Basic
 -- Public: `blockLaw_congr`, which is index-generic, gives the family predicate its congruence.
-public import TauCeti.Probability.Exchangeability.Congr
+import TauCeti.Probability.Exchangeability.Congr
 import TauCeti.Probability.Exchangeability.Contractability
 -- Non-public: `map_eq_of_injective` uses finite-dimensional-law uniqueness only inside its proof.
 import Mathlib.Probability.Process.FiniteDimensionalLaws
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Exchangeable families

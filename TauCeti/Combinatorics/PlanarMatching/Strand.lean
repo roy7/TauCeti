@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Glue
-public import TauCeti.Combinatorics.PlanarMatching.Associativity
+import TauCeti.Combinatorics.PlanarMatching.Associativity
 public import TauCeti.Combinatorics.PlanarMatching.Through
+public import TauCeti.Combinatorics.PlanarMatching.Compose
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!
 # The strands and the circles of a composite of Temperley–Lieb diagrams

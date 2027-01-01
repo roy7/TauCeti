@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Coefficients
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 public import TauCeti.LinearAlgebra.Determinant.Order
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import Mathlib.LinearAlgebra.Complex.Orientation

@@ -7,7 +7,9 @@ module
 
 public import Mathlib.GroupTheory.EckmannHilton
 public import Mathlib.Topology.Algebra.Monoid.Defs
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
+public import Mathlib.Topology.Homotopy.Product
 
 /-!
 # The fundamental group of a topological monoid is abelian

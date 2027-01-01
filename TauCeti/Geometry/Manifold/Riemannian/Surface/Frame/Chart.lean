@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Orientation.Rotation
+import TauCeti.Geometry.Manifold.Riemannian.Orientation.Rotation
 public import Mathlib.Analysis.Normed.Module.Normalize
 public import TauCeti.Geometry.Manifold.VectorField.Chart.PartialDiffeomorph
 public import TauCeti.Analysis.InnerProductSpace.Complex.PairCoordinates
@@ -15,6 +15,8 @@ import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+public import Mathlib.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Orthonormal frames aligned with a chart

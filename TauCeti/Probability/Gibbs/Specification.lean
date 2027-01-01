@@ -8,7 +8,7 @@ module
 public import TauCeti.Dynamics.SymbolicDynamics.Subshift
 public import TauCeti.MeasureTheory.Group.ErgodicExtreme
 public import Mathlib.Probability.Kernel.Proper
-public import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.Invariance
 public import TauCeti.Probability.Gibbs.Quasilocal
 public import Mathlib.Algebra.Group.Action.Pointwise.Finset
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
@@ -22,6 +22,7 @@ import TauCeti.Probability.MarkovRandomField.Brook
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import Mathlib.Probability.Kernel.Integral
 import Mathlib.Probability.Kernel.MeasurableIntegral
+public import Mathlib.Probability.Kernel.Invariance
 
 /-!
 # Specifications and Gibbs measures on a subshift

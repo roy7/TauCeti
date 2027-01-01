@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.CentralExtension
-public import TauCeti.Algebra.Lie.UniversalEnveloping.CenterFinite
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
-public import TauCeti.Algebra.Module.Submodule.FilteredIntersection
-public import TauCeti.RepresentationTheory.Lie.Ado.FiniteQuotient
-public import TauCeti.RepresentationTheory.Lie.Ado.Quotient
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.CentralExtension
+import TauCeti.Algebra.Lie.UniversalEnveloping.CenterFinite
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
+import TauCeti.Algebra.Module.Submodule.FilteredIntersection
+import TauCeti.RepresentationTheory.Lie.Ado.FiniteQuotient
+import TauCeti.RepresentationTheory.Lie.Ado.Quotient
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Separating the canonical copy of a Lie algebra by a finite-dimensional quotient

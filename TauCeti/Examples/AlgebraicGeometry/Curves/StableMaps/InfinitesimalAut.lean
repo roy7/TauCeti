@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Automorphism
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.Automorphism
 public import TauCeti.Examples.AlgebraicGeometry.Curves.PointedPrestable.ProjectiveLineZeroInfinity
+public import TauCeti.AlgebraicGeometry.Deformation.InfinitesimalAut.Basic
+public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.PointedPrestable
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # An infinitesimal automorphism of a constant map from the projective line

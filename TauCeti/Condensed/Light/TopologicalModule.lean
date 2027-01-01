@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Condensed.Light.Module
 public import Mathlib.Condensed.Light.TopComparison
-public import TauCeti.Condensed.TopComparison
+import TauCeti.Condensed.TopComparison
 public import TauCeti.Topology.Category.LightProfinite.Cartesian
 
 /-!

@@ -11,6 +11,8 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.BrownianMotion.WienerMeasure
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Probability.Process.SkorokhodSpace.FiniteDimensional
+public import Mathlib.Basic.NNReal.Defs
+public import Mathlib.Topology.ContinuousMap.Defs
 
 /-!
 # Examples: Donsker's theorem in the Skorokhod space

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Frobenius.PIndependent
-public import TauCeti.FieldTheory.RatFunc.Valuation
+import TauCeti.FieldTheory.RatFunc.Valuation
 import TauCeti.Algebra.CharP.Two
 import TauCeti.FieldTheory.RatFunc.Kaehler
 import TauCeti.FieldTheory.RatFunc.Transcendental
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Two independent nonsquares in a rational function field

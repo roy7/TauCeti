@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Matrix
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Admissible
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Graded
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveBasis
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Coordinate
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+public import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The graded Cartan map of a zigzag algebra

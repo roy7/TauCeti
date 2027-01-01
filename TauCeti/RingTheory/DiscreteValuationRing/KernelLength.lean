@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.MatlisDual
+import TauCeti.RingTheory.DiscreteValuationRing.MatlisDual
+import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
+import TauCeti.RingTheory.DiscreteValuationRing.Length
+public import TauCeti.LinearAlgebra.Matrix.RowLattice
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 
 /-!
 # Maximal minors and kernel lengths over discrete valuation rings

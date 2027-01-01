@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.RadialContraction
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Orientation.RadialContraction
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.RadialContraction
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Orientation.RadialContraction
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Radial.Contraction
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # Radial contraction of bundled smooth embeddings

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Reparametrization
 public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Rotational
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Bending.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Bending in a product neighbourhood

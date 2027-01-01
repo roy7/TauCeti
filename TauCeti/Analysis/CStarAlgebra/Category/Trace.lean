@@ -10,6 +10,8 @@ public import TauCeti.Analysis.CStarAlgebra.Category.Dimension
 public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
 public import TauCeti.Analysis.CStarAlgebra.TracialFunctional
 import TauCeti.Analysis.CStarAlgebra.Category.Standard
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The canonical trace of an object of a C*-tensor category

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Basic
-public import TauCeti.Algebra.Module.Projective.Saturation
+import TauCeti.Algebra.Module.Projective.Saturation
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.LinearAlgebra.Dual.Torsionless
 import TauCeti.LinearAlgebra.TensorProduct.Intersection
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import TauCeti.Algebra.Module.Submodule.Saturation
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Saturations of subcoalgebras

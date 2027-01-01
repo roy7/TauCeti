@@ -9,10 +9,12 @@ public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Ext.Basic
-public import TauCeti.Algebra.Homology.Ext.Presentation
-public import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.LinearAlgebra.FreeModule.CardQuotient
+import TauCeti.Algebra.Category.ModuleCat.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.FreeModule.CardQuotient
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # `Ext¹` of the cokernel of a linear map into a projective module

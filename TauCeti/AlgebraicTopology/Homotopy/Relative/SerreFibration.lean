@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+import TauCeti.Topology.Homotopy.SerreFibration.RelativeCube
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.Topology.Category.TopPair
 
 /-!
 # Relative homotopy sets of preimage pairs under a Serre fibration

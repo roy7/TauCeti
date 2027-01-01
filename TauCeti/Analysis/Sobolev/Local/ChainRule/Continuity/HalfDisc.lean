@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.ChainRule.Continuity.Higher
-public import TauCeti.Analysis.Sobolev.Local.ChainRule.Continuity.Supercritical
-public import TauCeti.Analysis.Sobolev.Local.Reflection.Continuity
+import TauCeti.Analysis.Sobolev.Local.ChainRule.Continuity.Higher
+import TauCeti.Analysis.Sobolev.Local.ChainRule.Continuity.Supercritical
+import TauCeti.Analysis.Sobolev.Local.Reflection.Continuity
+public import TauCeti.Analysis.Sobolev.Local.Norm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of composition in `W^{k,p}_loc` up to the real axis

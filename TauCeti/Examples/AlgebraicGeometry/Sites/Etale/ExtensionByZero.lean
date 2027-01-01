@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.ExtensionByZero
+import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.ExtensionByZero
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ExtensionByZero
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible
+import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
 
 /-!
 # Extension by zero from `𝔾_m` to `𝔸¹`

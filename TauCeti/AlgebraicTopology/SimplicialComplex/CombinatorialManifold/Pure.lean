@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Pure
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Pure
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Pure
 
 /-!
 # Purity of combinatorial manifolds

@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.RepresentationTheory.Continuous.Basic
-public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.RepresentationTheory.Compact.Haar
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import TauCeti.RepresentationTheory.Compact.Averaging
+public import TauCeti.RepresentationTheory.Compact.Averaging
 import TauCeti.RepresentationTheory.Continuous.Average
-import TauCeti.RepresentationTheory.Continuous.Subrepresentation
+public import TauCeti.RepresentationTheory.Continuous.Subrepresentation
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # Invariant functionals on a single continuous orbit

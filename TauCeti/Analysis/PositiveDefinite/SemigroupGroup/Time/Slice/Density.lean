@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.NNRat.Encodable
-public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
-public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Rational
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Measure
+import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
+import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Rational
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Measure
+public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Difference
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Basic
+public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Basic
+public import TauCeti.Analysis.Bochner.BochnerTheorem
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The fibrewise spatial densities of a Berg--Christensen--Ressel positive-definite function

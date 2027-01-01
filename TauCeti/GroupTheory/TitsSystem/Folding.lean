@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Coxeter
-public import TauCeti.GroupTheory.Coxeter.Parabolic.Commute
+import TauCeti.GroupTheory.Coxeter.Parabolic.Commute
 public import Mathlib.GroupTheory.Perm.Cycle.Basic
+import TauCeti.GroupTheory.Coxeter.LongestElement
+public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Irreducibility of a folded Weyl group

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.DiscreteGaussian.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative probabilities of the discrete Gaussian

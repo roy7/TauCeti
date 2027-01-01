@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
 public import Mathlib.LinearAlgebra.RootSystem.Finite.G2
 import TauCeti.LinearAlgebra.RootSystem.RankTwo
 import TauCeti.LinearAlgebra.RootSystem.Finite.PositiveCombinations
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 
 /-!
 # The pinned root systems outside G₂

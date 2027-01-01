@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Function
-public import TauCeti.Order.HarderNarasimhan.Polygon
+import TauCeti.Order.HarderNarasimhan.Polygon
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.BigOperators.Ring.Multiset
 import TauCeti.Algebra.Order.BigOperators.Group.Multiset
 import TauCeti.Data.Finset.Max
 import TauCeti.Data.Multiset.Filter
+public import TauCeti.Order.HarderNarasimhan.Basic
 
 /-!
 # The concave polygon of a finite list of ranks and slopes

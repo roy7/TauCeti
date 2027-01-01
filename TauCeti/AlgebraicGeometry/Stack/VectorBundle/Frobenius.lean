@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Frobenius.Partial.FiberProduct
 public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Free
 public import TauCeti.AlgebraicGeometry.Stack.VectorBundle.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FrobeniusTwist
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Frobenius twist on the stack of vector bundles

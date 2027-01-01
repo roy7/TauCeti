@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Algebra.BigOperators.Fin
 public import TauCeti.Algebra.BigOperators.Finset.PartialSum
 public import Mathlib.Order.Fin.Tuple
 public import Mathlib.Order.Fin.Basic

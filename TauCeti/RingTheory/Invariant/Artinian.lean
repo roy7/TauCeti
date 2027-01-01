@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.Algebra.Ring.Action.Invariant
 public import TauCeti.RingTheory.VonNeumannRegular
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.GlobalDimension.Weak

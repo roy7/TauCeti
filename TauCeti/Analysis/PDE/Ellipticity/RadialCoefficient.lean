@@ -11,6 +11,9 @@ public import TauCeti.Analysis.PDE.Ellipticity.Basic
 public import TauCeti.Analysis.PDE.Ellipticity.Cordes
 import Mathlib.Analysis.Matrix.MeasurableSpace
 import TauCeti.LinearAlgebra.Projectivization.Projector
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Radially structured coefficient fields

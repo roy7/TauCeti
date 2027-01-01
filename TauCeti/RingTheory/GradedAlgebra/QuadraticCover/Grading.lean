@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.GradedMaps
-public import TauCeti.RingTheory.GradedAlgebra.Coarsen
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.GradedMaps
+import TauCeti.RingTheory.GradedAlgebra.Coarsen
 public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Grading
+import TauCeti.Algebra.GradedFunLike
 
 /-!
 # The graded quadratic approximation

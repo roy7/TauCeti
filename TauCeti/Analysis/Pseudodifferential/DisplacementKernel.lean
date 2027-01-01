@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
-public import TauCeti.Analysis.Pseudodifferential.Kernel
+import TauCeti.Analysis.Pseudodifferential.Kernel
 public import TauCeti.Analysis.Pseudodifferential.SchwartzKernel
 import TauCeti.Analysis.Fourier.ChangeOfVariables
+import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 
 /-!
 # The displacement kernel of a pseudodifferential operator

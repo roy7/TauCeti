@@ -12,6 +12,7 @@ public import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import TauCeti.Algebra.Polynomial.Eval.Nonarchimedean
+import TauCeti.Algebra.Order.Ring.IsPowMul
 
 /-!
 # Absolute values of roots of monic polynomials

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.LevelSetDecay
-public import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.LowerOrder
+import TauCeti.Analysis.PDE.Regularity.LevelSetDecay
+import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.LowerOrder
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Oscillation decay for weak solutions (De Giorgi)

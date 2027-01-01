@@ -10,6 +10,12 @@ public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
 import TauCeti.Algebra.Category.GradedModuleCat.Connected
 import TauCeti.Algebra.Category.GradedModuleCat.Free
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The basis `[A]` of `K₀^gr(proj A)` over a connected graded algebra

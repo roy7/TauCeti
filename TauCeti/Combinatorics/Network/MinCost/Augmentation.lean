@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.MinCost.ReducedCost
+import TauCeti.Combinatorics.Network.MinCost.ReducedCost
+public import TauCeti.Combinatorics.Network.MinCost.Basic
 
 /-!
 # Shortest-path augmentation of minimum-cost flows

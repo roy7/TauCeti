@@ -13,6 +13,8 @@ import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Prod
 import TauCeti.RingTheory.Ideal.Prod
 import TauCeti.RingTheory.PicardGroup.Prod
 import TauCeti.RingTheory.Prismatic.Bounded
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The product of two prisms

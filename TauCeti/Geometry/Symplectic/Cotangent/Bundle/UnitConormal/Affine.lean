@@ -12,6 +12,9 @@ import TauCeti.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.ModelSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Conormal.Affine
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unit conormal bundles of affine subspaces

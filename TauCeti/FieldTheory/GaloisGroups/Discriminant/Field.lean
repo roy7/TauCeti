@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
+import TauCeti.FieldTheory.GaloisGroups.Discriminant.Basic
 import Mathlib.GroupTheory.GroupAction.Transitive
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.FieldTheory.GaloisGroups.Orbits
 import TauCeti.FieldTheory.Kummer.Extension
 import TauCeti.GroupTheory.Perm.PermCongr
+public import TauCeti.FieldTheory.GaloisGroups.Parity
+public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.Algebra.Polynomial.XPow.SubC
 
 /-!
 # The discriminant field `F(√disc f)`

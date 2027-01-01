@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.PicardGroupoid
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Cocycle
+import Mathlib.Tactic.Abel
 
 /-!
 # The Picard groupoids of sections of `h¹/h⁰`

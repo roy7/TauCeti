@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Basic
-public import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Empty
+import TauCeti.KnotTheory.Grid.Rectangle.Annulus.Empty
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Thin annuli in the pentagon chain-map equation

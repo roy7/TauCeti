@@ -7,9 +7,12 @@ module
 
 public import Mathlib.RingTheory.LocalRing.Module
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Indecomposable
+import TauCeti.RepresentationTheory.Indecomposable
 import TauCeti.LinearAlgebra.LinearMap.Comp
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Wiese's doubled-representation criterion

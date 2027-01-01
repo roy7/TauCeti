@@ -9,8 +9,8 @@ public import Mathlib.CategoryTheory.Monoidal.CommMon_
 public import Mathlib.CategoryTheory.Monoidal.Grp
 public import Mathlib.CategoryTheory.Monoidal.Mon
 public import Mathlib.CategoryTheory.Monoidal.Preadditive
-public import TauCeti.CategoryTheory.Monoidal.Functor
-public import TauCeti.CategoryTheory.Monoidal.Grp.OfMap
+import TauCeti.CategoryTheory.Monoidal.Functor
+import TauCeti.CategoryTheory.Monoidal.Grp.OfMap
 
 /-!
 # Monoid objects

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Huber.Bounded
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Completion
-public import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.Topology.Algebra.UniformRing
 public import Mathlib.Topology.Algebra.UniformFilterBasis
 
 import Mathlib.Algebra.Regular.Pi

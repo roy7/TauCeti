@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Transfer.Basic
-public import TauCeti.Topology.Algebra.Group.TransversalWord
+import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.Topology.Algebra.Group.TransversalWord
+public import Mathlib.GroupTheory.Transfer
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.Monoid.Defs
 
 /-!
 # Continuity of transfer

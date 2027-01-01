@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.Morse.Gluing.BoxCrossing
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
+public import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
+public import TauCeti.Analysis.Calculus.Morse.Passage
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orbits of an unstable manifold entering a Morse box along a graph

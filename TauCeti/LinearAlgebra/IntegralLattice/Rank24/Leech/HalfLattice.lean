@@ -7,6 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Algebra.AddCircle
 
 /-!
 # The discriminant of the Leech half-lattice

@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZMod
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries
-public import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Topology.Separation.TypeTags
+import TauCeti.GroupTheory.Commutator.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Star.Basic
+public import Mathlib.LinearAlgebra.BilinearMap
+import Mathlib.LinearAlgebra.Span.Basic
+public import Mathlib.LinearAlgebra.Span.Defs
 
 /-!
 # The graded pieces of the lower `p`-series

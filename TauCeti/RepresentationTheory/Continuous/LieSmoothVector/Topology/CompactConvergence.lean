@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Orbit
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Orbit
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology
 import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 
 /-!
 # Compact convergence of orbit derivatives of smooth vectors

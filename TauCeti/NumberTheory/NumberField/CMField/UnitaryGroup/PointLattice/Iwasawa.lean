@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Gram
+import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Gram
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DegreeComponentGram
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Iwasawa
+public import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Iwasawa decomposition for the flag of the grades

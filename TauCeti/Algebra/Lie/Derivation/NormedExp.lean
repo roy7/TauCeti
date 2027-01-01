@@ -17,7 +17,7 @@ import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Matrix.Exponential.EuclideanCLM
 import TauCeti.Analysis.Normed.Algebra.Derivation.Exponential
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
-import TauCeti.Analysis.Normed.Operator.Exponential
+public import TauCeti.Analysis.Normed.Operator.Exponential
 import TauCeti.LinearAlgebra.Matrix.ToLin
 
 /-!

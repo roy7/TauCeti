@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.RepresentationTheory.LinearCharacter.QuadraticCoset
+import TauCeti.RepresentationTheory.LinearCharacter.QuadraticCoset
 
 /-!
 # Averaging the main term of a Frobenius-restricted Riesz sum

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Decalage.Basic
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Principal décalage preserves derived completeness

@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 import Mathlib.NumberTheory.NumberField.Norm
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+import TauCeti.NumberTheory.NumberField.Index.PowerBasis
 
 /-!
 # The cubic field defined by `X³ - 4X + 2`

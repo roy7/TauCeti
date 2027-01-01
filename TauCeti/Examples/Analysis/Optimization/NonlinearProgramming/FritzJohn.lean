@@ -7,6 +7,7 @@ module
 
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Analysis.Optimization.NonlinearProgramming.FritzJohn
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of Fritz John multipliers

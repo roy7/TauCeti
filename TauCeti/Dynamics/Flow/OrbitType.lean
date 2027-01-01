@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.Dynamics.Flow.ClosedOrbit
-public import TauCeti.Topology.JordanCurve.Interval
+import TauCeti.Topology.JordanCurve.Interval
 import Mathlib.Algebra.Field.Periodic
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fixed points, small returns and the three orbit types of a continuous flow

@@ -10,6 +10,8 @@ import Mathlib.CategoryTheory.Preadditive.Mat
 import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
 import TauCeti.Algebra.Homology.HomotopyCategory.SingleFunctors
 import TauCeti.CategoryTheory.Triangulated.ShiftExtension
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Idempotents.Basic
 
 /-!
 # Retracts of bounded complexes in the homotopy category

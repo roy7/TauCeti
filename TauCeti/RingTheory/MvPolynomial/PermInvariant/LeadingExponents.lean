@@ -8,8 +8,9 @@ module
 public import Mathlib.GroupTheory.Perm.ClosureSwap
 public import TauCeti.RingTheory.MvPolynomial.PermInvariant.Basic
 public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.LeadingTerm
+import TauCeti.RingTheory.MvPolynomial.Symmetric.LeadingTerm
 import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Data.Finsupp.MonomialOrder.Basic
 
 /-!
 # Leading exponents of permutation invariants

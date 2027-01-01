@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.RightDerived
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Degeneration
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.SpectralSequence
+import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Degeneration
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.Edge.SpectralSequence
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Leray.SpectralSequence
 
 /-!
 # The Leray spectral sequence of the identity

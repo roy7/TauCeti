@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.LocalField.IntegerRing.Padic
 import Mathlib.Algebra.Module.TransferInstance
 import Mathlib.Algebra.Group.Equiv.TypeTags
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Deep units are finite free p-adic modules

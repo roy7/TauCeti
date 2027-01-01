@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
 
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Finite
 import Mathlib.CategoryTheory.ObjectProperty.FiniteLimits
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Flatness in short exact sequences of modules over preadditive categories

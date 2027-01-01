@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.Injective
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.RingTheory.TrivSqZeroExt
+import TauCeti.RingTheory.TrivSqZeroExt
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.RingTheory.LocalRing.Socle
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.LinearAlgebra.Dimension.Basic
 
 /-!
 # Socles of square-zero extensions of fields

@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Monoidal.Action.Basic
 public import Mathlib.CategoryTheory.Products.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.HermitianLine.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Map
-import TauCeti.RingTheory.PicardGroup.PerfectPairing
+public import TauCeti.RingTheory.PicardGroup.PerfectPairing
 
 /-!
 # Tensor products of hermitian lines

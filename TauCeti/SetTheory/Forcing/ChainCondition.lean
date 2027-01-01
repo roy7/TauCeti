@@ -10,8 +10,8 @@ public import Mathlib.Data.Finset.Order
 public import Mathlib.Order.PFilter
 public import Mathlib.Order.UpperLower.Closure
 public import Mathlib.SetTheory.Cardinal.Basic
-public import TauCeti.Data.Set.Countable
-public import TauCeti.Order.Cofinal
+import TauCeti.Data.Set.Countable
+import TauCeti.Order.Cofinal
 
 /-!
 # Linked and centered sets, the Knaster property and the countable chain condition

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.CharacterMap
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeD.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Assembly
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullbacks of the represented D and twisted-D Steinberg maps

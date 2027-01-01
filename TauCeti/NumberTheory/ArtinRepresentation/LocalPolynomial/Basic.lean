@@ -9,12 +9,15 @@ public import Mathlib.Algebra.Polynomial.Reverse
 public import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.NumberTheory.ArtinRepresentation.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
 import Mathlib.Algebra.Module.Submodule.Equiv
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 
 /-!
 # Local polynomials of Artin representations

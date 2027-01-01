@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Banach
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 import TauCeti.Analysis.Calculus.ContDiff.OperatorFamily
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evaluation on the Banach space of `C^k` maps is `C^k`

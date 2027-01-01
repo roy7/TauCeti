@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.PreservesLimits
-public import TauCeti.CategoryTheory.EquivalenceRelation
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
-public import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.CategoryTheory.EquivalenceRelation
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+import TauCeti.CategoryTheory.Sites.EpiMono
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Map
 public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
 

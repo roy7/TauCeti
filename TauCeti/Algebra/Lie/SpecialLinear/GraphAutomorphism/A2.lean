@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism
 public import TauCeti.Algebra.Lie.Subalgebra.Fixed.Basic
 public import Mathlib.Algebra.Lie.Sl2
-public import TauCeti.LinearAlgebra.FreeModule.Int
+import TauCeti.LinearAlgebra.FreeModule.Int
 
 /-!
 # The integral fixed lattice of the type-A₂ graph involution

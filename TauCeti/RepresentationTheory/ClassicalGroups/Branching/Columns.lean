@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.GelfandTsetlin.Basic
 public import TauCeti.RepresentationTheory.DiscreteSeries.RegularParameter.Basic
 import Mathlib.Algebra.BigOperators.Intervals
+public import TauCeti.Order.Fin.Interlacing
 
 /-!
 # Branching of highest weights by shortening columns

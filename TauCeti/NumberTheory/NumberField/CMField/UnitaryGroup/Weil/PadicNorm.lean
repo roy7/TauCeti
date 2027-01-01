@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteMultiplier
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PadicNorm
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.PadicNorm
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.AdelicChar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Multiplier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # `p`-adic norms of the finite Weil multiplier

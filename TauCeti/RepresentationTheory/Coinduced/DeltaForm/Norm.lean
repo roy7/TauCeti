@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.DeltaForm.Norm
+import TauCeti.GroupTheory.DoubleCoset.DeltaForm.Norm
 public import TauCeti.RepresentationTheory.Coinduced.DeltaForm
 
 /-!

@@ -6,7 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Map
-public import TauCeti.Topology.Algebra.Nonarchimedean.FirstCountable
+import TauCeti.Topology.Algebra.Nonarchimedean.FirstCountable
 import Mathlib.Data.Finsupp.Encodable
 import TauCeti.Order.Filter.Cofinite.Lift
 

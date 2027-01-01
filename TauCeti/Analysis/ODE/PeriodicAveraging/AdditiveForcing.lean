@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.PeriodicAveraging.Comparison
+import TauCeti.Analysis.ODE.PeriodicAveraging.Comparison
 import TauCeti.Analysis.Calculus.Deriv.AffineProfile
+public import TauCeti.Analysis.ODE.PeriodicAveraging.AveragedField
+public import TauCeti.Analysis.ODE.PeriodicAveraging.Primitive
+import TauCeti.Analysis.ODE.Gronwall.TwoSided
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Averaging with large periodic additive forcing

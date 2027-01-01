@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Tensor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coefficients of the F-symbol model associator

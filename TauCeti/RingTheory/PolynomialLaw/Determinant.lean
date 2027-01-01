@@ -17,7 +17,7 @@ import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Algebra.Polynomial.Monic
 import TauCeti.RingTheory.Polynomial.TensorProduct
-import TauCeti.RingTheory.TensorProduct.Maps
+public import TauCeti.RingTheory.TensorProduct.Maps
 
 /-!
 # Determinants in the sense of Chenevier

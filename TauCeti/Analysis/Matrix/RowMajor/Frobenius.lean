@@ -5,7 +5,7 @@ Authors: Bora Basa
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import TauCeti.Analysis.Matrix.RowMajor
 import TauCeti.Analysis.InnerProductSpace.Conjugation
 

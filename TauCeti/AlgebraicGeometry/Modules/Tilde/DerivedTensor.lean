@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Tensor
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.KFlat
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Free
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The associated sheaf and the derived tensor product

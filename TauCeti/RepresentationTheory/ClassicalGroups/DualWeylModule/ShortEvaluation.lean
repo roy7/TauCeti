@@ -16,6 +16,8 @@ import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Combinatorics.Young.Diagram
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Spanning, integrality and norm bounds for Weyl evaluations

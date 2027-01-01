@@ -11,8 +11,9 @@ public import Mathlib.CategoryTheory.ObjectProperty.Retract
 public import Mathlib.CategoryTheory.Pi.Basic
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.RingTheory.Idempotents
-public import TauCeti.CategoryTheory.Center.Preadditive
+import TauCeti.CategoryTheory.Center.Preadditive
 public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Functor
+public import Mathlib.CategoryTheory.Center.Basic
 
 /-!
 # The decomposition of a category by central idempotents

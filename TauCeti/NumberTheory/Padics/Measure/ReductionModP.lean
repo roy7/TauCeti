@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
 public import TauCeti.RingTheory.PowerSeries.ResiduePsi
+import TauCeti.NumberTheory.Padics.Measure.Moments
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Reduction of series psi modulo `p`

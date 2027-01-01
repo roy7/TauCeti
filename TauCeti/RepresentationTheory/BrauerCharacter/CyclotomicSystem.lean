@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.Completion
-public import TauCeti.RepresentationTheory.BrauerCharacter.Lattice
+import TauCeti.RepresentationTheory.BrauerCharacter.Lattice
+public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
 
 /-!
 # Brauer characters at the cyclotomic `p`-modular system

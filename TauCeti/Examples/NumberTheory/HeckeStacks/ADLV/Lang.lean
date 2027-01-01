@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
+import TauCeti.NumberTheory.HeckeStacks.ADLV.Lang
 import Mathlib.GroupTheory.Index
 import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.NumberTheory.HeckeStacks.ADLV.GeneralLinear
 import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Framing
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Examples for the locus without modification

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
-public import TauCeti.Data.Rat.EqOneOrNegOnePair
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import TauCeti.Data.Rat.EqOneOrNegOnePair
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
 
 /-!
 # Units of `Ô_ℚ` in the finite adeles of a number field

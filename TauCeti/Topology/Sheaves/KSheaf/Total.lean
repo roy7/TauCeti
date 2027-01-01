@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.Embedding.Extend
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+import TauCeti.Algebra.Homology.Embedding.Add
+import TauCeti.Algebra.Homology.Embedding.Extend
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
 public import TauCeti.Algebra.Homology.TotalComplex.Basic
 public import TauCeti.Algebra.Homology.TotalComplex.Functor
-public import TauCeti.Algebra.Homology.TotalComplex.ObjectProperty
+import TauCeti.Algebra.Homology.TotalComplex.ObjectProperty
 public import TauCeti.Topology.Sheaves.KSheaf.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Total complexes of finite sequences of homotopy K-sheaves

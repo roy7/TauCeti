@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Curve.AbsolutelyContinuous
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Curve
 import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
 import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Length integrands of locally absolutely continuous curves are integrable

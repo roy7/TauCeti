@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 public import Mathlib.RingTheory.Jacobson.Ring
-public import TauCeti.RingTheory.Ideal.Height
+import TauCeti.RingTheory.Ideal.Height
 
 import TauCeti.RingTheory.KrullDimension.Basic
 

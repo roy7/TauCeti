@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
+import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
 import TauCeti.Analysis.PDE.Vortex.SpectralGap
+public import TauCeti.Analysis.PDE.Vortex.Divisor.JointSmooth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The uniform spectral gap of `L_x L_x*` over the normalized vortices

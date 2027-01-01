@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.MvPowerSeries.CopySubst
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The coupling substitution of copies

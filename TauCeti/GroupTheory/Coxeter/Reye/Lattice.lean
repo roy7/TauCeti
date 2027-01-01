@@ -7,7 +7,9 @@ module
 
 public import TauCeti.GroupTheory.Coxeter.Reye.ModTwo
 public import TauCeti.LinearAlgebra.BilinearForm.Enriques.IsotropicTenSequence
-public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The T246 Coxeter group as the reflection group of the Reye lattice

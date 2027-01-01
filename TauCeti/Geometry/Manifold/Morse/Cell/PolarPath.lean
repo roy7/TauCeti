@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Polar.NegativeColumn
-public import TauCeti.Geometry.Manifold.Morse.Cell.NegativeDisc
+import TauCeti.Analysis.InnerProductSpace.Polar.NegativeColumn
+import TauCeti.Geometry.Manifold.Morse.Cell.NegativeDisc
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.Morse.ChartTransition
+import TauCeti.Analysis.InnerProductSpace.Polar.PiL2
+import TauCeti.Analysis.Normed.Module.NegativeSubspace
+public import TauCeti.Analysis.InnerProductSpace.Polar.Bounded
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polar factors of three families of Morse charts

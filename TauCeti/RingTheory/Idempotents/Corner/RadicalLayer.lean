@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
-public import TauCeti.RingTheory.Ideal.LeftIdealSMul
-public import TauCeti.RingTheory.Idempotents.Module
-public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.Ideal.LeftIdealSMul
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Corners of the first radical layer

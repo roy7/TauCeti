@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
-public import TauCeti.QuantumGroups.HalfAlgebra.Serre
+import TauCeti.QuantumGroups.HalfAlgebra.Serre
 
 import Mathlib.Algebra.Polynomial.Basis
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.Algebra.Star.Free
+public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Sum
 
 /-!
 # The Serre presentation of the half quantum algebra

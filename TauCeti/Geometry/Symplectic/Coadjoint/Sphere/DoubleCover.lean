@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Coadjoint.Map
 public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.Quotient
 
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint orbits of the Lie group `SU(2)` as spheres

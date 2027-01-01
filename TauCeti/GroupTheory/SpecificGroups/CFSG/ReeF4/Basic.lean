@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.QuotientSpecialIsogeny
-public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SpecialIsogeny.RootSubgroup
+import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SpecialIsogeny.RootSubgroup
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Carrier
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
+import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
 public import TauCeti.GroupTheory.FixedPointCandidate
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.HalfFrobenius
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Ree F4 Steinberg map and candidate group

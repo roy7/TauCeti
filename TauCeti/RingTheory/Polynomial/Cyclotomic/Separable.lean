@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
-public import TauCeti.RingTheory.Etale.AdjoinRoot
+import TauCeti.RingTheory.Etale.AdjoinRoot
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Data.Nat.Cast.Prime
 import TauCeti.RingTheory.Polynomial.Cyclotomic.CompNegX
+public import Mathlib.RingTheory.Etale.Basic
 
 /-!
 # Separability and roots of cyclotomic polynomials over a commutative ring

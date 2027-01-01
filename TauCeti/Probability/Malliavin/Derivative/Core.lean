@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.Probability.Malliavin.ChainRule
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Compactly supported cylinder functionals are a core of the Malliavin derivative

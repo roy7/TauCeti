@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.AddBasepoint
+import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.AddBasepoint
 public import TauCeti.AlgebraicTopology.Spectra.Free
 public import TauCeti.AlgebraicTopology.Spectra.StructureMap
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Closed
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Monoidal.Mod.Free.Closed
 
 import TauCeti.CategoryTheory.Adjunction.Unique
 import TauCeti.CategoryTheory.Monoidal.Closed.InternalCurrying
+import TauCeti.CategoryTheory.FiniteBijection.Shuffle
+public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Closed
+public import TauCeti.CategoryTheory.Monoidal.Mod.InternalHom
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Smashing symmetric spectra with pointed simplicial sets, and mapping spaces

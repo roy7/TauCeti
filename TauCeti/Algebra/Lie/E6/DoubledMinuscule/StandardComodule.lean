@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Levi
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Levi
 import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 import TauCeti.Algebra.Lie.E6.DoubledMinuscule.PointsFunctor
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.BaseChange
+public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.IntegralMatrix
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.BaseChange
 
 /-!
 # The two minuscule subcomodules of the doubled E₆ carrier

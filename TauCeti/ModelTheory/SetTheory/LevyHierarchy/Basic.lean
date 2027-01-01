@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SetTheory.DeltaZero
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # The Lévy hierarchy of formulas of set theory

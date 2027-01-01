@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.DetSign
+import TauCeti.LinearAlgebra.Matrix.Charpoly.DetSign
 public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Orbit zeta functions of linearized return maps

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
 public import TauCeti.Topology.VectorBundle.SpinStructure.ChargeConjugation
 import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.EquivariantMap
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Smoothness of the charge conjugate of a `Spinᶜ` structure

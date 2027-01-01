@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Basic
 import Mathlib.CategoryTheory.Abelian.CommSq
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Saturated subbundles along a monomorphism of vector bundles

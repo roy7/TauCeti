@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Extension
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Extension
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.LevelOne
+public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.ModularInvariant
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.Analysis.Analytic.Order
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The modular invariant identifies the level-one surface with the sphere

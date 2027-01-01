@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.ExtensionProperty.Finite
-public import TauCeti.ModelTheory.BackAndForth.Graph
-public import TauCeti.ModelTheory.BackAndForth.Karp
+import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.ModelTheory.BackAndForth.Karp
 public import TauCeti.ModelTheory.Complexity
+public import Mathlib.ModelTheory.Graph
+public import TauCeti.ModelTheory.BackAndForth.Equivalence
 
 /-!
 # First-order agreement of graphs with bounded extension

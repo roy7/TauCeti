@@ -7,8 +7,12 @@ module
 
 import Mathlib.Algebra.FiniteSupport.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Map
-public import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gauge transformations of determinant orders

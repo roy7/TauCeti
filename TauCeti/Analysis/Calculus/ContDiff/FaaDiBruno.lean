@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno
 public import Mathlib.Analysis.Calculus.ContDiff.Comp
-public import TauCeti.Analysis.Calculus.FormalMultilinearSeries
+import TauCeti.Analysis.Calculus.FormalMultilinearSeries
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Continuity, smoothness, and algebra of the Faà di Bruno composition

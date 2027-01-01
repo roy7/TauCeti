@@ -7,14 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Darboux.Basis
-public import TauCeti.LinearAlgebra.Complex.Orientation
-public import TauCeti.LinearAlgebra.Matrix.Realify
+import TauCeti.Geometry.Symplectic.Darboux.Basis
+import TauCeti.LinearAlgebra.Complex.Orientation
+import TauCeti.LinearAlgebra.Matrix.Realify
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complex
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.Dual.Basis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The symplectic basis `(i e, e)` of `Im ⟪·, ·⟫_ℂ`

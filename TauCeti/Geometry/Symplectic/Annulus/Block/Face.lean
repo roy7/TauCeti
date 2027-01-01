@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Annulus.TwistBand.Face
+import TauCeti.Geometry.Symplectic.Annulus.TwistBand.Face
 import TauCeti.Data.ZMod.Induction
+public import TauCeti.Geometry.Symplectic.Annulus.TwistBand
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Boundary momenta of configurations of a chain of strip maps

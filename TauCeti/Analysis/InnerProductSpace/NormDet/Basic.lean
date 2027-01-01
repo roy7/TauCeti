@@ -16,6 +16,7 @@ import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Analysis.InnerProductSpace.Parseval
 import TauCeti.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Continuity, adjoints, Hadamard bounds, and orthogonal extensions of the Jacobian `normDet`

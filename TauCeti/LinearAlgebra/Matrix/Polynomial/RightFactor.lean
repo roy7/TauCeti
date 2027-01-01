@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Polynomial.RightDivision
+import TauCeti.LinearAlgebra.Matrix.Polynomial.RightDivision
 
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Separable
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank.Kernel.FinrankOne
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Kernel-line right linear factors of matrix polynomials

@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.CategoryTheory.Abelian.DiagramLemmas.CokernelComp
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.CategoryTheory.Abelian.DiagramLemmas.CokernelComp
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
 public import TauCeti.Topology.Category.TopTriple
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # The long exact sequence of a triple in relative singular homology

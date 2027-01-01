@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Two
+import TauCeti.Analysis.PDE.Parabolic.Holder.Two
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Restriction
-public import TauCeti.Analysis.PDE.Parabolic.Holder.One
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Basic
+import TauCeti.Analysis.PDE.Parabolic.Holder.One
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Basic
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.TimeReversal
 public import TauCeti.Analysis.Holder.Iterated
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
 

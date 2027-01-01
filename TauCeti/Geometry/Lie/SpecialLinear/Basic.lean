@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.SpecialLinearGroup
-public import TauCeti.Geometry.Lie.Subgroup.SpecialLinear
+import TauCeti.Geometry.Lie.Subgroup.SpecialLinear
 public import TauCeti.Geometry.Lie.Functor
-public import TauCeti.Geometry.Lie.Adjoint.Basic
+import TauCeti.Geometry.Lie.Adjoint.Basic
 import Mathlib.Algebra.Lie.CartanCriterion
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Radical
@@ -16,6 +16,10 @@ import TauCeti.Algebra.Lie.Symplectic.SpecialLinear
 import TauCeti.Geometry.Lie.Adjoint.Units.LieMap
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.AutomaticSmoothness
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Algebra.Lie.Classical
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # The Lie algebra of the native special linear group

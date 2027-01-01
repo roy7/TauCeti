@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Idempotented.NondegMod
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Nondegenerate modules over a unital algebra

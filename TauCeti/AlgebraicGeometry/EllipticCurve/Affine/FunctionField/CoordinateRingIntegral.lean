@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
 public import Mathlib.RingTheory.Valuation.IsTrivialOn
 -- Proof-only: `moduleFinite_coordinateRing`, the finiteness that makes the coordinate ring
 -- integral over `F[x]`.
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
 import TauCeti.RingTheory.Valuation.Polynomial.Basic
 -- Proof-only: `Valuation.Integers.isIntegral_iff_v_le_one`, the integrality criterion.
 import Mathlib.RingTheory.Valuation.Integral
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # Valuations of a Weierstrass function field that are integral on the coordinate ring

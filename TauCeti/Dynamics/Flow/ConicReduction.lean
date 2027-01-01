@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.Conic
-public import TauCeti.Analysis.Normed.Module.ConicProjection
+import TauCeti.Analysis.Calculus.Deriv.Conic
+import TauCeti.Analysis.Normed.Module.ConicProjection
 public import TauCeti.Dynamics.Flow.OfLipschitz
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Algebra.Module.Conic
 
 /-!
 # Reduction of a Lipschitz flow on an ordered invariant set

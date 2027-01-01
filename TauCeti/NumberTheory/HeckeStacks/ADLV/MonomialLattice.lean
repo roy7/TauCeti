@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.FrobeniusDivisibility
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.HodgeType
-public import TauCeti.NumberTheory.NumericalSemigroup.SemiModule
+import TauCeti.NumberTheory.NumericalSemigroup.SemiModule
 import Mathlib.Logic.Equiv.Fin.Basic
 import TauCeti.Data.Int.DivMod
 import TauCeti.Data.Int.LinearCongruence

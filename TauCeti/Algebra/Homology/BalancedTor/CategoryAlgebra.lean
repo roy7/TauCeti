@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.BalancedTor.Linear
+import TauCeti.Algebra.Homology.BalancedTor.Linear
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.CategoryAlgebra
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Linear
+public import TauCeti.Algebra.Homology.BalancedTor.Basic
 
 /-!
 # Tor over the category algebra of a category with finitely many objects

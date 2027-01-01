@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
 import TauCeti.CategoryTheory.ObjectProperty.Reflective
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.HomotopyCartesian
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Invertible
+import TauCeti.CategoryTheory.Localization.Bousfield
 
 /-!
 # The fracture square of derived completions

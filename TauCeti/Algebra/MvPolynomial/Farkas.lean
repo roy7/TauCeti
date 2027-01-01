@@ -11,6 +11,8 @@ import Mathlib.Algebra.MvPolynomial.Funext
 import TauCeti.Algebra.MvPolynomial.AffineMap
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Geometry.Convex.Cone.Farkas
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Field.IsField
 
 /-!
 # Affine Farkas certificates for polynomials

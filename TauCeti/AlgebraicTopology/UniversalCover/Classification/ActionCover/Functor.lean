@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.FundamentalGroupAction
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Basic
 
 /-!
 # The associated-cover functor

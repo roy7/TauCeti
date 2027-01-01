@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Restriction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Restriction
 import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.ChangeOfVariables
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Inducing
+public import TauCeti.Geometry.Manifold.ContMDiffMap.SubtypeVal
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restriction of `𝓓'_Γ(M)` to open subsets, and locality of the normal topology

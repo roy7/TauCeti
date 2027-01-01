@@ -14,6 +14,9 @@ import Mathlib.Algebra.Module.Submodule.Union
 import Mathlib.Tactic.Module
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
+public import TauCeti.RepresentationTheory.Pseudoreflection
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # Pseudoreflections and reflecting hyperplanes of a Weyl group

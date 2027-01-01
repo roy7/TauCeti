@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.SquareIntegrable.Complete
+import TauCeti.Probability.Martingale.SquareIntegrable.Complete
 public import TauCeti.Probability.Process.SingleJump.Basic
+public import TauCeti.Probability.Martingale.SquareIntegrable.Space
 
 /-!
 # The jumps of a series of square-integrable martingales

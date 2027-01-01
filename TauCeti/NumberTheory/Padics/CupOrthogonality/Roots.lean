@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.RootsOfUnity
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.RootsOfUnity
 public import TauCeti.NumberTheory.Padics.CupOrthogonality.TameType
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tame types from roots of unity in `PadicAlgCl p`

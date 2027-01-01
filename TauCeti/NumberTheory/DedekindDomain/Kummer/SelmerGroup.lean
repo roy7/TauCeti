@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Unramified.Kummer
+import TauCeti.NumberTheory.LocalField.Unramified.Kummer
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-public import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
+public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 
 /-!
 # Kummer classes unramified outside `S` and the Selmer group `K(S, n)`

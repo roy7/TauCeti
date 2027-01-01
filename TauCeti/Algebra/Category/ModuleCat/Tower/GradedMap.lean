@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
+import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Quotient
+public import TauCeti.LinearAlgebra.Submodule.Filtration
 
 /-!
 # Graded criteria for maps of completions

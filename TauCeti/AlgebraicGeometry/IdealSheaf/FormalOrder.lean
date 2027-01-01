@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.RingTheory.AdicCompletion.IdealOrder
+import TauCeti.RingTheory.AdicCompletion.IdealOrder
+import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
+public import Mathlib.RingTheory.AdicCompletion.Algebra
+public import Mathlib.RingTheory.MvPowerSeries.Order
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Stalk order in formal coordinates

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OrientationLift
-public import TauCeti.Analysis.Convex.Measure
+import TauCeti.Analysis.Convex.Measure
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.CompactSupport
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Chart integral comparison with ordinary manifold pullback

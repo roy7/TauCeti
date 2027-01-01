@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Coinduced.Mackey
 import TauCeti.Algebra.Module.LinearMap.Defs
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The elements of a group that intertwine a representation of a subgroup

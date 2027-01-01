@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Index
-public import TauCeti.Analysis.PDE.Vortex.Kernel.Projection
+import TauCeti.Analysis.PDE.Vortex.Index
+import TauCeti.Analysis.PDE.Vortex.Kernel.Projection
 public import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.ExpWeight
-public import TauCeti.Analysis.PDE.Vortex.RightInverse
-public import TauCeti.Analysis.PDE.Vortex.WindowEstimate
+import TauCeti.Analysis.PDE.Vortex.RightInverse
+import TauCeti.Analysis.PDE.Vortex.WindowEstimate
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.PDE.Vortex.DerivativeDecay
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Exp
@@ -18,6 +18,11 @@ import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Splitting
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted estimates for the parameter derivatives of the vortex splitting

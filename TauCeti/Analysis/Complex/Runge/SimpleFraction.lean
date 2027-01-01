@@ -12,6 +12,7 @@ import Mathlib.Analysis.Complex.AbsMax
 import TauCeti.Analysis.Calculus.Deriv.Polynomial
 import TauCeti.Analysis.Complex.Runge.Rational.SimpleFraction
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Runge approximation of simple fractions

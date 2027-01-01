@@ -9,12 +9,13 @@ public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Composition.Classical
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
-public import TauCeti.Analysis.Pseudodifferential.Frequency.Multiplier
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
-public import TauCeti.Examples.Analysis.Pseudodifferential.AsymptoticSum
+import TauCeti.Analysis.Pseudodifferential.Frequency.Multiplier
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
+import TauCeti.Examples.Analysis.Pseudodifferential.AsymptoticSum
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # Checks of the composition and adjoint expansions

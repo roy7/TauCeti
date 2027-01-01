@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Energy
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+public import TauCeti.Geometry.Symplectic.Standard.Compatible
 
 /-!
 # The curvature of the linear perturbation `q ds + p dt`

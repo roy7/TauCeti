@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Interval.Power
+import TauCeti.Analysis.Sobolev.Wkp.Interval.Power
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The power `x ^ (3/2)` on `(0, 1)`: in `W^{1,2}` but not in `W^{2,2}`

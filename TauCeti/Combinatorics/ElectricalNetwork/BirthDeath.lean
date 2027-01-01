@@ -7,11 +7,15 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
 public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
-public import TauCeti.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.HittingTime
 import TauCeti.Combinatorics.ElectricalNetwork.Bridge
 import TauCeti.Combinatorics.ElectricalNetwork.Series
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
 import TauCeti.Order.Fin.Induction
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Birth–death chains

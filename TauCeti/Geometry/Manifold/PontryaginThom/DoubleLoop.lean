@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Retract
-public import TauCeti.Geometry.Manifold.PontryaginThom.Existence
-public import TauCeti.Geometry.Manifold.PontryaginThom.Transverse
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Retract
+import TauCeti.Geometry.Manifold.PontryaginThom.Existence
+import TauCeti.Geometry.Manifold.PontryaginThom.Transverse
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import TauCeti.Geometry.Manifold.PontryaginThom.Degree
+public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+public import TauCeti.Topology.PathSpace.Moore
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Double loops of a sphere meeting a framed submanifold once

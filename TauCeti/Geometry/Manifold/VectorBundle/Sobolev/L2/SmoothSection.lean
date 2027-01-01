@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Cutoff
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.ContMDiffSection
 import TauCeti.MeasureTheory.Function.LpSection.Dense
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `H⁰` norm of a smooth section is bounded by its `L²` norm

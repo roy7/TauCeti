@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Additive
+import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Additive
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.WithTop
+import TauCeti.RingTheory.Valuation.AddValuation
+public import Mathlib.RingTheory.Valuation.Basic
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Counting roots of specified additive valuations

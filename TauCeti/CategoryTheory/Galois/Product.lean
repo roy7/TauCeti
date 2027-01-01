@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Galois.Equivalence
 public import TauCeti.CategoryTheory.Galois.FiberFunctorIso
-public import TauCeti.CategoryTheory.Galois.Topology
+import TauCeti.CategoryTheory.Galois.Topology
 import TauCeti.CategoryTheory.Galois.Connected
 import TauCeti.CategoryTheory.Galois.Transport
 import TauCeti.Topology.Algebra.ContinuousMulEquiv

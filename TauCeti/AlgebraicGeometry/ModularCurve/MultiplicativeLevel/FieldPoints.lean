@@ -9,15 +9,17 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChang
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.Points
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Weierstrass
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.PrimitiveRoot
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.PrimitiveRoot
 public import TauCeti.RingTheory.RootsOfUnity.ZMod
-import TauCeti.Algebra.Module.Torsion.Subgroup
+public import TauCeti.Algebra.Module.Torsion.Subgroup
 import TauCeti.Algebra.Module.ZMod.Val
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Naturality
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.MulBy.Finite
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion.Etale.Basic
 import TauCeti.AlgebraicGeometry.FiniteEtale.FieldPoints
 import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Smooth
+public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Comparison
 
 /-!
 # Multiplicative level over a separably closed field

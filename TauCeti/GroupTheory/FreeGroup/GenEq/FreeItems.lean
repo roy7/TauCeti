@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Fintype.Sort
 public import TauCeti.GroupTheory.FreeGroup.GenEq.DeleteItems
-public import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
+import TauCeti.GroupTheory.GroupAlgGeom.Automorphism
 public import TauCeti.GroupTheory.GroupAlgGeom.FreeVariables
 import TauCeti.GroupTheory.GroupAlgGeom.ChangeOfCoordinates
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Free items of a generalised equation

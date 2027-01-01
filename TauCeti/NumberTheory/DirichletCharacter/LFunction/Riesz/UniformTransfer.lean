@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.PrimeNumberTransfer
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.PrimeNumberTransfer
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.NumberTheory.Chebyshev
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.VonMangoldt
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Uniform transfer of the character prime number estimate to Riesz remainders

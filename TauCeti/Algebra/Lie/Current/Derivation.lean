@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Algebra.Lie.BaseChange.Cancel
 public import TauCeti.Algebra.Lie.Current.LeftIdeal
-public import TauCeti.Algebra.Lie.Derivation.Basic
+import TauCeti.Algebra.Lie.Derivation.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Basic
 public import TauCeti.RingTheory.LaurentSeries.Derivative
 public import Mathlib.Algebra.Lie.Derivation.BaseChange
 -- Private: the dual numbers appear only in the construction below, never in a statement.
 import Mathlib.Algebra.DualNumber
+import TauCeti.RingTheory.LaurentSeries.HasseDeriv
 
 /-!
 # Vector fields and the degree derivation on currents and level enveloping algebras

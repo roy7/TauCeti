@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Reductive.Over
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Borel
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
-public import TauCeti.LinearAlgebra.RootSystem.Positive
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Borel
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Tangent
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Root.Adjoint
+import TauCeti.LinearAlgebra.RootSystem.Positive
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Base
 
 /-!
 # The standard pinning of the special linear group

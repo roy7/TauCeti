@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.Windows.Bounds
+import TauCeti.Analysis.SpecialFunctions.Pow.Windows.Bounds
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 public import TauCeti.NumberTheory.LSeries.RiemannZeta.ExplicitFormula
 import TauCeti.Analysis.MellinTransform.Uniqueness
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
 import TauCeti.NumberTheory.LSeries.RiemannZeta.RiemannHypothesis
+import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The first Riesz explicit formula for the Riemann zeta function

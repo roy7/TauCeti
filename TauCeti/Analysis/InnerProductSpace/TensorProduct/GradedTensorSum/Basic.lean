@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SquareResolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SquareResolvent
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
 public import TauCeti.LinearAlgebra.LinearPMap.DomainPow
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.LinearAlgebra.LinearPMap.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The graded tensor sum `S ⊗ 1 + Γ ⊗ T` of two self-adjoint operators

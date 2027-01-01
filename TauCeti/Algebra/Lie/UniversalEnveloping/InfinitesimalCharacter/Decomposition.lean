@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Pi
 import TauCeti.Algebra.Algebra.Hom.Ker
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 import TauCeti.Order.CompactlyGenerated
+import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 
 /-!
 # The decomposition of a Lie module by generalized infinitesimal characters

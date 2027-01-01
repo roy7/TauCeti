@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Billiard.Circle
 public import TauCeti.Dynamics.Billiard.OrientedLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Oriented-line coordinates on the circular table: checks

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.Perm.Parabolic
 import TauCeti.Order.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Intersections along distinguished parabolic double cosets

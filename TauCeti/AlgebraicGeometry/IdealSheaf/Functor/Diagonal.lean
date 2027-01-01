@@ -13,7 +13,9 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated.Representable
+import TauCeti.AlgebraicGeometry.Morphisms.Separated.Representable
+public import Mathlib.CategoryTheory.MorphismProperty.Representable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed diagonals for functors of finite locally free closed subschemes

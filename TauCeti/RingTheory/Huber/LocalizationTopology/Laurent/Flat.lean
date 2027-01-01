@@ -7,13 +7,17 @@ module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Quotient
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Presentation
-public import TauCeti.RingTheory.Huber.Restricted.Laurent
-public import TauCeti.RingTheory.Huber.StronglyNoetherian
+import TauCeti.RingTheory.Huber.Restricted.Laurent
+import TauCeti.RingTheory.Huber.StronglyNoetherian
 
 import TauCeti.RingTheory.Huber.ClosedSubmodule
 import TauCeti.RingTheory.Huber.LocalizationTopology.Iterated
 import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.StronglyNoetherian
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.LocalizationTopology.Laurent.Identification
+import TauCeti.RingTheory.Huber.LocalizationTopology.StronglyNoetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
 
 /-!
 # Flatness of the Laurent quotient, and of rational restriction maps

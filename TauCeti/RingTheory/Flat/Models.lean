@@ -7,10 +7,11 @@ module
 
 public import Mathlib.RingTheory.RingHom.FinitePresentation
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.RingTheory.RingHom.PreIndSpreads
+import TauCeti.RingTheory.RingHom.PreIndSpreads
 
 import TauCeti.RingTheory.Extension.Presentation.Models
 import TauCeti.RingTheory.Flat.CoefficientDescent
+public import Mathlib.CategoryTheory.MorphismProperty.Ind
 
 /-!
 # Finitely generated models of flat finitely presented algebras

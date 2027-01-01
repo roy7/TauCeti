@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Succ
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.BlockSucc
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi
 public import TauCeti.RepresentationTheory.ClassicalGroups.Orthogonal
 import TauCeti.RepresentationTheory.FDRep.Basic
 

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.InvariantDerivation
+import TauCeti.RingTheory.FormalGroup.InvariantDerivation
 
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
 
 /-!
 # Integral coefficients of the formal exponential

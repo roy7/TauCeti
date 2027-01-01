@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.EscapeProbability
+public import TauCeti.Combinatorics.ElectricalNetwork.Energy
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Capacities between sets of vertices

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometryOfNumbers.LatticePointCount
+import TauCeti.NumberTheory.GeometryOfNumbers.LatticePointCount
 public import TauCeti.NumberTheory.NumberField.Global.Counting.CongruenceLattice
-public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Lipschitz
+import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Lipschitz
+public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Basic
 
 /-!
 # Counting congruence-lattice points in the ray fundamental domain

@@ -14,6 +14,7 @@ import TauCeti.AlgebraicTopology.Singular.Sphere
 import TauCeti.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
 import TauCeti.LowDimTopology.DehnSurgery.Unknot
+public import TauCeti.Geometry.Sphere.LinearIsometry
 
 /-!
 # The `0`-shake genus of a knot

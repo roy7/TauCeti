@@ -13,6 +13,7 @@ import TauCeti.Algebra.Ring.Units
 -- Proof-only: the tame symbol as a homomorphism on `K₂ᴹ`.
 import TauCeti.RingTheory.MilnorK.Grading
 import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.SymbolGroup
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Serre's map, residues and specializations of Milnor K-theory

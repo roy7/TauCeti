@@ -12,6 +12,7 @@ import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.Prod
 import TauCeti.Probability.MarkovChain.Simulation
+public import TauCeti.Probability.GaltonWatson.Process
 
 /-!
 # The Galton–Watson recursion with immigration

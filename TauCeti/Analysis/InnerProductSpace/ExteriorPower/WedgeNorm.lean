@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.SingularValues
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.SingularValues
 public import Mathlib.Analysis.InnerProductSpace.NormDet
 public import Mathlib.Analysis.SpecialFunctions.Log.PosLog
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 
 /-!
 # The `k`-volume growth of a linear map

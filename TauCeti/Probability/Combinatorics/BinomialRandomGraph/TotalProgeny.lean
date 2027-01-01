@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
-public import TauCeti.Probability.GaltonWatson.ProgenyTail
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ComponentSize
+import TauCeti.Probability.GaltonWatson.ProgenyTail
 import TauCeti.Probability.Independence.IdenticallyDistributed
+public import TauCeti.Probability.GaltonWatson.TotalProgeny
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ComponentSize
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Components of a binomial random graph and total progenies of branching processes

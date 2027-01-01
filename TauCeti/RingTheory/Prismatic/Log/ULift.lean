@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Prismatic.Log.PrelogPrism
 public import TauCeti.RingTheory.Prismatic.ULift
 import TauCeti.Algebra.Algebra.ULift
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The universe lift of a prelog prism

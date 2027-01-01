@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Card
-public import TauCeti.Combinatorics.Enumerative.Rook.Ferrers
+import TauCeti.Combinatorics.Enumerative.Rook.Ferrers
 import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 import TauCeti.Combinatorics.Enumerative.DyckWord.YoungDiagram
 import TauCeti.Combinatorics.Young.DistinctRows
+public import TauCeti.Combinatorics.Enumerative.Rook.Basic
+import TauCeti.Combinatorics.Young.Diagram
+public import Mathlib.Combinatorics.Young.YoungDiagram
 
 /-!
 # Classes of rook equivalent Ferrers boards

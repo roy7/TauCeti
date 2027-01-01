@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.Periodic.Cone
 public import TauCeti.CategoryTheory.Exact.HomologicalComplex.HomotopyCategory
 public import TauCeti.CategoryTheory.Exact.Stable.Suspension
+public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Frobenius
+public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Stable suspension is the signed periodic shift

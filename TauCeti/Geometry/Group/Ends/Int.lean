@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Group.Subgroup.Closure
 public import TauCeti.Geometry.Group.Ends.Basic
 import Mathlib.Data.Int.Interval
 import Mathlib.Order.Interval.Set.Infinite
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
 
 /-!
 # Ends of `ℤ` and of `ℤ²`

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.MatrixReciprocity.RootsOfUnity
-public import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.CMPoint
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CyclotomicJ
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.MatrixReciprocity.RootsOfUnity
+import TauCeti.NumberTheory.ComplexMultiplication.RingClassField.CMPoint
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.CyclotomicJ
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RootsOfUnity
+public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.MatrixReciprocity.Basic
+public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multiplication-matrix reciprocity at `τ_D` on `ℚ(ζ_N)(j)`

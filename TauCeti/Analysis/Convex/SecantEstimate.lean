@@ -18,6 +18,7 @@ import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Analysis.Convex.StdSimplex.Faces
 import TauCeti.Analysis.Normed.Group.Pi
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The secant estimate on a simplex

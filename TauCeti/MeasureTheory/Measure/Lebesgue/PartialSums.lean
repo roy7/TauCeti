@@ -7,7 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Fin.PartialSums
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-!
 # Partial sums preserve Lebesgue measure

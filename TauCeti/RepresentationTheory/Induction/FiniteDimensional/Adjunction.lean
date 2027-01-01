@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Algebra.Category.ModuleCat.Ulift
-import Mathlib.CategoryTheory.Adjunction.Additive
+public import Mathlib.CategoryTheory.Adjunction.Additive
 import Mathlib.CategoryTheory.Adjunction.Restrict
 public import Mathlib.CategoryTheory.Linear.Basic
 public import Mathlib.CategoryTheory.Adjunction.Limits
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 public import TauCeti.RepresentationTheory.Induction.Restriction
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Adjunctions, Frobenius reciprocity, and exactness of finite-dimensional induction

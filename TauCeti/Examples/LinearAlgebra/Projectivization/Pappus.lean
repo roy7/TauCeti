@@ -9,6 +9,10 @@ public import Mathlib.Algebra.Quaternion
 public import TauCeti.LinearAlgebra.Projectivization.Pappus
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.LittleWedderburn
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Checks for Pappus' theorem

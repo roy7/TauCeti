@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Algebra.Equiv
 public import Mathlib.CategoryTheory.Conj
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.CategoryTheory.Linear.Basic
 
 /-!
 # Conjugation of endomorphism algebras

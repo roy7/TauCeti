@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FDeriv.Perturbation
-public import TauCeti.Dynamics.FixedPoints.Persistence
+import TauCeti.Dynamics.FixedPoints.Persistence
 import Mathlib.Dynamics.FixedPoints.Topology
 import Mathlib.Order.Filter.Finite
 import Mathlib.Topology.Order.LeftRightNhds
 import TauCeti.Analysis.Calculus.ContDiff.Comp
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 
 /-!
 # Persistence of periodic points under small `C¹` perturbations

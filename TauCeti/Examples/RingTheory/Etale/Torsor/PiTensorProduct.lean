@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RingTheory.Etale.Torsor.PiTensorProduct
+import TauCeti.GroupTheory.GroupAction.DomAct
+import TauCeti.RingTheory.Etale.Torsor.Tensor
+import TauCeti.RingTheory.Etale.Torsor.Trivial
+import TauCeti.RingTheory.PiTensorProduct.Equiv
+import TauCeti.Algebra.Group.Equiv.Pi
+import TauCeti.Logic.Equiv.Pi
 
 /-!
 # Tests for finite tensor products of finite étale torsors

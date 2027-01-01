@@ -21,6 +21,12 @@ import TauCeti.MeasureTheory.Integral.Bochner.Holder
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fourier modes at a cusp and the mode equation

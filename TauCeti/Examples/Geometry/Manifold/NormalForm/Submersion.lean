@@ -13,6 +13,9 @@ import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Geometry.Manifold.NormalForm.Submersion
 import TauCeti.Geometry.Manifold.NormalForm.Theorem
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks of the submersion theorem on Banach manifolds

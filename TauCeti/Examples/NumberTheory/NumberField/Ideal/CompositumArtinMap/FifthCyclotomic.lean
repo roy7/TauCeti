@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Ideal.CompositumArtinMap
+import TauCeti.NumberTheory.NumberField.Ideal.CompositumArtinMap
 public import Mathlib.NumberTheory.Cyclotomic.Gal
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
 import TauCeti.FieldTheory.Galois.Basic
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.NumberField.WorkedExamples.FifthCyclotomic.Invariant
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.RamificationInertia.Tower
+public import TauCeti.RingTheory.FractionalIdeal.RelNorm
+public import TauCeti.NumberTheory.NumberField.Ideal.ArtinMap
 
 /-!
 # Check: change of base field for the Artin map in `ℚ(√5) ⊆ ℚ(ζ₅)` at `2`

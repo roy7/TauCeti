@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.Root
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Determinant
+import TauCeti.FieldTheory.RealClosure.Root
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Determinant
 import TauCeti.Algebra.Order.Ring.Ordering.Semireal
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # In even positive dimension, `PSL(n, R)` has index two in `PGL(n, R)` over a real closed field

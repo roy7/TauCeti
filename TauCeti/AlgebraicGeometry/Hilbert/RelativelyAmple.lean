@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
-public import TauCeti.AlgebraicGeometry.Hilbert.Representability
+import TauCeti.AlgebraicGeometry.Hilbert.RelativeDivisor
+import TauCeti.AlgebraicGeometry.Hilbert.Representability
 public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
 import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.FiniteSet
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 
 /-!
 # Representability of the Hilbert functor of points from a relatively ample class

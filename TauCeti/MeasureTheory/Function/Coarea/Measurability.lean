@@ -7,12 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Hausdorff
 public import Mathlib.MeasureTheory.Function.Jacobian
-public import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
 import TauCeti.MeasureTheory.Integral.Measurable
 import TauCeti.MeasureTheory.Measure.Hausdorff
 import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Measurability of fiber measures, fiber integrals, and ambient-to-fiber descent

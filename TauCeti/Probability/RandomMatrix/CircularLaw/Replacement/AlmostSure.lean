@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 public import TauCeti.Probability.Distributions.Gaussian.ComplexScalar
-public import TauCeti.Probability.RandomMatrix.Concentration.Resolvent
+import TauCeti.Probability.RandomMatrix.Concentration.Resolvent
 
 import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Probability.RandomMatrix.CircularLaw.Replacement.Basic
+public import TauCeti.Probability.RandomMatrix.ShiftedMatrix
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Almost-sure replacement for Hermitian dilation resolvents

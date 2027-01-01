@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ArgumentPrinciple
+import TauCeti.Analysis.PDE.SeibergWitten.ArgumentPrinciple
 public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.InnerProductSpace.Calculus
@@ -18,6 +18,11 @@ import TauCeti.Analysis.Normed.Ring.Multiset
 import TauCeti.MeasureTheory.Integral.Bochner.BoundedOverlap
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Topology.Algebra.Polynomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform bounds for the core integrals of a holomorphic pair

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.CircleLift
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
 import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # Continuity of the `Spinᶜ` lift of the rotations of a plane

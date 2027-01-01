@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Bochner
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
-public import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Bochner
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
+import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
+public import TauCeti.Analysis.Normed.Interpolation.Bochner
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Real interpolation of Bochner spaces

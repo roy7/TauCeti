@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Sign
 public import TauCeti.Geometry.Manifold.Morse.Stable.Orientation.Basic
-public import TauCeti.LinearAlgebra.Orientation.Exact.Pair
+import TauCeti.LinearAlgebra.Orientation.Exact.Pair
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signs of trajectories of the reversed pseudo-gradient

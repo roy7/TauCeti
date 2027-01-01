@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Cubical
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.TorusClass
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
-public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.AddCircle
+import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
+import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Topology.Instances.AddCircle.Loops
 
 /-!
 # Torus classes of loops of free loops are push-forwards of the parameter torus

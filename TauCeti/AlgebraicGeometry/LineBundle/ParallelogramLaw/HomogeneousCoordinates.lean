@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The parallelogram law in homogeneous coordinates

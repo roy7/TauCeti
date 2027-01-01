@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
-public import TauCeti.GroupTheory.QuotientGroup.Congr
+import TauCeti.GroupTheory.QuotientGroup.Congr
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
+public import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Equivariant maps out of a coset space

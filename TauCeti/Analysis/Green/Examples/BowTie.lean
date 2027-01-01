@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Examples.Shoelace
+import TauCeti.Analysis.Green.Examples.Shoelace
 import TauCeti.Analysis.Green.Polygonal.Fan
 import Mathlib.Analysis.Convex.Combination
+public import TauCeti.Analysis.Green.Examples.CurveArea.Basic
+import TauCeti.Analysis.Green.Polygonal.Green
+import TauCeti.Analysis.Green.Polygonal.Index
+public import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A self-intersecting polygon

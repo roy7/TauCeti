@@ -8,6 +8,7 @@ module
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Index.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Order
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Lagrange's theorem for profinite groups

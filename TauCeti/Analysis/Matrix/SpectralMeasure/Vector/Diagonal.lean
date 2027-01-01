@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.DotProduct
 import TauCeti.Analysis.Matrix.SpectralMeasure.Support
 import TauCeti.MeasureTheory.Integral.Bochner.Dirac
 import TauCeti.Probability.Moments.CompactDeterminacy
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # The scalar spectral measure of a diagonal matrix

@@ -5,8 +5,12 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Rep.Ihom
+import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Rep.Ihom
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 /-!
 # Connecting maps in Tate cohomology and evaluation

@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Holder.HeatEquation
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
 import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.SpaceIndependent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # How the constants of the whole-space parabolic theory depend on the horizon

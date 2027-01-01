@@ -12,6 +12,10 @@ import TauCeti.Algebra.MonoidAlgebra.Order
 import TauCeti.Data.Finsupp.Order
 import TauCeti.GroupTheory.FreeGroup.StartsWith
 import TauCeti.Probability.RandomWalk.Group.Kesten
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The cogrowth formula and Grigorchuk's criterion

@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
 public import TauCeti.Geometry.Diffeomorphism.Rectangle
-public import TauCeti.Geometry.Diffeomorphism.Topology
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Icc.Deriv
+import TauCeti.Geometry.Diffeomorphism.Topology
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Icc.Deriv
 public import TauCeti.Geometry.Manifold.Instances.Rectangle
 import TauCeti.Geometry.Diffeomorphism.Inversion
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Prod
 import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Pushing the horizontal field forward along diffeomorphisms of a rectangle

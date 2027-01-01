@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Fourier
-public import TauCeti.MeasureTheory.Integral.Entropy.LpNorm
+import TauCeti.Analysis.Complex.Poisson.Fourier
+import TauCeti.MeasureTheory.Integral.Entropy.LpNorm
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
+public import TauCeti.Analysis.Complex.Poisson.Dilation
 
 /-!
 # Entropy dissipation along Poisson polynomials

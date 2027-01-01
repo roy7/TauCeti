@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.HeightMaximum
+import TauCeti.Probability.GaltonWatson.HeightMaximum
 import TauCeti.Examples.Probability.GaltonWatson.KestenTree.Basic
 import TauCeti.Examples.Probability.GaltonWatson.LocalLimit.Basic
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.ProductMeasure
+public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+public import Mathlib.Probability.ProductMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: the maximum of the height process of a critical forest

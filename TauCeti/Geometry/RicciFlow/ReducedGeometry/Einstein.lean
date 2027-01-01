@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 public import TauCeti.Geometry.RicciFlow.Einstein
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Homothetic
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Homothetic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Analysis.SpecialFunctions.Integrals.InvQuadratic
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
 
 /-!
 # Reduced distance for shrinking Einstein metrics

@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+import TauCeti.Analysis.Complex.Fuchsian.MeromorphicDescent
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Growth
+public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extension of invariant meromorphic functions to the compactified quotient

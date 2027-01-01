@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 import TauCeti.MeasureTheory.Measure.Decomposition.Atomic
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Ratios of fiber masses

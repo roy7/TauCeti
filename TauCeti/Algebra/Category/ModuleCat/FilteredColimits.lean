@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 public import Mathlib.RingTheory.Ideal.Operations
-public import TauCeti.Algebra.Category.Grp.FilteredColimits
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.Grp.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Filtered colimits of modules with independent universe levels

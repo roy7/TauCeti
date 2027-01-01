@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.UniversalProperty.Basic
 public import TauCeti.RingTheory.Huber.LocalizationTopology.CompleteSeparated.RefinementCategory
-public import TauCeti.Topology.Category.TopCommRingCat.Basic
+import TauCeti.Topology.Category.TopCommRingCat.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 
 /-!
 # Comparison maps from a containment of rational subsets

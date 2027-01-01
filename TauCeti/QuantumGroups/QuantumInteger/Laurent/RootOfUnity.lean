@@ -7,6 +7,10 @@ module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 import TauCeti.Algebra.Ring.Units
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Values of Laurent quantum integers and roots of unity

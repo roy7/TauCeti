@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.FreeGroup.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
-public import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import TauCeti.GroupTheory.ProperPower
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Commutator
+import Mathlib.GroupTheory.FreeGroup.Reduce
+public import TauCeti.Algebra.Group.ProperPower
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Group.Commutator
+public import Mathlib.Algebra.Group.Even
 
 /-!
 # Proper powers in free groups

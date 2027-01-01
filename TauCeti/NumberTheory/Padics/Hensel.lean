@@ -9,6 +9,8 @@ public import Mathlib.NumberTheory.Padics.Hensel
 import Mathlib.Algebra.Polynomial.Taylor
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Exact distances in Hensel's lemma

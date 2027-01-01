@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Etale.Basic
-public import TauCeti.RingTheory.Smooth.AdicCompletion
-public import TauCeti.RingTheory.Unramified.AdicCompletion
+import TauCeti.RingTheory.Smooth.AdicCompletion
+import TauCeti.RingTheory.Unramified.AdicCompletion
+public import Mathlib.RingTheory.AdicCompletion.Algebra
+public import TauCeti.RingTheory.Ideal.Extended
 
 /-!
 # Maps from the adic completion of a formally étale algebra

@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.HilbertSymbol.Basic
 public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
 import TauCeti.FieldTheory.GaloisCohomology.MuTwo.LocalSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # Localized Hilbert symbols as signs of the cohomological Hilbert invariants

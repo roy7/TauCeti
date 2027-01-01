@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod.Bijective
 import TauCeti.Topology.Compactness.Injectivity
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Transverse double points of an immersion on a compact set

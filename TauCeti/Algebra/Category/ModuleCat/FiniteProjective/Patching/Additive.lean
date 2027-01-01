@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Patching
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Idempotents
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Idempotents
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Preadditive
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Idempotents.Basic
 
 /-!
 # Additivity of Milnor patching and idempotent images

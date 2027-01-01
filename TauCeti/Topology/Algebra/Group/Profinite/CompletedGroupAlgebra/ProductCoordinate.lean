@@ -7,8 +7,10 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import TauCeti.Algebra.MonoidAlgebra.PowerSeries
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Filtration
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Filtration
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Prod.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # The power-series coordinate of `ℤ_p[[C × Γ]]`

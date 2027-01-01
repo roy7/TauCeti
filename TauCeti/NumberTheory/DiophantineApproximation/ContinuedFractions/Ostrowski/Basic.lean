@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
 public import Mathlib.Data.Finsupp.Weight
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
 
 /-!
 # Ostrowski digit strings

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Symmetric
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Euclidean
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Euclidean
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Path
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Prod
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Prod
 public import TauCeti.Topology.Algebra.Matrix.Symmetric
+public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # The Maslov index of paths with endpoints transverse to `ℝⁿ`

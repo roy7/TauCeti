@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt.HermitianPlace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The completions at finitely many places along the fibres of a map on places

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Neck
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Neck
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.Geometry.Symplectic.Complex.Line
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Symplectic.Floer.Graph.Basic
 import TauCeti.Geometry.Symplectic.Prod.Metric
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Topology.MetricSpace.Annulus
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Floer solutions on long annuli: no energy is lost in the necks

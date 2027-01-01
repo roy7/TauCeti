@@ -11,13 +11,14 @@ public import Mathlib.Data.Fintype.Pi
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.Perm.DomMulAct
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
 import Mathlib.Data.Finite.Perm
 import Mathlib.GroupTheory.Perm.Support.Finset.Card
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import Mathlib.Algebra.Module.BigOperators
 import TauCeti.GroupTheory.Perm.AdjacentSwap.Sort
 import TauCeti.GroupTheory.Perm.PermCongr
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!
 # Permutations preserving the fibers of a map

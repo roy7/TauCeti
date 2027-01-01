@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Dual
-public import TauCeti.RingTheory.Isocrystal.DecentBasis.Hom
+import TauCeti.RingTheory.Isocrystal.DecentBasis.Hom
 import TauCeti.LinearAlgebra.Contraction
+public import TauCeti.RingTheory.Isocrystal.DecentBasis
 
 /-!
 # The internal Hom of finite isocrystals and its Newton slopes

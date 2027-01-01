@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
+import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Fpqc
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
-public import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
 public import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Monoidal
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 
 /-!
 # Line bundles glued from unit cocycles

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.InducedMetric.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Classical pseudodifferential operators on the copy carrying an induced metric

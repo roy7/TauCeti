@@ -8,6 +8,60 @@ module
 public import TauCeti.Algebra.Homology.DG.Module.Augmentation
 public import TauCeti.AlgebraicTopology.DGLocalSystem.CellResolution
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
+import TauCeti.Topology.PathSpace.Moore.Comparison.Trans
+import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalization
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
+import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TwoGenerators
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
+import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Complex
+import TauCeti.RingTheory.GradedAlgebra.AlgHom
+import TauCeti.Topology.Category.TopCat.Subspace
+import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
+import TauCeti.Topology.Homotopy.Homotopic.With
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+import TauCeti.Geometry.Convex.ConvexSpace.LocallyPathConnectedSpaceStdSimplex
+import TauCeti.Topology.Algebra.NormalizeWeights
+import TauCeti.RingTheory.GradedAlgebra.SignedDerivation.Basic
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.Topology.Category.TopCat.Opens
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Order.WellFounded.Basic
+import TauCeti.Data.List.ProdOfFn
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.Data.Fin.SuccAbove
+import TauCeti.Algebra.GradedFunLike
+import TauCeti.LinearAlgebra.Submodule.Independent
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Brown models of one cell attached along a cycle

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.NumberTheory.NewtonPolygon.Roots
+import TauCeti.NumberTheory.NewtonPolygon.Roots
 public import TauCeti.RingTheory.Valuation.Spectral
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 import Mathlib.FieldTheory.SplittingField.IsSplittingField
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 
 /-!
 # Newton polygons, spectral norms, and roots in field extensions

@@ -9,6 +9,7 @@ public import Mathlib.Combinatorics.Enumerative.Composition
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
 import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Energy losses of coalgebra morphisms of reduced tensor coalgebras

@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.Words.CyclicFactor
 import TauCeti.Combinatorics.Words.Lyndon.SortReading
 import TauCeti.GroupTheory.Perm.FiberSubgroup
 import TauCeti.Order.Monotone.FiberCard
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The Gessel–Reutenauer bijection

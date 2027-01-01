@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Concatenation.LastStrand
+import TauCeti.RepresentationTheory.KLR.Concatenation.LastStrand
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Last-strand Mackey spanning in cyclotomic quiver Hecke algebras

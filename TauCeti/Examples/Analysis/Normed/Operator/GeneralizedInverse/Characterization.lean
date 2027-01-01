@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Characterization
+import TauCeti.Analysis.Normed.Operator.GeneralizedInverse.Characterization
 public import TauCeti.Analysis.Normed.Lp.Finsupp
 public import TauCeti.Examples.Analysis.Normed.Lp.Diagonal.HarmonicDiagonal
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.GeneralizedInverse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks of the characterizations of operators with a generalized inverse

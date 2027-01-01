@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Projection
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Exponential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Exponential
 
 /-!
 # The central part of an exponential gauge transformation

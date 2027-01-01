@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.Twist.MaTrudingerWang
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Loeper's maximum principle

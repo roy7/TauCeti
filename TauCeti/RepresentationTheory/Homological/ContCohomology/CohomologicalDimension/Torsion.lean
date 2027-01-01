@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
 import TauCeti.GroupTheory.Torsion.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomological dimension tested on torsion coefficients

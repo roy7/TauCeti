@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.AmbientMap.Equiv
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence.BundleEquiv
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign under pseudoholomorphic maps of the target

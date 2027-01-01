@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.BaseAdapted
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
+import TauCeti.LinearAlgebra.Matrix.Block.Submatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The multiplier of a conjugated adelic Levi element

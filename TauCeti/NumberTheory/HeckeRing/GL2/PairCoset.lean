@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.Basic
-public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Handedness
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Handedness
+public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Basic
 
 /-!
 # The double coset a pair of right-coset representatives lands in

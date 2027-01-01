@@ -11,6 +11,9 @@ public import Mathlib.Algebra.Module.LinearMap.End
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Shift
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Vandermonde
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Families killed by the large divided powers of a lowering operator

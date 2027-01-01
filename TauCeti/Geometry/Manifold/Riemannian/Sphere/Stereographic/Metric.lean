@@ -5,12 +5,14 @@ Authors: Yangyang Li, Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Conformal
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.Deriv.Inv
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
 
 /-!
 # Stereographic metric and Christoffel formula

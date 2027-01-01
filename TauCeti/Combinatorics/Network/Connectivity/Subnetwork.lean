@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Combinatorics.Quiver.ConnectedComponent
 public import TauCeti.Combinatorics.Network.Subnetwork
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Strong connectivity of subnetworks

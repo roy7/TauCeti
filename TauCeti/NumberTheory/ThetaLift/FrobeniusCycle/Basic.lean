@@ -12,7 +12,7 @@ public import Mathlib.Data.Finsupp.Weight
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.TwoBlockLabel
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 
 import Mathlib.Algebra.CharP.Basic
 import Mathlib.Algebra.CharP.CharAndCard
@@ -20,6 +20,7 @@ import Mathlib.Data.Nat.Prime.Int
 import TauCeti.Data.Finset.Card
 import TauCeti.Data.ZMod.FinEquiv
 import TauCeti.Data.ZMod.Periodic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Frobenius cycles, letter matrices, depth and defect

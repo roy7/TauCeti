@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.ClosedCurve
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Descent
+public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal model structure on the normal line of a torus

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.ArctanCenter
-public import TauCeti.MeasureTheory.Measure.FiniteMeasure.WithDensity
+import TauCeti.MeasureTheory.Measure.FiniteMeasure.WithDensity
 
 /-!
 # Densities on the strip and their arctan centers

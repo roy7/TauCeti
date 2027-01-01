@@ -8,9 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Hopf
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Twisted
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Cofree
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Descent
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Descent
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.OfInjective
 import TauCeti.RingTheory.TensorProduct.Injective
+public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.BaseChange
 
 /-!
 # The torsor of a crossed cocycle

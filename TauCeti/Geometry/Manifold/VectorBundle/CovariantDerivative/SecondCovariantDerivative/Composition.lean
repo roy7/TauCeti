@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Composition
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Composition
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 
 /-!
 # Second covariant derivatives of composed bundle maps

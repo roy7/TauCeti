@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Killing.BaseChange
+import TauCeti.Algebra.Lie.Killing.BaseChange
 public import TauCeti.Algebra.Lie.NormTwoShell.Basic
+public import Mathlib.Algebra.Lie.Killing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Killing form of the signed shell Lie algebra

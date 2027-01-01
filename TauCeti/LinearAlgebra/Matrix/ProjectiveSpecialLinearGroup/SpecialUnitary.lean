@@ -14,6 +14,7 @@ public import Mathlib.LinearAlgebra.UnitaryGroup
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Center
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The projective special unitary group inside `PSL(n, 𝕜)`

@@ -6,7 +6,9 @@ Authors: Giada Franz
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Minimal
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Slices of a Riemannian product

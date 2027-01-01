@@ -9,7 +9,7 @@ public import Mathlib.Algebra.DirectSum.Decomposition
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.Topology.LocallyConstant.Preconnected
+import TauCeti.Topology.LocallyConstant.Preconnected
 import TauCeti.Algebra.DirectSum.Component
 
 /-!

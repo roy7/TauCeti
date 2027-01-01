@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Map
-public import TauCeti.Probability.PopulationSampling.Distinct
+import TauCeti.MeasureTheory.Measure.TotalVariation.Map
+import TauCeti.Probability.PopulationSampling.Distinct
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.Logic.Function.Update
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.Probability.PopulationSampling.Discrepancy
+public import TauCeti.Probability.PopulationSampling.Finite
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Sampling discrepancy under observations and repeated-value factorizations

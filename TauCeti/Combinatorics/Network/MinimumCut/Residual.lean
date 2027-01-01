@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.AugmentingPath
+import TauCeti.Combinatorics.Network.AugmentingPath
 public import TauCeti.Combinatorics.Network.MinimumCut.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Group.Int
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import TauCeti.Combinatorics.Network.CutSubmodular
+public import TauCeti.Combinatorics.Network.Flow
+public import TauCeti.Combinatorics.Network.Walk
 
 /-!
 # Minimum cuts from a maximum assignment

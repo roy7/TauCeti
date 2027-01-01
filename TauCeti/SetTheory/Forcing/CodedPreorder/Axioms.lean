@@ -8,6 +8,9 @@ module
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
 public import TauCeti.SetTheory.Forcing.PName.Extension
 import TauCeti.ModelTheory.SetTheory.Class.Axioms
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # The first axioms of set theory in the generic extension

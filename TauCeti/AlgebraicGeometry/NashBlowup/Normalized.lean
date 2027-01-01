@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.NashBlowup.Setting
-public import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
+import TauCeti.AlgebraicGeometry.NashBlowup.Setting
+import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.Topology.KrullDimension.ClosedCover
+public import TauCeti.AlgebraicGeometry.NashBlowup.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Coproduct
+public import TauCeti.AlgebraicGeometry.Normalization.Basic
+public import TauCeti.RingTheory.UniversallyJapanese
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # The normalized Nash blowup

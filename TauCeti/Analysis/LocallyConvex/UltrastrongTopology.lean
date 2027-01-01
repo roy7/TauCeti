@@ -14,6 +14,7 @@ import Mathlib.Analysis.LocallyConvex.PointwiseConvergence
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
 import TauCeti.Topology.Closure
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # The ultrastrong operator topology

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Multiplicity
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.RiemannZeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The zero-free region for the zero multiset of the completed Riemann zeta function

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.Algebra.Squarefree
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
 
 /-!
 # Root discriminant bounds from quadratic subfields

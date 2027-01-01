@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Monoidal
-public import TauCeti.CategoryTheory.Sites.Point.Comap.Monoidal
+import TauCeti.CategoryTheory.Sites.Point.Comap.Monoidal
+public import TauCeti.CategoryTheory.Sites.Pullback.Monoidal
+import TauCeti.CategoryTheory.Sites.Point.Flat
 
 /-!
 # Inverse image of étale sheaves of modules commutes with tensor products

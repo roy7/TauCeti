@@ -11,6 +11,8 @@ public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.TheoremA
 import TauCeti.CategoryTheory.FiberedCategory.Fibered.CostructuredArrow
 public import TauCeti.CategoryTheory.Exact.QConstruction.Factorization
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
 
 /-!
 # Quillen's Additivity theorem

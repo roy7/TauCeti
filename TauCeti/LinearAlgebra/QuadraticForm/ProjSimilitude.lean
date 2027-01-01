@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
 public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Similitude
 public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Trace
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Similitude
 import Mathlib.Algebra.CharP.Two
 import TauCeti.Algebra.CharP.Two
@@ -19,6 +19,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.FiniteField.CharTwo
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # Projective similitude groups of quadratic forms

@@ -6,7 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.DeTurck.Tensor
-public import TauCeti.Geometry.Manifold.Riemannian.LieDerivative.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.LieDerivative.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 
 /-!
 # Pullback of the Ricci–DeTurck tensor

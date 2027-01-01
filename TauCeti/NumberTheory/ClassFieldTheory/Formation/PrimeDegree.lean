@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.PrimeIndex
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.PrimeIndex
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `H¹ = 0` and `#H² ∣ [U : V]` from the layers of prime degree

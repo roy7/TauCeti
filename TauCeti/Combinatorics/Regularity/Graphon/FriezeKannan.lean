@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Regularity.Graphon.CutDiscrepancy
-public import TauCeti.Combinatorics.Regularity.Graph.FriezeKannan
+import TauCeti.Combinatorics.Regularity.Graphon.CutDiscrepancy
+import TauCeti.Combinatorics.Regularity.Graph.FriezeKannan
 public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
+import TauCeti.Combinatorics.Regularity.Graphon.Energy
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Finpartition
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Energy
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Density
 
 /-!
 # Finite Frieze–Kannan weak regularity as graphon weak regularity

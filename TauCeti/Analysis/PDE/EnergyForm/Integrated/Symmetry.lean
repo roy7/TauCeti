@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Integrated.Basic
-public import TauCeti.Analysis.PDE.SymmetricEnergy
+import TauCeti.Analysis.PDE.SymmetricEnergy
 
 /-!
 # Symmetry of integrated zero-drift energy forms

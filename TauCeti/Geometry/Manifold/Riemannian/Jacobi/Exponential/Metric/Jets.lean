@@ -5,10 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.ParameterJets
-public import TauCeti.Analysis.Normed.Operator.NormedSpace
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.ParameterJets
+import TauCeti.Analysis.Normed.Operator.NormedSpace
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Bilinear.Basic
 import TauCeti.Analysis.InnerProductSpace.BilinearForm.Gram
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Coframe
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Jet estimates for the radial parallel coframe and its metric

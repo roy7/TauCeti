@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
+import TauCeti.Analysis.Calculus.Morse.Gluing.TransverseDisc
 public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
-public import TauCeti.Geometry.Manifold.TransverseDisc
+import TauCeti.Geometry.Manifold.TransverseDisc
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+public import TauCeti.Analysis.Calculus.Morse.Gluing.Compactification
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Model-flow gluing of broken pseudo-gradient trajectories in a Morse box

@@ -11,6 +11,148 @@ public import TauCeti.RepresentationTheory.Quiver.EulerForm
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.ExtendedDynkin
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Obstructions
 import Mathlib.Data.Fin.Tuple.Sort
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+public import TauCeti.RepresentationTheory.Quiver.AffineD.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE6.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE7.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE8.Basic
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Reindex
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.RepresentationTheory.Quiver.AffineD.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.AffineE6.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.AffineE7.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.AffineE8.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Orientation
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Reflection
+import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Forest
+import TauCeti.RepresentationTheory.Quiver.Acyclic.Forest
+import TauCeti.RepresentationTheory.Quiver.Acyclic.TopologicalSort
+import TauCeti.RepresentationTheory.Quiver.Representation.ExtendByZero
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Acyclic
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.EulerForm
+import TauCeti.Combinatorics.SimpleGraph.Copy
+import TauCeti.RepresentationTheory.Quiver.LastArrow
+import TauCeti.RepresentationTheory.Quiver.Representation.Subrepresentation
+import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
+import TauCeti.Combinatorics.Quiver.BoundedPaths
+import TauCeti.Combinatorics.Quiver.Path.Power
+import TauCeti.RepresentationTheory.Quiver.FirstArrow
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Classification
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.NoBranch
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Branchless
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Components
+import TauCeti.Combinatorics.SimpleGraph.BranchComponents
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.TripleEdge
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.Algebra.Homology.ShortComplex.Opposite
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.RingTheory.Polynomial.Truncated.Basic
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+public import TauCeti.RepresentationTheory.Quiver.AffineD.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.AffineE6.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.AffineE7.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.AffineE8.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Orientation
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Reflection
+public import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Reflection.Forest
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.Forest
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.TopologicalSort
+public import TauCeti.RepresentationTheory.Quiver.Representation.ExtendByZero
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Acyclic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.EulerForm
+public import TauCeti.Combinatorics.SimpleGraph.Copy
+public import TauCeti.RepresentationTheory.Quiver.LastArrow
+public import TauCeti.RepresentationTheory.Quiver.Representation.Subrepresentation
+public import TauCeti.RepresentationTheory.Quiver.Acyclic.FinitePaths
+public import TauCeti.Combinatorics.Quiver.BoundedPaths
+public import TauCeti.Combinatorics.Quiver.Path.Power
+public import TauCeti.RepresentationTheory.Quiver.FirstArrow
+public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.Combinatorics.Quiver.Symmetric
+public import TauCeti.Combinatorics.Quiver.Prefunctor
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Classification
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.NoBranch
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.DoubleEdge.Branchless
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Reindex
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Classification
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.Components
+public import TauCeti.Combinatorics.SimpleGraph.BranchComponents
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Star.UniqueBranch
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.TypeA
+public import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.TripleEdge
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+public import TauCeti.LinearAlgebra.RootSystem.RankTwo
+public import TauCeti.LinearAlgebra.RootSystem.Classification
+public import TauCeti.Combinatorics.SimpleGraph.Acyclic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+public import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+public import TauCeti.Algebra.Homology.ShortComplex.Opposite
+public import TauCeti.CategoryTheory.Preadditive.Mono
+public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+public import TauCeti.CategoryTheory.EqToHom
+public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+public import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+public import TauCeti.CategoryTheory.Skeletal
+public import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.Algebra.BigOperators.Finset.Pairs
+public import TauCeti.RingTheory.Polynomial.Truncated.Basic
+public import TauCeti.RingTheory.Idempotents.Module
+public import TauCeti.LinearAlgebra.Dimension.DirectSum
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import TauCeti.Algebra.Group.Idempotent
+public import TauCeti.LinearAlgebra.End.Basic
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Finite representation type of a tree quiver forces a positive definite Tits form

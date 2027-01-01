@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologySequence
-public import TauCeti.Algebra.Homology.ComplexShape.Basic
+import TauCeti.Algebra.Homology.ComplexShape.Basic
 public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # The homology sequence of a mapping cone

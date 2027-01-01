@@ -7,6 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Rep.Res
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Refinements of a finite normal layer, and inflation

@@ -5,7 +5,18 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Algebra.Vertex.VertexOperator
+import TauCeti.Algebra.Vertex.VertexOperator
+public import Mathlib.Algebra.Vertex.VertexOperator
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-! The regularity convention is adapted from `PreVertexAlgebra.regularity` in
 [the maintained Lean_VOA source](https://github.com/jcguu95/Lean_VOA/blob/72b113f91d3cf4a9e9ea24ea5ab9a711db2a36a1/VOA/Maintained/Foundations/Core/VertexAlgebra.lean).

@@ -21,6 +21,7 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.RootsOfUnity.PPower
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-adic Tate twist

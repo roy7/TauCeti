@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import TauCeti.GroupTheory.GroupAlgGeom.Separated
+public import TauCeti.GroupTheory.GroupAlgGeom.Zariski
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Solutions parametrized by the homomorphisms of a group over the coefficients

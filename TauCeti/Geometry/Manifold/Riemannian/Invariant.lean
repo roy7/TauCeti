@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Mean
-public import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Mean
+import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Section
 public import Mathlib.MeasureTheory.Group.Integral
-public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 
 /-!
 # Invariant Riemannian metrics for finite and compact group actions

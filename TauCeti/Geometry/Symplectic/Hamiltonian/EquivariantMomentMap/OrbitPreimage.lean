@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.LocallyClosed
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Fiber
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Fiber
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.OrbitSpace
+public import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced space at a value as the orbit space of the preimage of its coadjoint orbit

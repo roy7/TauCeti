@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Haar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
 
 import Mathlib.MeasureTheory.Integral.Pi
+import TauCeti.Algebra.Group.AddChar.Basic
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # The Fourier transform of coordinate products on an adelic vector space

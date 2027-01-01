@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Inclusion
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Inclusion
 public import TauCeti.Topology.ComplexProjectiveSpace.Grassmannian
-public import TauCeti.Topology.Grassmannian.Infinite.Connectivity
+import TauCeti.Topology.Grassmannian.Infinite.Connectivity
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Connectivity of the stages `CPᴺ → CP∞`

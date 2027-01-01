@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.Conditional.Basic
-public import TauCeti.Probability.Distributions.MultivariateT.PDF
+import TauCeti.Probability.Distributions.MultivariateT.PDF
 import TauCeti.Probability.Distributions.Gamma.Measurability
 import TauCeti.Probability.Distributions.Gaussian.Conditional.Measurability
 import TauCeti.Probability.Distributions.MultivariateT.Measurability
+public import TauCeti.Probability.Distributions.MultivariateT.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditional multivariate t laws

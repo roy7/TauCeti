@@ -12,6 +12,7 @@ import TauCeti.Algebra.Quaternion.SplittingCriterion
 import TauCeti.Algebra.Quaternion.SquareSplit
 import TauCeti.LinearAlgebra.Matrix.Trace.Duality
 import TauCeti.RingTheory.Henselian.BinaryForm
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
 
 /-!
 # Integral obstructions to splitting a quaternion algebra

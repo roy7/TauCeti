@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
 public import TauCeti.Topology.VectorBundle.Projectivization.ComplexLineClass
 import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.DegreeTwo
 import TauCeti.AlgebraicTopology.Cohomology.Point
 import TauCeti.Topology.FiberBundle.Trivial
 import TauCeti.Topology.VectorBundle.Projectivization.ModelChange
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chern classes from the projective relation

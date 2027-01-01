@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.LinearRecurrence.ExponentialPolynomial
+import TauCeti.Algebra.LinearRecurrence.ExponentialPolynomial
 public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-!
 # Unipotence from polynomial entries of powers

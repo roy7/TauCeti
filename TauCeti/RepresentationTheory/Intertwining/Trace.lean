@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Irreducible
 public import Mathlib.LinearAlgebra.Trace
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Uniqueness of intertwiners with prescribed nonzero trace

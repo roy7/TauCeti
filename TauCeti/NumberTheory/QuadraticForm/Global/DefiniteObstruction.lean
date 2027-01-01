@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
-public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
+import TauCeti.NumberTheory.QuadraticForm.Global.Signature
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.NumberTheory.NumberField.Units.Signature.Integer
 import TauCeti.NumberTheory.QuadraticForm.Global.AnisotropicPlaces
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
 
 /-!
 # Isotropy at every completion but one real place

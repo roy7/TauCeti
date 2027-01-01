@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ScalarTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.SmoothFamily
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous families of differential operators in the pseudodifferential calculus

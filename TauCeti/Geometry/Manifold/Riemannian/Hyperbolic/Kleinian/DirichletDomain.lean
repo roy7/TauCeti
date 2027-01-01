@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Covolume
 public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Equidistant
 import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Kleinian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Basic
+public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+public import Mathlib.Topology.Algebra.Group.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dirichlet domains of Kleinian groups

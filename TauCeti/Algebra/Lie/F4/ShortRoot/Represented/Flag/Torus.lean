@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Span
 public import TauCeti.Algebra.Lie.F4.ShortRoot.TorusAction
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Comodule
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Weight-torus stability of the represented modular F4 flag

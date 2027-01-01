@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.Comparison
 public import TauCeti.Probability.MarkovChain.MetricPoincare.Basic
 import TauCeti.Topology.MetricSpace.ConsecutivePairs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Comparison of metric Poincaré constants by paths

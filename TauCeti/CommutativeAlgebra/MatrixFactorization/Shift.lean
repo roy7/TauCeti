@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Frobenius
 public import TauCeti.Algebra.Homology.Curved.Shift
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # The shift on the homotopy category of matrix factorizations

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.UniformEmbedding
-public import TauCeti.Topology.ContinuousOn.Extension
+import TauCeti.Topology.ContinuousOn.Extension
 
 /-!
 # Extending uniformly continuous maps to closures

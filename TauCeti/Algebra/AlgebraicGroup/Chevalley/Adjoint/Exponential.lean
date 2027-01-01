@@ -13,6 +13,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Unipotent
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Dense
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Points
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root elements of Chevalley groups act by exponentials in the adjoint action

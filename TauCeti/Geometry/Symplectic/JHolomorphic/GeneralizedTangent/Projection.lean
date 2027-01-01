@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Projection
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orthogonal projections onto the generalized normal directions

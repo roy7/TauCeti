@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Cauchy heat potential on the line as a Gaussian expectation

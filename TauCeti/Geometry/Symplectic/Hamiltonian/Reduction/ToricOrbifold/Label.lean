@@ -7,13 +7,20 @@ module
 
 public import TauCeti.Analysis.Convex.NormalCone.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Isomorphism
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Polytope
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Polytope
 import TauCeti.Analysis.Convex.DualHull
 import TauCeti.Analysis.Convex.Polyhedron.NormalCone
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Fiber
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Isotropy
 import TauCeti.Topology.Algebra.GroupAction.PrincipalPoints
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ToricOrbifold.Convexity
+public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The labelled moment polytope of a toric orbifold

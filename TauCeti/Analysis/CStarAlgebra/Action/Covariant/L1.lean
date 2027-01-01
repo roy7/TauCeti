@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.L1
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Star
-public import TauCeti.Analysis.CStarAlgebra.Representation.L1
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Star
+import TauCeti.Analysis.CStarAlgebra.Representation.L1
 public import TauCeti.MeasureTheory.Measure.Count.Topology
 public import TauCeti.MeasureTheory.Measure.Regular
 public import TauCeti.Topology.Separation.TypeTags
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
+public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Normed
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Vector-valued integrated forms of covariant pairs on Bochner `L¹`

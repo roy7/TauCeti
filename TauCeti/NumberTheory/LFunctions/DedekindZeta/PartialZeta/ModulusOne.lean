@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.Analysis.Meromorphic.Order
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The partial zeta functions of the ideal classes

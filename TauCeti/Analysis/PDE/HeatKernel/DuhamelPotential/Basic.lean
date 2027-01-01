@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
 import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
 import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 import TauCeti.Analysis.PDE.HeatKernel.Derivatives
@@ -13,6 +13,10 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.PowerBounds
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.PDE.HeatKernel.Basic
+import TauCeti.Analysis.Convolution.Basic
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Duhamel heat potential, its spatial derivatives and the Hölder estimates of its Hessian

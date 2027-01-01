@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue
-public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Contractible
+import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Contractible
 public import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.GroupAction.Restrict
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.Riemannian.Invariant
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Submersion.Split
+public import Mathlib.Geometry.Manifold.Submersion
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Equivariant trivializations over contractible open sets

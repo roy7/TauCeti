@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.ChaosMoments
-public import TauCeti.Probability.RandomSums.ExpSquare
+import TauCeti.Probability.IndependentSeries.ChaosMoments
+import TauCeti.Probability.RandomSums.ExpSquare
 import TauCeti.Analysis.Normed.Module.Dual.Basic
 import TauCeti.Probability.Distributions.Gaussian.ChiSquared
 import TauCeti.Probability.Distributions.Gaussian.Series
 import TauCeti.Probability.Distributions.NoncentralChiSquared.Gaussian
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Moments.ExpSquare
+public import TauCeti.Probability.IndependentSeries.PartialSum
+import TauCeti.MeasureTheory.Function.LpSeminorm.Moment.Transfer
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Exponential square integrability of Gaussian series

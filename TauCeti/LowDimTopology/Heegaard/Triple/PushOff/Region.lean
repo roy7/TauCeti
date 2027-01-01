@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Torus
 public import TauCeti.Topology.ConnectedComponents
-public import TauCeti.Topology.Order.RegionBetween
+import TauCeti.Topology.Order.RegionBetween
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Instances.AddCircle.Real
 import Mathlib.Analysis.Convex.GaugeRescale
@@ -20,6 +20,7 @@ import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 import TauCeti.Topology.Maps.IsOpenMap
 import Mathlib.Tactic.FinCases
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The regions of the push-off triple on the torus

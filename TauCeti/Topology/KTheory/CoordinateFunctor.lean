@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.KTheory.Pullback
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
 import TauCeti.Data.Int.Cast.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Continuous coordinate functors on topological `K⁰`

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
-public import TauCeti.RingTheory.Idempotents.Lifting.Grading
+import TauCeti.RingTheory.Idempotents.Lifting.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
 
 /-!
 # Lifting degree-zero idempotents from cyclotomic strand algebras

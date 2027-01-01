@@ -7,7 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
-public import TauCeti.LinearAlgebra.QuadraticForm.Dual
+import TauCeti.LinearAlgebra.QuadraticForm.Dual
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.LinearAlgebra.Dual.Lemmas
 
 /-!
 # The indices of inertia of the intersection form of `Sᵈ⁺¹ × Y`

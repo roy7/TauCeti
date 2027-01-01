@@ -6,10 +6,12 @@ Authors: Codex, Claude
 module
 
 public import Mathlib.Data.Set.BoolIndicator
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 import Mathlib.Data.Finset.Sym
 import Mathlib.Order.Sym2
 import TauCeti.Data.Sym.Sym2
+public import Mathlib.MeasureTheory.Constructions.SimpleGraph
+public import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Edge coordinates of an infinite simple graph

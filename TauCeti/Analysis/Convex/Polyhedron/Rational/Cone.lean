@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Convex.Polyhedron.Rational.Basic
-public import TauCeti.Analysis.Convex.Recession.Basic
-public import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
-public import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import TauCeti.Analysis.Convex.Recession.Basic
+import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
+import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
 
 /-!
 # Rational-normal polyhedral cones

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GoodReduction.BaseChange
-public import TauCeti.AlgebraicGeometry.Neron.AbelianScheme
+import TauCeti.AlgebraicGeometry.GoodReduction.BaseChange
+import TauCeti.AlgebraicGeometry.Neron.AbelianScheme
+public import TauCeti.AlgebraicGeometry.Neron.Model
+public import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Good reduction of subvarieties is independent of the model

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.NumberTheory.ModularForms.AdelicLevelSpace
+import TauCeti.Examples.NumberTheory.ModularForms.AdelicLevelSpace
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.AdelicQuotient
 
 /-!

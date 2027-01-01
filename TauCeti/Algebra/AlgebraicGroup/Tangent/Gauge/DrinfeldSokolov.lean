@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Exponential
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Exponential
 public import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Logarithm
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
+import TauCeti.Algebra.Lie.BaseChange.Basic
+public import TauCeti.Algebra.Lie.RestrictScalars
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Drinfeld–Sokolov normal form for the gauge action of a unipotent group

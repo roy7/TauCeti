@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Order
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Perfect
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Primitive
-public import TauCeti.GroupTheory.Subgroup.NormalGeneration
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Perfect
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Primitive
+import TauCeti.GroupTheory.Subgroup.NormalGeneration
 import TauCeti.Algebra.Group.Subgroup.Closure
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.McLaughlin.Basic
+public import Mathlib.GroupTheory.Subgroup.Simple
 
 /-!
 # Simplicity of the McLaughlin permutation model

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.HeightCutoff
 public import TauCeti.Analysis.Sobolev.Conformal.Homothety
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Metric
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Pregluing.Metric
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Domain
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 
 /-!
 # The two charts of the plumbed sphere as cut-off homotheties

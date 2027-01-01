@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.ZeroSet.Interior
+import TauCeti.Analysis.Analytic.ZeroSet.Interior
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Topology
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Topology.Connected.Clopen
+public import Mathlib.Analysis.Analytic.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Zariski closure of an analytic projective image

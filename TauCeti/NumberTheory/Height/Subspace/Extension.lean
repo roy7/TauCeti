@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Height.Subspace.Basic
-public import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.Height.NumberField
 
 import TauCeti.LinearAlgebra.Basis.Submodule
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Relative subspace heights in extensions of number fields

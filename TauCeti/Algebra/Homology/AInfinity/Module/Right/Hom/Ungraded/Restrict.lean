@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
 import TauCeti.LinearAlgebra.Multilinear.Restrict
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restricting morphisms of ungraded `A∞` right modules to submodules

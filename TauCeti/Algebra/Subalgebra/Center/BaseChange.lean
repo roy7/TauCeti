@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.Algebra.Subalgebra.Center.Basic
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.Algebra.Subalgebra.Center.Generators
 import TauCeti.Algebra.TensorProduct.BaseChange

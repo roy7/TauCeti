@@ -13,6 +13,8 @@ import TauCeti.Analysis.InnerProductSpace.Euclidean.Lipschitz
 import TauCeti.Data.Matrix.DotProduct
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # LipSDP for multilayer perceptrons

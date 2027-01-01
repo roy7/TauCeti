@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pick.Herglotz.Finite
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Moments
+import TauCeti.Analysis.Complex.Pick.Herglotz.Finite
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Moments
 import TauCeti.Analysis.Asymptotics.Lemmas
+public import TauCeti.LinearAlgebra.Matrix.Hankel.RepresentingMeasure
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 
 /-!
 # The Hamburger–Nevanlinna theorem

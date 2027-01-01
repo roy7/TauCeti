@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Sheaves.Cech.Splitting
+import TauCeti.Topology.Sheaves.Cech.Splitting
 public import TauCeti.Topology.Sheaves.Cech.Supports
 import TauCeti.Topology.Sets.OpenCover
+public import TauCeti.Topology.Sheaves.Cech.Functoriality
 
 /-!
 # Excision for Čech cohomology with supports

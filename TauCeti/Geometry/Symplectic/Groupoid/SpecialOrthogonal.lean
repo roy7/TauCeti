@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Groupoid.Reduction
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.SpecialOrthogonal
+import TauCeti.Geometry.Symplectic.Groupoid.Reduction
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.SpecialOrthogonal
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.WeightedSumSquares
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Symplectic.Groupoid.Hamiltonian
+public import TauCeti.Geometry.Manifold.Groupoid.AnchorRank
+import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Groupoid reduction of `T*ℝ³` by the rotations at a nonzero angular momentum

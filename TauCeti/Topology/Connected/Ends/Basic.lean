@@ -8,9 +8,13 @@ module
 public import Mathlib.CategoryTheory.Types.Basic
 public import Mathlib.Topology.Compactness.SigmaCompact
 public import Mathlib.Topology.Instances.Real.Lemmas
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.FilledHull
+public import Mathlib.CategoryTheory.Category.Preorder
+public import Mathlib.Topology.Connected.LocallyPathConnected
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Ends of a topological space

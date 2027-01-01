@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Basic
 public import TauCeti.Geometry.Toric.Delzant.Simplex
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Algebra.Group.Pi.Lemmas
 import TauCeti.Geometry.Toric.Delzant.WeightedSimplex.Isotropy
+public import Mathlib.Topology.Algebra.Projectivization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Delzant quotient of the standard simplex is complex projective space

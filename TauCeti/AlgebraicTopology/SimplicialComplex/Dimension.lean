@@ -8,6 +8,7 @@ module
 public import Mathlib.Data.ENat.Lattice
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
 import Mathlib.Data.Nat.Cast.Order.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
 
 /-!
 # The dimension of an abstract simplicial complex

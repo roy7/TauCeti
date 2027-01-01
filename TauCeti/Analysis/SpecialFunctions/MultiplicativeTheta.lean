@@ -7,13 +7,16 @@ module
 
 public import Mathlib.Analysis.Meromorphic.LogDeriv
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Theta.Basic
-public import TauCeti.Analysis.SpecialFunctions.JacobiTripleProduct
+import TauCeti.Analysis.SpecialFunctions.JacobiTripleProduct
 import Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn
 import TauCeti.Analysis.Contour.Residue.LogDeriv
 import TauCeti.Analysis.Meromorphic.LogDeriv
 import TauCeti.Analysis.Meromorphic.Order
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.Data.Int.MulPred
+import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
+public import TauCeti.Analysis.SpecialFunctions.QPochhammer
 
 /-!
 # The multiplicative theta function, q-characters, and q-logarithm

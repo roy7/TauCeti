@@ -7,14 +7,15 @@ module
 
 public import Mathlib.Data.Finset.Sort
 public import Mathlib.Order.ConditionallyCompleteLattice.Finset
-public import TauCeti.Algebra.AddCircle
-public import TauCeti.Algebra.BigOperators.Group.List
-public import TauCeti.Algebra.Order.Floor.Ring
-public import TauCeti.Algebra.Order.Group.List
-public import TauCeti.Data.Finset.Sort
-public import TauCeti.Data.List.Sort
-public import TauCeti.Data.List.Zip
-public import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Algebra.Order.Group.List
+import TauCeti.Data.Finset.Sort
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.Zip
+import TauCeti.NumberTheory.Real.Irrational
+public import Mathlib.NumberTheory.Real.Irrational
 
 /-!
 # The fractional parts of an orbit of a rotation and the gaps between them

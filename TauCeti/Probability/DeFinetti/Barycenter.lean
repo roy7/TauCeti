@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Probability.Process.PathLaw.Mixture
 public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
-public import TauCeti.Probability.DeFinetti.Representation
+import TauCeti.Probability.DeFinetti.Representation
 import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+import TauCeti.MeasureTheory.Measure.ProductKernel
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Exchangeability and representation of i.i.d. mixtures

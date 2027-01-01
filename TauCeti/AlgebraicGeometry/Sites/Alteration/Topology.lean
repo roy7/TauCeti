@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Alteration.MaximallyPFinite
+import TauCeti.AlgebraicGeometry.Sites.Alteration.MaximallyPFinite
 public import TauCeti.AlgebraicGeometry.Sites.Etale.PDecomposed
 public import Mathlib.CategoryTheory.Sites.PrecoverageToGrothendieck
 
 import TauCeti.CategoryTheory.Sites.CoverPreserving
 import TauCeti.CategoryTheory.Sites.Precoverage
+public import TauCeti.AlgebraicGeometry.Sites.Alteration.BaseChange
+public import TauCeti.AlgebraicGeometry.Morphisms.MaximallyPFinite
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The topology of alterations

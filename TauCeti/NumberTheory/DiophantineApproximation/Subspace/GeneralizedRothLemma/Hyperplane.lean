@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.GeneralizedRothLemma.Basic
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.GeneralizedRothLemma.Basic
 public import TauCeti.NumberTheory.Height.Subspace.Basic
 public import TauCeti.RingTheory.MvPolynomial.Block.Subst
 import TauCeti.Data.ENNReal.NatCastDiv
 import TauCeti.LinearAlgebra.ExteriorPower.Hyperplane
 import TauCeti.RingTheory.MvPolynomial.FormIndex.Hyperplane
+public import TauCeti.NumberTheory.Height.MvPolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The generalized Roth lemma along a chain of hyperplanes

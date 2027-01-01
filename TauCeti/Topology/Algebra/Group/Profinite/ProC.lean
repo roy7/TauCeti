@@ -8,6 +8,12 @@ module
 public import TauCeti.GroupTheory.FiniteGroupClass
 public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Pro-`C` groups and the pro-`C` completion

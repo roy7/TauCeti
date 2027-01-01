@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Vertex.Zhu.Algebra
 public import TauCeti.Algebra.Vertex.Module.ZeroMode
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.Submodule.EqOn
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zhu's algebra on the level-zero space of a weak module

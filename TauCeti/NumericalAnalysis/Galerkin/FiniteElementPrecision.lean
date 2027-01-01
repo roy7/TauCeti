@@ -10,7 +10,8 @@ public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
-public import TauCeti.LinearAlgebra.Matrix.GraphDistance
+import TauCeti.LinearAlgebra.Matrix.GraphDistance
+public import Mathlib.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Precision matrices of finite-element approximations

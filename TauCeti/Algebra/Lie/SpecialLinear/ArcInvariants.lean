@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
-public import TauCeti.Algebra.Lie.SpecialLinear.CompanionSlice
+import TauCeti.Algebra.Lie.SpecialLinear.CompanionSlice
 public import TauCeti.RingTheory.JetAlgebra.Grading
-public import TauCeti.RingTheory.JetAlgebra.Slice
+import TauCeti.RingTheory.JetAlgebra.Slice
 public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 public import TauCeti.Algebra.Lie.Killing.SymmetricAlgebra
-public import TauCeti.Algebra.Lie.Sl2.Killing
-public import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.Algebra.Lie.Sl2.Killing
+import TauCeti.RingTheory.PowerSeries.EulerTransform
 import TauCeti.RingTheory.GradedAlgebra.HilbertSeries
 import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 import TauCeti.Algebra.Lie.Sl2.Casimir.GenericMatrix
+public import TauCeti.Algebra.Lie.SpecialLinear.GenericMatrix
+public import TauCeti.RingTheory.JetAlgebra.Derivation
+public import TauCeti.Algebra.Lie.GeneralLinear.Radical
+public import Mathlib.Algebra.Lie.CartanCriterion
+public import Mathlib.RingTheory.PowerSeries.Inverse
 
 /-!
 # Invariants of `sl_n⟦u⟧` on arcs

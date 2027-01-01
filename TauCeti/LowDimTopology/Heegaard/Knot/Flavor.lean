@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 public import TauCeti.LowDimTopology.Heegaard.Knot.Infinity
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The minus, plus and hat subquotients of `CFK^∞`

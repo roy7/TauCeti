@@ -16,6 +16,9 @@ import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity.Presymplectic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Convexity of the moment map of a toric orbifold presentation

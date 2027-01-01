@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.BaseChange
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+public import Mathlib.Algebra.Lie.UniversalEnveloping
 
 /-!
 # Universal enveloping algebras under extension of scalars

@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.DualPair
 import TauCeti.Algebra.MvPolynomial.Supported
 import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 import TauCeti.RingTheory.MvPolynomial.MinorPolarization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K`-highest and termwise harmonic polynomials on the Fock module

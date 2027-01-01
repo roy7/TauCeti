@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Stable.Basic
-public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.FiniteLength
+import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.FiniteLength
 public import TauCeti.Algebra.Category.ModuleCat.ProjectiveStable.FinitelyPresented
 public import TauCeti.Algebra.Category.ModuleCat.InjectiveStable.FinitelyGenerated
-public import TauCeti.Algebra.Module.Projective.FinitePresentation
+import TauCeti.Algebra.Module.Projective.FinitePresentation
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import TauCeti.CategoryTheory.Exact.Injective
 import TauCeti.CategoryTheory.Exact.Projective
-import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.RingTheory.Artinian.FiniteLength
 public import TauCeti.RingTheory.MatlisDuality.Semilocal
+import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Injective
 
 /-!
 # The stable Matlis duality over an Artin algebra

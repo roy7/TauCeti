@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Monoidal
 public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
-public import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Sites.CoverLifting
 
 /-!
 # Tensor products of locally constant sheaves

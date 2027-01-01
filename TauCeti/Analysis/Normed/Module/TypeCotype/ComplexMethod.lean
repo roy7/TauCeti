@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Biorthogonal
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Biorthogonal
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Biorthogonal
+import TauCeti.Analysis.Normed.Module.TypeCotype.Biorthogonal
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.Lp.PiLp
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Mask
+public import TauCeti.Probability.RandomSums.FirstChaos.Truncation
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Complex interpolation of cotype and mask constants

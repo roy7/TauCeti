@@ -8,6 +8,10 @@ module
 public import TauCeti.FieldTheory.FunctionField.Belyi.GaloisAction
 public import TauCeti.FieldTheory.FunctionField.Belyi.Polynomial.Bundled
 import TauCeti.Algebra.Ring.Action.End
+import TauCeti.FieldTheory.RatFunc.Substitution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Galois action on polynomial Belyi pairs

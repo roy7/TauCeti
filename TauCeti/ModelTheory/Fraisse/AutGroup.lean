@@ -7,7 +7,12 @@ module
 
 public import Mathlib.ModelTheory.Fraisse
 public import TauCeti.ModelTheory.AutGroup
-import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Automorphism groups of ultrahomogeneous structures

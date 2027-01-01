@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.Group.Action.ScalarAction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.JointEvaluation
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.CommutatorSpan
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.CommutatorSpan
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.TieDefect
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Values of relations on classes, tie defects and normalised values

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Star.Unitary
 public import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
+import TauCeti.LinearAlgebra.Matrix.Defs
 
 /-!
 # The block-diagonal embedding `U(1) × U(m) → U(m + 1)` over a star semiring

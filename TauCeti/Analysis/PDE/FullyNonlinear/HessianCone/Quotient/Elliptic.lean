@@ -12,6 +12,12 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Order.Interval.Set.Monotone
 import TauCeti.Analysis.MvPolynomial.ElementarySymmetric
 import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Derivative
+import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strict ellipticity of normalized Hessian quotients

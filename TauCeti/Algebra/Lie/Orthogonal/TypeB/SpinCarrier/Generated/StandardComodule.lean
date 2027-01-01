@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.Basic
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.StandardComodule
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.WeightTorus
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard comodule of the generated type-Bₙ₊₁ spin subgroup

@@ -5,16 +5,21 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirac
-public import TauCeti.Probability.Distributions.Gamma.Cdf
-public import TauCeti.Probability.Distributions.Gamma.CharFun
-public import TauCeti.Probability.Distributions.Gamma.Measurability
-public import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Gamma.Cdf
+import TauCeti.Probability.Distributions.Gamma.CharFun
+import TauCeti.Probability.Distributions.Gamma.Measurability
+import TauCeti.Probability.Distributions.Gamma.PDF
 public import Mathlib.Probability.Distributions.Exponential
 
 import TauCeti.MeasureTheory.Integral.Pi
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # The chi-squared distribution

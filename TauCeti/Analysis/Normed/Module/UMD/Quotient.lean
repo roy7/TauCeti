@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Duality
-public import TauCeti.Analysis.Normed.Module.Dual.Quotient
+import TauCeti.Analysis.Normed.Module.UMD.Duality
+import TauCeti.Analysis.Normed.Module.Dual.Quotient
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # UMD bounds on closed quotients

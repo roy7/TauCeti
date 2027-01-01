@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
-public import TauCeti.Analysis.Sobolev.Wkp.Laplacian
+import TauCeti.Analysis.Sobolev.Wkp.Laplacian
 public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
 import TauCeti.Analysis.Sobolev.Wkp.PreciseRepresentative
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # Strong solutions of Laplace's equation

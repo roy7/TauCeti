@@ -8,6 +8,8 @@ module
 public import Mathlib.Probability.Kernel.CondDistrib
 public import TauCeti.Statistics.MissingData.MissingAtRandom
 import TauCeti.Probability.Kernel.CondDistrib.Integral
+import Mathlib.Probability.Moments.Variance
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Identification of the mean of a response missing at random

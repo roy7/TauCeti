@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Circle.Degree
-public import TauCeti.Analysis.Contour.Winding.RealIntegral.Basic
+import TauCeti.Analysis.Contour.Winding.RealIntegral.Basic
 public import TauCeti.Topology.Circle.Loop
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.Analysis.Contour.Argument.Lift
@@ -16,6 +16,10 @@ import TauCeti.Analysis.Contour.Winding.Number.Reparam
 import TauCeti.Topology.Circle.Normalize
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import TauCeti.Analysis.Contour.Winding.Integrand
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Winding numbers as degrees of direction loops

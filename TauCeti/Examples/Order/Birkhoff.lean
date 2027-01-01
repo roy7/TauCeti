@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Birkhoff
-public import TauCeti.Order.UpperLower.WellFounded
+import TauCeti.Order.Birkhoff
+import TauCeti.Order.UpperLower.WellFounded
 import Mathlib.Data.PNat.Basic
 import Mathlib.Order.Interval.Set.Nat
+public import Mathlib.Order.TypeTags
+public import Mathlib.Basic.Finite.Defs
 
 /-!
 # Failure of finitary Birkhoff representation for the natural numbers with a top

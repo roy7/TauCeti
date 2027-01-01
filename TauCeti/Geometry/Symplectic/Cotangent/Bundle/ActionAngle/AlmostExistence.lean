@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Sard.OutermostStratum
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
+import TauCeti.Analysis.Calculus.Sard.OutermostStratum
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.KineticEnergy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.RegularValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # No contractible almost existence for functions of the actions on `T*Tⁿ`

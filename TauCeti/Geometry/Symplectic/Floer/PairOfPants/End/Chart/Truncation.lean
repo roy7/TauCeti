@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Truncations of the pair of pants in real coordinates

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.InseparableGenusDrop
-public import TauCeti.FieldTheory.FunctionField.PlaneCurve.Mordell
+import TauCeti.FieldTheory.FunctionField.PlaneCurve.Mordell
 -- Proof-only: a compositum inside `k'(X)` containing `X` is everything.
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A genus-one function field in characteristic two that becomes rational

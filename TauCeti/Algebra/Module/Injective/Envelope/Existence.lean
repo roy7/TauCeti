@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Module.Injective.Envelope.Basic
 import TauCeti.Algebra.Module.Injective.Basic
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
+import TauCeti.Algebra.Module.Submodule.Essential
 
 /-!
 # Existence of injective envelopes

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.ChangeOfVariables
+import TauCeti.Analysis.Fourier.ChangeOfVariables
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.MeasureTheory.Function.Lp.Dilation
+public import Mathlib.Analysis.Fourier.FourierTransform
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Frequency translations and dilations of Banach-valued Fourier multipliers

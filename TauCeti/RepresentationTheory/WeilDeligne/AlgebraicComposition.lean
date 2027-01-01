@@ -14,6 +14,7 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.MixedPoint
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Composition of a Weil–Deligne parameter with an algebraic representation

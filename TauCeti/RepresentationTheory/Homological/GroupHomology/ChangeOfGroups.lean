@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
+import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.BarMap
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
 public import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
 
 /-!

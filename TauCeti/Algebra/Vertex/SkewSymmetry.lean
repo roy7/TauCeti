@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Vertex.Axioms
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.RingTheory.Binomial
 import TauCeti.RingTheory.Binomial.PascalSum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Skew symmetry in formal vertex algebras

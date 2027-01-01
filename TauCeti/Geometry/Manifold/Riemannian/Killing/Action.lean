@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Killing.Basic
 import TauCeti.Geometry.Lie.FundamentalVectorField.Exponential
 import TauCeti.Geometry.Lie.FundamentalVectorField.Flow
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Killing.Bracket
 import TauCeti.Geometry.Manifold.Riemannian.Killing.Converse
 import TauCeti.Geometry.Manifold.IntegralCurve.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Family
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 
 /-!
 # The Killing fields of an isometric action

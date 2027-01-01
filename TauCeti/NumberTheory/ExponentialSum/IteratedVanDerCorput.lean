@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.ForwardDiff.List
-public import TauCeti.NumberTheory.ExponentialSum.VanDerCorput
+import TauCeti.NumberTheory.ExponentialSum.VanDerCorput
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
 import Mathlib.Data.Fin.Tuple.Finset
+public import TauCeti.NumberTheory.ExponentialSum.Interval
 
 /-!
 # The iterated van der Corput inequality

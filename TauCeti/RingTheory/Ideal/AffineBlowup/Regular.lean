@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
+import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import TauCeti.RingTheory.Localization.Tower
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
@@ -14,6 +14,9 @@ import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
 import TauCeti.RingTheory.RegularLocalRing.Locus
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Regularity of the affine blowup algebra of a regular pair

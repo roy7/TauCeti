@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Bubbling
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Cylinder
+import TauCeti.Geometry.Symplectic.Floer.Cap.Cylinder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cap classes add under Floer breaking

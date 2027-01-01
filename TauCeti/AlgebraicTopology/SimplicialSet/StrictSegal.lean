@@ -7,9 +7,9 @@ module
 
 public import Mathlib.AlgebraicTopology.Quasicategory.InnerFibration
 public import Mathlib.AlgebraicTopology.Quasicategory.StrictSegal
-public import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
-public import TauCeti.AlgebraicTopology.SimplicialSet.Colimits
-public import TauCeti.AlgebraicTopology.SimplicialSet.Truncated
+import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
+import TauCeti.AlgebraicTopology.SimplicialSet.Colimits
+import TauCeti.AlgebraicTopology.SimplicialSet.Truncated
 import TauCeti.AlgebraicTopology.SimplicialSet.Horn.Boundary
 import TauCeti.AlgebraicTopology.SimplicialSet.ULift
 

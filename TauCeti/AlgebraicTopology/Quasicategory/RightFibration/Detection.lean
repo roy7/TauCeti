@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.HomotopyPresheaf
-public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
 import Mathlib.CategoryTheory.MorphismProperty.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Detecting fibrewise weak equivalences after change of base

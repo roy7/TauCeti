@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Convergence
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Normed.Operator.ApproximateInverse
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
 import TauCeti.Topology.UniformSpace.UniformConvergence.Rate
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Cylinder.W1p
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Floer cylinders converging to a broken trajectory are glued solutions

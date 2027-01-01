@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.AtiyahBott.SecondCohomology
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.LieAlgebra
 import TauCeti.Geometry.Symplectic.AtiyahBott.SecondCohomology.Duality
+public import TauCeti.Geometry.Symplectic.AtiyahBott.PrincipalBundle
 
 /-!
 # The moment map of the stabilizer of a connection

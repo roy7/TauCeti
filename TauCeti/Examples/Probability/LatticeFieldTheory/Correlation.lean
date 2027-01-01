@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.LatticeFieldTheory.Correlation
+import TauCeti.Probability.LatticeFieldTheory.Correlation
 
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Probability.LatticeFieldTheory.GibbsMeasure
 
 /-!
 # Correlations of short Ising chains, and a single site without spin-flip symmetry

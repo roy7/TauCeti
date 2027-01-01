@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.McKay.Matrix
 public import TauCeti.RepresentationTheory.RepresentationRing.IrreducibleBasis
 import TauCeti.RepresentationTheory.Dual
 import TauCeti.RepresentationTheory.RepresentationRing.Induction
+import TauCeti.RepresentationTheory.FDRep.Basic
 
 /-!
 # McKay multiplication on the representation ring

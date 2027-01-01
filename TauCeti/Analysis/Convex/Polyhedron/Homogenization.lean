@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Prod
 public import TauCeti.Analysis.Convex.Polyhedron.Basic
-public import TauCeti.Geometry.Convex.Cone.FiniteGeneration
+import TauCeti.Geometry.Convex.Cone.FiniteGeneration
 public import TauCeti.Analysis.Convex.Homogenization
 
 /-!

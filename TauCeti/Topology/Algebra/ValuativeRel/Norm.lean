@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecificLimits.Normed
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import Mathlib.Topology.Algebra.Valued.ValuedField
-public import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import Mathlib.Analysis.Normed.Field.Ultra
 import TauCeti.Topology.Algebra.Valued.NormedValued
 

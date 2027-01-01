@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
-public import TauCeti.RingTheory.Polynomial.Order.Irreducible
+import TauCeti.RingTheory.Polynomial.Order.Irreducible
 import Mathlib.RingTheory.IntegralDomain
 import Mathlib.FieldTheory.Finite.Extension
 import Mathlib.RingTheory.Coprime.Lemmas
 import TauCeti.Data.ZMod.OrderOf
 import TauCeti.RingTheory.Polynomial.Factors
+import TauCeti.RingTheory.Polynomial.Order
+public import TauCeti.Algebra.Polynomial.Order
+public import Mathlib.Data.Nat.Totient
 
 /-!
 # Irreducible polynomials of prescribed order

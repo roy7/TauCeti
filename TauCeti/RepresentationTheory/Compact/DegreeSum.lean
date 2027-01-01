@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Basic
-public import TauCeti.RepresentationTheory.Compact.Finite
+import TauCeti.RepresentationTheory.Compact.Finite
 public import TauCeti.RepresentationTheory.Compact.PeterWeyl
 
 /-!

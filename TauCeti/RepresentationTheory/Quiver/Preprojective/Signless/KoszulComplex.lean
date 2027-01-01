@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Quiver.Star
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BacktrackRelator
+import TauCeti.Combinatorics.Quiver.Star
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BacktrackRelator
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
 

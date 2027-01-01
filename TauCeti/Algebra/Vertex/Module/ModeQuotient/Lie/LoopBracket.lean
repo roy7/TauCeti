@@ -5,9 +5,11 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
 import Mathlib.RingTheory.Binomial
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Algebra.Vertex.Axioms
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The finite Borcherds bracket on the mode space

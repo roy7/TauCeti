@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Complex.KahlerMetric.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Descending Kähler metrics

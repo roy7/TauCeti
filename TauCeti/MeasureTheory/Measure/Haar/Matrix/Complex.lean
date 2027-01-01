@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.MeasureTheory.Function.Jacobian
-public import TauCeti.MeasureTheory.Measure.Haar.Matrix.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.Basic
 import Mathlib.Analysis.CStarAlgebra.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.RingTheory.Complex
@@ -18,6 +18,7 @@ import Mathlib.RingTheory.Norm.Transitivity
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 
 /-!
 # Change of variables for complex matrix actions on Lebesgue measure

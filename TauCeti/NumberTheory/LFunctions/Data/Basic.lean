@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 public import Mathlib.Topology.DiscreteSubset
-public import TauCeti.Analysis.Meromorphic.Conj
-public import TauCeti.Analysis.SpecialFunctions.Pow.Complex
-public import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.Analysis.Meromorphic.Conj
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.NumberTheory.LSeries.Conjugate
+public import Mathlib.NumberTheory.LSeries.Basic
+public import Mathlib.Analysis.Meromorphic.Order
 
 /-!
 # Completed L-function data in the analytic normalization

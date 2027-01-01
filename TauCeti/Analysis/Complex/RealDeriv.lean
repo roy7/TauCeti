@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.RealDeriv
-public import TauCeti.Analysis.Complex.Determinant
+import TauCeti.Analysis.Complex.Determinant
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.Analysis.Calculus.FDeriv.RestrictScalars
 import Mathlib.Analysis.Calculus.Deriv.Linear
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Analysis.Complex.Coordinates
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # Real derivatives of complex differentiable maps

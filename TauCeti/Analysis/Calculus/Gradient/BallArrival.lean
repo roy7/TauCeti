@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Gradient.CylinderArrival
+import TauCeti.Analysis.Calculus.Gradient.CylinderArrival
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Arrival time equation for a shrinking ball

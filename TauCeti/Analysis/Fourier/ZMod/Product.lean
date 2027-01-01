@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
-public import TauCeti.Analysis.Fourier.ZMod.Matrix
+import TauCeti.Analysis.Fourier.ZMod.Matrix
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-!
 # The Fourier matrix of the discrete torus `ZMod n × ZMod n'`

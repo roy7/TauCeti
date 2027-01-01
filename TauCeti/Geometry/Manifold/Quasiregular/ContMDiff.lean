@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Euclidean
 import TauCeti.Geometry.Manifold.Riemannian.NormDet
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
 
 /-!
 # Quasiregular `C¹` maps

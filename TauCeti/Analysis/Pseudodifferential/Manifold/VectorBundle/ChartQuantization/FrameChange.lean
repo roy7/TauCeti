@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.FrameChange
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
-public import TauCeti.Topology.Algebra.Support
+import TauCeti.Topology.Algebra.Support
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Changing the frames of a chart quantization between vector bundles

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.Algebra.Module.Submodule.Superfluous
+import TauCeti.Algebra.Module.Submodule.Superfluous
 public import TauCeti.Algebra.Module.Trace.Basic
+public import TauCeti.Order.Superfluous
 
 /-!
 # Generation by a projective module

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Standard
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Normalizer
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Normalizer
 public import TauCeti.GroupTheory.TitsSystem.FixedPoints.Basic
 import TauCeti.GroupTheory.DoubleCoset.Map
+import TauCeti.GroupTheory.FixedSubgroup.Factorization
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Bruhat decomposition of the fixed points of a based endomorphism of a Chevalley datum

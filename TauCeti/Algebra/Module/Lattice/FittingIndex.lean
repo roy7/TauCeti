@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.WithTop.Untop0
-public import TauCeti.Algebra.Module.Lattice.ValuationRing
+import TauCeti.Algebra.Module.Lattice.ValuationRing
 public import TauCeti.RingTheory.FittingIdeal.Degree
 import TauCeti.LinearAlgebra.Quotient.Subquotient
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import TauCeti.LinearAlgebra.Exact
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Fargues's index of two lattices over a valuation ring

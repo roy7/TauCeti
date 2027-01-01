@@ -7,6 +7,8 @@ module
 
 import TauCeti.NumberTheory.Padics.PadicInt.LocalizationAway
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for local detection of divisibility in `ℤ[1/Δ]`

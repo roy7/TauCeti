@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The scheme-theoretic center of the special orthogonal group

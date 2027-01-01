@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.ExponentialMap.Degree
 public import TauCeti.RingTheory.Derivation.TaylorExp
 import TauCeti.Algebra.Module.LinearMap.Iterate
 import TauCeti.Data.Nat.Choose.Cast
+public import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # Exponential maps and locally nilpotent derivations

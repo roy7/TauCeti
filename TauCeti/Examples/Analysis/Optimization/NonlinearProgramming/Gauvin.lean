@@ -9,6 +9,11 @@ import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Optimization.NonlinearProgramming.Gauvin
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of Gauvin's theorem and of uniqueness of the multiplier under LICQ

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.DeFinetti.Theorem
 public import TauCeti.Probability.Exchangeability.Family
 import Mathlib.Basic.Denumerable
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # De Finetti's theorem for countable index types

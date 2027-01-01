@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 public import Mathlib.Analysis.Matrix.Order
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.LinearAlgebra.Matrix.Hadamard
 import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # Oppenheim's inequality

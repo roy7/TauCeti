@@ -9,11 +9,13 @@ public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
 -- `OnePoint.instContinuousConstSMulGL`: `GL (Fin 2) ℂ` acts on the Riemann sphere by
 -- homeomorphisms.
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
-public import TauCeti.Topology.Compactification.OnePoint.Nhds
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import TauCeti.Topology.Compactification.OnePoint.Nhds
 import Mathlib.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Complex.UpperHalfPlane.Compactification
 import TauCeti.Topology.Compactification.OnePoint.Map
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The ideal boundary of a subset of the upper half-plane

@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.BaseChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Macdonald's difference operators at the inverse parameters

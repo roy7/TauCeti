@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Form
+import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.Form
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Polytabloid
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Form
+import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Form
 import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenline
 import TauCeti.Algebra.TypeAHeckeAlgebra.Young.ColumnAntisymmetrizer
+public import TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace
+import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The integral Young permutation-module form

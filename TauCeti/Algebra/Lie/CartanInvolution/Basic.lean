@@ -13,6 +13,7 @@ import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
 import TauCeti.Logic.Equiv.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 
 /-!
 # Cartan involutions

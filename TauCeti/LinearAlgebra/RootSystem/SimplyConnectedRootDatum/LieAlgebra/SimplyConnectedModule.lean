@@ -12,6 +12,7 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgeb
 import TauCeti.Algebra.Lie.DirectSum
 import TauCeti.Algebra.Lie.Weights.Faithful
 import TauCeti.RepresentationTheory.Lie.AdNilpotent
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The full-weight module of the pinned rational Lie algebra

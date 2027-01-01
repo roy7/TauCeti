@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 -- `Bialgebra.CounitAlgebra` and its identification with the coefficient algebra live here.
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.DerivationMap
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
 public import TauCeti.Algebra.DualNumber.Map
 import TauCeti.Algebra.DualNumber.Basic

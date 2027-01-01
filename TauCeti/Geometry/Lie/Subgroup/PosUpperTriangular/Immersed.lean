@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Exponential
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Exponential
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Exponential
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Exponential
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+public import TauCeti.Geometry.Lie.Subgroup.PosUpperTriangular.Basic
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import TauCeti.Geometry.Lie.Subgroup.Immersed.Differential
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected subgroups of the positive triangular group

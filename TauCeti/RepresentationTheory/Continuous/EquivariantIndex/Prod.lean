@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
 public import TauCeti.Analysis.Fredholm.Prod
+public import TauCeti.RepresentationTheory.Continuous.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Additivity of the equivariant Fredholm index

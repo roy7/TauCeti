@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.GradedDimension
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
 public import TauCeti.Algebra.Module.GradedModule.Generated
 public import TauCeti.Algebra.Module.GradedModule.Quotient
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import TauCeti.RingTheory.Idempotents.Corner.Basic
-public import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Projective
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Homogeneous left ideals as graded modules

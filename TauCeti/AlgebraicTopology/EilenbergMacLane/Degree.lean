@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 
 /-!
 # Eilenberg--Mac Lane spaces of type `K(G, n)`

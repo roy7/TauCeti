@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Bordered.CurveHomology
 public import TauCeti.LowDimTopology.Bordered.Grading.Domain
 import TauCeti.Algebra.Group.Subgroup.Ker
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The gradings of the generators of a bordered Heegaard diagram

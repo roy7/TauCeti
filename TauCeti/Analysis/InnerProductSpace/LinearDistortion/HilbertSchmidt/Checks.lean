@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearDistortion.HilbertSchmidt
 public import TauCeti.Analysis.InnerProductSpace.SingularValues.Planar
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Checks for the Hilbert–Schmidt distortion of a linear map

@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.GradedAlgebra.DirectSum
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
 import TauCeti.RingTheory.GradedAlgebra.TensorProduct
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The symmetric functions as a connected graded bialgebra

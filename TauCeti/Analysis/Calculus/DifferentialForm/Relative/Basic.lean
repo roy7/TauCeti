@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.CylinderHomotopy
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousAlternatingMap
 import Mathlib.Analysis.Calculus.TangentCone.Prod
+import TauCeti.Data.Nat.Factorial.Basic
 
 /-!
 # Relative Poincaré primitives by fiber scaling

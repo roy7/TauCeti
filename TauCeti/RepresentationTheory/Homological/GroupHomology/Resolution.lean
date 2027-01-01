@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.RepresentationTheory.Homological.Resolution
 import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 /-!
 # Group homology from a projective resolution, through a comparison map

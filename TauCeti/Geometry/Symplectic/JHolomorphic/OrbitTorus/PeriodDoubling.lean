@@ -7,11 +7,17 @@ module
 
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Dynamics.PeriodicPts.PeriodDoubling.Basic
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.TwistSign
+import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.TwistSign
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
 
 import TauCeti.Dynamics.PeriodicPts.PeriodDoubling.Bifurcation
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
+public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Period doubling of orbit tori

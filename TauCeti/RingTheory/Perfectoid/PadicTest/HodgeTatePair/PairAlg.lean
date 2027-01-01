@@ -7,9 +7,13 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Basic
 public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.HodgeTateMap
-public import TauCeti.RingTheory.Pullback
+import TauCeti.RingTheory.Pullback
 
 import Mathlib.Algebra.TrivSqZeroExt.Ideal
+public import Mathlib.RingTheory.LocalRing.Pullback
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rings `B_{S,M}` of Hodge–Tate pairs

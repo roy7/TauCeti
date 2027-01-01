@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Hopf
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode.Conjugation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The pivotal element of the specialized integral form

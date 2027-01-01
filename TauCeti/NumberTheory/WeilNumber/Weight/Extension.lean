@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.WeilNumber.Weight.Spectrum
 import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.LinearAlgebra.Charpoly.Roots
 
 /-!
 # Real weights in extensions and direct sums

@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Normed.Lp.PiLp.Holder
 import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Condition number of a simple eigenvalue

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.Action
-public import TauCeti.Geometry.Manifold.ContMDiff.CyclicCorrection
+import TauCeti.Algebra.Module.ZLattice.Family.Action
+import TauCeti.Geometry.Manifold.ContMDiff.CyclicCorrection
+public import TauCeti.Algebra.Module.ZLattice.Family.Translation
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Dynamics.BirkhoffSum.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Translation gauges and cyclic normalization on a family of tori

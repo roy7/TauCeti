@@ -9,6 +9,10 @@ public import Mathlib.Topology.UniformSpace.CompactConvergence
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.ZeroAtInfty.Basic
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.CompactlySupported
+import TauCeti.Topology.ContinuousMap.Bounded.ZeroAtInfty
+import Mathlib.Analysis.CStarAlgebra.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The strict topology on the multiplier algebra of `C₀(X)`

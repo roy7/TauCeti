@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Restrict
+import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Restrict
 public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Basic
 public import Mathlib.Analysis.Distribution.Sobolev
 import TauCeti.Algebra.BigOperators.MultiIndexChoose
 import TauCeti.Analysis.Normed.Operator.Banach
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Trivial
 import TauCeti.MeasureTheory.Measure.Restrict
+public import TauCeti.Analysis.Sobolev.PartiallyPeriodic.Hilbert
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # The mixed Sobolev space without periods is the Sobolev space of the whole space

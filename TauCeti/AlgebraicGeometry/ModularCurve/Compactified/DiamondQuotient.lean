@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.Compactified.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.DiamondQuotient
 import TauCeti.RingTheory.Nagata.Polynomial
+import TauCeti.AlgebraicGeometry.Normalization.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The compactified modular curves `X_H` between `X₁(N)` and `X₀(N)`

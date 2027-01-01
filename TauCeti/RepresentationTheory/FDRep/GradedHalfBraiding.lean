@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Center
-public import TauCeti.RepresentationTheory.FDRep.TensorProduct
+import TauCeti.RepresentationTheory.FDRep.TensorProduct
 public import TauCeti.RepresentationTheory.Graded.Braiding
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Graded representations as objects of the Drinfeld centre

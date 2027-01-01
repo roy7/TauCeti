@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.AffineSpace.BaseChange
 import TauCeti.AlgebraicGeometry.Chow.AffineSpace
 import TauCeti.AlgebraicGeometry.Chow.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Chow.PullbackSurjective
+import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 
 /-!
 # Pullback of cycles to the affine line, and the Chow groups of affine space

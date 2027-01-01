@@ -9,6 +9,9 @@ public import TauCeti.Analysis.PDE.FullyNonlinear.AdmissiblePair
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Examples.Analysis.Matrix.SpectralGradient
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Checks for admissible pairs

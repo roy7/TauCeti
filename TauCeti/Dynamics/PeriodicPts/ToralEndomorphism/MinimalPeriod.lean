@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-public import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism
+import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism
 import TauCeti.Dynamics.PeriodicPts.MinimalPeriodCard
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
 
 /-!
 # Points of minimal period `m` of a toral endomorphism

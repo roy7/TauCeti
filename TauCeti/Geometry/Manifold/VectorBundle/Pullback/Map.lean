@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 import TauCeti.Topology.FiberBundle.Pullback
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # Pullback bundles along a diffeomorphism of the new base

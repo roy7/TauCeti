@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Base change of infinite adeles

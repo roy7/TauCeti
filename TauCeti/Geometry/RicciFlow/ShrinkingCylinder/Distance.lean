@@ -6,9 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Opens
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Opens
 public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Distance
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Topology.Sets.Opens.Prod
 
 /-!
 # Intrinsic distance on a shrinking round cylinder strip

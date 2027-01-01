@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.FlatModuli
-public import TauCeti.Geometry.Manifold.Sobolev.Map.PullbackForm
+import TauCeti.Geometry.Manifold.Sobolev.Map.PullbackForm
 import TauCeti.Geometry.Manifold.ContMDiff.TangentMap
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
 import TauCeti.Geometry.Manifold.MFDeriv.Convergence
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.Sobolev.Map.Regularity
 import TauCeti.Geometry.Lie.Adjoint.Smooth
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import TauCeti.Topology.ContinuousOn.JointLimit
+public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Along
 
 /-!
 # Regularity of gauge functions between smooth connections

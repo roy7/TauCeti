@@ -10,6 +10,9 @@ public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 import TauCeti.Algebra.Category.Grp.FilteredColimits
 import TauCeti.AlgebraicGeometry.LineBundle.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Hom.OnCover
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections of quasi-coherent modules on inverse limits

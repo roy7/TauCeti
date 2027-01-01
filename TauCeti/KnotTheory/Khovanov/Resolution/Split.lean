@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Merge
 public import TauCeti.KnotTheory.Khovanov.Split
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Split maps for actual resolutions of a PD-code

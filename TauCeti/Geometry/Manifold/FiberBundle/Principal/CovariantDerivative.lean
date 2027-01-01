@@ -7,10 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
-public import TauCeti.Geometry.Lie.Exponential.MaurerCartan
+import TauCeti.Geometry.Lie.Exponential.MaurerCartan
 import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Leibniz
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Covariant derivatives of tensorial forms

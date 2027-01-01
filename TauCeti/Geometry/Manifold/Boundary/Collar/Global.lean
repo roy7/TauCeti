@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Real.Lemmas
-public import TauCeti.Topology.Instances.Real.IcoScale
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.Instances.Real.IcoScale
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import Mathlib.Tactic.NormNum
 import Mathlib.Topology.LocalAtTarget
 import TauCeti.Topology.Homeomorph.IsEmbedding
 import TauCeti.Topology.Homeomorph.SetCongr
+public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 
 /-!
 # Global collar data

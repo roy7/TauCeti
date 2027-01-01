@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Quotient.AutomorphyBundle.Picard
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Operations for automorphy bundles

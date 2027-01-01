@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
+import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
 
 import TauCeti.Algebra.Algebra.Operations
 import TauCeti.RingTheory.FractionalIdeal.Operations
+import TauCeti.NumberTheory.NumberField.ComplexEmbedding.IsReal
+public import TauCeti.NumberTheory.NumberField.Global.Orders.IdealClassMonoid
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Homothety
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 
 /-!
 # Ideal classes and lattices with complex multiplication

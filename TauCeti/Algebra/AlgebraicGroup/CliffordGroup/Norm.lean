@@ -13,6 +13,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.QuotientIso
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Clifford norm `N : GPin(q) ⟶ 𝔾_m` and the group scheme `Pin(q)`

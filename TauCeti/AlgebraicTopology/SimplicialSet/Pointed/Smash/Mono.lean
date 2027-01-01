@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Smash.Basic
-public import TauCeti.CategoryTheory.Category.Pointed.Smash.Mono
-public import TauCeti.CategoryTheory.Category.Pointed.Limits
+import TauCeti.CategoryTheory.Category.Pointed.Smash.Mono
+import TauCeti.CategoryTheory.Category.Pointed.Limits
+import TauCeti.CategoryTheory.Monoidal.Mono
 
 /-!
 # Smash products preserve monomorphisms of pointed simplicial sets

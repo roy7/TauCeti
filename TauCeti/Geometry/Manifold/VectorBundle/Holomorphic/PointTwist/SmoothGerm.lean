@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.SmoothExtension
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.SmoothExtension
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Realizing the leading coefficient of a positive point twist

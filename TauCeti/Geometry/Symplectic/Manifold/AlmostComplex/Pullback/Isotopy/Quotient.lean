@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Isotopy.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Orientation
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
 import Mathlib.Tactic.TypeStar
 import TauCeti.Geometry.Diffeomorphism.Topology
 import TauCeti.Geometry.Manifold.SmoothAmbientIsotopic.Orientation
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback.Topology
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Smooth almost complex isotopy quotients

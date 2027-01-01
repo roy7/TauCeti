@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.LieAutomorphism.Inner.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LieAutomorphism.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.LieAutomorphism.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent.Map
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Exponential
 import TauCeti.Algebra.Lie.Killing.GeneratedByNilpotent
+public import TauCeti.Algebra.AlgebraicGroup.LieAutomorphism.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 
 /-!
 # The Lie algebra and adjoint action of the inner automorphism group scheme

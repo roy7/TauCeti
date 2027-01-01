@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.Bergman.Cochains
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.Bergman.Cochains
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.LineBundle
 import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Analysis.Complex.HolomorphicFunctions.Bergman.Basic
+public import TauCeti.Topology.OpenPartialHomeomorph.ChartOpens
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
 
 /-!
 # Native line-bundle Bergman realizations

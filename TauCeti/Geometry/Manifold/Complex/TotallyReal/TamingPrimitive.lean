@@ -12,6 +12,8 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Taming
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Taming primitives of a totally real submanifold

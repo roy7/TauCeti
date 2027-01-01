@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkh
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Parametrization
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Topology.MetricSpace.GromovHausdorff.Compactness
+import TauCeti.Topology.EMetricSpace.Bounded
 
 /-!
 # Finite nets and total boundedness for the Gromov–Hausdorff–Prokhorov distance

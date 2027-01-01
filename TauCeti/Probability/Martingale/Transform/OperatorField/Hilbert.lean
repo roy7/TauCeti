@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Martingale
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Path
+import TauCeti.Probability.Martingale.Transform.OperatorField.Martingale
+import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Path
 public import Mathlib.Analysis.InnerProductSpace.Basic
 public import Mathlib.Probability.UniformOn
 import TauCeti.Probability.Martingale.Subordination.Basic
 import TauCeti.Probability.Martingale.Transform.OperatorField.Sharpness
 import TauCeti.Probability.Process.Filtration.Comp
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Path
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Sharp bounds for predictable contractions between Hilbert spaces

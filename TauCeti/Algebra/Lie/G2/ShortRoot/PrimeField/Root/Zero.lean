@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Diagonal
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Diagonal
 import TauCeti.Algebra.Lie.Matrix.IntegralCast
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The zero adjoint-weight space of the short-root G₂ carrier

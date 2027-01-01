@@ -5,9 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Translation
-public import TauCeti.Topology.Algebra.MulAction.Orbit.Basic
+import TauCeti.Topology.Algebra.MulAction.Orbit.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Topology.JacobsonSpace
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Projective orbit images are locally closed

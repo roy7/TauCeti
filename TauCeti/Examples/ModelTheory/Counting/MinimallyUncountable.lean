@@ -8,7 +8,14 @@ module
 public import TauCeti.ModelTheory.Counting.EquivalenceRelation
 public import TauCeti.ModelTheory.Counting.MinimallyUncountable
 public import TauCeti.ModelTheory.RelationalConfiguration.WellOrder
-public import TauCeti.SetTheory.Ordinal.Type
+import TauCeti.SetTheory.Ordinal.Type
+import TauCeti.ModelTheory.Counting.Scattered.Thin
+import TauCeti.ModelTheory.BackAndForth.Graph
+import TauCeti.SetTheory.Cardinal.AlephOne
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Classes that are not minimally uncountable

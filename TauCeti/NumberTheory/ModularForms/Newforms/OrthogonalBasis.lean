@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.Hecke.Stability
-public import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
-public import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
-public import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
-public import TauCeti.NumberTheory.ModularForms.Petersson.Eigenbasis
+import TauCeti.NumberTheory.ModularForms.Newforms.Hecke.Stability
+import TauCeti.NumberTheory.ModularForms.Newforms.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Petersson.Eigenbasis
 import TauCeti.LinearAlgebra.LinearIndependent.Multiset
 import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.Newforms.EigenvectorVanishing
+import TauCeti.NumberTheory.ModularForms.Newforms.EigenFromPrimes
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.Petersson.Unitary
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # The newforms are an orthogonal basis of the new subspace

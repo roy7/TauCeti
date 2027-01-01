@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Basic
 import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Randomized
 import TauCeti.Analysis.Normed.Module.TypeCotype.SecondMoment
+import TauCeti.Probability.Distributions.Rademacher.Realization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Randomized scalar synthesis in spaces of Gaussian cotype two

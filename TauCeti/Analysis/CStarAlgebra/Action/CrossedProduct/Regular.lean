@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
+public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Regular
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Concrete regular crossed products

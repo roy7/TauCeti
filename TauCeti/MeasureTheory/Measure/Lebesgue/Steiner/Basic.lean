@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
-public import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Real
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Real
 public import Mathlib.Analysis.Convex.Measure
 public import Mathlib.Analysis.Normed.Module.Convex
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
+public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 
 /-!
 # Steiner symmetrization of Lebesgue-measurable sets

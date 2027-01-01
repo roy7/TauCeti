@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomp
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Functoriality
+public import TauCeti.CategoryTheory.Sites.Descent.Over
 
 /-!
 # Coherence comparisons for change of band

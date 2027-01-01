@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-public import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # Positive matrices in compact matrix groups

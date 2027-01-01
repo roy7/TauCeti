@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.WittenLaplacian.DifferentialForm
 public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Euclidean
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Witten Laplacian of a Euclidean space

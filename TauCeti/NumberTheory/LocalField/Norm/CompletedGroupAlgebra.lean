@@ -7,11 +7,14 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import TauCeti.NumberTheory.LocalField.Norm.CharComponent
-public import TauCeti.NumberTheory.LocalField.Norm.GaloisAction
+import TauCeti.NumberTheory.LocalField.Norm.GaloisAction
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.BaseChange
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContRepresentation
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContRepresentation
 import Mathlib.Topology.Algebra.Module.Compact
 import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+public import TauCeti.Topology.Algebra.Module.Compact
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Norm-compatible principal units as modules over the completed group algebra

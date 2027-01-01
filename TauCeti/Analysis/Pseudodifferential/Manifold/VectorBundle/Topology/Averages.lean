@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Topology.Averages
+import TauCeti.Analysis.Pseudodifferential.Manifold.Topology.Averages
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Families of operators between bundles whose averages are pseudodifferential

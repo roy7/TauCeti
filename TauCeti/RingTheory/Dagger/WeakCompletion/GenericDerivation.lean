@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Derivation
 public import TauCeti.RingTheory.Dagger.WeakCompletion.GenericFrobenius
 import TauCeti.RingTheory.Derivation.Comp
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Weak-completion derivations on the completed generic field

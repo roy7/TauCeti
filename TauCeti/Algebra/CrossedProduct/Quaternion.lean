@@ -9,6 +9,8 @@ public import TauCeti.Algebra.CrossedProduct.BrauerClass
 public import TauCeti.Algebra.CrossedProduct.Quadratic
 public import TauCeti.Algebra.Quaternion.BrauerClass
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
+import Mathlib.Algebra.QuaternionBasis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quaternion algebras as crossed products

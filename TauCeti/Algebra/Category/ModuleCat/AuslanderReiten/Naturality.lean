@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Basic
-public import TauCeti.Algebra.Module.AuslanderReiten.PairingNaturality
+import TauCeti.Algebra.Module.AuslanderReiten.PairingNaturality
+public import TauCeti.Algebra.Module.AuslanderReiten.PresentationNaturality
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Auslander–Reiten duality is natural in the presented module

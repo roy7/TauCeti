@@ -12,6 +12,8 @@ public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 public import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.AlgebraicTopology.Singular.Coefficients.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Singular homology with universe-lifted ring coefficients

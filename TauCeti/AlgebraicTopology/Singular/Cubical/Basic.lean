@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Data.Fin.SuccAbove
-public import TauCeti.Topology.UnitInterval.PathConnected
+import TauCeti.Data.Fin.SuccAbove
+import TauCeti.Topology.UnitInterval.PathConnected
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Singular cubes, their faces and degeneracies

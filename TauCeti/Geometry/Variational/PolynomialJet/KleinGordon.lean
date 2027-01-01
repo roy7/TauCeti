@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Variational.PolynomialJet.FirstOrder
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.StressForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Klein–Gordon Lagrangian on polynomial jets

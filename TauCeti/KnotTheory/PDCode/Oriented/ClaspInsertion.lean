@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.ClaspInsertion.Planar
+import TauCeti.KnotTheory.PDCode.ClaspInsertion.Planar
 public import TauCeti.KnotTheory.PDCode.Oriented.Component
+public import TauCeti.KnotTheory.PDCode.ClaspInsertion.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Clasp insertion on oriented PD-codes

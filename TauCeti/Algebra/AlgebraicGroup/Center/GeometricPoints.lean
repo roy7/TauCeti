@@ -5,12 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import Mathlib.RingTheory.FiniteStability
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Vanishing
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # Detecting centrality on geometric points

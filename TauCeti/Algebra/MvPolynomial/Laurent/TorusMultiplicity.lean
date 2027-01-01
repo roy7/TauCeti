@@ -8,16 +8,22 @@ module
 public import Mathlib.Data.ENat.BigOperators
 public import Mathlib.Topology.Algebra.InfiniteSum.Order
 public import Mathlib.Topology.Instances.ENat
-public import TauCeti.Algebra.MvPolynomial.Laurent.FiniteType
-public import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
-public import TauCeti.RingTheory.Length.Localization
-public import TauCeti.RingTheory.Length.Quotient
-public import TauCeti.RingTheory.Length.Support
+import TauCeti.Algebra.MvPolynomial.Laurent.FiniteType
+import TauCeti.AlgebraicGeometry.AugmentationPoint.ClosedPoints
+import TauCeti.RingTheory.Length.Localization
+import TauCeti.RingTheory.Length.Quotient
+import TauCeti.RingTheory.Length.Support
 import TauCeti.Algebra.Algebra.Hom.Ker
 import TauCeti.Algebra.MvPolynomial.Laurent.KrullDimension
 import TauCeti.LinearAlgebra.Span.Range
 import TauCeti.RingTheory.Intersection.Proper
 import TauCeti.RingTheory.RegularLocalRing.CohenMacaulay
+public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Length
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
+public import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-!
 # Multiplicities of common zeros on the torus

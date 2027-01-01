@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.Algebra.Squarefree.Basic
 public import Mathlib.RingTheory.UniqueFactorizationDomain.NormalizedFactors
-public import TauCeti.FieldTheory.Finite.Irreducible
+import TauCeti.FieldTheory.Finite.Irreducible
 
 import Mathlib.Algebra.Polynomial.BigOperators
 import TauCeti.RingTheory.Polynomial.Factors
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Squarefree polynomials with prescribed factorization patterns over finite fields

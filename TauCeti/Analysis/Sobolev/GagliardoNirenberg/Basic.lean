@@ -31,6 +31,8 @@ import TauCeti.Analysis.Sobolev.Dilation
 import TauCeti.Analysis.Sobolev.GagliardoNirenberg.OneStep
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+import TauCeti.MeasureTheory.Function.Lp.Dilation
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The Gagliardo–Nirenberg interpolation inequality and the Moser product estimate

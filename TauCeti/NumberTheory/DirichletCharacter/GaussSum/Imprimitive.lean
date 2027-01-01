@@ -7,10 +7,12 @@ module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
 public import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.DirichletCharacter.GaussSum
+import TauCeti.NumberTheory.DirichletCharacter.GaussSum
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Data.ZMod.Count
 import TauCeti.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.Analysis.Fourier.ZMod
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Gauss sums of imprimitive Dirichlet characters

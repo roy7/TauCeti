@@ -7,12 +7,18 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
-public import TauCeti.LinearAlgebra.QuadraticForm.GeometricRadical
+import TauCeti.LinearAlgebra.QuadraticForm.GeometricRadical
 public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
-public import TauCeti.RingTheory.Smooth.Hypersurface
+import TauCeti.RingTheory.Smooth.Hypersurface
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.MvPolynomial.Tower
 import TauCeti.RingTheory.MvPolynomial.Quotient.Fiber.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.RingTheory.RingHom.StandardSmooth
+public import Mathlib.RingTheory.RingHom.Locally
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Jacobian criterion for a projective quadric

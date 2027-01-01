@@ -15,6 +15,8 @@ import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Product
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Probability.Distributions.Gaussian.Interpolation
 import TauCeti.Probability.Distributions.Gaussian.Isotropic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Slepian's lemma

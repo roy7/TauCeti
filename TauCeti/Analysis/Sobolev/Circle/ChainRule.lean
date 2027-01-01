@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.Derivative
-public import TauCeti.Analysis.Sobolev.Circle.Multiplier
+import TauCeti.Analysis.Sobolev.Circle.Derivative
+import TauCeti.Analysis.Sobolev.Circle.Multiplier
 public import TauCeti.Analysis.Sobolev.Circle.Precomp
 
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Calculus.Deriv.AddCircle
 import TauCeti.Analysis.Fourier.Monomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Circle diffeomorphisms act on `H¹`: the chain rule

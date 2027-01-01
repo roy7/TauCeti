@@ -7,8 +7,10 @@ module
 
 public import TauCeti.KnotTheory.Grid.Grading.SimplyBlocked
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
-public import TauCeti.Algebra.Module.GradedModule.Homology
+import TauCeti.Algebra.Module.GradedModule.Homology
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigrading of simply blocked grid homology

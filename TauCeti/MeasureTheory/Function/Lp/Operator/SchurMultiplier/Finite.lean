@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Hadamard
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Finite
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schur multipliers on finite sets

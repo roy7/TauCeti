@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
 
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
@@ -14,6 +14,8 @@ import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Analysis.Analytic.OfScalars
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Local inverse equations for the Banach algebra logarithm

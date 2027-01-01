@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Block
-public import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.SignRefined
 import Mathlib.LinearAlgebra.Matrix.ElementaryRowOperations
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Graded changes of basis of the parity complex and handle slides

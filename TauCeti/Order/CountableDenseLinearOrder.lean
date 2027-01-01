@@ -8,9 +8,9 @@ module
 public import Mathlib.Data.ENat.Basic
 public import Mathlib.Order.Bounds.OrderIso
 public import Mathlib.Order.CountableDenseLinearOrder
-public import TauCeti.Order.Hom.Basic
-public import TauCeti.Order.Hom.Set
-public import TauCeti.Order.Monotone.Basic
+import TauCeti.Order.Hom.Basic
+import TauCeti.Order.Hom.Set
+import TauCeti.Order.Monotone.Basic
 
 /-!
 # Cantor's isomorphism theorem for coloured dense linear orders and for increasing sequences

@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LocalField.Haar.Basic
 import Mathlib.Algebra.Group.Pi.Units
 import TauCeti.Algebra.Order.BigOperators.Ring.Multiset
 import TauCeti.NumberTheory.LocalField.Topology
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
 
 /-!
 # Additive Haar volume of nonunits in products of local integer rings

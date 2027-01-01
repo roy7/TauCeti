@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Liouville
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Liouville
 import Mathlib.Analysis.Meromorphic.RCLike
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Contour.Residue.Germ
 import TauCeti.Analysis.Contour.Residue.LogDeriv
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Basic
+import TauCeti.Analysis.Meromorphic.Divisor
+public import TauCeti.Analysis.Contour.Residue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The order of an elliptic function and Liouville's third theorem

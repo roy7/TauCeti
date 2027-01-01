@@ -9,6 +9,7 @@ public import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
 public import TauCeti.Analysis.Normed.Group.BallSphere
 public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Analysis.InnerProductSpace.Reflection
 
 /-!
 # The unitary group acts transitively on the unit sphere

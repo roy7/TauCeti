@@ -12,6 +12,9 @@ import TauCeti.Analysis.Sobolev.LipschitzDomain.PartitionOfUnity
 import TauCeti.Analysis.Sobolev.W1p.AddHaar
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+public import TauCeti.Analysis.Sobolev.W1p.Localization
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extension from bounded Lipschitz domains

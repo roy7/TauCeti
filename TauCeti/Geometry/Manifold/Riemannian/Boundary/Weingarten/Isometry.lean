@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Isometry
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Naturality of the Weingarten map, principal curvatures and mean curvature

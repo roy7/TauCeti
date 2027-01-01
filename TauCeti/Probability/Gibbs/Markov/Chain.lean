@@ -14,6 +14,9 @@ import TauCeti.Combinatorics.WeightedDigraph.MarkovChainTree
 import TauCeti.Dynamics.Ergodic.NaturalExtension.Markov
 import TauCeti.MeasureTheory.Constructions.Cylinder.FullShift
 import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.MeasureTheory.Constructions.FullShift.Shift
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Stationary Markov chains on `ℤ`

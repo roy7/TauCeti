@@ -11,6 +11,7 @@ public import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.Distributions.Geometric.Basic
 import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Probability.WithTop
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # Geometric entrance times

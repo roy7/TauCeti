@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Convergence
 import TauCeti.Topology.Order.Cadlag.Jumps
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Càdlàg paths in a product and their finite projections

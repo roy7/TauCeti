@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Amalgamation
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.LyingOver
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.RingTheory.Valuation.Continuous.Invariant
+import TauCeti.AlgebraicGeometry.AdicSpace.ResidueField.Basic
 
 /-!
 # The valuation spectrum over the invariants of a finite group

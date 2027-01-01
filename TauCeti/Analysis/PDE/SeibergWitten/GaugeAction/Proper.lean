@@ -14,6 +14,8 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Differential
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # The logarithmic derivative on the Sobolev gauge group is proper

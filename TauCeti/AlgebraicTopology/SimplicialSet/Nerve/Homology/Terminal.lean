@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Homology.SingleHomology
 public import Mathlib.CategoryTheory.Limits.Shapes.Terminal
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Zero
 import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 import TauCeti.Algebra.Homology.Homotopy
+public import TauCeti.CategoryTheory.ComposableArrows.Basic
 
 /-!
 # Category homology of a category with a terminal object

@@ -6,17 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.LinearAlgebra.SymmetricPower.Basis
-public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
-public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.RepresentationTheory.Symmetric.Standard
 public import TauCeti.RepresentationTheory.SymmetricPower
 public import TauCeti.RepresentationTheory.Symmetric.Three.Eigenvector
-import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.GroupTheory.Perm.Fin
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.SymmetricPower.Coordinates
 import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # Symmetric powers of the standard representation of `S₃`

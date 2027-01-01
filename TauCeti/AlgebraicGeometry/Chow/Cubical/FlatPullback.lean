@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineSpace.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.AffineSpace.PureRelativeDimension
 public import TauCeti.AlgebraicGeometry.Chow.Cubical.Pushforward
 public import TauCeti.AlgebraicGeometry.Chow.FlatPullback
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.BaseChange

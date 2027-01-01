@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Basic
+import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Basic
 public import TauCeti.RingTheory.CohenMacaulay.Basic
 import Mathlib.RingTheory.LocalRing.Module
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Maximal Cohen–Macaulay modules over regular local rings

@@ -8,6 +8,7 @@ module
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.CoefficientField
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Laurent expansions over the residue field, and residues at places with separable residue field

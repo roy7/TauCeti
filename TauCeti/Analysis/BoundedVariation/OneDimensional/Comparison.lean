@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.Basic
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Basic
 public import TauCeti.Analysis.BoundedVariation.VariationMeasure
 import Mathlib.Analysis.BoundedVariation
 import TauCeti.Analysis.BoundedVariation.Real
 import TauCeti.MeasureTheory.Covering.DensityTheorem
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.MeasureTheory.VectorMeasure.BoundedVariation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Equality of classical and distributional variation on the line

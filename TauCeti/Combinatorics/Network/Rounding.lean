@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Algebra.Order.Floor.Ring
 public import Mathlib.Data.Rat.Floor
-public import TauCeti.Combinatorics.Network.Hoffman
+import TauCeti.Combinatorics.Network.Hoffman
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # Rounding assignments with integral excess

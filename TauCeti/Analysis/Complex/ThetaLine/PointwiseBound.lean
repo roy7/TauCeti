@@ -10,8 +10,8 @@ public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.SpecialFunctions.Gaussian.MeanValue
 import TauCeti.MeasureTheory.Group.FundamentalDomain
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls

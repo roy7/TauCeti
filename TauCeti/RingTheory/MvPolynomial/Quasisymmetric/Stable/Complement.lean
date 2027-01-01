@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Composition.Complement
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Shuffle
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Shuffle
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import Mathlib.LinearAlgebra.Basis.Bilinear
 import TauCeti.LinearAlgebra.Basis.Basic
+public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The complementation involution of the quasisymmetric functions

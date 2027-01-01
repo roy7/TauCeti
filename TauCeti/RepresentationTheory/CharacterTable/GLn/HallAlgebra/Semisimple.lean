@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.Semisimple
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.LinearAlgebra.Charpoly.Quotient
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Möbius function of the Hall algebra vanishes off semisimple classes

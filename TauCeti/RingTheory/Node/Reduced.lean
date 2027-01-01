@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.BranchSequence
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.Node.BranchSequence
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RingTheory.Node.BaseChange
 import TauCeti.RingTheory.Node.Flat
+public import TauCeti.RingTheory.Node.Basic
 
 /-!
 # Reduced coordinate algebras of nodes

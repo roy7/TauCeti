@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.NumberTheory.Real.Irrational
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralSubspace
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SpectralSubspace
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralSubspace
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SpectrumParts
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Checks for the spectral types of diagonal operators

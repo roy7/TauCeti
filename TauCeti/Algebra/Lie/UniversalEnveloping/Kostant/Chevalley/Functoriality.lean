@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.Chevalley.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Functoriality
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.SimpleGenerators
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.HopfAlgebra
 
 /-!
 # Kostant forms over the full cocharacter lattice are functorial in the Cartan datum

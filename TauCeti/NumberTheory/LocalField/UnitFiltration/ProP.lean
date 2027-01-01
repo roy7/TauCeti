@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import TauCeti.GroupTheory.QuotientGroup.Map
 import Mathlib.FieldTheory.Finite.Basic
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 
 /-!
 # Principal units are pro-p

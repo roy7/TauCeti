@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RingTheory.KrullSchmidt.Cancellation
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RingTheory.KrullSchmidt.Cancellation
+import TauCeti.RepresentationTheory.Intertwining
+public import Mathlib.RepresentationTheory.Intertwining
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Cancelling a common summand from an equivalence of representations

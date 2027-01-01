@@ -8,11 +8,14 @@ module
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.Bridge
-public import TauCeti.Combinatorics.ElectricalNetwork.Complete
-public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EffectiveResistance
+import TauCeti.Combinatorics.ElectricalNetwork.Bridge
+import TauCeti.Combinatorics.ElectricalNetwork.Complete
+import TauCeti.Examples.Combinatorics.ElectricalNetwork.EffectiveResistance
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.HitBefore
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Foster's theorem and the resistance of bridges on small networks

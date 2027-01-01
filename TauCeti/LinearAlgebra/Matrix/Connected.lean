@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Order.Field.Basic
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Data.Finset.Max
-public import TauCeti.Logic.Relation
+import TauCeti.Logic.Relation
 import Mathlib.Tactic.Ring
 
 /-!

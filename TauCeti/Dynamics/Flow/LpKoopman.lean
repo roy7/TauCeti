@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Flow
-public import TauCeti.RepresentationTheory.Continuous.LpKoopman
+import TauCeti.RepresentationTheory.Continuous.LpKoopman
+public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+public import Mathlib.MeasureTheory.Function.L2Space
 
 /-!
 # The `Lᵖ` pullback representation of a measure-preserving flow

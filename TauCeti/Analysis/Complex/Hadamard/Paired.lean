@@ -16,6 +16,7 @@ import TauCeti.Analysis.Complex.GrowthOrder.Zero.Factorization
 import TauCeti.Analysis.Complex.GrowthOrder.Zero.Summability
 import TauCeti.Analysis.Complex.Hadamard.OrderOne
 import TauCeti.Analysis.Normed.Module.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Paired Hadamard factorization and positivity of derivatives

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # The equations of two transposed power graphs

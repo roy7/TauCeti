@@ -9,8 +9,8 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.Probability.Process.Indistinguishable
 public import TauCeti.Probability.BrownianMotion.Filtered
 public import TauCeti.Probability.BrownianMotion.Integral.Integrable
-public import TauCeti.Probability.Process.SimpleProcess.Grid
-public import TauCeti.Probability.Process.TimeMeasure
+import TauCeti.Probability.Process.SimpleProcess.Grid
+import TauCeti.Probability.Process.TimeMeasure
 import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
@@ -20,6 +20,7 @@ import TauCeti.Probability.BrownianMotion.Integral.Energy.Bound
 import TauCeti.Probability.Finance.SimpleStrategy.Refinement
 import TauCeti.Probability.Process.ContinuousAE
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Probability.Process.SimpleProcess.Basic
 
 /-!
 # Itô integrals against Brownian motion: specification, algebra, and uniqueness

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Trivial.Basic
 import Mathlib.Geometry.Manifold.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel of `∂bar` on functions over a compact connected complex manifold

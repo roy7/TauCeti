@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Norm.FullSetOfSections.Basic
 import Mathlib.LinearAlgebra.Matrix.Block
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extending full sets of sections across principal section kernels

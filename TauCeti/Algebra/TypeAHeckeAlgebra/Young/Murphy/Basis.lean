@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Straightening
-public import TauCeti.Combinatorics.Young.RSK
-public import TauCeti.RingTheory.TwoSidedIdeal.Span
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Straightening
+import TauCeti.Combinatorics.Young.RSK
+import TauCeti.RingTheory.TwoSidedIdeal.Span
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Basic
+public import TauCeti.Combinatorics.Young.RowStandardTableau.Dominance
+public import TauCeti.Combinatorics.Enumerative.Partition.Dominance
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Murphy's basis of the type-A Hecke algebra

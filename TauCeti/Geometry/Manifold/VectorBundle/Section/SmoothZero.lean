@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Manifold
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Manifold
 
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.ChartedSpace
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Geometry.Manifold.Immersion
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Zero manifolds of smooth sections

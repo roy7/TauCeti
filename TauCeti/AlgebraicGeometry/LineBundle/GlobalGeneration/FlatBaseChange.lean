@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
+import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Pullback
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Nonvanishing sections under flat base change

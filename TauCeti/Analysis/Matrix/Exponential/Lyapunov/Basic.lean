@@ -9,11 +9,13 @@ public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 public import TauCeti.Analysis.Matrix.PositivelyStable
-public import TauCeti.LinearAlgebra.Matrix.Lyapunov
+import TauCeti.LinearAlgebra.Matrix.Lyapunov
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Matrix.Exponential.Spectrum
 import TauCeti.Analysis.Matrix.Exponential.Sylvester
 import TauCeti.MeasureTheory.Integral.PosSemidef
+public import TauCeti.LinearAlgebra.Matrix.SylvesterMap.Basic
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # The stable Lyapunov equation

@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.Pi
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Induced.Basic
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The projection formula for continuous induction

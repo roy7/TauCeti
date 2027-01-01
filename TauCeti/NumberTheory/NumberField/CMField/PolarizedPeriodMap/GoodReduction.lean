@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.NormalGeneration
+import TauCeti.Analysis.Complex.AppellHumbert.Torsion.NormalGeneration
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.Theta.Coordinates
 import TauCeti.Analysis.Complex.AppellHumbert.BasePoints
 import TauCeti.Analysis.Complex.AppellHumbert.Torsion.TrivialValuation
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.NormBall
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Good reduction and normal generation of the theta coordinates

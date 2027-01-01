@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.CWComplex.Abstract.Basic
-public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 
 /-!
 # Relative CW complexes are closed embeddings

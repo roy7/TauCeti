@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Map
-public import TauCeti.RingTheory.KrullSchmidt.Existence
-public import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Order.SupIndep
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Krull-Schmidt multiplicities of an indecomposable module

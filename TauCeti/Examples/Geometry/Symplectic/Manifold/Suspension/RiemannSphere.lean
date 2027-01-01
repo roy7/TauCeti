@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Chern
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Chern
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Refl
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Example: the Chern transgression and the index shift of the identity of the two-sphere

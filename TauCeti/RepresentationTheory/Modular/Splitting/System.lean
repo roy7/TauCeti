@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Cyclotomic.Completion
-public import TauCeti.RingTheory.RootsOfUnity.Henselian
+import TauCeti.RepresentationTheory.Induction.Cyclotomic.Completion
+import TauCeti.RingTheory.RootsOfUnity.Henselian
+import TauCeti.NumberTheory.Cyclotomic.Completion
+public import TauCeti.RingTheory.Cyclotomic.ComplexField
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+public import TauCeti.RingTheory.RootsOfUnity.LocalRing
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RepresentationTheory.BaseChange
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The splitting modular system at a place of a cyclotomic field

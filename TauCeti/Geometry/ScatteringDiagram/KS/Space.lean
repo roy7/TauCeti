@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.PositiveDegrees.Basic
 public import TauCeti.Geometry.Toric.Algebraic.RationalFunctional
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Dual
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.LinearAlgebra.Dual.Lemmas

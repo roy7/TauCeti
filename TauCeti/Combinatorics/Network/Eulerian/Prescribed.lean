@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.Network.Eulerian.Bijection
 public import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.Data.Finset.ListOrders
+public import TauCeti.Combinatorics.Network.Eulerian.LastExit
 
 /-!
 # Eulerian circuits with prescribed last exits

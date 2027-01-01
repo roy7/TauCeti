@@ -7,12 +7,16 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Matrix
 public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.LinearEquiv
 import TauCeti.Analysis.Matrix.PosDef
 import TauCeti.Geometry.Manifold.Complex.LeviForm
 import TauCeti.Geometry.Manifold.Complex.TwoFormHermitianForm.Continuity
 import TauCeti.Topology.VectorBundle.Coordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The eigenvalue function in a chart

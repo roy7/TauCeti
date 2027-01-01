@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Ray
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Ray
 public import TauCeti.RepresentationTheory.LSPath.Distinguished
 import TauCeti.Algebra.GroupWithZero.Action.Basic
 

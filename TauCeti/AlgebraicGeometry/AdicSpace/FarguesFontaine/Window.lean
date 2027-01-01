@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Y
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Fractional.Bound
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.DominatingUnit
 import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Frobenius windows in `𝒴 = D(p) ∩ D([ϖ])`

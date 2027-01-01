@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
 public import TauCeti.LinearAlgebra.TensorAlgebra.TprodDual
+import TauCeti.LinearAlgebra.TensorAlgebra.Basic
 
 /-!
 # Matrix coefficients of the tensor algebra of a comodule

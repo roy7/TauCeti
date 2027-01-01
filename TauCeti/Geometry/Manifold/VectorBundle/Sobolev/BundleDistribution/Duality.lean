@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Duality
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Atlas
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+import TauCeti.Analysis.Sobolev.BesselPotential.Duality
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
 public import Mathlib.Analysis.Normed.Module.RCLike.Extend
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Density duality of the bundle Bessel-potential spaces

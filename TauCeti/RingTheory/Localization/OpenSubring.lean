@@ -6,7 +6,8 @@ Authors: Chris Birkbeck, Claude Opus 5, Codex
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # Localising an open subring at a topologically nilpotent element

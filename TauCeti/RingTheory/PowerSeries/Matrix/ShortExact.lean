@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.MulVec.ShortExact
-public import TauCeti.RingTheory.PowerSeries.Matrix.Jet
+import TauCeti.RingTheory.PowerSeries.Matrix.Jet
 import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.RingTheory.PowerSeries.Matrix.Basic
+public import TauCeti.RingTheory.PowerSeries.Jet.Basic
 
 /-!
 # Short exact sequences over the formal disc

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Coxeter
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 
 /-!
 # The Coxeter transformation drives a dimension vector out of the positive cone

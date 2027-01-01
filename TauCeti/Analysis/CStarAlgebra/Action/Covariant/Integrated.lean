@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Translate
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Basic
-public import TauCeti.Analysis.CStarAlgebra.Representation.Integrated
+import TauCeti.Analysis.CStarAlgebra.Representation.Integrated
 public import TauCeti.RepresentationTheory.Continuous.Integrated.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.CStarAlgebra.Representation.Norm
 import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.MeasureTheory.Integral.CompactlySupported
 
 /-!
 # Vector-valued integrated forms of covariant pairs

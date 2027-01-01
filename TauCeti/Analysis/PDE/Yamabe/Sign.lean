@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.ConformalInvariance
+import TauCeti.Analysis.PDE.Yamabe.ConformalInvariance
 import TauCeti.Analysis.PDE.Yamabe.LowerBound
 import TauCeti.Geometry.Manifold.ContMDiff.RPow
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.AbsRpow
+public import TauCeti.Analysis.PDE.Yamabe.Quotient
+import TauCeti.Analysis.PDE.Yamabe.Energy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The sign of the Yamabe quotient and eigenfunctions of the conformal Laplacian

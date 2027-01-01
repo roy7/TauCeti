@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.ConormalShear
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Topology.MetricSpace.Holder
@@ -26,6 +26,9 @@ import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Change of variables in divergence-form equations

@@ -9,10 +9,11 @@ public import Mathlib.Dynamics.PeriodicPts.Defs
 public import TauCeti.Algebra.Ring.GeomSum
 public import TauCeti.Algebra.Ring.Parity
 public import TauCeti.AlgebraicTopology.CyclicObject.Pointed
-public import TauCeti.AlgebraicTopology.CyclicObject.TwoDegrees
+import TauCeti.AlgebraicTopology.CyclicObject.TwoDegrees
 public import TauCeti.LinearAlgebra.CyclicVector
 import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 import TauCeti.LinearAlgebra.End.CyclicNorm
+public import TauCeti.Algebra.Homology.MixedComplex.Double
 
 /-!
 # Cyclic pointed sets with one orbit of cells

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.ChainDegree
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import Mathlib.Analysis.Convex.PathConnected
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
 import TauCeti.AlgebraicTopology.Singular.PuncturedPlane
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The degree of a `2`-chain jumps across the arcs of its boundary

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Smooth
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Smooth
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 
 /-!
 # The unipotent radical of the generated short-root type-G2 subgroup

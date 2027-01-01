@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Integral lattices and full lattices

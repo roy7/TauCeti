@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.VonNeumannAlgebra.Polar
+import TauCeti.Analysis.VonNeumannAlgebra.Polar
 public import TauCeti.Analysis.VonNeumannAlgebra.Projection.CentralSupport
 import TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence
+public import TauCeti.Analysis.Normed.Operator.RangeClosure
+public import TauCeti.Analysis.InnerProductSpace.PartialIsometry
+import TauCeti.Algebra.Star.PartialIsometry
 
 /-!
 # Murray–von Neumann equivalence and Kaplansky's parallelogram law

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Basic
+import TauCeti.Algebra.Category.CommAlgCat.Basic
 public import Mathlib.CategoryTheory.MorphismProperty.Composition
 public import Mathlib.RingTheory.RingHom.FinitePresentation
 
 import TauCeti.Algebra.Category.CommAlgCat.ConnectedColimits
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Finitely presented morphisms of affine test objects

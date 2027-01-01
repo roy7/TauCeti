@@ -6,6 +6,7 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Lie.AddInv
+public import TauCeti.RingTheory.MvPowerSeries.Rename
 
 /-!
 # Homomorphisms of formal Lie groups

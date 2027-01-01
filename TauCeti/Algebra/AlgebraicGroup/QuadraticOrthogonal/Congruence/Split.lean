@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Congruence.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.FlatLocallySplit
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Conjugation of points of `O(q)` by a splitting of `q`

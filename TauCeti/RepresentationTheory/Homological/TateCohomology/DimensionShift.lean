@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.Induction.DimensionShift
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dimension shifting in Tate cohomology

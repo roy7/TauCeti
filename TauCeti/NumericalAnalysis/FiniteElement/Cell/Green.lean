@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
-public import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Green
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
+public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's identity for a Sobolev field against a polynomial

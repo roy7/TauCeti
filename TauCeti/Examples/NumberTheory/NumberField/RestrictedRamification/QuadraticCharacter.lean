@@ -8,6 +8,60 @@ module
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.QuadraticCharacter
 import TauCeti.Examples.NumberTheory.NumberField.RestrictedRamification.Roots
 import TauCeti.Examples.NumberTheory.NumberField.RestrictedRamification.SqrtThree
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
+public import TauCeti.NumberTheory.NumberField.RestrictedRamification.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification.RestrictedRamification
+import TauCeti.FieldTheory.Galois.SquareRoot.Character
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
+import TauCeti.NumberTheory.NumberField.Discriminant.RamifiedSupport.Basic
+import TauCeti.NumberTheory.NumberField.Discriminant.Ramification
+import TauCeti.NumberTheory.NumberField.Discriminant.Relative
+import TauCeti.RingTheory.Invariant.Profinite.Frobenius
+import TauCeti.RingTheory.Invariant.Profinite.Basic
+import TauCeti.Topology.Algebra.GroupAction.Inertia
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Ramification
+import TauCeti.NumberTheory.DedekindDomain.RelNorm
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
+import TauCeti.RingTheory.Frobenius
+import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.IntermediateField.Algebraic
+import TauCeti.FieldTheory.IntermediateField.Lift
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.LinHom.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.Algebra.Group.Prod
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Checks: quadratic characters against `G_{ℚ,S}` for `S` the places above `2`

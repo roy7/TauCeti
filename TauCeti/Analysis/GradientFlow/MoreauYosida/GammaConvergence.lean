@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
+import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
 public import TauCeti.Topology.Semicontinuity.GammaConvergence
 import TauCeti.Algebra.Order.Field.Basic
+public import TauCeti.Analysis.GradientFlow.MoreauYosida.Basic
 
 /-!
 # Stability of resolvents under Γ-convergence

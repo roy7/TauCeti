@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Sections
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.NormalGradient
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Lift
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Smul
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.StructureChange
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Cutoff
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Interpolation
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zeroth-order changes of the normal operator given by a `(0,1)`-form and a normal section

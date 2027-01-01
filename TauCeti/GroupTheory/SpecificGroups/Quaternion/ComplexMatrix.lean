@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Character
-public import TauCeti.Algebra.Quaternion.ComplexMatrix
-public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
+import TauCeti.Algebra.Quaternion.ComplexMatrix
+import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Hamilton
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
-public import TauCeti.RepresentationTheory.ScalarCommutator
+import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.SpecialUnitary
+import TauCeti.RepresentationTheory.ScalarCommutator
 public import TauCeti.RepresentationTheory.SU2.BinaryDihedral
 
 /-!

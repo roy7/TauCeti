@@ -9,6 +9,12 @@ public import Mathlib.Algebra.Module.Injective
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 import TauCeti.Algebra.Module.Injective.PrincipalIdealRing
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Self-injectivity of truncated discrete valuation rings

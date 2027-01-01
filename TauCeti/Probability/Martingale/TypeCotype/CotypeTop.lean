@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.Martingale.OnCover
 public import TauCeti.Probability.Martingale.TypeCotype
 import TauCeti.Probability.Martingale.MaximalInequality.Family
+import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+import TauCeti.Basic.ENNReal.Real
 
 /-!
 # Martingale cotype `∞`

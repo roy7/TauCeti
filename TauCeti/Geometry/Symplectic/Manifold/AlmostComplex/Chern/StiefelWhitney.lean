@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.StiefelWhitney
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
-public import TauCeti.Topology.VectorBundle.Complex.StiefelWhitney
+import TauCeti.Topology.VectorBundle.Complex.StiefelWhitney
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of an almost complex manifold reduces to `w₂`

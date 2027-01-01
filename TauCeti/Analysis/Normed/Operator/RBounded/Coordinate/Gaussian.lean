@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RBounded.Coordinate.Basic
+import TauCeti.Analysis.Normed.Operator.RBounded.Coordinate.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 import TauCeti.Probability.RandomSums.Gaussian.Maximum
 import TauCeti.Probability.RandomSums.Norm.Coordinate
 import TauCeti.Probability.RandomSums.Norm.Gaussian
+import TauCeti.Probability.RandomSums.Norm.Orthogonal
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import TauCeti.Probability.RandomSums.Norm.Sign
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian bounds for coordinate functionals

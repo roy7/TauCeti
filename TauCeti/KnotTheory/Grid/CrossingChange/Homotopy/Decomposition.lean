@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Diagonal
+import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Diagonal
 public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
+public import TauCeti.KnotTheory.Grid.CrossingChange.Hexagon
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composite domains in the crossing change homotopy equation

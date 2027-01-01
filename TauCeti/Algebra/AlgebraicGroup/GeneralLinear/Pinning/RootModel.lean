@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Pinning.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.SelfDual
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.SelfDual
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.RootModel
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.WeylGroup
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Positive
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # `GL_n` is its own dual group

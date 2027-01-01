@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Contraction
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Dual
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinant lines of direct sums of linear maps

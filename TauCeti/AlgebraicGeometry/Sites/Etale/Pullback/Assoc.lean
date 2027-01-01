@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Unit
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Unit
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 /-!
 # Associativity for inverse image on the small étale site

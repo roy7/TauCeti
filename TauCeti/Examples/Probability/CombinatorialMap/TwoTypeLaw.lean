@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.JansonStefanssonWeight
+import TauCeti.Examples.Combinatorics.CombinatorialMap.JansonStefanssonWeight
 public import TauCeti.Probability.CombinatorialMap.TwoTypeLaw
 
 import TauCeti.Probability.Distributions.Geometric.Basic

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Polar
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Polar
 public import TauCeti.Analysis.Matrix.Hermitian.Gram
 public import Mathlib.Probability.Kernel.Defs
 public import Mathlib.Topology.ContinuousMap.CompactlySupported
@@ -13,6 +13,13 @@ import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Measure.ContinuousFamily
 import TauCeti.Probability.Kernel.Randomization
 import Mathlib.Probability.Kernel.WithDensity
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Gram.Section
+public import TauCeti.MeasureTheory.Measure.HermitianMatrix.SkewHermitian
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Disintegration along the Gram map on bases

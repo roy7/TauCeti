@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Pullback
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.CompositeChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Unit
+import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Identity and composition laws of the pullback of DG local systems

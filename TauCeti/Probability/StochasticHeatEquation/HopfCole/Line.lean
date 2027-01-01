@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.StochasticHeatEquation.HopfCole.Basic
 public import TauCeti.Probability.StochasticHeatEquation.MildSolution.Line
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hopf–Cole solutions of the KPZ equation on the line

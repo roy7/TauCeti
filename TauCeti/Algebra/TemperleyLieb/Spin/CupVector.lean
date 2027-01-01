@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Spin.Stream
+import TauCeti.Algebra.TemperleyLieb.Tower
 
 /-!
 # Cup vectors in the stream model of the Temperley–Lieb algebras

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Subobject.NoetherianObject
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Affine.Submodule
 import Mathlib.Data.DFinsupp.WellFounded
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Exact
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import Mathlib.AlgebraicGeometry.Noetherian
+public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # The abelian category of coherent sheaves

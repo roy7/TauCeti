@@ -7,7 +7,7 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.LiftObstruction
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.DetSubgroup
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Unique
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Unique
 
 /-!
 # Lifting projective representations through a finite central isogeny

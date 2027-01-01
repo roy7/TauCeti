@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Stabilizer
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.AdelicSpinorNorm.Idele
 import TauCeti.NumberTheory.LocalField.Squares
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.CompactOpen
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The group of proper spinor genera of a lattice

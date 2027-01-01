@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Order.Hom.CompleteLattice
 public import TauCeti.Order.Heyting.Regular
-public import TauCeti.Order.Monotone.Basic
-public import TauCeti.Order.UpperLower
+import TauCeti.Order.Monotone.Basic
+import TauCeti.Order.UpperLower
 public import TauCeti.SetTheory.Forcing.SeparativeQuotient
 
 /-!

@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.Order.CompleteBooleanAlgebra
 import TauCeti.Topology.Sets.Opens
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing arbitrary-order Sobolev functions along finite open covers

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
+import TauCeti.LowDimTopology.Bordered.TypeA.Associativity
 public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Tensor.Basic
 import TauCeti.LowDimTopology.Bordered.TypeA.Restrict
 import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Bounded
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Associativity of the box tensor products over the idempotents

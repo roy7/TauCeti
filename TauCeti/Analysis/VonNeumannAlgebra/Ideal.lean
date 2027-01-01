@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence
+import TauCeti.Analysis.VonNeumannAlgebra.Projection.StrongConvergence
 public import TauCeti.Analysis.VonNeumannAlgebra.Polar
-public import TauCeti.Analysis.VonNeumannAlgebra.UltraweakClosure
+import TauCeti.Analysis.VonNeumannAlgebra.UltraweakClosure
 import TauCeti.Analysis.InnerProductSpace.MeanErgodic.Basic
+public import TauCeti.Analysis.VonNeumannAlgebra.Projection.Basic
+public import TauCeti.Analysis.InnerProductSpace.UltraweakTopology
+import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Ultraweakly closed ideals of a von Neumann algebra

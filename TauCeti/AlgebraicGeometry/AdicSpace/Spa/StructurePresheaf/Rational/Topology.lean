@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Cover
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Topology
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Cover
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StandardCover.Topology
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Refinement
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.KanExtension
@@ -14,6 +14,13 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.OpenEmbedding
 import TauCeti.CategoryTheory.Sites.IsSheafFor
 import TauCeti.CategoryTheory.Sites.IsSheafForTrans
 import Mathlib.CategoryTheory.Sites.Coverage
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Empty
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.FiniteTopology
+import TauCeti.Topology.Category.TopCommRingCat.Sheaf
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
+import TauCeti.RingTheory.Huber.Henselian.Basic
+public import Mathlib.CategoryTheory.Sites.Spaces
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuous gluing for rational covers of rational subsets

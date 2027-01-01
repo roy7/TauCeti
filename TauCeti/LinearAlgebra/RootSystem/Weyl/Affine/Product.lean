@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Finite
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Finite
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
 import TauCeti.LinearAlgebra.RootSystem.Flip
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
 
 /-!
 # Affine Weyl groups of root pairings that split into orthogonal parts

@@ -12,6 +12,8 @@ public import TauCeti.RepresentationTheory.Langlands.Classical.Action
 import Mathlib.Algebra.Ring.Action.ConjAct
 import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Enhancement groups for classical groups

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Preadditive
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.ZeroObjects
 public import Mathlib.Topology.LocallyConstant.Algebra
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Trivial variable-rank bundle atlases and categorical zero objects

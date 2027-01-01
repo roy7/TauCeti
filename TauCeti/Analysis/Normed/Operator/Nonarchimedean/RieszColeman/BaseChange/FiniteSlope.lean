@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.BaseChange.PrModule
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.FiniteSlope
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.BaseChange.PrModule
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.FiniteSlope
+public import TauCeti.RingTheory.PowerSeries.Entire.Preparation
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.BaseChange
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change of finite-slope projections

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
-public import TauCeti.NumberTheory.DirichletCharacter.PolyaVinogradov
+import TauCeti.NumberTheory.DirichletCharacter.PolyaVinogradov
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Analysis.Fourier.ZMod
@@ -19,6 +19,7 @@ import TauCeti.NumberTheory.DirichletCharacter.GaussSum
 import TauCeti.NumberTheory.GaussSum.Trigonometric
 import TauCeti.NumberTheory.Harmonic.Remainder
 import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import TauCeti.NumberTheory.DirichletCharacter.IntervalSum
 
 /-!
 # Pomerance's Pólya–Vinogradov inequality

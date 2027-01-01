@@ -7,14 +7,20 @@ module
 
 public import TauCeti.Data.Nat.Prime.Basic
 public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
-public import TauCeti.NumberTheory.Divisors
-public import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
+import TauCeti.NumberTheory.Divisors
+import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
 
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.LevelOneCosets
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scalar
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Holomorphic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Infty
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Hecke operators `Tₙ` at level one

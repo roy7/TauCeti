@@ -9,6 +9,10 @@ public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Algebra.Group.SubmonoidClosure
 public import TauCeti.Topology.Algebra.Group.CompactElements
 import Mathlib.Topology.LocallyFinite
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Weil's lemma and monothetic groups

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.ModuleCat.Sections
+import TauCeti.Algebra.Category.ModuleCat.Sections
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.Algebra.Homology.ShortComplex.Limit
 

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
+import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
 import TauCeti.Analysis.InnerProductSpace.Coercive
 
 /-!

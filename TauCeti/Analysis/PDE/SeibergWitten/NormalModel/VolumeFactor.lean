@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.PhysicalScale
-public import TauCeti.Analysis.PDE.SeibergWitten.RescaledNorm
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.PulledBackVortex
+import TauCeti.Analysis.PDE.SeibergWitten.RescaledNorm
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.PulledBackVortex
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 
 /-!

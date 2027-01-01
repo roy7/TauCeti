@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Basic
 public import Mathlib.RingTheory.Jacobson.Radical
 public import Mathlib.RingTheory.LocalRing.Defs
-public import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.LinearAlgebra.End.Basic
 
 /-!
 # Projective modules with local endomorphism rings

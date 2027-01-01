@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Incompressible.NavierStokesHsSolution
-public import TauCeti.Analysis.PDE.Incompressible.Truncated.Convergence
+import TauCeti.Analysis.PDE.Incompressible.Truncated.Convergence
 import TauCeti.Algebra.Order.Ring.TimeStep
 import TauCeti.Analysis.Calculus.UniformLimitsDeriv.Deriv
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Ehrling
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
+import TauCeti.Analysis.PDE.Incompressible.Truncated.Stability
+public import TauCeti.Analysis.PDE.Incompressible.Truncated.Solution
+import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation.BandLimited
 
 /-!
 # Kato's theorem for the Navier–Stokes and Euler equations in `Hˢ`

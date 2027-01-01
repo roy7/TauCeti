@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.RegularLocalRing.Locus
 import TauCeti.RingTheory.RegularLocalRing.Smooth
 import TauCeti.RingTheory.Noetherian.Localization
 import TauCeti.RingTheory.Spectrum.Prime.BasicOpenCover
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # J-2 rings

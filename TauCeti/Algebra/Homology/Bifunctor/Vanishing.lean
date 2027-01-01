@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Basic
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+public import Mathlib.Algebra.Homology.Bifunctor
+public import Mathlib.Algebra.Homology.Additive
 
 /-!
 # Detecting zero maps after totalization

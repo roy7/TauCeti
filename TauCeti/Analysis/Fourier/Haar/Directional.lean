@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Fourier
-public import TauCeti.Analysis.Fourier.Haar.Grid.Multiplier
-public import TauCeti.Analysis.Fourier.Multiplier.Prod
+import TauCeti.Analysis.Fourier.Haar.Fourier
+import TauCeti.Analysis.Fourier.Haar.Grid.Multiplier
+import TauCeti.Analysis.Fourier.Multiplier.Prod
 public import Mathlib.MeasureTheory.Group.Circle
 import TauCeti.Analysis.Fourier.FinsetSum
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Analysis.Fourier.Haar.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Directional dyadic Haar multipliers

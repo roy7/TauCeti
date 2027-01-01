@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Basic
 public import TauCeti.Algebra.Module.AuslanderReiten.TensorCokernel
-public import TauCeti.CategoryTheory.Exact.Abelian
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Injective
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Projective
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.YonedaExt.Injective
+import TauCeti.CategoryTheory.Exact.YonedaExt.Projective
+public import TauCeti.CategoryTheory.Exact.YonedaExt.TrivialIdeal
 
 /-!
 # The defects of a short exact sequence of modules

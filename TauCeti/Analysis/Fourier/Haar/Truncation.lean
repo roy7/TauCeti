@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Haar.Petermichl
-public import TauCeti.MeasureTheory.Function.Lp.Convolution.Decay
+import TauCeti.MeasureTheory.Function.Lp.Convolution.Decay
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
@@ -14,6 +14,8 @@ import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Convolution.Young
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Truncating the continuous Petermichl average

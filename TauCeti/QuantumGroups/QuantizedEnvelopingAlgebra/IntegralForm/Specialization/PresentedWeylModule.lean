@@ -11,6 +11,8 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.PresentedW
 public import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Grading
 import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Cyclic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The universal property of the specialized presented Weyl module

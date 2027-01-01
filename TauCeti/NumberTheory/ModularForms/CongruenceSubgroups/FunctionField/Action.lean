@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Algebra.Ring.Action.Invariant
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Generators
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QExpansion
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Degree
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The fractional-linear action on arithmetic modular functions

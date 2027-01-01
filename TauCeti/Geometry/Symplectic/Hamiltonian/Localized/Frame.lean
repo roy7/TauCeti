@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Manifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Manifold
 public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.MemLpLoc
 import TauCeti.Topology.VectorBundle.Tendsto
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 
 /-!
 # Localized Hamiltonian variations along a map into a manifold, read in a frame

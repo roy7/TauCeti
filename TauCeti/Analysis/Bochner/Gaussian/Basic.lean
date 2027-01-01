@@ -7,14 +7,16 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Analysis.Bochner.CharFun.PosDef
-public import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+import TauCeti.Analysis.Bochner.CharFun.PosDef
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
 -- The remaining imports are proof-only: the inner product on the separation quotient, the
 -- integrability of the complex Gaussian, and the passage from complex to real
 -- positive-semidefinite kernels.
 import Mathlib.Analysis.InnerProductSpace.Completion
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import TauCeti.LinearAlgebra.Matrix.OfReal
+public import TauCeti.Analysis.PositiveDefinite.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 
 /-!
 # The Gaussian is a positive-definite function

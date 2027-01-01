@@ -7,12 +7,15 @@ module
 
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Symmetrizer
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Symmetrizer
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.LinkageClass
-public import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 public import TauCeti.QuantumGroups.RootOfUnity.TranslationLattice
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction.BaseChange
 import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.BaseChange
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Linkage classes at level `ℓ`

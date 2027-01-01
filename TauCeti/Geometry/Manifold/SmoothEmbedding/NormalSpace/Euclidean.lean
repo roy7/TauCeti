@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Immersion.SecondFundamentalForm
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Topology
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Quotient and orthogonal Euclidean normal bundles

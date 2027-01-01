@@ -7,13 +7,14 @@ module
 
 public import Mathlib.FieldTheory.PrimitiveElement
 public import Mathlib.FieldTheory.Relrank
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.GroupTheory.GroupAction.Orbit.Finset
 import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Fixed fields of subgroups of finite index

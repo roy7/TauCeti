@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
-public import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
-public import TauCeti.CategoryTheory.Sites.Over.Abelian
+import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
+import TauCeti.CategoryTheory.Sites.Over.Abelian
 public import Mathlib.CategoryTheory.Sites.Over
 public import TauCeti.CategoryTheory.Sites.Pullback
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Terminal
+public import TauCeti.CategoryTheory.Sites.Over.Extension
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
+public import TauCeti.CategoryTheory.Sites.Continuous
 
 /-!
 # Cohomology on a localized site

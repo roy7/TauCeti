@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.Hom
+import TauCeti.FieldTheory.RealClosure.Hom
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 public import Mathlib.Algebra.Polynomial.Degree.Lemmas
 import Mathlib.Basic.Finite.Sum
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import TauCeti.Algebra.MvPolynomial.Eval
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Uniformly semialgebraic families

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
 
 import TauCeti.Geometry.Manifold.Projectivization.Map
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!
 # The line of an injective linear map

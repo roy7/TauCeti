@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RingTheory.WittVector.IntervalRing.Basic
 public import TauCeti.RingTheory.WittVector.RadiusRing
-public import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
+import TauCeti.RingTheory.Huber.WeightedEval.UniversalProperty
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Radius rings inside interval rings

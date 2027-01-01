@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Class
 import TauCeti.AlgebraicGeometry.WeilDivisor.Content
 import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The sum of a degree-zero divisor as a point

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.FiniteQuotient
-public import TauCeti.RingTheory.Affinoid.Continuity
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Sum
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Sum
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
 
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
+public import TauCeti.RingTheory.Affinoid.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+public import TauCeti.RingTheory.Huber.PowerBounded
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Restricted series over an affinoid algebra

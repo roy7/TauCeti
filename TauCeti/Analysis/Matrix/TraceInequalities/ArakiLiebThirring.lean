@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 public import TauCeti.Analysis.Convex.LogMajorization
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Algebra.BigOperators.Finset.PartialSum
 import TauCeti.Analysis.Matrix.Compound
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Matrix.Rpow
 import TauCeti.Analysis.Matrix.Trace.MonotoneConvex
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Cordes
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The Araki–Lieb–Thirring and Lieb–Thirring trace inequalities

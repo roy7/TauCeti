@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Sobolev.Path.Tube
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev paths between two points of a manifold, and their charts

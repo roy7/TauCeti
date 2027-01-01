@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
+import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.TerminalVertex
+public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
 
 /-!
 # Null edges

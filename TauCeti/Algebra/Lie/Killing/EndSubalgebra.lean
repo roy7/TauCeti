@@ -8,12 +8,13 @@ module
 public import Mathlib.Algebra.Lie.Killing
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Basic
 -- Non-public: these appear only inside proofs, never in the type of an exported declaration.
 import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.TraceForm
 import TauCeti.Algebra.Lie.Weights.Central
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Killing Lie subalgebras of `𝔤𝔩(V)`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.Data.Matrix.Mul
+import TauCeti.Data.Matrix.Mul
 import Mathlib.Tactic.Linarith
 import TauCeti.Analysis.Normed.Group.Basic
 import Mathlib.Tactic.LinearCombination

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Functoriality
 public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Basic
-public import TauCeti.Algebra.Lie.Reductive.Enveloping.Filtration
+import TauCeti.Algebra.Lie.Reductive.Enveloping.Filtration
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 import TauCeti.LinearAlgebra.SymmetricAlgebra.HomogeneousBasis
 import TauCeti.LinearAlgebra.TensorProduct.Filtration.Basis
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Degrees under the Harish-Chandra isomorphisms of a reductive Lie algebra

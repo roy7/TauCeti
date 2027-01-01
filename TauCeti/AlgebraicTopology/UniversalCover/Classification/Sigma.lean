@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Equivalence
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.Equivalence
 public import TauCeti.Topology.Covering.Sigma
-public import TauCeti.Topology.Homotopy.Sigma
+import TauCeti.Topology.Homotopy.Sigma
+import TauCeti.Topology.Covering.Monodromy.Full
+public import TauCeti.Topology.Covering.Monodromy.Basic
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # Covering spaces of a disjoint union are classified by their monodromy

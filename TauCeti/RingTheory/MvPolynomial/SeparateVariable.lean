@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Polynomial.OfFn
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.Algebra.Polynomial.OfFn
+import TauCeti.Algebra.Polynomial.OfFn
 
 /-!
 # Separating one variable of a multivariate polynomial

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.GorensteinProjective.Frobenius
-public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Comparison
+import TauCeti.CategoryTheory.Exact.Resolution.Complete.Comparison
+public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Basic
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Uniqueness of complete resolutions of Gorenstein-projective modules

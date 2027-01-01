@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.BarResolution.Normalized
-public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Tensor.Hom
+import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Tensor.Hom
+public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Hom
+public import TauCeti.LowDimTopology.Bordered.TypeA.BoxTypeDA.Tensor.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product `M ⊠_I P` through the bar resolution of `M`

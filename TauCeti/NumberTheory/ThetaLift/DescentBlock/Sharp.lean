@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ThetaLift.DescentBlock.Basic
 public import TauCeti.NumberTheory.ThetaLift.SharpData.Matrix
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Sharpness of the descent block datum

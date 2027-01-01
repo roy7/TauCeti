@@ -21,6 +21,9 @@ import TauCeti.LinearAlgebra.TensorProduct.Submodule.Image
 import TauCeti.RepresentationTheory.Lattice
 import TauCeti.RingTheory.LocalRing.RingHom.Subalgebra
 import TauCeti.RingTheory.Smooth.StrictHenselianPoint
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Stable lattices in representations of the generic fiber

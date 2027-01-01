@@ -7,8 +7,16 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Classification
 public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.PeterWeyl
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.PeterWeyl
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.AbsolutelySimple
+public import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.DirectSum
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
+public import TauCeti.Algebra.Coalgebra.Comodule.Biregular
+public import TauCeti.Algebra.Coalgebra.Comodule.ExternalTensor
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algebraic Peter–Weyl theorem for `GLₙ`

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.FrechetMean.Circumcenter
-public import TauCeti.Topology.MetricSpace.CATZero.Circumcenter
+import TauCeti.MeasureTheory.Measure.FrechetMean.Circumcenter
+import TauCeti.Topology.MetricSpace.CATZero.Circumcenter
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+import TauCeti.Topology.MetricSpace.Length.Minimizer
+public import TauCeti.Topology.MetricSpace.CATZero
 
 /-!
 # Quadratic Fréchet barycenters and Chebyshev centers in CAT(0) spaces

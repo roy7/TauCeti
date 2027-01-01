@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.FiberSubgroup
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Levi Weyl groups of labelled variables

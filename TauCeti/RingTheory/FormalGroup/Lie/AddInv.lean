@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.FormalGroup.Lie.Basic
 import TauCeti.RingTheory.MvPowerSeries.ImplicitFunction
 import TauCeti.RingTheory.MvPowerSeries.Order
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The formal inverse of a formal Lie group

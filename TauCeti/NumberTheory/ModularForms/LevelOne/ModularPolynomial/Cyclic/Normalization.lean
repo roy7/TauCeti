@@ -12,6 +12,13 @@ import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Lift
 import TauCeti.AlgebraicGeometry.Normalization.GenericRank
 import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Cyclic.GenericDegree
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Plane.Normalization
+import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Points
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.AlgebraicGeometry.Normalization.Modification
+import TauCeti.AlgebraicGeometry.Normalization.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The coarse cyclic curve is the normalization of the modular equation

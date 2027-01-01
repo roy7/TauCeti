@@ -18,6 +18,8 @@ import TauCeti.Algebra.Polynomial.Semiconj
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.LinearAlgebra.Eigenspace.Aeval
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.GroupTheory.SemidirectProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `P`-finite vectors and vectors of infinite slope

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Derivation.Lie
 public import TauCeti.Algebra.Lie.CharacterBracket
-public import TauCeti.Algebra.MonoidAlgebra.WeightDerivation
+import TauCeti.Algebra.MonoidAlgebra.WeightDerivation
 
 /-!
 # Monomial logarithmic derivations

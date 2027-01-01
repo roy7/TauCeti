@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Comma.Arrow.Small
-public import TauCeti.Logic.Small.Finset
+import TauCeti.CategoryTheory.Comma.Arrow.Small
+import TauCeti.Logic.Small.Finset
+public import Mathlib.CategoryTheory.Category.Preorder
+public import Mathlib.CategoryTheory.Comma.Arrow
+public import Mathlib.Data.Finset.Defs
 
 /-!
 # Smallness of arrows between finite subsets

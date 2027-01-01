@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.Basic
-public import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.Duality
+import TauCeti.Combinatorics.SimpleGraph.LovaszTheta.Duality
 
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The three forms of the Lovász theta function agree

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.LinearlyReductive
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.RingTheory.TensorProduct.LiftEquiv
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
+public import TauCeti.Algebra.HopfAlgebra.Cointegral.Basic
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 
 /-!
 # The invariant word algebra up to torsion

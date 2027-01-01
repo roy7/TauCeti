@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.RootsOfUnity
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.RootsOfUnity
 import TauCeti.RepresentationTheory.ProjectiveRepresentation.Torsion
 import TauCeti.FieldTheory.IsAlgClosed.Units
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.GroupTheory.GroupExtension.Character.Duality
+import TauCeti.GroupTheory.GroupExtension.Character.Duality
+public import TauCeti.GroupTheory.GroupExtension.Character.Basic
 
 /-!
 # Finite stem extensions with bijective character transgression

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.GroupAction.Invariants
 public import TauCeti.AlgebraicGeometry.GroupAction.Linearization
 import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Endomorphisms and automorphisms of a linearised invertible sheaf

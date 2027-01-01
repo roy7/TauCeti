@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Kostant
-public import TauCeti.GroupTheory.Perm.Parabolic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Kostant
+import TauCeti.GroupTheory.Perm.Parabolic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.Presentation
 import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.GroupTheory.Coxeter.Parabolic.RightCoset
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Levi.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Kostant's representatives in type `A`

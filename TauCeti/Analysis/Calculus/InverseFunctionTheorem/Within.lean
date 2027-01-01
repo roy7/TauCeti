@@ -12,6 +12,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Equiv
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import TauCeti.Analysis.Analytic.Inverse
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Regularity of the inverse of a homeomorphism within a set

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
 import TauCeti.Analysis.Normed.Module.Ball.Exterior
 import TauCeti.Analysis.Normed.Module.Ball.Opens
 import TauCeti.Geometry.Manifold.DeRham.DegreeZero
@@ -14,10 +14,12 @@ import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
 import TauCeti.Geometry.Manifold.DeRham.NormedSpace
 import TauCeti.Geometry.Manifold.DeRham.RealLine
 import TauCeti.Geometry.Manifold.DeRham.Sphere
-import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.LinearAlgebra.Dimension.FinrankOne
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.InnerProductSpace.EuclideanDist
+import TauCeti.Geometry.Manifold.DeRham.Punctured
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # Compactly supported de Rham cohomology of `ℝⁿ`

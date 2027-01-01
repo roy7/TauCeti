@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.PartialCo
 
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.ResidueKernel
 
 /-!
 # Duality of lattices containing the first coordinate vectors

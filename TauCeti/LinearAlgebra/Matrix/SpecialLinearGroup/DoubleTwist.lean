@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Chebyshev
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Chebyshev
 import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
+public import Mathlib.RingTheory.Polynomial.Chebyshev
+import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
+public import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-!
 # Double-twist identities in `SL(2, R)`

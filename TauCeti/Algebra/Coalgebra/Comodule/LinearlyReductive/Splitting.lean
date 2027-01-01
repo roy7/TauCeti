@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
-public import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
-public import TauCeti.CategoryTheory.Abelian.Injective.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.CodRestrictOfInjective
+import TauCeti.CategoryTheory.Abelian.Injective.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Splitting for completely reducible comodules

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Data.Pi.Interval
+import TauCeti.Data.Pi.Interval
 import TauCeti.Analysis.SpecialFunctions.Gaussian.LatticeSum
 import TauCeti.Data.Int.SumSquares
+public import Mathlib.Data.Pi.Interval
 
 /-!
 # Integer points in Euclidean balls

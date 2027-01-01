@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Projectivization.Map
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The complex span of a real line in a complex vector bundle

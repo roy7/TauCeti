@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Smooth.CompactSupport
 import TauCeti.MeasureTheory.Group.OpenSubgroup
 import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
 import TauCeti.Topology.Algebra.Support
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Descent of invariant distributions to a slice

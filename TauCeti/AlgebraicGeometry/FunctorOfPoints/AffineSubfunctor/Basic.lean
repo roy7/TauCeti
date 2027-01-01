@@ -9,10 +9,12 @@ public import Mathlib.Algebra.MvPolynomial.Basic
 public import Mathlib.Algebra.Polynomial.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.Away.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.Quotient
-public import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Subfunctor.Representable
 import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.RingTheory.Localization.AtPrime.Basic
+import TauCeti.CategoryTheory.Subfunctor.Image
+public import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-!
 # The affine subfunctors `V(I)` and `D(I)`

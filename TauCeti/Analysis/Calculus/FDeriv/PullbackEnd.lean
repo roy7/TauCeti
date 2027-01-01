@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
-public import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 
 /-!
 # Pulling back endomorphism fields along open partial homeomorphisms

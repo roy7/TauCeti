@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere.Torus.Basic
-public import TauCeti.LowDimTopology.Heegaard.CurveHomology
+import TauCeti.LowDimTopology.Heegaard.CurveHomology
 public import TauCeti.LowDimTopology.Heegaard.DehnFilling.Diagram
 import Mathlib.Tactic.FinCases
 

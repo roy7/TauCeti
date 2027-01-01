@@ -8,8 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.Modules.Stalk
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 import all TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
+import TauCeti.Topology.Sheaves.Stalks
 
 /-!
 # Stalks of relative differentials

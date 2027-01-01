@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.PDE.IntervalDomain
+import TauCeti.Analysis.PDE.IntervalDomain
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.LpSeminorm.HolderOnWith
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moving an `L^q` datum into the field on the Euclidean line

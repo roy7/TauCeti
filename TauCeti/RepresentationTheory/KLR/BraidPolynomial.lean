@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
+import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
 public import TauCeti.RepresentationTheory.KLR.Parameters.Rescale
 public import TauCeti.RingTheory.MvPolynomial.DividedDifference
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The polynomial in the quiver Hecke braid relation

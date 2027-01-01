@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Group.CrossedModule.Equivariant
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisting a crossed module by a cocycle

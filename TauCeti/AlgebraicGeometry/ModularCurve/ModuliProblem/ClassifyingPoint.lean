@@ -8,9 +8,12 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Weierstrass
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
 public import TauCeti.CategoryTheory.Yoneda
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 import Mathlib.AlgebraicGeometry.EllipticCurve.ModelsWithJ
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The points of a representable moduli problem

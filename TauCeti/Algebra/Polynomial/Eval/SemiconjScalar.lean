@@ -12,6 +12,7 @@ import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import TauCeti.Algebra.Polynomial.Semiconj
 import TauCeti.LinearAlgebra.PolynomialFamily
+public import Mathlib.LinearAlgebra.Matrix.Adjugate
 
 /-!
 # Scalar action from polynomial annihilators along powers of a semiconjugate element

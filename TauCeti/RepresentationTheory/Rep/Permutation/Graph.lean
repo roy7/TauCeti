@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.Rep.Ihom
 import Mathlib.LinearAlgebra.LeftExact
 import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 /-!
 # The chain and coefficient sequences of a graph with a group action

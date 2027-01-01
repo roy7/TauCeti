@@ -7,7 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.AnalyticBelyiPair.Basic
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Superelliptic
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Sphere
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.Sphere
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The compact superelliptic curve `y ^ 4 = t (t - 1)` as an analytic Belyi pair

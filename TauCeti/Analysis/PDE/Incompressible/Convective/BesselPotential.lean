@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.Algebra.Smul
 public import TauCeti.Analysis.Sobolev.BesselPotential.Complexification
-public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
-public import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
+import TauCeti.Analysis.Sobolev.BesselPotential.Operator
+import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 
 /-!
 # The convective term in `Hˢ`

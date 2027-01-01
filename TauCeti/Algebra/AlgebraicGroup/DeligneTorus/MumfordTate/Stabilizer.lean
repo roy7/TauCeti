@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.SubspaceStabilizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The subspaces stable under the Mumford–Tate group

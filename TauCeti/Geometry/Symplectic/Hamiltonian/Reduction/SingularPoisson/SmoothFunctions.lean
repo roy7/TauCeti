@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SingularPoisson
 public import TauCeti.RingTheory.Poisson.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Poisson algebra of smooth functions on a singular reduced space

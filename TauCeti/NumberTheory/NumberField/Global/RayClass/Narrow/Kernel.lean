@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Narrow.Basic
 
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
+public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
 
 /-!
 # The kernel of the narrow-to-wide class map

@@ -8,9 +8,11 @@ module
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
-public import TauCeti.Topology.VectorBundle.Coordinates
-public import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Topology.VectorBundle.Dual
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Topology.VectorBundle.Constructions
 
 /-!
 # Double-dual evaluation in vector bundles

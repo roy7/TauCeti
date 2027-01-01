@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
 
 /-!
 # Positive-time derivatives of multiplication semigroups

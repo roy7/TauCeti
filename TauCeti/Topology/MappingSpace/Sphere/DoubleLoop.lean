@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.MappingSpace.Sphere.Circle
 public import TauCeti.Topology.MappingSpace.Sphere.LoopFamily
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The double loop space inside the free loop space of the loop space

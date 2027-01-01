@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # The Wronskian of a scalar second-order linear equation

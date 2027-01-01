@@ -14,7 +14,7 @@ module
 public import TauCeti.Algebra.CentralSimple.Degree
 -- `TauCeti.Algebra.matrixBaseChangeAlgEquiv` is what splits a matrix algebra, and this module also
 -- supplies the `Matrix` type occurring in every statement below.
-public import TauCeti.Algebra.Matrix.BaseChange
+import TauCeti.Algebra.Matrix.BaseChange
 -- `SeparableClosure K` and its separably closed instance occur in the type and the definition of
 -- `TauCeti.Algebra.sepClosureSplitting`.
 public import Mathlib.FieldTheory.IsSepClosed
@@ -34,6 +34,8 @@ import TauCeti.Algebra.CentralSimple.BaseChange
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.Algebra.CentralSimple.Wedderburn
 import TauCeti.Algebra.Central.Quaternion
+import TauCeti.Algebra.Central.BaseChange
+import Mathlib.Algebra.Central.Matrix
 
 /-!
 # Splitting fields of a central simple algebra

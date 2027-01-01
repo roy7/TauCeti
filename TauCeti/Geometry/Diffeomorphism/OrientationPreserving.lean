@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Degree.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Orientation
 import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Geometry.Manifold.Topology
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The orientation-preserving diffeomorphisms and the degree

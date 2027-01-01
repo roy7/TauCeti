@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftingObstruction
 import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisDescent
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The levels of the idele-class formation

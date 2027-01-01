@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Retract
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Functors detecting isomorphisms in a Krull-Schmidt category

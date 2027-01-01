@@ -8,7 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.LinearlyReductive.Basic
 public import TauCeti.Algebra.Lie.Current.AdjointLift.SpecialLinear
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.ActionCategory
-public import TauCeti.Algebra.Lie.Current.Sugawara.FeiginFrenkel
+import TauCeti.Algebra.Lie.Current.Sugawara.FeiginFrenkel
+public import TauCeti.Algebra.Lie.Current.Sugawara.OperCharacter
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Cotangent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The critical categories over the space of `PGL₂`-opers

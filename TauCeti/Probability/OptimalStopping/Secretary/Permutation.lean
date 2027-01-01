@@ -9,6 +9,7 @@ public import TauCeti.Probability.OptimalStopping.Secretary.CountAbove
 import TauCeti.Data.Fin.Tuple.RelativeRank
 import TauCeti.Probability.Exchangeability.PermutedPopulation
 import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # The secretary problem with candidates in random order

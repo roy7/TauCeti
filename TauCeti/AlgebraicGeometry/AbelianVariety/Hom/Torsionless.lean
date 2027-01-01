@@ -16,6 +16,10 @@ import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.Cube.Theorem
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.LinearAlgebra.Dual.DoubleDual
+import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Pullback
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Intersection numbers separate homomorphisms of abelian varieties

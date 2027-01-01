@@ -17,6 +17,9 @@ import TauCeti.Analysis.SpecialFunctions.Exponential.MulPow
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.GeneratingFunction
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Orthonormal
 import TauCeti.MeasureTheory.Function.Lp.Modulation
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.MemLp
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Matrix elements of the Schrödinger representation in the Hermite basis

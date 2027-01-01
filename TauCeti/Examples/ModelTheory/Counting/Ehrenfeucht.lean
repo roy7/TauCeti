@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.ModelTheory.Order
-public import TauCeti.ModelTheory.Counting.BoundedRank
+import TauCeti.ModelTheory.Counting.BoundedRank
 public import TauCeti.ModelTheory.Counting.Vaught
-public import TauCeti.ModelTheory.Infinitary.Theory
+import TauCeti.ModelTheory.Infinitary.Theory
 public import TauCeti.ModelTheory.Scott.NatPredicate
-public import TauCeti.Order.CountableDenseLinearOrder
+import TauCeti.Order.CountableDenseLinearOrder
 import Mathlib.Data.Rat.Encodable
 import Mathlib.Order.Filter.AtTopBot.Archimedean
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Ehrenfeucht's example: a sentence with exactly three countable models

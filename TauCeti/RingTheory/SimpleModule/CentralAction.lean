@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.RingTheory.Regular.IsSMulRegular
+import TauCeti.RingTheory.Regular.IsSMulRegular
+import Mathlib.RingTheory.Artinian.Module
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Central elements on Artinian modules

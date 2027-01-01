@@ -13,6 +13,10 @@ public import TauCeti.AlgebraicGeometry.IntersectionNumber.Numerical.ClassGroup
 public import TauCeti.AlgebraicGeometry.LineBundle.RealPicard
 import TauCeti.Algebra.Group.TypeTags.Hom
 import TauCeti.LinearAlgebra.Dual.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rational and real numerical spaces `N¹(X/k)_ℚ` and `N¹(X/k)_ℝ`

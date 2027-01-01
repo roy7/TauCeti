@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.FDeriv.Analytic
 public import Mathlib.Analysis.Convex.Star
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Analysis.Analytic.IntervalIntegral
+import TauCeti.Analysis.Analytic.IntervalIntegral
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Convex.Basic
 import Mathlib.LinearAlgebra.StdBasis
@@ -20,6 +20,7 @@ import TauCeti.Analysis.Calculus.ParametricIntegral.Segment
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.MeasureTheory.Constructions.UnitInterval
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Hadamard's lemma for analytic functions

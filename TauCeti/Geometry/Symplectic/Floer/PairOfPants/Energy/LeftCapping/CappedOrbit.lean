@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
 public import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Disc
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of the input-exchange family capped at `0` at its capped asymptotic orbits

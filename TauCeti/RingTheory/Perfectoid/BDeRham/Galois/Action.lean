@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Action
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Galois action on `B_dR⁺` and `B_dR` for `ℂ_p`

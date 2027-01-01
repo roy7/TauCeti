@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Commutator.DoublyLaced
 

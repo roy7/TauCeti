@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.Product
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.Product
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Prod
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.Algebra.Monoid
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.Transgression
+public import TauCeti.Geometry.Manifold.DeRham.Wedge
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 
 /-!
 # The Whitney formula for Chern–Weil forms

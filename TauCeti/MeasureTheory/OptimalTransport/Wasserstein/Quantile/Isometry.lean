@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Rearrangement
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Rearrangement
 public import TauCeti.Topology.MetricSpace.CBBZero
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Pushforward
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
+public import TauCeti.Probability.Quantile
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The quantile isometry of the one-dimensional Wasserstein space

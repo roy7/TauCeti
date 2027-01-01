@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Tame.PrimeExponent
+import TauCeti.NumberTheory.LocalField.Tame.PrimeExponent
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CharTwist
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.CharP
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.FinTwo
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.CharP
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.FinTwo
 import Mathlib.LinearAlgebra.Matrix.Dual
 import Mathlib.RingTheory.Finiteness.Nilpotent
 import TauCeti.LinearAlgebra.Matrix.Diagonal
@@ -18,6 +18,11 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ScalarUnipotent
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.FinTwo
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.RingTheory.Nilpotent.Units
+public import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
 
 /-!
 # Protected residual representations

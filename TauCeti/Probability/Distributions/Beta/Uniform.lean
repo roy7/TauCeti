@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
 public import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.MeasureTheory.Order.Lattice
 import TauCeti.Probability.Distributions.OrderStatistic.Basic
+import TauCeti.Probability.Distributions.OrderStatistic.Independent
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The unit uniform law and its finite extrema as beta laws

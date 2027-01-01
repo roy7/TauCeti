@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 public import TauCeti.Data.Nat.Bit.Reverse
-public import TauCeti.Data.ZMod.AddMulEquiv
+import TauCeti.Data.ZMod.AddMulEquiv
 
 /-!
 # Bit reversal in the radix-two Fourier transform

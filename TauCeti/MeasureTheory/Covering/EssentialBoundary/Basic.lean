@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Covering.Besicovitch
-public import TauCeti.MeasureTheory.Measure.OpenPos
-public import TauCeti.MeasureTheory.OuterMeasure.Basic
+import TauCeti.MeasureTheory.Covering.Besicovitch
+import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.MeasureTheory.OuterMeasure.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Measure.InterBall
 import TauCeti.Topology.Order.IntermediateValue
 import Mathlib.Analysis.Convex.Measure
 import TauCeti.Analysis.Normed.Module.Convex
+public import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Densities, essential interior and essential boundary

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Subdivision.Boundary
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Subdivision.Boundary
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 public import Mathlib.Topology.Homotopy.Basic
 public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex.MulStruct
+public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Subdivision.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Barycentric comparison and the last-vertex homotopy

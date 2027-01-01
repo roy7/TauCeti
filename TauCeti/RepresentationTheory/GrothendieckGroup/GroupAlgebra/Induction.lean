@@ -6,16 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FiniteIndex
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.CoextendScalars
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
-public import TauCeti.Algebra.MonoidAlgebra.Finite
-public import TauCeti.RepresentationTheory.Coinduced
-public import TauCeti.RepresentationTheory.FiniteIndex
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.CoextendScalars
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ExtendScalars
+import TauCeti.Algebra.MonoidAlgebra.Finite
+import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.FiniteIndex
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Restriction
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
-public import TauCeti.RepresentationTheory.Induction.Permutation
-public import TauCeti.RepresentationTheory.OfModule
+import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.OfModule
+public import TauCeti.Algebra.Category.ModuleCat.CoextendScalars
+import TauCeti.RepresentationTheory.Induction.Transitivity
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction between Grothendieck groups of group algebras

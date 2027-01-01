@@ -14,6 +14,7 @@ import TauCeti.Geometry.Diffeomorphism.Evaluation
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 import TauCeti.Topology.Algebra.OrthogonalGroup
 import TauCeti.Topology.PathComponent
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Isotopy classes of orthogonal transformations of a sphere

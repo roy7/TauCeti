@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.Star
 public import TauCeti.QuantumGroups.QuantumInteger.Chebyshev
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Jones–Wenzl projections

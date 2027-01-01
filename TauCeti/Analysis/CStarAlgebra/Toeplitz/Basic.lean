@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unitary
-public import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.CStarAlgebra.Ideal
 public import TauCeti.Analysis.Fredholm.Calkin
 public import TauCeti.Analysis.Fredholm.HilbertBasis
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Shift
-public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Shift
+import TauCeti.Analysis.Normed.Operator.Compact.Calkin
 import TauCeti.Algebra.Star.Subalgebra
 import TauCeti.Analysis.CStarAlgebra.Quotient
 import TauCeti.Analysis.Normed.Operator.Compact.Ideal

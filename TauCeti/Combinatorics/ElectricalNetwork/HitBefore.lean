@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
-public import TauCeti.Probability.MarkovChain.HitBefore
+import TauCeti.Probability.MarkovChain.HitBefore
+public import TauCeti.Probability.Process.Markov.Chain
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Hitting probabilities of the random walk of a network

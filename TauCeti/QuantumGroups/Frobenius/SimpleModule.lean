@@ -13,6 +13,7 @@ import TauCeti.QuantumGroups.Frobenius.SerreRelation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.DividedPowerCommutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.DividedPower
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Lucas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Simple modules with highest weight in the modified weight lattice

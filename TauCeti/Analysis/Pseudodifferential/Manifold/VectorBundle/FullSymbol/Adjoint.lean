@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Adjoint.Weighted
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FullSymbol.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.ContDiff.InvertibleOperatorField
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Gram
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Section.Basic
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The full symbol of a formal adjoint between vector bundles

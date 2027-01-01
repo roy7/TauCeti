@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Coevaluation
+import TauCeti.LinearAlgebra.Coevaluation
 public import TauCeti.LinearAlgebra.Trace.Projective
 
 import TauCeti.LinearAlgebra.Trace.Basic
+public import Mathlib.LinearAlgebra.Coevaluation
 
 /-!
 # The trace as a closed loop of coevaluation and contraction

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.LocallyConstant.Lindelof
-public import TauCeti.Topology.Instances.Matrix
-public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
+import TauCeti.Topology.LocallyConstant.Lindelof
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.KZero
+public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.RingTheory.GrothendieckRing
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # `K₀` of a separable C⋆-algebra is countable

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Contraction.Linear.HomotopyEquiv
+import TauCeti.Algebra.Homology.Contraction.Linear.HomotopyEquiv
 public import TauCeti.Algebra.Homology.Hypercube.Grading
-public import TauCeti.Algebra.Homology.Hypercube.Transfer
+import TauCeti.Algebra.Homology.Hypercube.Transfer
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Algebra.Homology.SquareZero.HomotopyEquiv
+public import TauCeti.LinearAlgebra.Graded.Prod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy equivalences of hypercubes of chain complexes

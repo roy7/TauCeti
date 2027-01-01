@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.BasicOpen
-public import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Completion
+import TauCeti.Geometry.ComplexAnalyticSpace.Affine.Completion
 public import TauCeti.RingTheory.MvPolynomial.Quotient.Lift
 
 import TauCeti.Geometry.ComplexAnalyticSpace.Noetherian
 import TauCeti.RingTheory.AdicCompletion.RingHom
 import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Morphisms between affine analytic models

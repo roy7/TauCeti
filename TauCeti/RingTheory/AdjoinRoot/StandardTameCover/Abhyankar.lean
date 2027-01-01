@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.KummerSplit
+import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.KummerSplit
 public import TauCeti.RingTheory.RamificationInertia.TamelyRamifiedAlong
 
 import TauCeti.AlgebraicGeometry.FiniteEtale.RegularDivisor
@@ -24,6 +24,10 @@ import TauCeti.RingTheory.RegularLocalRing.OfQuotient
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 import TauCeti.RingTheory.Smooth.IntegralClosure
 import TauCeti.RingTheory.TotallySplit
+public import TauCeti.RingTheory.AdjoinRoot.StandardTameCover.Basic
+public import Mathlib.RingTheory.Henselian
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Abhyankar's lemma over a strictly henselian base

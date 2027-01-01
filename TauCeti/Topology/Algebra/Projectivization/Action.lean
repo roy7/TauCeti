@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Projectivization.Action
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Projectivization
+public import Mathlib.Topology.Algebra.Projectivization
+public import TauCeti.LinearAlgebra.Projectivization.Basic
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Topology.Algebra.Group.Quotient
 
 /-!
 # Continuous group actions on projective space

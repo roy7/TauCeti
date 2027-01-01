@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Basic
 import TauCeti.Analysis.Normed.Group.OpenMapping
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 
 /-!
 # Gauss norms on module-valued restricted series

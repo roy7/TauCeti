@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.EmbeddingProblem
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.EmbeddingProblem
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.GroupExtension
 import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicInt
 import TauCeti.Topology.Algebra.Group.Profinite.Free.ULift
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The cohomological dimension of a free pro-`p` group is at most one

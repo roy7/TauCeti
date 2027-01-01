@@ -9,6 +9,11 @@ public import TauCeti.RepresentationTheory.SU2.SymmetricPower
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.ZpowInjective
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+public import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import TauCeti.LinearAlgebra.Basis.Diagonal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The weight decomposition of `Symᵈ(ℂ²)` under the maximal torus of `SU(2)`

@@ -13,7 +13,7 @@ import Mathlib.RingTheory.DividedPowers.SubDPIdeal
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.RingTheory.DividedPowers.Exp
-public import TauCeti.RingTheory.DividedPowers.Basic
+import TauCeti.RingTheory.DividedPowers.Basic
 public import TauCeti.RingTheory.DividedPowers.Generators
 public import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.PowerSeries.CoeffProd

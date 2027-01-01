@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Line
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.ConstantTerm
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.Mean
+import TauCeti.Analysis.HeisenbergModel.IsotropicMean
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The constant term of the theta kernel on the frames of a splitting

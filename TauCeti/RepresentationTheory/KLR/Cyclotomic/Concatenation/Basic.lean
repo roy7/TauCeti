@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Concatenation of cyclotomic quiver Hecke algebras

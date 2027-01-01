@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Completion.Noetherian
-public import TauCeti.RingTheory.Huber.ModuleTopology.Complete
+import TauCeti.RingTheory.Huber.Completion.Noetherian
+import TauCeti.RingTheory.Huber.ModuleTopology.Complete
 public import TauCeti.Topology.Algebra.Module.Completion
 
 import Mathlib.LinearAlgebra.TensorProduct.Pi
@@ -14,6 +14,9 @@ import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
 import TauCeti.Topology.Algebra.Nonarchimedean.Pi
 import TauCeti.Topology.UniformSpace.AbstractCompletion
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.Group.FirstCountable
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Completion of a finite module over a Huber ring is base change to the completed ring

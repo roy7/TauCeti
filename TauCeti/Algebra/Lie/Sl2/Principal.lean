@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.AdjointAction.Regular
 public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Finite
-public import TauCeti.Algebra.Lie.Weights.Sl2System
+import TauCeti.Algebra.Lie.Weights.Sl2System
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.Lie.Killing.CartanRestriction
@@ -20,6 +20,15 @@ import TauCeti.Algebra.Lie.Weights.Eigenspace
 import TauCeti.Algebra.Lie.Weights.Eigenvector
 import TauCeti.Algebra.Lie.Weights.Killing
 import TauCeti.Algebra.Lie.Weights.Rank
+import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Basic
+public import TauCeti.Algebra.Lie.Weights.Borel
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.Algebra.Lie.Sl2.RangeKer
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.Algebra.Lie.Weights.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The principal `sl₂` triple

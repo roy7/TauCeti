@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.Flat
-public import TauCeti.RingTheory.LocalRing.Etale
+import TauCeti.RingTheory.DiscreteValuationRing.Flat
+import TauCeti.RingTheory.LocalRing.Etale
 import Mathlib.RingTheory.Smooth.Flat
 import Mathlib.RingTheory.Unramified.LocalStructure
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.Flat
 import TauCeti.RingTheory.Spectrum.Prime.Finite
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.Etale.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Étale extensions of a discrete valuation ring with prescribed residue field

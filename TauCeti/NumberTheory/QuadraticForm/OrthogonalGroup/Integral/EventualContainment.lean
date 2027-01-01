@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.CompactOpen
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.CompactSubgroup
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.CompactSubgroup
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
 import TauCeti.NumberTheory.Padics.RatCast
+public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Eventual integrality of compatible orthogonal reference families

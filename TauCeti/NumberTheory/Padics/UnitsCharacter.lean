@@ -11,6 +11,9 @@ public import TauCeti.NumberTheory.LocalField.Unramified.Character
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.LocalField.Units.ContinuousHom
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Continuous characters of `ℚ_pˣ`

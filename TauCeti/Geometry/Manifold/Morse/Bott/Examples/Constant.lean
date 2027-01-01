@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.BettiNumber
+import TauCeti.Geometry.Manifold.Morse.BettiNumber
 public import TauCeti.Geometry.Manifold.Morse.Bott.Count
 import TauCeti.AlgebraicTopology.Singular.Sublevel
+public import TauCeti.Topology.Order.Sublevel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The constant function as a Morse–Bott function

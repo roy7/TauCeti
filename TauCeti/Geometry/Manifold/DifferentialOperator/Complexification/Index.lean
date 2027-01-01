@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.LinearMap.Index
+import TauCeti.Algebra.Module.LinearMap.Index
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import Mathlib.Algebra.Module.LinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of a complexified operator on sections

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.Nonvanishing
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.NonpositiveIntegers
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.NonpositiveIntegers
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 import TauCeti.NumberTheory.MulChar.Basic
 import TauCeti.NumberTheory.MulChar.Galois.Orbit
+public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
 
 /-!
 # Trivial zeros of imprimitive Dirichlet L-functions

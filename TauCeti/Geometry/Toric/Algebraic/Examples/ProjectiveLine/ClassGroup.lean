@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.BaseChange.ClassGroup
+import TauCeti.Geometry.Toric.Algebraic.BaseChange.ClassGroup
 public import TauCeti.Geometry.Toric.Algebraic.Examples.ProjectiveLine.Basic
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Factorial
+import TauCeti.Geometry.Toric.Algebraic.BaseChange.CharacterDivisor
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.FunctionField
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.InvariantDivisor
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
 
 /-!
 # The divisor class group and Picard group of the toric projective line

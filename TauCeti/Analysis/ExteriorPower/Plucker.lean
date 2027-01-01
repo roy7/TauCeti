@@ -15,6 +15,7 @@ import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.InnerProductSpace.Gram.Fischer
 import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 import TauCeti.Order.Hom.PowersetCard
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Local bounds for Plücker coordinates

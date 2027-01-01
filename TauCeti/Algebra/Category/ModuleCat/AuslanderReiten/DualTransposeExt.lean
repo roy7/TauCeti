@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
-public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.HomCokernel
+import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.HomCokernel
 public import TauCeti.Algebra.Category.ModuleCat.Ext.MatlisDualRegular
 public import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.ShortExact
 import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.HomCokernel
 import TauCeti.Algebra.Homology.Ext.Copresentation
 import TauCeti.Algebra.Category.ModuleCat.MatlisDuality.Injective
+public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithSourceAction
+public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Computing the right transpose by Ext¹ of the Matlis duals

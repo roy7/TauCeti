@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
-public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
+import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormLimitation
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.Basic
 import TauCeti.Topology.Algebra.Group.Connected
+public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormSubgroup
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.DecompositionRestrict
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The absolute global Artin map

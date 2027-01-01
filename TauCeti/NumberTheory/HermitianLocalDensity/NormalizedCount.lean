@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Rat
-public import TauCeti.LinearAlgebra.Matrix.Hermitian.ApproximateRepresentation
+import TauCeti.LinearAlgebra.Matrix.Hermitian.ApproximateRepresentation
+public import TauCeti.LinearAlgebra.Matrix.Hermitian.RepresentationCount
+public import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-!
 # Normalized hermitian representation counts

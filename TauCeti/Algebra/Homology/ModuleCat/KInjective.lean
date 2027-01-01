@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.KInjective
+import TauCeti.Algebra.Category.ModuleCat.Tower.KInjective
 public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
-public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Tower.Basic
+import TauCeti.Algebra.Homology.ModelCategory.KInjective.Tower.Basic
 
 /-!
 # Unbounded K-injective replacements of module complexes

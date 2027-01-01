@@ -11,6 +11,9 @@ public import TauCeti.Analysis.Normed.Ring.Ultra
 
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Noether normalisation of affinoid algebras

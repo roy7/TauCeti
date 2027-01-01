@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.ConjugationWeight
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.RootSpace
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The root subgroups of `GLₙ` are normalized by the diagonal torus through the roots

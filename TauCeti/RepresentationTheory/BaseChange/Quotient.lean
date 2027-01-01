@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Subrepresentation.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cokernels of intertwining maps and extension of scalars

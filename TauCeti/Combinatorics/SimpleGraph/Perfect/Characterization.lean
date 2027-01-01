@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
+import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
+public import TauCeti.Combinatorics.SimpleGraph.Perfect.Basic
 
 /-!
 # Lovász's characterization of perfect graphs

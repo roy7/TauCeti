@@ -7,17 +7,22 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
-public import TauCeti.AlgebraicGeometry.ResidueDegree
-public import TauCeti.RingTheory.Length
-public import TauCeti.RingTheory.Flat.Rank.Basic
-public import TauCeti.RingTheory.RingHom.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Flat.Rank.Basic
+import TauCeti.RingTheory.RingHom.FiniteLocallyFree
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Fiber
 import Mathlib.AlgebraicGeometry.Morphisms.RingHomProperties
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import TauCeti.RingTheory.Spectrum.Prime.Finite
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteScheme
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Unit
+public import Mathlib.RingTheory.Length
 
 /-!
 # The rank of finite flat morphisms

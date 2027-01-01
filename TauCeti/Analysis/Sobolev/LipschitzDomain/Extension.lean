@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Localization
-public import TauCeti.Analysis.Sobolev.Trace.Epigraph.Extension
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Localization
+import TauCeti.Analysis.Sobolev.Trace.Epigraph.Extension
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev extension through a Lipschitz boundary chart

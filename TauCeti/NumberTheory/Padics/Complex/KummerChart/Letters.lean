@@ -7,7 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.KummerChart.Basic
 public import TauCeti.RingTheory.Perfectoid.Chart.Letters
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
+import TauCeti.RingTheory.Perfectoid.PreTilt.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The letters of a Kummer chart

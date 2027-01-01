@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CARAlgebra
-public import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+import TauCeti.Analysis.CStarAlgebra.CARAlgebra
+import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 
 /-!
 # The CAR algebra as a C⋆-inductive limit

@@ -13,7 +13,7 @@ import Mathlib.LinearAlgebra.Basis.Basic
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.Order.Filter.Finite
 import Mathlib.Tactic.LinearCombination
-import TauCeti.Algebra.Algebra.SMulDistribClass
+public import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.LinearAlgebra.Basis.Semilinear
 
 /-!

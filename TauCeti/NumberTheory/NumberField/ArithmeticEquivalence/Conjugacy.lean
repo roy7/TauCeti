@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArithmeticEquivalence.Perlis
+import TauCeti.NumberTheory.NumberField.ArithmeticEquivalence.Perlis
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.NormalClosure
 import TauCeti.NumberTheory.NumberField.SplittingField
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Conjugate elements for arithmetically equivalent fields

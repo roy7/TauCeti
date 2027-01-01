@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomotopyInvariance
 public import TauCeti.Topology.PathSpace.Moore.Between.Equiv
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The right DG module of chains on paths between basepoints

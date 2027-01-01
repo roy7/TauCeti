@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Valuation
-public import TauCeti.RingTheory.PowerSeries.Eisenstein
+import TauCeti.RingTheory.PowerSeries.Eisenstein
 import TauCeti.RingTheory.LaurentSeries.RatFunc
 import TauCeti.RingTheory.PowerSeries.SqrtOneAddFour
+public import TauCeti.RingTheory.PowerSeries.ScaledIntegral
+import TauCeti.Data.Rat.NumDenDvd
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Eisenstein denominators for algebraic Puiseux series

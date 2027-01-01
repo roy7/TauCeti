@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Symmetry
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.ConstantExtension
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.XRatFunc
@@ -21,6 +21,8 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.BaseChange
 import TauCeti.FieldTheory.IntermediateField.FieldRange
 import TauCeti.FieldTheory.Kummer.Cyclic
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
+import TauCeti.FieldTheory.FunctionField.Automorphism.Tame
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The quotients of an elliptic cyclic cover by its dihedral symmetries

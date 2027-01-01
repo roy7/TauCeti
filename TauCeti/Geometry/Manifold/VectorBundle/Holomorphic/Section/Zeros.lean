@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Geometry.Manifold.Complex.Chart
 public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
 import TauCeti.Analysis.Analytic.Order
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Topology.VectorBundle.RestrictScalars
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Finite zero support of holomorphic line sections

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Etale.Pi
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import Mathlib.RingTheory.Smooth.Flat
-public import TauCeti.Algebra.Matrix.Pi
+import TauCeti.Algebra.Matrix.Pi
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
 
 /-!

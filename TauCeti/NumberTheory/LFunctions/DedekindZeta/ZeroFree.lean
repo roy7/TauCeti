@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.ZeroFree
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Cyclotomic
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Cyclotomic
 public import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Zero-free half-planes for cyclotomic Dedekind zeta functions

@@ -5,9 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Scalar.Comparison
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Strong.Parabolic
+import TauCeti.Geometry.RicciFlow.Scalar.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple.Strong.Parabolic
 import Mathlib.Analysis.Calculus.MeanValue
+import TauCeti.Geometry.RicciFlow.Scalar.Evolution
+public import TauCeti.Geometry.RicciFlow.Equation
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strict scalar positivity and backward Ricci-flat rigidity

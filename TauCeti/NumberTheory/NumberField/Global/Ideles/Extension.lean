@@ -8,7 +8,12 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Norm
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Norm
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Norm
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.RingTheory.Ideal.PrimesOver
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Extension of ideles and its global norm

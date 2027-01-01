@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Action.Units
-public import TauCeti.Algebra.Module.GradedModule.Concentrated
-public import TauCeti.GroupTheory.CrossedCocycle.Splitting
-public import TauCeti.GroupTheory.GroupExtension.Cohomology.Map
-public import TauCeti.LinearAlgebra.Dimension.FinrankOne
+import TauCeti.Algebra.Module.GradedModule.Concentrated
+import TauCeti.GroupTheory.CrossedCocycle.Splitting
+import TauCeti.GroupTheory.GroupExtension.Cohomology.Map
+import TauCeti.LinearAlgebra.Dimension.FinrankOne
 public import TauCeti.RepresentationTheory.GaloisGerb.Basic
+public import TauCeti.GroupTheory.GroupExtension.Cohomology
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.OfMulDistribMulAction
 
 /-!
 # Rank-one representations of a Galois gerb

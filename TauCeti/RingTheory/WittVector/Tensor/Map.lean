@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.MapEquiv
-public import TauCeti.RingTheory.WittVector.PadicConstants
+import TauCeti.RingTheory.WittVector.PadicConstants
 
 import Mathlib.RingTheory.WittVector.Identities
+public import Mathlib.RingTheory.WittVector.Frobenius
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base-changed Frobenius and functorial maps on `W(k) ⊗[ℤ_[p]] T`

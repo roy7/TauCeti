@@ -8,9 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Lorentzian.Static
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Hyperboloid
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import TauCeti.Analysis.Calculus.FDeriv.Norm
+public import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Anti-de Sitter space

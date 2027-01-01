@@ -10,13 +10,15 @@ public import Mathlib.Geometry.Convex.Cone.Basic
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
 public import TauCeti.AlgebraicGeometry.AbelianVariety.NeronSeveri
-public import TauCeti.AlgebraicGeometry.LineBundle.Ample
+import TauCeti.AlgebraicGeometry.LineBundle.Ample
 
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Group.TypeTags.Hom
 import TauCeti.Algebra.Module.LinearMap.Defs
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.Geometry.Convex.Cone.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.Topology.KrullDimension.Irreducible
 
 /-!
 # The rational and real Néron–Severi spaces, the ample cone and the Picard number

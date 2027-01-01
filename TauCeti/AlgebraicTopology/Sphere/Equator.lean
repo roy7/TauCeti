@@ -8,12 +8,14 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 public import Mathlib.Analysis.Normed.Module.Connected
 public import Mathlib.Topology.Homotopy.Equiv
-public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
-public import TauCeti.AlgebraicTopology.Sphere.Zero
-public import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+import TauCeti.AlgebraicTopology.Sphere.Zero
+import TauCeti.Analysis.Normed.Module.Ball
 public import TauCeti.Analysis.Normed.Module.Normalize
 public import TauCeti.Geometry.Sphere.Equator
-public import TauCeti.LinearAlgebra.Dimension.FinrankOne
+import TauCeti.LinearAlgebra.Dimension.FinrankOne
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The equator of a unit sphere

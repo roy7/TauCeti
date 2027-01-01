@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ExtSegment
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.VertexAngle
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Basic
 import TauCeti.Data.Fin.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Convex hyperbolic polygons with ideal vertices

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial
-public import TauCeti.Algebra.MonoidAlgebra.LaurentEval
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial
+import TauCeti.Algebra.MonoidAlgebra.LaurentEval
 public import Mathlib.Data.ZMod.Defs
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Polynomial
 
 /-!
 # Integral straightening of toral binomial polynomials

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Field.Basic
-public import TauCeti.Analysis.Polynomial.Ultra
+import TauCeti.Analysis.Polynomial.Ultra
 public import TauCeti.LinearAlgebra.HermiteInterpolation
 import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ultrametric coefficient bounds for Hermite interpolation

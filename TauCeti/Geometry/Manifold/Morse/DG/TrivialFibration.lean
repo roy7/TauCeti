@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth.Tor
 public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
-public import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex of a trivial fibration

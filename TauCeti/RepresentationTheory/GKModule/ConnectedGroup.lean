@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Complexification
-public import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
+import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
 import TauCeti.Geometry.Lie.EnvelopingAlgebra.Center
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.RepresentationTheory.GKModule.Schur
+public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
 
 /-!
 # Infinitesimal characters of `(𝔤, K)`-modules for `K` in the identity component

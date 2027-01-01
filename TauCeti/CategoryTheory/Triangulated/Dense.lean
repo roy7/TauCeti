@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.ObjectProperty.StableClasses
-public import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.CategoryTheory.Triangulated.FullSubcategory
 import TauCeti.CategoryTheory.Triangulated.Biproduct
+public import Mathlib.CategoryTheory.Triangulated.Subcategory
 
 /-!
 # Dense triangulated subcategories and stable object classes

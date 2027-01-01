@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace.Basic
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Spherical categories

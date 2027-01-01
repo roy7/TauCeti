@@ -14,6 +14,7 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.MeasureTheory.Density.ApproximateContinuity
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Indicator
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+import TauCeti.MeasureTheory.Measure.OpenPos
 
 /-!
 # Essential boundary points on the line

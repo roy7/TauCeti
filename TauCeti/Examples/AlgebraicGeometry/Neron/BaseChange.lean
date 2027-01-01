@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Neron.BaseChange
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
+public import Mathlib.Combinatorics.Quiver.Basic
+public import Mathlib.Algebra.Ring.Hom.Defs
 
 /-!
 # Examples for the smooth base change of Néron models

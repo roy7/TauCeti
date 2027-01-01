@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Split
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Transport
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Disjoint unions of circle tensors

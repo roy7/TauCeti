@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Combine
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial
-public import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial
+import TauCeti.Topology.Algebra.Module.Equiv.Fin
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 import TauCeti.Topology.LocallyConstant.Fiber
 import Mathlib.Logic.Equiv.Fin.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Whitney-sum binary and finite biproducts of variable-rank bundle atlases

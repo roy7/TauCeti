@@ -5,11 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Sublevel
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Sublevel
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Riemannian volume of sublevels near an isotropic minimum

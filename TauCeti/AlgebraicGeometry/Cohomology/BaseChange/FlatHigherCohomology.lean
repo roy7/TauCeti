@@ -11,6 +11,8 @@ import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Comparison
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Ordered
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
 import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.Flat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cohomology and base change when the higher cohomology is flat

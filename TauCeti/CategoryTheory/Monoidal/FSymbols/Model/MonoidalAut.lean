@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Monoidal.FSymbols.CharacterGroup
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.NaturalScalar
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Pentagon
 public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Monoidal automorphisms of the identity functor of the model of F-symbols

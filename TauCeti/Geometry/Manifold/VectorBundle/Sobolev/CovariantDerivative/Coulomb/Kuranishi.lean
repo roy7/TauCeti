@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.OneForm
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.Hodge
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Kuranishi
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.Hodge
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Kuranishi
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.FormalAdjoint
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Lp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kuranishi's local model in the Coulomb slice

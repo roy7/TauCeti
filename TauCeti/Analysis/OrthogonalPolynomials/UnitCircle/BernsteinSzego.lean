@@ -16,6 +16,9 @@ import TauCeti.Analysis.Bochner.Herglotz
 import TauCeti.Analysis.Complex.Polynomial.Circle
 import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Uniqueness
 import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Zeros
+public import Mathlib.MeasureTheory.Measure.FiniteMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Bernstein-Szegő measures on the unit circle

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Basic
-public import TauCeti.FieldTheory.Galois.FiniteIndex
-public import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.FieldTheory.Galois.FiniteIndex
+import TauCeti.FieldTheory.Galois.Quotient
 public import TauCeti.FieldTheory.KrullTopology
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+public import TauCeti.FieldTheory.Galois.Restriction
+public import Mathlib.FieldTheory.Relrank
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corresponding intermediate fields under an isomorphism of Galois groups

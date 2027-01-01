@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Basic
 import TauCeti.Algebra.Group.Torsion
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate modules of isogenies

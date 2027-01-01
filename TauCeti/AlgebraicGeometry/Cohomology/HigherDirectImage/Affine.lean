@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.FinitePresentation
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Flasque
@@ -16,6 +16,10 @@ import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
 import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 import TauCeti.Topology.Sheaves.Exact
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import TauCeti.Algebra.Homology.Single.Kernel
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Higher direct images along affine morphisms

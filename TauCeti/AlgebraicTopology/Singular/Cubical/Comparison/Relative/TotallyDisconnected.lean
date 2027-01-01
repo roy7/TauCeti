@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.TotallyDisconnected
+import TauCeti.AlgebraicTopology.Singular.Cubical.TotallyDisconnected
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relative classes of degree zero at a point of a totally disconnected space

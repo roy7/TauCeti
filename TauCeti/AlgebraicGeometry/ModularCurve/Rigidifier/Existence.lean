@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.FlatObject
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sigma
 import TauCeti.AlgebraicGeometry.ModularCurve.YFull
 import TauCeti.CategoryTheory.Yoneda
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Rigidifiers over an arbitrary base

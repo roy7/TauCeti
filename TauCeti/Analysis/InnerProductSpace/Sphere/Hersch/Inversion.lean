@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Euclidean.Inversion.Basic
 public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Basic
 import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
 
 /-!
 # Hersch transformations as translated inversions

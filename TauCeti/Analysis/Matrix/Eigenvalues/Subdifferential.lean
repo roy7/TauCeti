@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.Matrix.Spectrum
 public import TauCeti.Analysis.Convex.SupportFunction
-public import TauCeti.Analysis.Matrix.SelfAdjoint
+import TauCeti.Analysis.Matrix.SelfAdjoint
 import TauCeti.Analysis.Convex.Caratheodory
 import TauCeti.Analysis.Convex.Subdifferential.SupportFunction
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.Matrix.Eigenvalues.Variational
 import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import TauCeti.Analysis.Matrix.Frobenius
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The subdifferential of the largest eigenvalue

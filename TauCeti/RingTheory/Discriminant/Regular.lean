@@ -7,9 +7,11 @@ module
 
 public import Mathlib.RingTheory.Discriminant
 public import TauCeti.LinearAlgebra.BilinearMap.Gram.Determinant
-public import TauCeti.RingTheory.Semisimple.Trace.Form
-public import TauCeti.RingTheory.Trace.Regular.AlgHom
+import TauCeti.RingTheory.Semisimple.Trace.Form
+import TauCeti.RingTheory.Trace.Regular.AlgHom
 import TauCeti.Algebra.Group.AddSubgroup.ToIntSubmodule
+public import TauCeti.RingTheory.Trace.Regular
+import TauCeti.RingTheory.Localization.Module.Basis
 
 /-!
 # The regular discriminant of a possibly noncommutative algebra

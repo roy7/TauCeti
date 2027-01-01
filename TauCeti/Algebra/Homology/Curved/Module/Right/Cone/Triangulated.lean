@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Triangle
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Triangulated
-public import TauCeti.CategoryTheory.Triangulated.Signs
+import TauCeti.CategoryTheory.Triangulated.Signs
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Distinguished mapping-cone triangles of curved DG right modules

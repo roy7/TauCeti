@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Lift
+import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Lift
 
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+public import TauCeti.RingTheory.AdicCompletion.CompletedGenericField.Basic
+import Mathlib.RingTheory.AdicCompletion.Functoriality
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Maps of completed generic fields and Frobenius lifts

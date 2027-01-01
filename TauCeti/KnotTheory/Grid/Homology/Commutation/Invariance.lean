@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Equation
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Equation
 public import TauCeti.KnotTheory.Grid.Homology.Commutation.Basic
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.Assembly
 
 /-!
 # Commutation invariance of `GH⁻`

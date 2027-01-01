@@ -17,6 +17,7 @@ import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Process.SkorokhodSpace.Donsker
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Probability.Process.SkorokhodSpace.Modification
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Running maxima and first-passage times of random walks

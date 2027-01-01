@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.Complexific
 import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential.FormalAdjoint
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.AlternatingForm.Complexification
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The formal adjoint of the Dolbeault operator

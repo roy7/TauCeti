@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Borel
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.UnipotentCharts
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.UnipotentCharts
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 

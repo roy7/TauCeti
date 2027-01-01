@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Kummer.Basic
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
 import TauCeti.Topology.LocallyConstant.Basic
 import Mathlib.Topology.Algebra.Module.Equiv.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # The topological limit Kummer comparison

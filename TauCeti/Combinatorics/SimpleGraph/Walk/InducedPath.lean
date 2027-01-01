@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Paths
-public import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 import Mathlib.Combinatorics.SimpleGraph.Hasse
 import Mathlib.SetTheory.Cardinal.NatCard
+public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Subgraph
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # Induced paths and holes

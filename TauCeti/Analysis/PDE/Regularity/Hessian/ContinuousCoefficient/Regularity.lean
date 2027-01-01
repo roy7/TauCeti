@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.PDE.Regularity.Hessian.Freezing
-public import TauCeti.Analysis.PDE.Regularity.Hessian.IntegrabilityGain
-public import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+import TauCeti.Analysis.PDE.Regularity.Hessian.IntegrabilityGain
+import TauCeti.Analysis.Sobolev.Wkp.Leibniz
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Interior `W^{2,q}` regularity for continuous principal coefficients

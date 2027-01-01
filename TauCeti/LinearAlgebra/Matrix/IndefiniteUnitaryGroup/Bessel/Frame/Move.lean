@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Homogen
 public import TauCeti.LinearAlgebra.Matrix.RowPad
 import TauCeti.LinearAlgebra.Matrix.SkewHermitian
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Moves between Bessel frames with the same products

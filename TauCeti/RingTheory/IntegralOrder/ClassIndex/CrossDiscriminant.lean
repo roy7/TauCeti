@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.BilinearMap.Gram.CrossDiscriminant
-public import TauCeti.RingTheory.IntegralOrder.ClassIndex.Bound
+import TauCeti.RingTheory.IntegralOrder.ClassIndex.Bound
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Algebra.Module.Lattice.Full
+public import TauCeti.RingTheory.Trace.Regular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Products of small norm from the cross-discriminant

@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Group.Pointwise.Set.Basic
 public import Mathlib.Algebra.Group.Prod
 public import Mathlib.Algebra.Group.Submonoid.Membership
 public import Mathlib.GroupTheory.Finiteness
-public import TauCeti.Algebra.Group.Pointwise.Set.PowSaturation
+import TauCeti.Algebra.Group.Pointwise.Set.PowSaturation
 public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
 import TauCeti.Algebra.Group.Ideal
 import Mathlib.Algebra.Group.Pointwise.Set.BigOperators

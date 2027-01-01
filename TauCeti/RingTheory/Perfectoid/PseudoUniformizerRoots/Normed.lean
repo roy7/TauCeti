@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import TauCeti.Analysis.Normed.Ring.CompatibleNorm
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Gauge
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The normed ring structure of the spectral gauge

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.CappedOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.CappedOrbit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CappedOrbit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.GluedDisc
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
 
 /-!
 # The energy of the plumbed members of the associativity family at their capped orbits

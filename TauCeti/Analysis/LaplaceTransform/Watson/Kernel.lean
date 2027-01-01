@@ -5,11 +5,12 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.MellinTransform.Basic
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 import TauCeti.Analysis.LaplaceTransform.Remainder
 import TauCeti.Analysis.MellinTransform.Growth
 import TauCeti.MeasureTheory.Integral.Exp.Damped
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # Watson's lemma for general kernels

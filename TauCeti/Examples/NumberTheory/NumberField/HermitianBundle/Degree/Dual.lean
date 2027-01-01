@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Class
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Dual
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Class
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Dual
 
 /-!
 # The Arakelov degree of a dual line: checks

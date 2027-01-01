@@ -5,7 +5,11 @@ Authors: Claude, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+import TauCeti.Algebra.Ring.Commutator.G2
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+public import TauCeti.RingTheory.DividedPowers.Associative
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Normal ordering divided powers for the short pair in type `G₂`

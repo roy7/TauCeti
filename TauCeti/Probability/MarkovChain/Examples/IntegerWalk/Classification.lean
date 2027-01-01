@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.MarkovChain.Classification
-public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
-public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.ReturnMean
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
+import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.ReturnMean
+public import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classification of nearest-neighbor integer walks

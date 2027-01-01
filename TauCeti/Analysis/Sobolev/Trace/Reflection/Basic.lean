@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.HalfSpace
+import TauCeti.Analysis.Sobolev.Trace.HalfSpace
 public import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
 public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
@@ -17,6 +17,12 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.AEScalarTests
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Even reflection across a hyperplane preserves weak differentiability

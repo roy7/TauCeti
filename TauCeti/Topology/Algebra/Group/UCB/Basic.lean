@@ -11,7 +11,7 @@ public import Mathlib.Analysis.Normed.Order.Lattice
 public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 public import Mathlib.Topology.UniformSpace.HeineCantor
-public import TauCeti.Topology.ContinuousMap.Bounded.Normed
+import TauCeti.Topology.ContinuousMap.Bounded.Normed
 
 /-!
 # Bounded functions uniformly continuous under small left multiplication

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GL2.CompactCartan
-public import TauCeti.Algebra.Lie.Sl2.Coordinates
-public import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.Algebra.Lie.Sl2.Coordinates
+import TauCeti.LinearAlgebra.Finsupp.Supported
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `𝔤𝔩₂(ℂ)`-module of all compact weights

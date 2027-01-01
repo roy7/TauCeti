@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Connected.TotallyDisconnected
-public import TauCeti.Topology.Algebra.Group.Conjugacy
+import TauCeti.Topology.Algebra.Group.Conjugacy
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Quotient
 import Mathlib.Topology.Separation.Connected
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The congruence topology on continuous automorphisms

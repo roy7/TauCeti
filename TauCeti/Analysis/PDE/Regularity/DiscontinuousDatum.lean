@@ -13,6 +13,7 @@ import TauCeti.Analysis.PDE.DirichletProblem.Interval
 import TauCeti.Analysis.PDE.Regularity.Hessian.Interval
 import TauCeti.Analysis.PDE.Regularity.Interval
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A jump in the datum stops elliptic regularity

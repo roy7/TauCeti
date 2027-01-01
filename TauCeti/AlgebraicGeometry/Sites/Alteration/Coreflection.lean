@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.DominantPart
 public import TauCeti.AlgebraicGeometry.Sites.Alteration.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Alteration objects from the maximally dominating part

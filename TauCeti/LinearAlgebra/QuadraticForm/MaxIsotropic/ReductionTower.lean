@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Card
+import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Card
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.LinearAlgebra.QuadraticForm.IsotropicReduction
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Successive isotropic reductions and their fibres

@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.LFunctions.Continued.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.FiniteOrder
 import TauCeti.Analysis.Polynomial.Order
 import TauCeti.NumberTheory.LFunctions.GammaFactor.Growth
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Pole-cleared continued functions and their order of growth

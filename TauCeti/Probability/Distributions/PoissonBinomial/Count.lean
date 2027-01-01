@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
 public import TauCeti.Probability.Distributions.Bernoulli.UniqueSuccess
 import TauCeti.Probability.Distributions.Binomial.Tail
 import TauCeti.Probability.Independence.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
 
 /-!
 # Counts of independent events

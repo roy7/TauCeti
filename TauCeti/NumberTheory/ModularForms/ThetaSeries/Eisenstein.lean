@@ -8,10 +8,12 @@ module
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.LevelOne
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
 import Mathlib.NumberTheory.ModularForms.EisensteinSeries.QExpansion
 import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import TauCeti.NumberTheory.Bernoulli.Values
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Theta series of even unimodular lattices of rank `8` and `16`

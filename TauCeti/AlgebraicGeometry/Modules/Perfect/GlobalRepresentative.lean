@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Perfect.TorAmplitude
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
+import TauCeti.AlgebraicGeometry.Modules.Perfect.TorAmplitude
 public import TauCeti.AlgebraicGeometry.VectorBundle.ResolutionProperty.Basic
 import TauCeti.Algebra.Homology.DerivedCategory.Efface
 import TauCeti.Algebra.Homology.DerivedCategory.SingleHomology
 import TauCeti.AlgebraicGeometry.Modules.Derived.Locality
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Cohomology
 import TauCeti.AlgebraicGeometry.VectorBundle.ResolutionProperty.Effacement
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FiniteLevel
+public import TauCeti.AlgebraicGeometry.Modules.Derived.Tensor
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Perfect complexes on a scheme with the resolution property

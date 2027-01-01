@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.ChangeBand.Restriction
-public import TauCeti.CategoryTheory.Sites.Descent.EssSurj
+import TauCeti.CategoryTheory.Sites.Descent.EssSurj
 
 import TauCeti.CategoryTheory.Limits.Shapes.IsTerminal
 import TauCeti.CategoryTheory.Sites.Descent.Gerbe.MorphismPullback
+public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.EssSurj
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # The change-of-band prestack of a banded gerbe

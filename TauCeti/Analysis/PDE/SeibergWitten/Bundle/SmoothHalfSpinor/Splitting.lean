@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Topology.VectorBundle.SpinStructure.HalfSpinorSplitting
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
-import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 
 /-!
 # The splitting of a half-spinor bundle by a smooth nonvanishing section

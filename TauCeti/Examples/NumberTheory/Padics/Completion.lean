@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Completion
-public import TauCeti.RingTheory.AdicCompletion.Finsupp
+import TauCeti.RingTheory.AdicCompletion.Finsupp
 import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.NumberTheory.Padics.PruferQuotient
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import Mathlib.RingTheory.TensorProduct.Nontrivial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples distinguishing three p-adic completions

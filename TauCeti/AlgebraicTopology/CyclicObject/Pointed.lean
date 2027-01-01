@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ReducedFree
+import TauCeti.Algebra.Category.ModuleCat.ReducedFree
 public import TauCeti.AlgebraicTopology.CyclicObject.Connes
 public import TauCeti.AlgebraicTopology.CyclicObject.MixedCone
 public import TauCeti.AlgebraicTopology.SimplicialObject.ReducedHomology

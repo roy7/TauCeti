@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Homotopic
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.IncidenceSign
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.IncidenceSign
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.ProjectiveLine
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
-public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
+import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
 import Mathlib.Topology.Compactification.OnePoint.Sphere
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Generator
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SphereCount
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Embedded curves of `CP²`: the class of a line and the exceptional spheres

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Winding
-public import TauCeti.Analysis.Green.FiniteSum
+import TauCeti.Analysis.Green.Winding
+import TauCeti.Analysis.Green.FiniteSum
 public import TauCeti.Analysis.Green.Examples.CurveArea.Ellipse
-public import TauCeti.Analysis.Green.Examples.CurveArea.DoubleTraversal
+import TauCeti.Analysis.Green.Examples.CurveArea.DoubleTraversal
 public import TauCeti.Analysis.Green.Examples.CurveArea.SqrtReparam
 public import TauCeti.Analysis.Green.Examples.CurveArea.Annulus
-public import TauCeti.Analysis.Green.Examples.CurveArea.Winding
+import TauCeti.Analysis.Green.Examples.CurveArea.Winding
+import TauCeti.Analysis.Green.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Integral.CircleIntegral
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's theorem on circles, ellipses, repeated traversals, and annuli

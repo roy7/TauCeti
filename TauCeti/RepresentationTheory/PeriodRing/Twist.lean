@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Character.WeightSpace
+import TauCeti.RepresentationTheory.Character.WeightSpace
 public import TauCeti.RepresentationTheory.PeriodRing.Admissible
 import TauCeti.Algebra.Group.Action.MulDistribMulAction
 import TauCeti.RepresentationTheory.PeriodRing.ScalarCharacter
+public import TauCeti.RepresentationTheory.WeightSpace
+public import TauCeti.RepresentationTheory.Character.Twist
 
 /-!
 # Twists of period invariants and admissibility by scalar characters

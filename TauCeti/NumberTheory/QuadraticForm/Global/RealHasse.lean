@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HilbertSymbol.Archimedean
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
 
 /-!
 # The archimedean Hasse sign of a quadratic form over a number field

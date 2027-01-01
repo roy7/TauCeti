@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.Unimodular.Extension
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.RingTheory.Polynomial.Monic.LocalRing
+import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs
 
 /-!
 # Horrocks' theorem over a local ring

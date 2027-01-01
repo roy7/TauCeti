@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.MatrixModule
-public import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.RepresentationTheory.OfMulAction
 import TauCeti.NumberTheory.Modular.Relations
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # The permutation module of the determinant-`n` matrix module

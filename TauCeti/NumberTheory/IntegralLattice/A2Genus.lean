@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Determinant3
+import TauCeti.NumberTheory.IntegralLattice.Binary.Determinant3
 public import TauCeti.NumberTheory.IntegralLattice.Mass
 import TauCeti.NumberTheory.IntegralLattice.Binary.NormOne
+import TauCeti.NumberTheory.IntegralLattice.Binary.Isometry
+public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The genus and mass of `A₂`

@@ -5,13 +5,22 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Decomposition
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Jacobian
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Over
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Decomposition
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Jacobian
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Over
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.AtPoint
 import TauCeti.AlgebraicGeometry.PicardFunctor.Coproduct
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Locus
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.LocallyConstant
+import TauCeti.CategoryTheory.Sites.Representable.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The full Picard scheme of a curve

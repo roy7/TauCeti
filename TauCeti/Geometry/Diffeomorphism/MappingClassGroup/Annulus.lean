@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.AddCircle
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
 import TauCeti.Geometry.Diffeomorphism.Evaluation
 import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Dehn twists of the annulus

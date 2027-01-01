@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Mackey.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Pullback
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Mackey.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Pullback
 import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.GroupTheory.DoubleCoset.Finite
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Mackey formula along a continuous homomorphism

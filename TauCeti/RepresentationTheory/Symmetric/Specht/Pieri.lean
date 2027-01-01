@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Stable.InductionProduct
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Pieri
+import TauCeti.RepresentationTheory.Symmetric.Stable.InductionProduct
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Pieri
+public import TauCeti.RepresentationTheory.Symmetric.InductionProduct
+import TauCeti.RepresentationTheory.Symmetric.Specht.Basis
+public import TauCeti.Combinatorics.Young.Interlacing
 
 /-!
 # The horizontal-strip rule for induced symmetric-group characters

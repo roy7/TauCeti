@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Grading
 import TauCeti.RepresentationTheory.KLR.Content.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading of fixed-content cyclotomic presentations

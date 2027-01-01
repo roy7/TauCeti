@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Retraction.Measurable
+import TauCeti.Analysis.Normed.Module.Ball.Retraction.Measurable
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import TauCeti.Analysis.Normed.Module.Ball.Retraction
 
 /-!
 # Radial retraction at a random radius

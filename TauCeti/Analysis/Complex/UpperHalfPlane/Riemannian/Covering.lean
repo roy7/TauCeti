@@ -15,6 +15,9 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Orientation
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Criterion
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Based comparison of local isometric coverings of the upper half-plane

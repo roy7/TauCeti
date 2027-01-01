@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
-public import TauCeti.Algebra.Homology.Ext.Map.Adjunction
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.Algebra.Homology.Ext.Map.Adjunction
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # `Ext` groups are invariant under an additive equivalence

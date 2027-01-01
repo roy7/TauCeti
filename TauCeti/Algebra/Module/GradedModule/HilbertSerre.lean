@@ -9,8 +9,8 @@ public import Mathlib.RingTheory.Artinian.Ring
 public import Mathlib.RingTheory.Length
 public import Mathlib.RingTheory.Polynomial.HilbertPoly
 public import Mathlib.RingTheory.PowerSeries.Basic
-public import TauCeti.Algebra.Module.GradedModule.MvPolynomial
-public import TauCeti.Algebra.Polynomial.Eval.IntCast
+import TauCeti.Algebra.Module.GradedModule.MvPolynomial
+import TauCeti.Algebra.Polynomial.Eval.IntCast
 import Mathlib.Algebra.Polynomial.Taylor
 import Mathlib.RingTheory.HopkinsLevitzki
 import Mathlib.RingTheory.Polynomial.Basic
@@ -29,6 +29,8 @@ import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.Polynomial.HilbertPoly
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
+public import TauCeti.Algebra.Module.GradedModule.Quotient
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # The Hilbert–Serre theorem over an Artinian coefficient ring

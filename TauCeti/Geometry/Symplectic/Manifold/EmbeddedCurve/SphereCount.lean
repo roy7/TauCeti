@@ -10,6 +10,12 @@ import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Sphere
 import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount.Rigid
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Coincidence
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Taubes's count in the class of an embedded sphere

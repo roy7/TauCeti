@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
-public import TauCeti.AlgebraicTopology.Singular.Cubical.CoherentHomotopy
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Singular.Cubical.CoherentHomotopy
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Deformation
+import TauCeti.Topology.Homotopy.Extension.Cube
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Deforming singular cubes into a subspace

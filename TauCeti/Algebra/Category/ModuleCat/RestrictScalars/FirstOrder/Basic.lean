@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Lie.Derivation.FirstOrder
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Ring.SquareZero
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Inner changes of first-order restrictions

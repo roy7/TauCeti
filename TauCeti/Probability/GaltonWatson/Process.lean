@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.GaltonWatson.Kernel
-public import TauCeti.Probability.Moments.ConvolutionPower
+import TauCeti.Probability.Moments.ConvolutionPower
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # The Galton–Watson process: generating functions and moments

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.QuotientGroup.Map
-public import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Group
+import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Group
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Basic
+public import TauCeti.RingTheory.PolynomialLaw.Determinant.Comap
 
 /-!
 # Refining the group quotient of a determinant

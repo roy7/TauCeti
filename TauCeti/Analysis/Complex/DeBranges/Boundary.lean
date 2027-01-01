@@ -12,6 +12,8 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Complex.IsolatedZero
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Product
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The de Branges norm on the real line, and point evaluations

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.TwistedDual
 public import TauCeti.RepresentationTheory.KLR.Symmetries.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The duality `⊛` on graded quiver Hecke modules

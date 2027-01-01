@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Trace estimates for changes of orthogonal projection

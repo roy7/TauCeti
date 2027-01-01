@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.Refinement
+import TauCeti.Probability.Finance.SimpleStrategy.Refinement
 import TauCeti.Algebra.Order.Interval.Increment
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Associativity of elementary integration

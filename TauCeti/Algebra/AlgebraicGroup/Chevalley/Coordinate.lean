@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.MultiplicativeMatrix
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The coordinate algebra and universal matrix of a Chevalley datum

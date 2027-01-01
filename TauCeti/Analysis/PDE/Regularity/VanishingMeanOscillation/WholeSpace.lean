@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem.HomogeneousSobolev
+import TauCeti.Analysis.PDE.DirichletProblem.HomogeneousSobolev
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 import TauCeti.Analysis.Matrix.EuclideanLin.BoundedMeanOscillation
 import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Regularity
@@ -13,6 +13,11 @@ import TauCeti.Analysis.Sobolev.D1p0.Restriction
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
+public import TauCeti.Analysis.Sobolev.D1p0.Basic
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.MeasureTheory.Function.Lp.Duality
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The whole-space `W^{1,p}` estimate for coefficients of small BMO seminorm, `1 < p < ∞`

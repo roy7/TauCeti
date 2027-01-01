@@ -8,6 +8,12 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
 public import TauCeti.LinearAlgebra.End.Coinvariants
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Rank-one coinvariants on the Tate module of an elliptic curve

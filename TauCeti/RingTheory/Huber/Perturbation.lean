@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.OpenMapping
-public import TauCeti.Topology.Algebra.Module.Bounded
+import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.Topology.Algebra.Module.Bounded
 
 import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
 import TauCeti.Topology.Algebra.Nonarchimedean.Pi
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # Small perturbations of surjections over a Tate ring

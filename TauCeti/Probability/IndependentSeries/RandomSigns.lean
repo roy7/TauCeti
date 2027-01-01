@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.IndependentSeries.ThreeSeries
+import TauCeti.Probability.IndependentSeries.ThreeSeries
 import Mathlib.Analysis.PSeries
+import TauCeti.Probability.IndependentSeries.TwoSeries
 
 /-!
 # Series with random signs

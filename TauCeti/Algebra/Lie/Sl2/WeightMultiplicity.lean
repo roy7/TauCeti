@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Decomposition
+import TauCeti.Algebra.Lie.Sl2.Decomposition
 import Mathlib.Data.Fin.Rev
 import TauCeti.Algebra.Lie.Sl2.Spectrum
 import TauCeti.Algebra.Lie.Submodule.Decomposition
 import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+import TauCeti.Algebra.Lie.Sl2.Classification
+import TauCeti.Algebra.Lie.Subalgebra.Top
+public import Mathlib.Algebra.Lie.Sl2
 
 /-!
 # Symmetry of the weight multiplicities of an `sl₂`-module

@@ -9,7 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Geometry.Sphere.LinearIsometry
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Identification of the unit circle in two-dimensional Euclidean space with the complex circle

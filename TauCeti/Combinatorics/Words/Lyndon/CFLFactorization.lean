@@ -10,6 +10,10 @@ public import Mathlib.Data.Multiset.Sort
 public import TauCeti.Combinatorics.Words.Lyndon.Basic
 import Mathlib.Data.Fintype.Fin
 import TauCeti.Data.Multiset.Sort
+import TauCeti.Data.List.Lex
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Basic
+public import Mathlib.Algebra.Group.Nat.Defs
 
 /-!
 # Chen–Fox–Lyndon factorization

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Yoneda.VertexSimple
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Yoneda.VertexSimple
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedSimple
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded and ungraded Ext for the one-arrow quiver

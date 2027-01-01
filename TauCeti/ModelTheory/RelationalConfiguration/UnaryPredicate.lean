@@ -5,18 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Unary
+import TauCeti.ModelTheory.BackAndForth.Unary
 public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
-public import TauCeti.ModelTheory.RelationalConfiguration.EZero
+import TauCeti.ModelTheory.RelationalConfiguration.EZero
 public import TauCeti.ModelTheory.Infinitary.Count
-public import TauCeti.ModelTheory.RelationalConfiguration.Topology
-public import TauCeti.ModelTheory.Scott.Unary
+import TauCeti.ModelTheory.RelationalConfiguration.Topology
+import TauCeti.ModelTheory.Scott.Unary
 import Mathlib.Algebra.Group.Pointwise.Set.Card
 import Mathlib.Topology.Baire.Lemmas
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Data.Set.Card
 import TauCeti.Logic.Equiv.Basic
 import TauCeti.ModelTheory.RelationalConfiguration.BorelIsomorphism
+public import TauCeti.SetTheory.Descriptive.EZero
+public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
+public import TauCeti.ModelTheory.Scott.Height
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.ENat.Lattice
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Unary predicates in the coding space

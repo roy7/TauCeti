@@ -6,16 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Tower.Picard
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.KrullDimension
-public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
 public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
-public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Picard
+import TauCeti.AlgebraicGeometry.Blowup.Tower.Projective
+public import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Picard lattices of the projective plane and point blow-up towers

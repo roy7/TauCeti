@@ -7,8 +7,11 @@ module
 
 public import Mathlib.NumberTheory.LSeries.Nonvanishing
 public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Even
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Analytic cards of primitive Dirichlet characters

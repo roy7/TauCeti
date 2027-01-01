@@ -10,8 +10,9 @@ public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.Topology.Covering.Basic
 public import Mathlib.CategoryTheory.Comma.Over.Basic
-public import TauCeti.Topology.Category.TopCat.Over
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Category.TopCat.Over
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.Topology.Connected.LocallyPathConnected
 
 /-!
 # The category of covering spaces over a fixed base

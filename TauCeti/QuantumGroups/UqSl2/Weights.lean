@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Action.Pow
-public import TauCeti.LinearAlgebra.Eigenspace.Transport
+import TauCeti.Algebra.Group.Action.Pow
+import TauCeti.LinearAlgebra.Eigenspace.Transport
 public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
-public import TauCeti.QuantumGroups.UqSl2.Basic
+import TauCeti.QuantumGroups.UqSl2.Basic
 public import TauCeti.QuantumGroups.UqSl2.Hopf
 public import TauCeti.QuantumGroups.QuantumInteger.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable

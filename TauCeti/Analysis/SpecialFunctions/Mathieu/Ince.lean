@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Mathieu.BasicSolutions
+import TauCeti.Analysis.SpecialFunctions.Mathieu.BasicSolutions
 public import TauCeti.Analysis.SpecialFunctions.Mathieu.Floquet.Basic
 import TauCeti.Algebra.LinearRecurrence.VariableCoefficient
 import TauCeti.Analysis.SpecialFunctions.Mathieu.Floquet.Fourier

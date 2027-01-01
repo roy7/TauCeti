@@ -8,6 +8,11 @@ module
 public import TauCeti.MeasureTheory.Constructions.Setoid.Exchangeable
 public import TauCeti.ModelTheory.RelationalConfiguration.Setoid
 public import TauCeti.Probability.Exchangeability.RelationalLaw.Basic
+import TauCeti.Data.Setoid.Finite
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Exchangeable partition laws as exchangeable relational laws

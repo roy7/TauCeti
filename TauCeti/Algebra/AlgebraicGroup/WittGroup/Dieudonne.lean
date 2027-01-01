@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.WittGroup.Primitive
 public import TauCeti.Algebra.Module.LinearMap.NatLERec
 public import TauCeti.RingTheory.WittVector.Dieudonne.Truncated
 import TauCeti.Algebra.Colimit.Module.Range
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Primitive
 
 /-!
 # The Dieudonné module of a unipotent commutative group

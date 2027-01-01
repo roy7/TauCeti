@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Reye.ReductionImage
+import TauCeti.GroupTheory.Coxeter.Reye.ReductionImage
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.LinearAlgebra.SymplecticGroup.Card
+import TauCeti.GroupTheory.Coxeter.Reye.SymplecticImage
+public import TauCeti.GroupTheory.Coxeter.Reye.RadicalFixing
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The orders of the T246 reflection group modulo two

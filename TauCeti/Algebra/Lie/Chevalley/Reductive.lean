@@ -8,11 +8,14 @@ module
 public import TauCeti.Algebra.Lie.Chevalley.Basic
 public import Mathlib.Algebra.Lie.Solvable
 public import Mathlib.LinearAlgebra.Dual.BaseChange
-public import TauCeti.Algebra.Lie.Prod
+import TauCeti.Algebra.Lie.Prod
 public import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.CorootSpan
 import TauCeti.LinearAlgebra.RootSystem.IntegralValues
 import Mathlib.RingTheory.Flat.Equalizer
+public import TauCeti.Algebra.Lie.Hom
+public import Mathlib.Algebra.Lie.Prod
+public import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The central and derived parts of a full Chevalley Lie algebra

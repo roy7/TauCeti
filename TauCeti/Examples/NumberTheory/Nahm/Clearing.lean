@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Nahm.Clearing
-public import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.NumberTheory.Real.GoldenRatio
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the clearing polynomials of the Nahm equations

@@ -18,6 +18,7 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.NonIntegrable
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.RpowLaplace
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Improper-integral asymptotics and logarithmic decay

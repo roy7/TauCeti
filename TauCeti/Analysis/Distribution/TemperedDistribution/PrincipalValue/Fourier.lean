@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Distribution.TemperedDistribution.PrincipalValue.Basic
 public import TauCeti.MeasureTheory.Measure.TemperateGrowth
 public import TauCeti.MeasureTheory.Function.Sign
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals

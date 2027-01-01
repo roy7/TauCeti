@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.QInteger
-public import TauCeti.RingTheory.DeltaRing.Distinguished
+import TauCeti.Algebra.Ring.QInteger
+import TauCeti.RingTheory.DeltaRing.Distinguished
 public import TauCeti.RingTheory.DeltaRing.PadicInt
 public import TauCeti.RingTheory.DeltaRing.PowerSeries
 import TauCeti.RingTheory.PowerSeries.QInteger
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `δ`-structure of the `q`-de Rham prism

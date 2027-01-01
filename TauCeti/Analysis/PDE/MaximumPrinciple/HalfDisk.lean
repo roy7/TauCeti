@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Regularity.Meyers.Example
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hopf's lemma fails for measurable divergence-form coefficients

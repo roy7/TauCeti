@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Representative
-public import TauCeti.Algebra.HopfAlgebra.Module.MatrixCoefficient
+import TauCeti.Algebra.HopfAlgebra.Module.MatrixCoefficient
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TypeOne
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Dual
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
+public import TauCeti.Algebra.Bialgebra.Module.MatrixCoefficient
 
 /-!
 # The quantized coordinate algebra

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RingTheory.Polynomial.SymmetricPower
 public import TauCeti.LinearAlgebra.Projectivization.AffineChart
-public import TauCeti.RingTheory.Polynomial.DegreeLT.Projectivization
+import TauCeti.RingTheory.Polynomial.DegreeLT.Projectivization
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
-public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # The symmetric power of the projective line is projective space

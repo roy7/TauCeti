@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors, Jin-Cheng Guu
 module
 
 public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-! # A component criterion for the left triangle
 

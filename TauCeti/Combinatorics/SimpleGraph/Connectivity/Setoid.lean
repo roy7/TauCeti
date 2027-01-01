@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
-public import TauCeti.Combinatorics.SimpleGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.Basic
 public import TauCeti.Order.Partition.Setoid
 
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected

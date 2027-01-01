@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Chebotarev.GaloisCharacter.Cyclotomic.Basic
 import TauCeti.NumberTheory.Chebotarev.Density.SplitsCompletely
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligible
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Basic
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # Surjectivity of the cyclotomic Artin map

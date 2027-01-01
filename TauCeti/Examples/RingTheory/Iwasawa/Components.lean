@@ -12,6 +12,23 @@ import TauCeti.Algebra.MonoidAlgebra.LocalRing
 import TauCeti.RepresentationTheory.GroupAlgebra.Cyclic.Two
 import TauCeti.RepresentationTheory.GroupAlgebra.Isotypic
 import TauCeti.RingTheory.Iwasawa.Char.Product
+import TauCeti.Algebra.Ring.Prod
+import TauCeti.Data.ZMod.Two
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Examples of split character components

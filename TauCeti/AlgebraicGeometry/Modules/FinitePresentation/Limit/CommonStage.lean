@@ -5,7 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Descent
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finitely presented sheaves on finitely many limits at a common stage

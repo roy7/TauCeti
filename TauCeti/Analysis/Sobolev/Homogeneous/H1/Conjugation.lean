@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Homogeneous.H1.Symmetry
+import TauCeti.Analysis.Sobolev.Homogeneous.H1.Symmetry
 public import TauCeti.Analysis.Sobolev.Homogeneous.PhaseGroup
 public import TauCeti.Analysis.InnerProductSpace.Complexification.Conj
-public import TauCeti.Analysis.Fourier.LpSpace.Conjugation
+import TauCeti.Analysis.Fourier.LpSpace.Conjugation
 import TauCeti.Analysis.Fourier.ChangeOfVariables
+import TauCeti.MeasureTheory.Function.Lp.Star
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugation on the homogeneous energy space

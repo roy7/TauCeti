@@ -10,17 +10,19 @@ public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RepresentationTheory.Submodule
 public import TauCeti.RepresentationTheory.ClassicalGroups.Rational
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.PointSeparation
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
-public import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
-public import TauCeti.Algebra.Lie.DirectSum
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.PointSeparation
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
+import TauCeti.Algebra.AlgebraicGroup.Representation.LieStable
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
+import TauCeti.Algebra.Lie.DirectSum
 import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 import TauCeti.RingTheory.FiniteType.Tensor.PointSeparation
+public import Mathlib.Algebra.Lie.DirectSum
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # The differential of a rational representation of `GL n ℂ`

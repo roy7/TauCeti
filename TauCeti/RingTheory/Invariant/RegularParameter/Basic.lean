@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.PowerBasis
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.RingTheory.Invariant.Basic
 import Mathlib.FieldTheory.Galois.IsGaloisGroup
-import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Pointwise
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.LocalRing.Monogenic
 import TauCeti.RingTheory.LocalRing.Pointwise
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Invariants of a group moving one parameter of a regular local ring

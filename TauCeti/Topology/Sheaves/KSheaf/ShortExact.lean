@@ -8,15 +8,19 @@ module
 public import Mathlib.Algebra.Homology.GrothendieckAbelian
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteProducts
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
-public import TauCeti.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
-public import TauCeti.CategoryTheory.ObjectProperty.FunctorCategory.Shift
-public import TauCeti.Topology.Sets.Compacts
+import TauCeti.Algebra.Homology.Embedding.Restriction.Shift
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.FunctorCategory.Shift
+import TauCeti.Topology.Sets.Compacts
 public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
 import TauCeti.Topology.Sheaves.KSheaf.Kernel
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+public import Mathlib.Algebra.Homology.Embedding.Extend
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Short exact sequences and mapping cones of homotopy K-sheaves

@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.MeasureTheory.Measure.ZeroOne
 import TauCeti.Probability.PointProcess.OccurrenceTime.Count
 import TauCeti.Probability.PointProcess.OccurrenceTime.Stopping
+import TauCeti.Probability.PointProcess.OccurrenceTime.Reconstruction
+import TauCeti.MeasureTheory.Measure.Dirac
 
 /-!
 # The events of a temporal point measure

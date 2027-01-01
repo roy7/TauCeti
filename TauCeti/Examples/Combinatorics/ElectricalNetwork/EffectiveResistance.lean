@@ -8,9 +8,13 @@ module
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.HitBefore
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Series and parallel reductions

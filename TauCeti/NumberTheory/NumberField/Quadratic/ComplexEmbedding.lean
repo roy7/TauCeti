@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Algebra.QuadraticAlgebra.AlgEquiv
-public import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.Algebra.QuadraticAlgebra.Star
 import TauCeti.Analysis.Real.Sqrt
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # The complex embeddings of an imaginary quadratic field

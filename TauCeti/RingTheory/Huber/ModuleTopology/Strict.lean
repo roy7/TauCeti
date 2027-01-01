@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
 public import Mathlib.Topology.Maps.Strict.Module
 
 import TauCeti.RingTheory.Finiteness.Tower
 import TauCeti.RingTheory.Ideal.ArtinRees
+public import TauCeti.RingTheory.Huber.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Strict linear maps of finite modules over a Huber ring with a noetherian ring of definition

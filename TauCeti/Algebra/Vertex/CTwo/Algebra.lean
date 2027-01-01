@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Vertex.CTwo.Basic
 public import TauCeti.RingTheory.Poisson.Basic
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 import TauCeti.Algebra.Vertex.Borcherds.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The `C₂`-algebra of a vertex algebra

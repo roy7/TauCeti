@@ -13,13 +13,16 @@ public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import TauCeti.NumberTheory.Dwork.SymmetryGroup
 public import TauCeti.RingTheory.LocalRing.Hessian
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Projective.ZeroLocus
-public import TauCeti.RingTheory.MvPolynomial.Ideal.Derivative
+import TauCeti.RingTheory.MvPolynomial.Ideal.Derivative
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import TauCeti.Algebra.MvPolynomial.PDeriv
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Basic
+public import TauCeti.RingTheory.Derivation.DerivationIdeal
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The equation of the Dwork pencil and the singular points of its fibres

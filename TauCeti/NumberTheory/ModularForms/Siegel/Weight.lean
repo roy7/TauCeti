@@ -16,6 +16,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Analytic.Polynomial.Action
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.RepresentationTheory.Character.Twist
 
 /-!
 # Holomorphic weights of Siegel modular forms

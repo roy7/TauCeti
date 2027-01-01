@@ -14,6 +14,8 @@ import TauCeti.RepresentationTheory.Rep.DirectSum.Decomposition
 import TauCeti.RepresentationTheory.Symmetric.MatchingGelfandPair
 import TauCeti.RepresentationTheory.Symmetric.Stable.SetPartition
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Littlewood
+import TauCeti.RepresentationTheory.Symmetric.Specht.Orthogonality
+import TauCeti.RepresentationTheory.Induction.Permutation
 
 /-!
 # The permutation representation on perfect matchings

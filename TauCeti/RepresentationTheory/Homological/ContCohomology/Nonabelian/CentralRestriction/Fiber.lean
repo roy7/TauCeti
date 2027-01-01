@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CentralRestriction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fibres of the restriction of classes with a central restriction

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.GraphEpigraph.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Uniform
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Uniform
 public import TauCeti.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The region above a hyperbola branch as a regular domain

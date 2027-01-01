@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
 public import TauCeti.KnotTheory.SmoothCircle
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 
 /-!
 # Conway mutation of knots

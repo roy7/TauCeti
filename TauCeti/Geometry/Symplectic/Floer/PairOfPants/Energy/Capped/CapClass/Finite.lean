@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.CapClass
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
 import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere.Finite
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped.FormIntegral
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThreePoleSphere
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finitely many classes of the comparison family below every area level

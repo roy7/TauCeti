@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Control.Hautus
+import TauCeti.LinearAlgebra.Matrix.Control.Hautus
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Control.KalmanDecomposition
 import TauCeti.LinearAlgebra.Matrix.Control.Pole.Shifting
+public import Mathlib.Algebra.Algebra.Spectrum.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Stabilizability with poles in a prescribed set

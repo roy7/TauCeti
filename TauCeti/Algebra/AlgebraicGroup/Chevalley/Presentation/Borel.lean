@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Negative
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Torus
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Positive
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # The Borel subgroup of Steinberg's presented group

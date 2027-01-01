@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.InnerProductSpace.BasisSpan
-public import TauCeti.Dynamics.Cocycle.LyapunovExponent
+import TauCeti.Analysis.InnerProductSpace.BasisSpan
+import TauCeti.Dynamics.Cocycle.LyapunovExponent
 public import TauCeti.Dynamics.Cocycle.Oseledets.TwoSided
 import Mathlib.RingTheory.Nilpotent.Basic
 import TauCeti.Algebra.Ring.SquareZero
 import TauCeti.Analysis.Asymptotics.LogRate
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.Examples.Dynamics.HyperbolicSet.Linear.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Oseledets' theorem for constant diagonal and unipotent generators

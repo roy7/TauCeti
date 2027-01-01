@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.Derived.Adjunction
-public import TauCeti.AlgebraicTopology.ModelCategory.BrownLemma
+import TauCeti.AlgebraicTopology.ModelCategory.BrownLemma
 public import TauCeti.AlgebraicTopology.ModelCategory.Quillen.Basic
 import Mathlib.AlgebraicTopology.ModelCategory.DerivabilityStructureCofibrant
 import Mathlib.AlgebraicTopology.ModelCategory.DerivabilityStructureFibrant
 import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
+public import Mathlib.AlgebraicTopology.ModelCategory.CofibrantObjectHomotopy
+public import Mathlib.AlgebraicTopology.ModelCategory.FibrantObjectHomotopy
+public import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Derives
 
 /-!
 # The derived adjunction of a Quillen adjunction

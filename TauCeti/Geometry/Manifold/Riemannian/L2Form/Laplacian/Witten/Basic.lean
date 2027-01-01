@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Riemannian.WittenLaplacian
 
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Adjoint
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # The Witten Laplacian on `L²` forms

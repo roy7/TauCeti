@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 public import TauCeti.Geometry.Manifold.Density.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Orientations from nowhere-vanishing top forms

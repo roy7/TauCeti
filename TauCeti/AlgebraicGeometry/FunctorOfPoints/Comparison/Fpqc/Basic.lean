@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
-public import TauCeti.Algebra.Category.CommAlgCat.Fppf
+import TauCeti.Algebra.Category.CommAlgCat.Fppf
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.Zariski.Basic
 import TauCeti.AlgebraicGeometry.Sites.Flat
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.AlgebraicGeometry.Group.Affine
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Comparison of the affine and scheme fpqc sites

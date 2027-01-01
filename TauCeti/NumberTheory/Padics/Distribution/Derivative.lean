@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Dual
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Polynomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The transpose derivative of locally analytic distributions

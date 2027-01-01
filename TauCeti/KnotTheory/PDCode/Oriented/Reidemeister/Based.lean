@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.CategoryTheory.PathCategory.Basic
-public import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Symmetric
 public import TauCeti.KnotTheory.PDCode.Oriented.Mark
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Component
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Marked Reidemeister moves

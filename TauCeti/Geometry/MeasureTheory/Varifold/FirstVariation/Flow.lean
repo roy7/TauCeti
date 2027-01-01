@@ -8,7 +8,7 @@ module
 public import TauCeti.Dynamics.Flow.OfLipschitz
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Geometry.MeasureTheory.Varifold.Pushforward
-public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
+import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
 
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.ParametricIntegral
@@ -17,6 +17,8 @@ import TauCeti.Dynamics.Flow.Variational
 import TauCeti.Dynamics.Flow.VectorField
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Topology.Grassmannian.StarProjection.Jacobian.Deriv
+import TauCeti.Topology.Grassmannian.ImagePlane
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The first variation as the derivative of mass along a flow

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Petersson.Hecke
+import TauCeti.NumberTheory.ModularForms.Petersson.Hecke
 public import TauCeti.NumberTheory.ModularForms.Petersson.Orthogonal
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.PrimePower
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 
 /-!
 # Normality of the good Hecke operators

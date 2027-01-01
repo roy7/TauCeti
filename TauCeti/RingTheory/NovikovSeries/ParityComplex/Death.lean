@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.ReturnWord
+import TauCeti.RingTheory.NovikovSeries.OrbitZeta.ReturnWord
 public import TauCeti.RingTheory.NovikovSeries.ParityComplex.Cancellation
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The torsion times the zeta function at the death or birth of a pair of generators

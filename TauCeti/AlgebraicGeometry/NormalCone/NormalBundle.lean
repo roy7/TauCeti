@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NormalCone.NormalSheaf
-public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.FunctorOfPoints
+import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace.FunctorOfPoints
+public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace
 
 /-!
 # The normal bundle as the total space of the dual of the conormal sheaf

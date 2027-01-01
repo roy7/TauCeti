@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Product
+import TauCeti.AlgebraicGeometry.Limits.Affine.Product
 public import Mathlib.CategoryTheory.FiberedCategory.Fibered
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.GroupLaw
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The category `Ell/B` of elliptic curves over `B`-schemes

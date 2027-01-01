@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Residue.Rectangle
-public import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
+import TauCeti.Analysis.Contour.Residue.Rectangle
+import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.NumberTheory.LSeries.VerticalIntegral
+public import TauCeti.Analysis.MellinTransform.SmoothCutoff
+public import Mathlib.NumberTheory.LSeries.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothed coefficient sums across a simple pole

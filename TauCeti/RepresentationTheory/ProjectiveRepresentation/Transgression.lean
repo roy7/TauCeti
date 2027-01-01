@@ -7,8 +7,9 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.Character.Duality
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.CommonExtension
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Finite
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Finite
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+import Mathlib.GroupTheory.Abelianization.Finite
 
 /-!
 # Surjective character transgression for the common lifting extension

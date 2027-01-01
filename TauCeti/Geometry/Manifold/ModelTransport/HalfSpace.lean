@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
-public import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
+import TauCeti.Geometry.Manifold.ModelTransport.Diffeomorph
 public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Half-space charts for a manifold without boundary

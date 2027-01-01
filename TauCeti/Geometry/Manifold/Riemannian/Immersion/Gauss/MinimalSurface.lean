@@ -5,10 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Minimal
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Minimal
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.TangentialTrace
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import Mathlib.Data.Fin.Tuple.Reflection
 import TauCeti.Geometry.Manifold.IsManifold.Basic
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Pola
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Weyl.Sectional
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Tangential Ricci curvature of minimal surfaces

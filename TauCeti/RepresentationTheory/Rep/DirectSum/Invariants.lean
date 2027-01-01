@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
 import TauCeti.LinearAlgebra.Pi
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Fixed dimensions of finite direct sums

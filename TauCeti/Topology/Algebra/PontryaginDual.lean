@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.PontryaginDual
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Polish
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Polish
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Circle.Arc
+public import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Topology of Pontryagin duals

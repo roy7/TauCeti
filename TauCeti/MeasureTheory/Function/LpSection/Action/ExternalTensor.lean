@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
-public import TauCeti.MeasureTheory.Function.LpSection.Action
+import TauCeti.MeasureTheory.Function.LpSection.Action
 public import TauCeti.MeasureTheory.Function.LpSection.Action.HermitianSum
 public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
 public import TauCeti.MeasureTheory.Group.Action
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.ExternalProduct
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.ExternalProduct
+public import TauCeti.RepresentationTheory.Continuous.TensorProduct.Completion
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
+public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
+import TauCeti.RepresentationTheory.Continuous.Intertwining
 
 /-!
 # The `L²` sections of an external tensor product as a representation of `G × H`

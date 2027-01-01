@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.MvPowerSeries.Substitution
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.RepresentationTheory.Pseudoreflection
 public import TauCeti.RingTheory.Ideal.Cotangent.Representation
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 public import TauCeti.RingTheory.Invariant.Coinvariant
 import TauCeti.RingTheory.Etale.Purity
 import TauCeti.RingTheory.Ideal.GoingUp
@@ -26,6 +26,13 @@ import TauCeti.RingTheory.RegularLocalRing.FiniteAlgebra
 import TauCeti.RingTheory.RegularLocalRing.MvPowerSeries
 import TauCeti.RingTheory.RegularLocalRing.Quotient
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Unramified.Fiber
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Regular rings of invariants of tame actions

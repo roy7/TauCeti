@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RingTheory.Dagger.KrullDimension
+import TauCeti.RingTheory.Dagger.KrullDimension
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.Jacobson.Ring
 import TauCeti.RingTheory.Dagger.Jacobson
@@ -15,6 +15,12 @@ import TauCeti.RingTheory.Dagger.Preparation
 import TauCeti.RingTheory.Ideal.MonicSpan
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.RegularLocalRing.Maximal
+import TauCeti.RingTheory.Dagger.Weierstrass
+public import TauCeti.RingTheory.Dagger.WashnitzerAlgebra
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Regularity of Monsky–Washnitzer algebras

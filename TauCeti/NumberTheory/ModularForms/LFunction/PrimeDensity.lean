@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.ArithmeticFunction.HeckeEigensequence
 public import TauCeti.NumberTheory.ModularForms.UnitaryEigenvalue
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.MultiplicativeBound
 import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The mean square of the Hecke eigenvalues at the primes

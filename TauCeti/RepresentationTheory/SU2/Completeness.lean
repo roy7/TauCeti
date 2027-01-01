@@ -9,6 +9,9 @@ public import Mathlib.RingTheory.Polynomial.Chebyshev
 public import Mathlib.Topology.ContinuousMap.Weierstrass
 public import TauCeti.RepresentationTheory.SU2.ConjugacyClasses
 public import TauCeti.RepresentationTheory.SU2.SymmetricPower
+import TauCeti.RepresentationTheory.SU2.TorusConjugacy
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # The characters of the symmetric powers span the class functions of `SU(2)`

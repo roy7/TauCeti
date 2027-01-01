@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.KacMoody.Verma.Free
+import TauCeti.Algebra.Lie.KacMoody.Verma.Free
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
 -- Non-public: `Module.Basis.iInf_eigenspace_eq_span_image`, joint eigenspaces in a diagonal basis.
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+public import TauCeti.Algebra.Lie.KacMoody.Verma
+import TauCeti.Data.Multiset.Sort
+import TauCeti.Data.Finsupp.Multiset
 
 /-!
 # The weight multiplicities of a Kac–Moody Verma module

@@ -11,7 +11,7 @@ public import TauCeti.Logic.ChainConnected
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.NumberTheory.Divisors
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
 
 import Mathlib.Algebra.Algebra.Rat
 import Mathlib.Data.Nat.Factorization.Basic
@@ -23,6 +23,7 @@ import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Adjacency of cyclotomic orders

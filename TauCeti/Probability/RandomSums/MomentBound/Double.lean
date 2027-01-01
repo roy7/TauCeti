@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+import TauCeti.Probability.RandomSums.MomentBound.Rademacher
 public import TauCeti.Probability.RandomSums.Norm.Double
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Data.ENNReal.Mul
@@ -13,6 +13,14 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Interchange
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.Probability.RandomSums.Norm.Orthogonal
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Moment comparison for double random sums

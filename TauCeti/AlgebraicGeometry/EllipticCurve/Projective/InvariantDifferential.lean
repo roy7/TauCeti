@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.LieGroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.LieGroup
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Pullback
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.ComplexManifold
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The invariant differential of a complex elliptic curve

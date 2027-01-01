@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.EndOfPoint
-public import TauCeti.Algebra.Coalgebra.Subcomodule.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.EndOfPoint
+import TauCeti.Algebra.Coalgebra.Subcomodule.PointsAction
 public import TauCeti.Algebra.HopfAlgebra.OfBijectiveEndOfPoint
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Antipodes from rigidity of finite comodules

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.IwasawaLog.Rational
+import TauCeti.NumberTheory.LocalField.IwasawaLog.Rational
 public import TauCeti.RingTheory.RootsOfUnity.PPower
 public import TauCeti.Topology.Algebra.Group.Generation.Basic
 import TauCeti.LinearAlgebra.Dimension.Prod
@@ -16,6 +16,12 @@ import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.PadicModule
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The structure of the principal units of a finite extension of `ℚ_[p]`

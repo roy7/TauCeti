@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.RiemannSurface
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
 public import TauCeti.RingTheory.Ideal.Span.Basic
 import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.Congruence
 import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.PrincipalLevel

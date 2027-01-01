@@ -13,13 +13,14 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Dense
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Descent
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Isomorphism
-import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Multiplication
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
 import TauCeti.RingTheory.Spectrum.Prime.Point
 import TauCeti.RingTheory.Valuation.Center
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Points of a Chevalley group scheme over local rings

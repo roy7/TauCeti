@@ -5,9 +5,12 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Binary.Orientation
+import TauCeti.NumberTheory.IntegralLattice.Binary.Orientation
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+public import TauCeti.NumberTheory.IntegralLattice.Binary.NormForm
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Reflection
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Binary isometries and reflected proper classes

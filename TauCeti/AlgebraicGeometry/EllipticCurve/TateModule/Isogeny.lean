@@ -5,16 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.PotentialGoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Frobenius
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.PotentialGoodReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Frobenius
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes
-public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 public import Mathlib.NumberTheory.NumberField.Basic
 -- Proof-only: the dual isogeny, with `φ̂ ∘ φ = [deg φ]` on points.
-import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
 -- Proof-only: a nonzero morphism is onto on points over an algebraically closed field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 -- Proof-only: an isogeny compares quadratic relations of a field endomorphism at `P` and `φ P`.
@@ -37,10 +37,17 @@ import TauCeti.FieldTheory.Finite.Card
 -- Proof-only: `E[ℓ]` is free of rank two over `ℤ/ℓ`, so it has a point of order `ℓ`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Structure
 -- Proof-only: the `j`-invariant criterion for potential good reduction.
-import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
 -- Proof-only: integrality in a completion of a number field is integrality in the localization.
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Localization
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.GoodReduction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Galois
+public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Isogenous curves have the same local polynomial

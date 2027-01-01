@@ -15,6 +15,8 @@ import TauCeti.Dynamics.Flow.TimeDependent.Diffeomorph
 import TauCeti.Geometry.Manifold.SmoothEmbedding.EqLine
 import TauCeti.Geometry.Manifold.SmoothIsotopy.Velocity.Basic
 import TauCeti.Topology.Instances.Real.TSupport
+public import TauCeti.Dynamics.Flow.TimeDependent
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Extending an isotopy of arcs across the strip to a deck-equivariant isotopy of the plane

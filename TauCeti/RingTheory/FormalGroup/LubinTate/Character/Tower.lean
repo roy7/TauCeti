@@ -12,6 +12,7 @@ import Mathlib.RingTheory.AdicCompletion.Topology
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import TauCeti.RingTheory.FormalGroup.LubinTate.GaloisGroup
 
 /-!
 # The Lubin–Tate character and the Lubin–Tate tower

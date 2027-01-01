@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import Mathlib.Algebra.DirectSum.Internal
 public import Mathlib.LinearAlgebra.TensorProduct.Submodule
 public import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # Multiplication of symmetric powers in the category of modules

@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import TauCeti.Algebra.BrauerAlgebra.Basic
-public import TauCeti.RingTheory.Semisimple.Trace.Form
+import TauCeti.RingTheory.Semisimple.Trace.Form
+public import TauCeti.RingTheory.Trace.Regular
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The discriminant of the Brauer algebra

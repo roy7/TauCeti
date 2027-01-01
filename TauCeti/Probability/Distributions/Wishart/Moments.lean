@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Wishart.Transforms
+import TauCeti.Probability.Distributions.Wishart.Transforms
 
 import TauCeti.Analysis.SpecialFunctions.Log.SumLogOneSub
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.Probability.Moments.Basic
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
+public import TauCeti.Probability.Distributions.Wishart.Basic
+public import TauCeti.Probability.Distributions.Wishart.Nonsingular
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments of Wishart laws

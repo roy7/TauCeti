@@ -11,6 +11,7 @@ import TauCeti.InformationTheory.KullbackLeibler.Variational
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
 import TauCeti.Probability.Concentration.EntropyMethod.Transportation
 import TauCeti.Probability.Moments.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
 
 /-!
 # The Bobkov–Götze theorem

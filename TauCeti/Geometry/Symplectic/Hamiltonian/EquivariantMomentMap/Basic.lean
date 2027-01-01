@@ -13,6 +13,7 @@ import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment maps of Lie group actions and their equivariance defect

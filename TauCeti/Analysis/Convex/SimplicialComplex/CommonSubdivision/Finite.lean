@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SimplicialComplex.CommonSubdivision.Basic
-public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision.Map
+import TauCeti.Analysis.Convex.SimplicialComplex.CommonSubdivision.Basic
+import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision.Map
 import TauCeti.Analysis.Convex.SimplicialComplex.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Dimension.Free
+public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
 
 /-!
 # Finite common subdivisions in arbitrary real vector spaces

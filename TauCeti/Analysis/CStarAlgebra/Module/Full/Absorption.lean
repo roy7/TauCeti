@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Topology
-public import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Basic
+import TauCeti.Analysis.CStarAlgebra.Module.Complemented.Basic
 public import TauCeti.Analysis.CStarAlgebra.Module.Full
 public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Standard
 import TauCeti.Analysis.CStarAlgebra.InfiniteSum
@@ -15,6 +15,8 @@ import TauCeti.Analysis.CStarAlgebra.Module.Full.StrictSum
 import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum.Map
 import TauCeti.Analysis.CStarAlgebra.Module.Stabilization
 import TauCeti.Analysis.CStarAlgebra.Multiplier.Strict.Sum
+import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.Complemented
+import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated.HilbertSum
 
 /-!
 # The countable Hilbert sum of a full Hilbert C⋆-module

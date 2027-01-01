@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Sign
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Sign
 import TauCeti.Algebra.Group.Subgroup.ZPowers
+public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The canonical extension at one acting element

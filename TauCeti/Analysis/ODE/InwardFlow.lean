@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LocalFlow
-public import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
+import TauCeti.Analysis.ODE.LocalFlow
+import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.HalfSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Local flows of inward-pointing fields on a closed half-space

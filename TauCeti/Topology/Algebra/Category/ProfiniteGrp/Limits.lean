@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Yoneda
 public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Limits
-public import TauCeti.Topology.Algebra.Category.ProfiniteGrp.CofilteredLimit
-public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import TauCeti.Topology.Algebra.Category.ProfiniteGrp.CofilteredLimit
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # Morphisms into a profinite group as a limit

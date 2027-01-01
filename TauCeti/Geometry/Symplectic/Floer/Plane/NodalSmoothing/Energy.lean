@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.Plane.NodalSmoothing
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
 
 /-!
 # The energy of the cylinders smoothing the nodal pair of PSS planes

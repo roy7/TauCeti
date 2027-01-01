@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 import Mathlib.FieldTheory.IsSepClosed
 import TauCeti.Algebra.CharP.LocalRing
@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
 import TauCeti.NumberTheory.LocalField.QuadraticForm.PadicTwo
 import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 import TauCeti.NumberTheory.Padics.SerreSigns
+public import Mathlib.NumberTheory.Padics.LocalField
 
 /-!
 # The totally ramified quadratic extensions of `ℚ_2`

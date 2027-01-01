@@ -17,6 +17,8 @@ import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.MarkovChain.Lazy
 import TauCeti.Probability.MarkovChain.RelaxationTime
+public import Mathlib.Analysis.Fourier.ZMod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The spectrum of the lazy walk on the cycle

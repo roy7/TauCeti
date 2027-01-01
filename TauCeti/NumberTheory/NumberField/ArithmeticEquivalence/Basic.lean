@@ -7,10 +7,11 @@ module
 
 public import TauCeti.GroupTheory.AlmostConjugate
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
-public import TauCeti.NumberTheory.NumberField.FixedField
+import TauCeti.NumberTheory.NumberField.FixedField
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.ResidueDegrees
 import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.SplittingType
 import TauCeti.RepresentationTheory.OfMulAction.QuotientToInvariants
+import TauCeti.NumberTheory.NumberField.Frobenius
 
 /-!
 # Arithmetic equivalence and Gassmann's theorem

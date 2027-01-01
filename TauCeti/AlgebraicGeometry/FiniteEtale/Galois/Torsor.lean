@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SmoothSheaf
-public import TauCeti.CategoryTheory.Galois.Torsor.Classification
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SmoothSheaf
+import TauCeti.CategoryTheory.Galois.Torsor.Classification
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+public import TauCeti.CategoryTheory.Galois.Torsor.Stalk
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Basic
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Sheaf.Basic
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
+import Mathlib.FieldTheory.Galois.Profinite
 
 /-!
 # Étale torsors over a field and continuous Galois cohomology

@@ -11,6 +11,10 @@ import TauCeti.NumberTheory.GaloisRepresentation.Protected.Duality
 import TauCeti.NumberTheory.GaloisRepresentation.Protected.Restriction
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Cohomology
 import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The dual Selmer group with a protected place

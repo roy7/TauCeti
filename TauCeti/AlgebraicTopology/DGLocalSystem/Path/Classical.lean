@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
-public import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
+import TauCeti.Topology.PathSpace.Moore.Comparison.Homotopic
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Between
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint of a classical local system is parallel transport

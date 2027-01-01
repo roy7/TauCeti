@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.SlopeTuple
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.SlopeTuple
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Vector
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 public import TauCeti.LinearAlgebra.RootSystem.NewtonOrbit
 public import Mathlib.RingTheory.Smooth.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Basis
@@ -15,6 +15,15 @@ import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Dominance
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Simple
 import TauCeti.Algebra.Group.Hom.Rational
 import TauCeti.Algebra.Order.BigOperators.Majorization
+public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.SlopeTuple
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Representations detect the dominance order of rational cocharacters

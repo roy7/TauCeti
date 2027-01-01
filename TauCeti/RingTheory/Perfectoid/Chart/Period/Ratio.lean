@@ -7,12 +7,16 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Basic
 public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
-public import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
-public import TauCeti.RingTheory.Perfectoid.Chart.BMaxPlus
+import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
+import TauCeti.RingTheory.Perfectoid.Chart.BMaxPlus
 
 import TauCeti.RingTheory.DiscreteValuationRing.ResidueRatio
 import TauCeti.RingTheory.Perfectoid.Chart.Divisibility
 import TauCeti.RingTheory.WittVector.FiniteField
+import TauCeti.RingTheory.DiscreteValuationRing.AlgebraicRatio
+public import TauCeti.RingTheory.Perfectoid.Chart
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.PadicComplex
+import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 
 /-!
 # Algebraic ratios of elements of `B_max` over a chart

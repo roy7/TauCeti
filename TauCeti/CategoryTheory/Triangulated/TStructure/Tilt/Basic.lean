@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.TorsionPair
+import TauCeti.CategoryTheory.Triangulated.TStructure.Heart.TorsionPair
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Homology.Shift
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Shift
 import TauCeti.CategoryTheory.ObjectProperty.Retract
 import TauCeti.CategoryTheory.ObjectProperty.Shift
 import TauCeti.CategoryTheory.Triangulated.TStructure.Comparison
+public import TauCeti.CategoryTheory.Abelian.TorsionPair
+import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
 
 /-!
 # The tilt of a t-structure along a torsion pair of its heart

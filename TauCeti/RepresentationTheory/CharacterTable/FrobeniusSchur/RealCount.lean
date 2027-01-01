@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.InvolutionCount
-public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Trichotomy
-public import TauCeti.RepresentationTheory.CharacterTable.RealClasses
+import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Trichotomy
+import TauCeti.RepresentationTheory.CharacterTable.RealClasses
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Orthogonal and symplectic rows, and the unweighted sum of the Frobenius-Schur indicators

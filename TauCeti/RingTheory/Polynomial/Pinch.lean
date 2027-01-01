@@ -7,11 +7,19 @@ module
 
 public import Mathlib.RingTheory.AdjoinRoot
 public import TauCeti.RingTheory.Conductor
-public import TauCeti.RingTheory.Polynomial.QuadraticNormalForm
-public import TauCeti.RingTheory.Ideal.Quotient.Pullback
+import TauCeti.RingTheory.Polynomial.QuadraticNormalForm
+import TauCeti.RingTheory.Ideal.Quotient.Pullback
 
 import TauCeti.Algebra.Algebra.Subalgebra.CodRestrictBase
 import TauCeti.RingTheory.AdjoinRoot.Basic
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Module.FinitePresentation
+public import Mathlib.Algebra.Category.Ring.Basic
+import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pinching the affine line along a polynomial

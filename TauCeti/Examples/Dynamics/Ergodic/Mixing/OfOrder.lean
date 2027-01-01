@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Fin
+import TauCeti.Algebra.Order.BigOperators.Fin
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Worked examples: mixing of higher order

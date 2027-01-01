@@ -10,6 +10,8 @@ public import TauCeti.Topology.VectorBundle.Orientation.Basic
 public import TauCeti.Logic.Function.Fiber
 import TauCeti.Topology.Covering.Clopen
 import TauCeti.Topology.Covering.TwoSheeted
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The orientation double cover of a real vector bundle

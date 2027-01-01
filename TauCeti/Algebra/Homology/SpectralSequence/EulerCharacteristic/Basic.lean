@@ -13,9 +13,9 @@ public import Mathlib.LinearAlgebra.Dimension.RankNullity
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.Noetherian.Defs
 public import TauCeti.Algebra.Homology.SpectralSequence.BidegreeAssignment
-public import TauCeti.Algebra.Homology.SpectralSequence.EulerCharacteristic.Signs
+import TauCeti.Algebra.Homology.SpectralSequence.EulerCharacteristic.Signs
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
-public import TauCeti.CategoryTheory.ObjectProperty.AdditiveFunction
+import TauCeti.CategoryTheory.ObjectProperty.AdditiveFunction
 
 import TauCeti.Algebra.Homology.EulerCharacteristic.ComplexShape
 import TauCeti.Algebra.Homology.EulerCharacteristic.Finite

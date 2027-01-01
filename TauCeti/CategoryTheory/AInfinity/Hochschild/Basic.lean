@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.AInfinity.Basic
-public import TauCeti.CategoryTheory.Graded.WordPathCochain
+import TauCeti.CategoryTheory.Graded.WordPathCochain
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hochschild.Complex
 public import Mathlib.Algebra.Category.ModuleCat.EpiMono
 

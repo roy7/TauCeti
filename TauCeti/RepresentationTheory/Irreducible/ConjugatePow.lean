@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.ConjugatePow
-public import TauCeti.LinearAlgebra.Matrix.Spanning
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.Eigenspace.ConjugatePow
+import TauCeti.LinearAlgebra.Matrix.Spanning
+import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Algebra.Group.Semiconj
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-!
 # Irreducibility from an element conjugate to a power of itself

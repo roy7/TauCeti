@@ -8,6 +8,10 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Sign
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Inversions
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Algebra.Order.Star.Int
 
 /-!
 # The dot action on the weight lattice of a root datum

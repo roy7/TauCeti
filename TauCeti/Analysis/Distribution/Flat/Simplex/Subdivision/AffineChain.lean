@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.AffineChain
-public import TauCeti.Analysis.Distribution.Flat.Simplex.Boundary
+import TauCeti.Analysis.Distribution.Flat.Simplex.Boundary
 import TauCeti.Analysis.Distribution.Flat.Simplex.Pushforward
+public import TauCeti.Analysis.Distribution.Flat.Lipschitz.Pushforward
+public import TauCeti.Analysis.Distribution.TestFunction.SimplexCurrent
+import TauCeti.Analysis.Distribution.Support
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Currents of affine chains in a coordinate simplex

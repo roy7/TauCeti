@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Completion
+import TauCeti.Analysis.Normed.Group.Completion
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Completion
 public import Mathlib.Analysis.RCLike.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Real

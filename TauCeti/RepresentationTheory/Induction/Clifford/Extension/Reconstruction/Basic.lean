@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Module
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Module
 public import TauCeti.RepresentationTheory.FDRep.Balanced.Evaluation
-public import TauCeti.GroupTheory.GroupExtension.Lift
-public import TauCeti.Algebra.Module.Opposite
+import TauCeti.GroupTheory.GroupExtension.Lift
+import TauCeti.Algebra.Module.Opposite
+public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.CrossedProduct
+public import TauCeti.Algebra.CrossedProduct.Noncommutative.Module
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reconstruction from arbitrary Clifford multiplicity modules

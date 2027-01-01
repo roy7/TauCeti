@@ -11,6 +11,8 @@ public import TauCeti.Dynamics.TopologicalMixing
 import Mathlib.Order.Filter.AtTopBot.Field
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import Mathlib.Topology.Order.Compact
+import TauCeti.Dynamics.Flow.Basic
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Topologically mixing flows

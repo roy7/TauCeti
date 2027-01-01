@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.RicciFlow.Equation
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.RicciFlow.ReducedAction.Chart.SecondVariation
+import TauCeti.Geometry.RicciFlow.ReducedAction.Chart.SecondVariation
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Calculus.LocalExtr.Touching
 import TauCeti.Analysis.Real.Sqrt
@@ -19,6 +19,10 @@ import TauCeti.Geometry.RicciFlow.ReducedAction.Stationarity
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.EndpointVariation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family
 import TauCeti.Topology.Order.LocalExtr
+import TauCeti.Geometry.RicciFlow.ReducedAction.Chart.Action
+public import TauCeti.Geometry.Manifold.Riemannian.ReducedPhase.SquareTime
+public import TauCeti.Analysis.Calculus.Variational.QuadraticAction.SecondVariation
+import TauCeti.Analysis.Calculus.Deriv.Second
 
 /-!
 # Variations at lower contacts of reduced distance

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.DirectSum.Decomposition
 public import Mathlib.Algebra.GradedMonoid
-public import TauCeti.Algebra.DirectSum.HomogeneousExtend
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
 public import TauCeti.Algebra.Module.Filtration.Basic
 import TauCeti.Algebra.DirectSum.Internal
 

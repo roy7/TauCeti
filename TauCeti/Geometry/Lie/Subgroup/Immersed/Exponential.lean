@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Immersed.Differential
-public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
+import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.InvariantVectorField.Foliation
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponential coordinates on immersed subgroups of an exponential group

@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Arithme
 public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Constant terms of arithmetic modular forms at the cusps

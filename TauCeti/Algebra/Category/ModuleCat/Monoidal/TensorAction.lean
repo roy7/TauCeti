@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.CategoryTheory.Monoidal.Action.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Algebra
 public import TauCeti.Algebra.Category.ModuleCat.BalancedExtension
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.TensorRight
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.TensorRight
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 
 /-!
 # Modules over a commutative ring act on modules over an algebra

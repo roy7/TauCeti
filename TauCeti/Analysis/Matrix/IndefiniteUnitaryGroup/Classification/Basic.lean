@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HomogeneousSpace
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HomogeneousSpace
 import Mathlib.Data.ZMod.QuotientGroup
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.FixedPoints
 import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Ball
 
 /-!
 # Elliptic, parabolic and loxodromic elements of `PU(1, q)`

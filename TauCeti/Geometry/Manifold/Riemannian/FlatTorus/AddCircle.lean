@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
-public import TauCeti.Geometry.Manifold.Riemannian.DotProduct
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
+import TauCeti.Geometry.Manifold.Riemannian.DotProduct
 import TauCeti.Topology.Instances.AddCircle.Torus
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.IsManifold.Pi
 
 /-!
 # The flat metric of the torus `∀ i, AddCircle (p i)`

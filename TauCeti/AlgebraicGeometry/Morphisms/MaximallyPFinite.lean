@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Morphisms.PAlteration
 
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.Topology.Sober
+import TauCeti.AlgebraicGeometry.ResidueDegree
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Maximally `P`-finite morphisms

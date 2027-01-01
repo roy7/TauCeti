@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.GroupTheory.GroupExtension.ConjClasses
+import TauCeti.GroupTheory.GroupExtension.ConjClasses
 public import TauCeti.RingTheory.Norm.Units
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Centralizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugacy.Descent
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DetSection
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+import TauCeti.Algebra.Group.Conj
 
 /-!
 # Conjugacy classes of `SL(n)` inside a conjugacy class of `GL(n)`

@@ -11,6 +11,8 @@ import Mathlib.Topology.Separation.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.QuasiCompact
 import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Algebra.Order.Archimedean.Basic
 
 /-!
 # Ample line bundles

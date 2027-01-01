@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Morphism
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Quotient
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Quotient
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.ResidueField
 

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Word
-public import TauCeti.Geometry.ScatteringDiagram.Path.Realization
+import TauCeti.Geometry.ScatteringDiagram.Path.Realization
 
 /-!
 # Crossing words of sampled polygonal paths

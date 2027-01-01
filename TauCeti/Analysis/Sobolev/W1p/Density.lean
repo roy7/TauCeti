@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Mollification
-public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Sobolev.W1p.Mollification
+import TauCeti.Analysis.Sobolev.W1p.Multiplication
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Test functions are dense in `W^{1,p}(ℝⁿ)`

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Unramified
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Basic
-public import TauCeti.NumberTheory.NumberField.Kummer.SelmerGroup
+import TauCeti.NumberTheory.NumberField.Kummer.SelmerGroup
+public import TauCeti.NumberTheory.DedekindDomain.Kummer.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finiteness of the `m`-Selmer group when `E[m]` is rational

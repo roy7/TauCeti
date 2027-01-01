@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Regular.RegularSequence
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import TauCeti.RingTheory.DeltaRing.Completion
-public import TauCeti.RingTheory.DeltaRing.Frobenius.Flat
+import TauCeti.RingTheory.DeltaRing.Frobenius.Flat
 public import TauCeti.RingTheory.DeltaRing.UniversalDistinguished
 public import TauCeti.RingTheory.Prismatic.Hom
 public import TauCeti.RingTheory.Prismatic.Orientation
@@ -17,6 +17,12 @@ import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Extension
 import TauCeti.RingTheory.AdicCompletion.Regular.Pair
 import TauCeti.RingTheory.DeltaRing.DerivedComplete
 import TauCeti.RingTheory.Regular.RegularSequence
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The universal oriented prism

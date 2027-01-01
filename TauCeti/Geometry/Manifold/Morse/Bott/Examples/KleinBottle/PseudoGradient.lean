@@ -7,9 +7,22 @@ module
 
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Gradient
-public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.PseudoGradient
-public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Descent
+import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.PseudoGradient
+import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient.Descent
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.Gradient
+public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
+public import TauCeti.Geometry.Manifold.TangentCone.Basic
+public import TauCeti.Analysis.Calculus.Morse.ShearedTorus.Standard
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Algebra.Order.Star.Prod
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Metrizable.Urysohn
 
 /-!
 # The Morse–Bott regularity of the Klein bottle

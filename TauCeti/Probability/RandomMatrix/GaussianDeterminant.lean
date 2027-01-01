@@ -15,6 +15,7 @@ import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Distributions.Gaussian.Wick
 import TauCeti.RingTheory.Polynomial.Hermite.Derivative
 import TauCeti.RingTheory.Polynomial.Hermite.PerfectMatching
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The expected determinant of a Gaussian matrix

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.Process.Tail.ShiftInvariant
 public import Mathlib.Dynamics.Ergodic.Ergodic
 public import Mathlib.Probability.Independence.InfinitePi
 import Mathlib.Probability.Independence.ZeroOne
 import TauCeti.Probability.ProductMeasure
+public import TauCeti.Probability.Process.PathLaw.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Ergodicity of the Bernoulli shift

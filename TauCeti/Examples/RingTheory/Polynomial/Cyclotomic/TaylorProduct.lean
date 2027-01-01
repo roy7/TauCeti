@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
+import TauCeti.Algebra.Category.ModuleCat.Tower.Filtration
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.TaylorProduct
 
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable

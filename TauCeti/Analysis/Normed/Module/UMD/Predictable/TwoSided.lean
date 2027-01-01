@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Extension
+import TauCeti.Analysis.Normed.Module.UMD.Predictable.Martingale
+import TauCeti.Probability.Martingale.Transform.OperatorField.Lp.Extension
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Path
 public import TauCeti.Topology.Instances.RealVectorSpace
 import TauCeti.Probability.Martingale.Transform.Boundedness.Path
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
 
 /-!
 # Two-sided predictable scalar transforms on UMD spaces

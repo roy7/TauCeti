@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Image
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Image
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Basic
-public import TauCeti.CategoryTheory.Monoidal.SemidirectProduct.Equivariance
+import TauCeti.CategoryTheory.Monoidal.SemidirectProduct.Equivariance
 
 /-!
 # Containment and normality of normal-subgroup products

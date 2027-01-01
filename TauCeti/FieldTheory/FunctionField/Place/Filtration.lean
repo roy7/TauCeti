@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Equiv
-public import TauCeti.LinearAlgebra.Dimension.Tower
+import TauCeti.LinearAlgebra.Dimension.Tower
 
 /-!
 # The order filtration of a function field at a place

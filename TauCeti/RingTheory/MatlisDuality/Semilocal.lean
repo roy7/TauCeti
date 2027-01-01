@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
-public import TauCeti.Algebra.Module.Injective.Envelope.Existence
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.Existence
+import TauCeti.Algebra.Module.Injective.SelfInjective
 public import TauCeti.RingTheory.Jacobson.Semilocal
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.RingTheory.Jacobson.Basic
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.RingTheory.Length
+import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+public import Mathlib.RingTheory.Length
 
 /-!
 # Matlis duality over a semilocal ring

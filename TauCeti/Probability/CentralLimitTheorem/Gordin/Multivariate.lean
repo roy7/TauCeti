@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Probability.CentralLimitTheorem.Gordin.Basic
+import TauCeti.Probability.CentralLimitTheorem.Gordin.Basic
 public import TauCeti.Probability.MarkovChain.AsymptoticCovariance
 import TauCeti.Probability.CramerWold
+public import TauCeti.Probability.Process.Markov.Chain
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 
 /-!
 # The multivariate central limit theorem for finite Markov chains

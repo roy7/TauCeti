@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
 public import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.QuotientMeasure
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Basic
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+public import Mathlib.NumberTheory.Modular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The effective group `PΓ₀(N)` and its Dirichlet domains

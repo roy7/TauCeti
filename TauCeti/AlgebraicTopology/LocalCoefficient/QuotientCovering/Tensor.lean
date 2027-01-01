@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Coordinates
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Trivialization
+public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Exact
 
 /-!
 # Associated local systems of tensor products

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Smooth
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Smooth
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Stable
 import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Genus
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.FieldExtension
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Iso
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semistable and stable families of curves

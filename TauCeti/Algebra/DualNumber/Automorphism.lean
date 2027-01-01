@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.DualNumber.Map
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.DualNumber.Map
 public import TauCeti.Algebra.TrivSqZeroExt.MapEquiv
+public import Mathlib.Algebra.DualNumber
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Automorphisms of the dual numbers

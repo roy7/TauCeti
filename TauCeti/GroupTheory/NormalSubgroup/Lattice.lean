@@ -11,7 +11,7 @@ public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import Mathlib.GroupTheory.Subgroup.Simple
 public import Mathlib.Order.Atoms.Finite
 public import Mathlib.Order.CompleteSublattice
-public import TauCeti.Algebra.Group.Subgroup.ModularLaw
+import TauCeti.Algebra.Group.Subgroup.ModularLaw
 
 /-!
 # The lattice of normal subgroups

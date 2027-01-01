@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.End
+import TauCeti.LinearAlgebra.Dual.End
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.NonwanderingSet
-public import TauCeti.Topology.Homeomorph.Semiconj
+import TauCeti.Topology.Homeomorph.Semiconj
 public import Mathlib.Topology.Covering.Quotient
 public import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.GroupTheory.Perm.Translate

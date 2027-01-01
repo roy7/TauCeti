@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
 
 /-!
 # Absolute values of affine perturbations in `Lᵖ`

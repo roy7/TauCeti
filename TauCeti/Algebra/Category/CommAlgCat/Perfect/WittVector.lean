@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Category.CommAlgCat.WittVector
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.RingTheory.WittVector.BaseChange
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Witt vectors of perfect algebras under change of base

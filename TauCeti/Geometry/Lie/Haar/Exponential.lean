@@ -7,8 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Group.ModularCharacter
 public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
-public import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Formula
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
+import TauCeti.Geometry.Lie.Exponential.Derivative.Formula
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.MeasureTheory.Function.Jacobian
@@ -26,6 +26,12 @@ import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
 import TauCeti.MeasureTheory.Measure.Haar.InnerAutomorphism
 import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
+public import TauCeti.Analysis.Normed.Algebra.OneSubExpNegDivSelf.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Basic
+public import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Haar measure in exponential coordinates

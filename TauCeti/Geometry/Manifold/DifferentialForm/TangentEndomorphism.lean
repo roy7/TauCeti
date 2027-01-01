@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
-import TauCeti.Geometry.Manifold.VectorBundle.Section.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Hom
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Precomposing differential forms with an endomorphism field of the tangent bundle

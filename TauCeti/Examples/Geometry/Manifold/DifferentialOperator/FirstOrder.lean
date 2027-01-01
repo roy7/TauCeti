@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 public import TauCeti.Geometry.Manifold.DifferentialOperator.FirstOrder
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.RingTheory.Derivation.Lie
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Checks for derivations, vector fields and first-order operators on the line

@@ -9,6 +9,11 @@ public import Mathlib.Combinatorics.Enumerative.Stirling
 public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
 public import TauCeti.RingTheory.LambdaRing.NonUnital.Basic
 import TauCeti.RingTheory.LambdaRing.Gamma.Lambda
+import TauCeti.RingTheory.LambdaRing.Gamma.Adams
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The γ-filtration of a nonunital λ-algebra

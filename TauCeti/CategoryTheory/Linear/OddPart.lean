@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.RingTheory.Idempotents.SquareRootOne
+import TauCeti.RingTheory.Idempotents.SquareRootOne
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Module.Basic

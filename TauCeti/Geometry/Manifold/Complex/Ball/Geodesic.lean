@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Velocity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Geodesics of the complex unit ball

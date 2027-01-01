@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.PiTensorProduct.Chain.Basic
 public import TauCeti.LinearAlgebra.PiTensorProduct.Pairs
+public import TauCeti.LinearAlgebra.TensorProduct.Comp
 
 /-!
 # Tensor-chain lifts and pair flattening

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.AddCircle
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Checks of the finite-atlas `C^k` seminorms on the circle

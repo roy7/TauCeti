@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Asymptotic
+import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Asymptotic
 import TauCeti.NumberTheory.ArithmeticFunction.VonMangoldt
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Nat.Totient
 
 /-!
 # The finite range of Montgomery and Vaughan's diagonal bound

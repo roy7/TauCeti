@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Module.Torsion.Int
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Int
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.VariableChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 -- Proof-only: an algebraic closure, over which the singular point has rational tangent slopes.
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 -- Proof-only: points carried along a field homomorphism.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The nonsingular points of a singular Weierstrass curve

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Sections
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Sections
 public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-!
 # Base change of translations

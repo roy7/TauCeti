@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.WittChain
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Binary
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Classification of regular quadratic forms over a local field

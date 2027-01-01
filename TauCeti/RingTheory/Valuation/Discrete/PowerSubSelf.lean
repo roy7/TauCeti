@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CharP.Lemmas
+import TauCeti.Algebra.CharP.Lemmas
 public import TauCeti.RingTheory.Valuation.Discrete.Order
 
 /-!

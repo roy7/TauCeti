@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.GroupAction.Orbit.Finset
 public import TauCeti.GroupTheory.Perm.Partition
 import Mathlib.Data.ZMod.QuotientGroup
 import TauCeti.GroupTheory.Perm.Cycle.Enumeration
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Executable full cycle types

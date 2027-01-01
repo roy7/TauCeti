@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TwoGenerators
+import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TwoGenerators
+public import TauCeti.Algebra.Homology.DG.Module.Right.Category
+public import TauCeti.Algebra.Homology.DG.Twisted.Complex
 
 /-!
 # Twisting cocycles on two generators

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.RationalMap.ValuationRing
-public import TauCeti.AlgebraicGeometry.Scheme.Regular
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.ValuationRing
+import TauCeti.AlgebraicGeometry.Scheme.Regular
 import TauCeti.Algebra.Ring.Hom
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
+public import Mathlib.AlgebraicGeometry.Birational.RationalMap
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rational maps into affine schemes from normal schemes

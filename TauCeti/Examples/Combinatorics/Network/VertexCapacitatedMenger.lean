@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Path.Family
+public import TauCeti.Combinatorics.Network.Walk
+public import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Examples of vertex-capacitated Menger's theorem

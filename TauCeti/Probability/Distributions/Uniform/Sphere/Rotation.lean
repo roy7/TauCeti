@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Basic
-public import TauCeti.Geometry.Sphere.Unitary
-public import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Analysis.CStarAlgebra.Basic
+import TauCeti.Geometry.Sphere.Unitary
+import TauCeti.MeasureTheory.Group.Action
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
 public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.Analysis.Normed.Group.BallSphere
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Topology.Algebra.Star.Unitary
 
 /-!
 # Haar-random rotations of the sphere

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Jet
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Jet
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Discriminant
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Separable
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Checks for the first-order jets of Taylor expansions

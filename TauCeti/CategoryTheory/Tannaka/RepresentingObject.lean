@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.CategoryTheory.Subobject.Lattice
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.Algebra.Category.ModuleCat.Kernels
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Kernels
 public import TauCeti.CategoryTheory.Abelian.SubquotientHull
 import TauCeti.LinearAlgebra.LinearMap.Range
 

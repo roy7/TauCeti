@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
 public import TauCeti.RepresentationTheory.Species.BimoduleDual
 import Mathlib.LinearAlgebra.Dimension.Constructions
-import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Pi
 
 /-!
 # Tensoring along a species arrow

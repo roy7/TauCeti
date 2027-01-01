@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Graver.Basic
+import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Graver.Basic
 import TauCeti.Data.Finsupp.MonomialOrder.Basic
 import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Reduced
+import TauCeti.RingTheory.MvPolynomial.ToricIdeal.IntegerProgramming
+public import TauCeti.RingTheory.MvPolynomial.Binomial.Move
+public import TauCeti.Combinatorics.GraverBasis
+public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
+import TauCeti.Data.Finsupp.MonomialOrder.Refinement
 
 /-!
 # Circuits in reduced Gröbner bases

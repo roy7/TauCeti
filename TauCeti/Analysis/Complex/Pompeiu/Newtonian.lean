@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
-public import TauCeti.Analysis.Complex.Pompeiu.Basic
-public import TauCeti.Analysis.Complex.Pompeiu.Holder.Basic
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import TauCeti.Analysis.Complex.Pompeiu.Basic
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Basic
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Gradient
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
@@ -15,6 +15,9 @@ import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
+public import Mathlib.Analysis.Convolution
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Cauchy and Newtonian potentials

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Primitive
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Primitive
 public import Mathlib.Topology.Instances.Matrix
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula
@@ -13,6 +13,9 @@ import TauCeti.Algebra.Ring.Commute
 import TauCeti.Analysis.Matrix.SpectralPower
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Convergence of the normalized powers of a primitive matrix

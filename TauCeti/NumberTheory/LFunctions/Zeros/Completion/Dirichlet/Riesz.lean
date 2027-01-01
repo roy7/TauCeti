@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Riesz
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Riesz
 import TauCeti.NumberTheory.LFunctions.Continued.Dirichlet
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
+public import TauCeti.Analysis.Complex.Hadamard.Riesz
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Bounds for the first Riesz zero series of primitive Dirichlet characters

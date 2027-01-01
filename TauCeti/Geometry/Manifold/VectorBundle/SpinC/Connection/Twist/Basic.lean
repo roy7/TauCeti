@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Pushforward
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.SmoothOfComp
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Prod
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Basic
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Manifold
+public import TauCeti.Geometry.Manifold.Algebra.Quotient
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Analysis.Complex.Circle.Basic
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # The connection on a twisted `Spinᶜ` structure

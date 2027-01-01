@@ -28,6 +28,11 @@ import TauCeti.Probability.RandomMatrix.QuadraticForm
 import TauCeti.Probability.RandomMatrix.SampleCovariance.Edge
 import TauCeti.Probability.RandomMatrix.SampleCovariance.MarchenkoPastur
 import TauCeti.Topology.Order.Lattice
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+import TauCeti.Analysis.Matrix.Resolvent.Outlier
+import TauCeti.Analysis.Matrix.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Matrix.DotProduct
 
 /-!
 # The spiked sample covariance matrix

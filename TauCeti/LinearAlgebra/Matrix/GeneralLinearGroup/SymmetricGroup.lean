@@ -10,7 +10,7 @@ module
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 -- `TauCeti.ker_toPermHom_onePoint_eq_center`, the kernel of the permutation representation, is what
 -- the counts below specialize to the field with two elements.
-public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 -- `Matrix.GeneralLinearGroup.scalar` occurs in the statements below, and
 -- `Matrix.GeneralLinearGroup.center_eq_range_scalar` identifies the centre with its range.
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic

@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.Cauchy
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Integral.L2NormSq
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The `L²` distance from a power to a span of powers

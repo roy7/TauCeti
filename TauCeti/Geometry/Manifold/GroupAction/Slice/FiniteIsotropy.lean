@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Submodule.Transversality
 import TauCeti.RepresentationTheory.Continuous.InvariantNeighborhood
 import TauCeti.Topology.Algebra.GroupAction.SliceChart
 import TauCeti.Topology.Algebra.ProperAction.TransverseSlice
+import TauCeti.Topology.Algebra.ProperAction.Orbit
 
 /-!
 # Slices with finite isotropy for locally free proper actions

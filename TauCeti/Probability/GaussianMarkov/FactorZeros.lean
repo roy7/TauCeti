@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.Probability.Distributions.Gaussian.Conditional.Precision
 import TauCeti.Probability.Independence.Conditional
 import TauCeti.Probability.Independence.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Zeros of a triangular factor of the precision

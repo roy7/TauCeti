@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Probability.MarkovChain.Examples.Cycle
 public import TauCeti.Probability.MarkovChain.Examples.LazyCycle
-public import TauCeti.Probability.MarkovChain.KemenyConstant.Lumping
+import TauCeti.Probability.MarkovChain.KemenyConstant.Lumping
+import TauCeti.Probability.MarkovChain.KemenyConstant.Basic
+public import TauCeti.Probability.MarkovChain.Lumpability
+public import TauCeti.Probability.MarkovChain.FundamentalMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: Kemeny's constant before and after lumping

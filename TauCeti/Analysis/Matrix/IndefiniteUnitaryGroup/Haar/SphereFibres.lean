@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Kernel.Defs
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.MeasurePreserving
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.MeasurePreserving
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.Kernel.Composition.Prod
 import Mathlib.Probability.Kernel.WithDensity
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Polar
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+import TauCeti.Topology.Instances.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Sphere-fibre disintegration kernel on `ℂ^κ`

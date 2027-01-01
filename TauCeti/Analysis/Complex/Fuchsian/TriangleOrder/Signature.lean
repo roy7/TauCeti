@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle
-public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Polygon
-public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.VertexCycle
+import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Polygon
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.DoubleTriangle
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Ideal
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Orbit
+public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
 
 /-!
 # Elliptic points and cusps of a group tiled by a doubled triangle

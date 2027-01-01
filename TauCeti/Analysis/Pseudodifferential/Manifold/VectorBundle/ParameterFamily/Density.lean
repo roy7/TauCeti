@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Density
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Density
 import TauCeti.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Multiplication
 import TauCeti.Geometry.Manifold.ContMDiff.Sqrt
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Powers of continuous families of elliptic operators for varying densities

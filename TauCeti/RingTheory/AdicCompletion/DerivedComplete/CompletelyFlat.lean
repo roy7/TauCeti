@@ -19,6 +19,8 @@ import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Coefficients
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.ProjectiveIdeal
 import TauCeti.RingTheory.Ideal.Dual
 import TauCeti.RingTheory.Ideal.Operations.LinearEquiv
+public import TauCeti.RingTheory.Flat.CompletelyFlat
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Coefficients
 
 /-!
 # Completely flat complexes over a ring with bounded torsion

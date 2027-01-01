@@ -8,7 +8,7 @@ module
 -- The tangent matrix of a counit-valued derivation of `O(GLₙ)` is the object being conjugated.
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 -- `Derivation.adDerivation` is the convolution conjugation being computed.
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint
 -- Points valued in the counit algebra, where the conjugating point lives, are the `B`-points.
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
 -- The diagonal torus supplies the points whose adjoint action is diagonalized.

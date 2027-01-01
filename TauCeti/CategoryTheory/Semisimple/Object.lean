@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Length
+import TauCeti.CategoryTheory.Abelian.Length
 public import TauCeti.CategoryTheory.Abelian.SubquotientHull
 public import TauCeti.CategoryTheory.Semisimple.Basic
 
@@ -16,6 +16,9 @@ import TauCeti.CategoryTheory.Simple.Biproduct
 import TauCeti.CategoryTheory.Subobject.Image
 import TauCeti.CategoryTheory.Subobject.IndependentCoproduct
 import TauCeti.Order.Atoms
+public import TauCeti.CategoryTheory.Subobject.Length
+import TauCeti.CategoryTheory.Subobject.Limits
+public import Mathlib.CategoryTheory.Subobject.Limits
 
 /-!
 # Semisimple objects of abelian categories

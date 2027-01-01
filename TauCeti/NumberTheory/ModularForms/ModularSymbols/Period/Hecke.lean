@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hecke.Diamond
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Map
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
 
 /-!
 # Hecke equivariance of the period map

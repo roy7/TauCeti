@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Irreducible
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Irreducible
+public import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.Basic
+import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # Isomorphism classes in the principal series of `GL₂(𝔽_q)`

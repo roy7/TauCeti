@@ -7,8 +7,9 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.WittVector.Frobenius
-public import TauCeti.RingTheory.PowerSeries.Expand
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.AevalRoot
+import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Weierstrass.AevalRoot
+public import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # Checks for the Breuil–Kisin prism

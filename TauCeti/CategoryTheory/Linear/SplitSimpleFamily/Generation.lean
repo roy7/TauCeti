@@ -9,6 +9,9 @@ public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.CategoryTheory.ObjectProperty.Biproducts
 import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Uniqueness
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Split simple families that generate under finite products and retracts

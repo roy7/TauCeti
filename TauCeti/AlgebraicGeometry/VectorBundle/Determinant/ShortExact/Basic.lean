@@ -9,7 +9,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.OpensBasis
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Exact
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
@@ -21,6 +21,7 @@ import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.FreeShortExact
 -- Proof-only: the body of the full-subcategory lift `determinant` is not exposed.
 import all TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Basic
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
 
 /-!
 # The determinant of an extension of vector bundles

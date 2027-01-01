@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Topology.Order.WithTop
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.Topology.Order.Cadlag
+import TauCeti.Topology.Order.Cadlag
 import Mathlib.Order.Interval.Set.Union
 import Mathlib.Order.SuccPred.IntervalSucc
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.Order.MonotoneConvergence
 import TauCeti.Topology.Order.LeftRight
+public import Mathlib.Topology.Order.Cadlag
 
 /-!
 # Oscillation exit times and step approximations for càdlàg paths

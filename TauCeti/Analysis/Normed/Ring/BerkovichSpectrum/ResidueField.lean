@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
 public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completed residue fields of points of the Berkovich spectrum

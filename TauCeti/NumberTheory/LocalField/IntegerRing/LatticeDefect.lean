@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.GaloisAction
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Padic
-public import TauCeti.NumberTheory.LocalField.NormalBasis
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.PadicInt
+import TauCeti.NumberTheory.LocalField.IntegerRing.Padic
+import TauCeti.NumberTheory.LocalField.NormalBasis
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.PadicInt
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Finite
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+public import TauCeti.RingTheory.Subring.Torsion
+public import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The lattice defect of the ring of integers

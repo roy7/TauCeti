@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Add
-public import TauCeti.Algebra.BigOperators.Fin.ConsecutivePairs
-public import TauCeti.LinearAlgebra.Matrix.PathWeight
+import TauCeti.Algebra.BigOperators.Fin.ConsecutivePairs
+import TauCeti.LinearAlgebra.Matrix.PathWeight
 import TauCeti.Data.Fin.Tuple.Basic
 
 /-!

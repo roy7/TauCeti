@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.TorusClass
 public import TauCeti.Dynamics.Flow.Translation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Torus classes of multiply covered closed seamed loops

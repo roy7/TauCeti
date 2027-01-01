@@ -7,6 +7,13 @@ module
 
 public import Mathlib.Algebra.Polynomial.Bivariate
 public import TauCeti.RingTheory.Polynomial.Pinch
+import TauCeti.RingTheory.Polynomial.QuadraticNormalForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The pinch along a monic quadratic is a plane cubic

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Chamber
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Kostant
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Kostant
+import TauCeti.Geometry.Lie.Subgroup.Weyl.OrbitSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The chamber map of a moment map

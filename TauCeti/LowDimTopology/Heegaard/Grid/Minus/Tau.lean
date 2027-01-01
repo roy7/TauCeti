@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.TorusLink.Tau
+import TauCeti.KnotTheory.Grid.TorusLink.Tau
 public import TauCeti.LowDimTopology.Heegaard.Grid.Minus.Grading
 
 import Mathlib.Algebra.Field.ZMod
+import TauCeti.KnotTheory.Grid.TorusLink.Rectangle
+public import TauCeti.KnotTheory.Grid.Homology.Tau
+public import TauCeti.KnotTheory.Grid.TorusLink.Basic
 
 /-!
 # The invariant `τ` of a knot grid from the Heegaard diagram of the grid

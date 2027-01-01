@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.ArrayLaw
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Dissociated
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.ArrayLaw
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Dissociated
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Sampling
 import TauCeti.Dynamics.Ergodic.Action.Map
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Relational.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
+public import TauCeti.Probability.Process.Array.FinitaryAction
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Dissociated
 
 /-!
 # Ergodic exchangeable graph laws as ergodic relational laws

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
-public import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
+public import Mathlib.RingTheory.RingHom.Unramified
+public import Mathlib.AlgebraicGeometry.Stalk
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Unramifiedness on the spectrum of a stalk

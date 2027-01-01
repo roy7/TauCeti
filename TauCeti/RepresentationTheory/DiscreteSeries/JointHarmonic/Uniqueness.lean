@@ -11,6 +11,7 @@ import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Polarization
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.RelativeWeight
 import TauCeti.RingTheory.MvPolynomial.VectorFieldEigenvector
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of joint harmonics

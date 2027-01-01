@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct
+import Mathlib.Tactic.SetLike
 
 /-!
 # The 2-fibre product over a point

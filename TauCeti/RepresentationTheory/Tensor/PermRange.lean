@@ -8,6 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 public import TauCeti.RepresentationTheory.Tensor.Power
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The image of a group-algebra element acting on a tensor power

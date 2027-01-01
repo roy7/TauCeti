@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.Data.ZMod.Basic
 import TauCeti.Data.ZMod.IntCast
-public import TauCeti.Algebra.Module.Primitive.Basic
-public import TauCeti.Algebra.Module.Submodule.Saturation
+import TauCeti.Algebra.Module.Primitive.Basic
+import TauCeti.Algebra.Module.Submodule.Saturation
 public import TauCeti.LinearAlgebra.IntegralLattice.RadicalQuotient
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ZeroSum
 public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 import TauCeti.LinearAlgebra.IntegralLattice.Index
@@ -19,6 +19,9 @@ import TauCeti.Algebra.Module.Primitive.Rational
 import TauCeti.Data.ZMod.FinEquiv
 import TauCeti.Data.ZMod.Periodic
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Affine
+import Mathlib.GroupTheory.IndexNSmul
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Cycle sublattices of square zero in integral lattices

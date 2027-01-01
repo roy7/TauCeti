@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ChargeConjugation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.ChargeConjugation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.MonopoleMap.Basic
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.ChargeConjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Charge conjugation of the Seiberg–Witten equations

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Equiv
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complete splitting under field isomorphisms

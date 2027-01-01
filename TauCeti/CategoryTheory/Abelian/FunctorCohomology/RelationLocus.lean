@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
 public import TauCeti.CategoryTheory.Subfunctor.RelationLocus
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Relations between pull-backs on functor cohomology

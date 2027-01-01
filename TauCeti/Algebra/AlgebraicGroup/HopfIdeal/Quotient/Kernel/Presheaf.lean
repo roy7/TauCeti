@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Category.Grp.EpiMono
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Presheaf
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 
 /-!
 # Pointwise quotients by scheme-theoretic kernels

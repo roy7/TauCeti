@@ -19,6 +19,7 @@ import TauCeti.RingTheory.Regular.IsSMulRegular
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import Mathlib.RingTheory.Ideal.Colon
 import Mathlib.LinearAlgebra.TensorProduct.Pi
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reducing modules and linear maps modulo an ideal

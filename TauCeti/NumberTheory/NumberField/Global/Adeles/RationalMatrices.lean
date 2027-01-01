@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.FundamentalDomain
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
 import TauCeti.Topology.Instances.Matrix.Prod
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational matrices in adelic matrices

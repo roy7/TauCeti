@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.WeightedEval.Absolute
-public import TauCeti.RingTheory.MvPowerSeries.HomogeneousRelations
+import TauCeti.RingTheory.Huber.WeightedEval.Absolute
+import TauCeti.RingTheory.MvPowerSeries.HomogeneousRelations
 public import Mathlib.Analysis.Normed.Field.Basic
 import TauCeti.Analysis.Analytic.MultiIndex.WeightedEval
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
+public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Relations
 
 /-!
 # Descent of homogeneous equations of an analytic image

@@ -8,6 +8,10 @@ module
 public import TauCeti.Combinatorics.Young.Rect.Partitions
 import TauCeti.Combinatorics.Young.OfRowLens
 import Mathlib.Algebra.BigOperators.Intervals
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Young diagrams from column counts

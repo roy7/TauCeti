@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
 
 /-!
 # Evaluation along bounded coefficient homomorphisms

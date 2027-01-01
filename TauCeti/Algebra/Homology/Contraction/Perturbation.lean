@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.GroupWithZero.Units.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 public import TauCeti.Algebra.Homology.Contraction.Linear.Basic
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
-public import TauCeti.Algebra.Ring.Units
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.Algebra.Ring.Units
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NoncommRing
 

@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.LinearAlgebra.Reflection
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # Reflections in the orthogonal group of a quadratic form

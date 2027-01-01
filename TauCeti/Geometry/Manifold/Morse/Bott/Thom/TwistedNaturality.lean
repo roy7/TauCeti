@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Naturality
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Naturality
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.DiscSpherePair
 public import TauCeti.Geometry.Manifold.Morse.SpectralSequence
 import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Family
+public import TauCeti.Geometry.Manifold.Morse.Bott.Diffeomorph
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted homology across a Morse–Bott level under diffeomorphisms

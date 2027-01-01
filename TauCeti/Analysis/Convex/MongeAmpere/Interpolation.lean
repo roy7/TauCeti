@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Decomposition
+import TauCeti.Analysis.Convex.MongeAmpere.Decomposition
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 import TauCeti.Analysis.InnerProductSpace.Positive.Determinant
 import TauCeti.MeasureTheory.Measure.ChangeOfVariables
+import TauCeti.Analysis.Convex.Alexandrov
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.Positive
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 
 /-!
 # The Jacobian equation along the interpolation of a convex gradient

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.CiarletElement
-public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Checks for Ciarlet finite elements

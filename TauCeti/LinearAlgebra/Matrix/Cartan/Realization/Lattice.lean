@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Dual.Lattice
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Basic
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Algebra.Rat
 
 /-!
 # Weight and coweight lattices of a rational realization

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Forget
+import TauCeti.AlgebraicGeometry.Curves.DualGraph.Forget
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.DualGraph.Contraction
 
 /-!

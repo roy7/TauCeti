@@ -10,6 +10,8 @@ import TauCeti.Analysis.Fourier.AdditiveEnergy
 import TauCeti.Combinatorics.Additive.Sidon.Basic
 import TauCeti.Probability.Distributions.Steinhaus.Comparison
 import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Fourth moment of a sum of independent phases

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.FiniteEtale.FiniteNormal
+import TauCeti.AlgebraicGeometry.FiniteEtale.FiniteNormal
 import TauCeti.AlgebraicGeometry.FiniteEtale.Purity
 import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.Localization.LocalizationLocalization
@@ -14,6 +14,9 @@ import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.RegularLocalRing.Normal
 import TauCeti.RingTheory.Unramified.Localization
 import TauCeti.RingTheory.Unramified.Normal
+public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-!
 # Purity of the branch locus from purity of local rings

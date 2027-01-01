@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Invariance
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.Invariance
 public import TauCeti.KnotTheory.Grid.Homology.Tau
+public import TauCeti.KnotTheory.Grid.Move.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariance of the Alexander-graded `GH⁻` and of `τ` under grid moves

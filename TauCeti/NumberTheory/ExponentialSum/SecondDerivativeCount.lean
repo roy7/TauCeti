@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.NumberTheory.ExponentialSum.FirstDerivativeCount
+import TauCeti.NumberTheory.ExponentialSum.FirstDerivativeCount
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import TauCeti.Data.Int.Interval
+public import TauCeti.NumberTheory.ExponentialSum.NearIntegerCount
+import Mathlib.Order.Interval.Finset.Floor
 
 /-!
 # Second-derivative test for near-integer points

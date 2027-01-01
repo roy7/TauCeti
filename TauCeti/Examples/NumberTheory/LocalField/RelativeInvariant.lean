@@ -7,6 +7,7 @@ module
 
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.StronglyRegular
 import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet.RelativeInvariant
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of relative invariants

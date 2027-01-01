@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney
-public import TauCeti.Topology.VectorBundle.Projectivization.Chern.FirstChernClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney
+import TauCeti.Topology.VectorBundle.Projectivization.Chern.FirstChernClass
+import TauCeti.Topology.VectorBundle.Projectivization.Splitting.Chern
+import TauCeti.Topology.VectorBundle.Projectivization.Chern.WhitneySum
+public import TauCeti.Topology.VectorBundle.Projectivization.Chern.Basic
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The top Chern class is the Euler class

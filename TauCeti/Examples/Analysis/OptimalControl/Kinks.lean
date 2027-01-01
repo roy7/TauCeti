@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OptimalControl.HamiltonJacobiBellman
+import TauCeti.Analysis.OptimalControl.HamiltonJacobiBellman
 import Mathlib.Analysis.Calculus.FDeriv.Norm
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.Dual.Basic
+public import TauCeti.Analysis.OptimalControl.Hamiltonian
+public import TauCeti.Analysis.OptimalControl.ValueFunction
+import TauCeti.Analysis.OptimalControl.Trajectory
+public import TauCeti.Analysis.PDE.HamiltonJacobi.Viscosity
 
 /-!
 # Value functions with kinks

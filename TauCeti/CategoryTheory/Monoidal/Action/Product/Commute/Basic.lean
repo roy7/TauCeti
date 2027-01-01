@@ -7,7 +7,7 @@ module
 /- AI assistance: aided by Muse Spark, Codex, Claude -/
 public import TauCeti.CategoryTheory.Monoidal.Braided.Prod.Exchange
 public import TauCeti.CategoryTheory.Monoidal.Action.Basic
-public import TauCeti.CategoryTheory.Monoidal.Action.Coherence
+import TauCeti.CategoryTheory.Monoidal.Action.Coherence
 /-! # Commuting endofunctors from a product monoidal action
 
 A left action of an ordinary product category gives two separated action

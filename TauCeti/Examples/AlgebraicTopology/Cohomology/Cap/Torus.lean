@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.AngularCocycle
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Values
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Values
 public import TauCeti.Geometry.Manifold.PontryaginThom.Torus
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Hatcher's direct computation of `[T²] ⌢ β = -a` on the torus

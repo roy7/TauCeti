@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.MixedComplex.Functor.Basic
 public import TauCeti.AlgebraicTopology.CyclicObject.MixedCone
-import TauCeti.CategoryTheory.Preadditive.Endomorphism
+public import TauCeti.CategoryTheory.Preadditive.Endomorphism
 
 /-!
 # Additive functors and the mixed complex of a cyclic object

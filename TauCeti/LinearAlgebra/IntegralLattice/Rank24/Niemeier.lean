@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Lagrangian
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Lagrangian
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Roots
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Isotropic
+import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.NormShell
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The rootful rank-24 lattices glued from the table

@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
-public import TauCeti.Geometry.Lie.Subgroup.Units
+import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
+import TauCeti.Geometry.Lie.Subgroup.Units
 public import TauCeti.Algebra.Lie.Subalgebra.RestrictScalars
+public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The Lie algebra of the special linear group

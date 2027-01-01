@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.ProductRandomization
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.MomentBound.Double
+import TauCeti.Probability.RandomSums.MomentBound.Double
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.Lp.Indicator
@@ -16,6 +16,10 @@ import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.Probability.RandomSums.MomentBound.Complex
 import TauCeti.Probability.RandomSums.Norm.Index
 import TauCeti.Probability.RandomSums.UnitRandomization
+import TauCeti.Probability.RandomSums.MomentBound.Rademacher
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multiplier constants for random double sums

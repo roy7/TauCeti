@@ -7,8 +7,9 @@ module
 
 public import Mathlib.NumberTheory.NumberField.DedekindZeta
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
-public import TauCeti.NumberTheory.LSeries.Twist
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
+import TauCeti.NumberTheory.LSeries.Twist
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 
 /-!
 # Deleting finitely many Euler factors

@@ -8,11 +8,13 @@ module
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Valuation.ValuationSubring
-public import TauCeti.RingTheory.LocalRing.ResidueField.Character
+import TauCeti.RingTheory.LocalRing.ResidueField.Character
 import Mathlib.RingTheory.DedekindDomain.AdicValuation.Valuation
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import TauCeti.RingTheory.DedekindDomain.IntegralClosure
 import TauCeti.RingTheory.Ideal.GoingUp
+public import Mathlib.RingTheory.Ideal.GoingDown
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!
 # Lifting residual characters of finite algebras over a DVR

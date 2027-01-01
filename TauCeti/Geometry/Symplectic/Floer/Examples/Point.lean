@@ -9,11 +9,14 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.SetTheory.Cardinal.Finite
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.Instances.AddCircle.Real
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.PuncturedNeighborhoods
 public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
 public import TauCeti.RingTheory.NovikovModule.Bilinear
-public import TauCeti.RingTheory.NovikovModule.MapOfMatrix
-public import TauCeti.Topology.Connected.TotallyDisconnected
+import TauCeti.RingTheory.NovikovModule.MapOfMatrix
+import TauCeti.Topology.Connected.TotallyDisconnected
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The point algebra: the pair-of-pants product on a zero-dimensional target

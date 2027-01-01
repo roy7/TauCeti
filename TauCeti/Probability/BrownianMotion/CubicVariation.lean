@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Filtered
-public import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.BrownianMotion.Filtered
+import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import Mathlib.Probability.Moments.Variance
 import TauCeti.Algebra.BigOperators.Fin
+public import Mathlib.Probability.BrownianMotion.Basic
 
 /-!
 # Cubic sums of Brownian increments

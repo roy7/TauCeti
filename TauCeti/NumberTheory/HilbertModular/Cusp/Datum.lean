@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.ContinuedFractions.HirzebruchJung.Lattice
 public import TauCeti.LowDimTopology.Plumbing.Cycle
-public import TauCeti.NumberTheory.HilbertModular.MultiplierUnits
-public import TauCeti.NumberTheory.NumberField.Quadratic.PositiveUnitIndex
+import TauCeti.NumberTheory.HilbertModular.MultiplierUnits
+import TauCeti.NumberTheory.NumberField.Quadratic.PositiveUnitIndex
 
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
 import Mathlib.LinearAlgebra.Dimension.Free
@@ -19,6 +19,8 @@ import Mathlib.RingTheory.Localization.Module
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Data.List.Rotate
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
+import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.TotallyPositive
 
 /-!
 # Cusp data of Hilbert modular surfaces and their resolution cycles

@@ -10,13 +10,13 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapBijective
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Images
 public import Mathlib.CategoryTheory.Preadditive.Injective.LiftingProperties
-public import TauCeti.Algebra.Category.Grp.Adjunctions
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.CategoryTheory.Sites.DenseSubsite.Basic
-public import TauCeti.CategoryTheory.Sites.Limits
+import TauCeti.Algebra.Category.Grp.Adjunctions
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.CategoryTheory.Sites.DenseSubsite.Basic
+import TauCeti.CategoryTheory.Sites.Limits
 public import TauCeti.CategoryTheory.Sites.Preadditive
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
 public import TauCeti.CategoryTheory.Sites.ULift
 
 /-!

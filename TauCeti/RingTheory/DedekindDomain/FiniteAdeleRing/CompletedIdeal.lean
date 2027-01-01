@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
 import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
 
 /-!
 # The completion of an integral ideal in the integral finite adeles

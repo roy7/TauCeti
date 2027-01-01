@@ -14,6 +14,7 @@ import TauCeti.Order.WellFounded.Set
 import Mathlib.Data.Finsupp.MonomialOrder
 import Mathlib.Data.Finsupp.PWO
 import Mathlib.Data.Finsupp.WellFounded
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 
 /-!
 # Restricted power series over a Euclidean normed ring are noetherian

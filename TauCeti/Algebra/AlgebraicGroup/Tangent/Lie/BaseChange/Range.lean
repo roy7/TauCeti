@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.LinearAlgebra.Dual.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of the image of the differential

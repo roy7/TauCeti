@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Prod
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 -- Proof-only: the bounded prefix metric on Baire sequences and a full-support probability law
 -- on the natural numbers.

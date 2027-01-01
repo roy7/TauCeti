@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Degree
+import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Degree
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Sign
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiberDegree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Chains of elementary modifications with signs

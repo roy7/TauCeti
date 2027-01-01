@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.BundleMap
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Bundle maps and realizations of real Cauchy–Riemann operators

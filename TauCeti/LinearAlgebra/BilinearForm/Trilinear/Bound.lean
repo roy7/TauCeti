@@ -12,6 +12,7 @@ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.PosSemidef
 import TauCeti.LinearAlgebra.QuadraticForm.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A diagonal bound for a symmetric trilinear form controls all of its values

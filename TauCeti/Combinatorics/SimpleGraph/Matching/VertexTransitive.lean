@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Matching.Extendable
+import TauCeti.Combinatorics.SimpleGraph.Matching.Extendable
 public import TauCeti.Combinatorics.SimpleGraph.Matching.FactorCritical
 public import TauCeti.Combinatorics.SimpleGraph.Matching.GallaiEdmonds.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Transitive.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Transitive.EdgeConnectivity
+import TauCeti.Combinatorics.SimpleGraph.Transitive.EdgeConnectivity
+import TauCeti.Combinatorics.SimpleGraph.Matching.Berge
 
 /-!
 # Matchings in vertex-transitive graphs

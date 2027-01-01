@@ -7,11 +7,14 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Hamilton
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Character
-public import TauCeti.RepresentationTheory.Induction.Mackey.Sufficient
+import TauCeti.RepresentationTheory.Induction.Mackey.Sufficient
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.CategoryTheory.Simple.Endomorphism
 import TauCeti.RepresentationTheory.FDRep.Endomorphism
 import TauCeti.CategoryTheory.Linear.Conj
+public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
+import TauCeti.RepresentationTheory.Simple.Basic
 
 /-!
 # Real quaternion induction

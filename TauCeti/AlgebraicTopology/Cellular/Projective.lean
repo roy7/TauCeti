@@ -8,8 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.LinearAlgebra.DirectSum.Basis
-public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.AlgebraicTopology.Cellular.Coproduct
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.AlgebraicTopology.Cellular.Coproduct
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Freeness and projectivity of cellular chains over a ring

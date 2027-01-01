@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Transforms
-public import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Transforms
+import TauCeti.Probability.Moments.ComplexMGF
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
 
 /-!
 # Characteristic function of the noncentral chi-squared distribution

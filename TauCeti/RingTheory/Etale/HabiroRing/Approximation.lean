@@ -11,6 +11,9 @@ import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.RingTheory.AdicCompletion.Coprime
 import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Adjugate
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Approximation in the arithmetic Habiro ring

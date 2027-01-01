@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Chart
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Path
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Cayley
+import TauCeti.Analysis.Normed.Algebra.CayleyChart
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of Cayley charts and Cayley paths of almost complex structures

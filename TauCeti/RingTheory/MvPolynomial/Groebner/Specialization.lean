@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Map
+import TauCeti.RingTheory.MvPolynomial.Groebner.Map
 public import TauCeti.RingTheory.Spectrum.Prime.BasicCondition
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
 
 /-!
 # Gröbner bases under specialization to a field

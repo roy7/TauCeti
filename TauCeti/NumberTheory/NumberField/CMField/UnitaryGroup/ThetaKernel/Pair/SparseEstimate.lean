@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.RealCoordinates
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.CharacterSum
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.RealCoordinates
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.CharacterSum
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.MovedSpace
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar.Residue
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Sparse theta sums from the first minimum

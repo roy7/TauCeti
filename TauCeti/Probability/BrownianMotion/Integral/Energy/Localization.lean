@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.MeasureTheory.Measure.NNReal
 public import TauCeti.Probability.Process.EnergyLocalizer
 public import TauCeti.Probability.BrownianMotion.Integral.Integrable
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 public import Mathlib.Probability.Process.LocalProperty
 import TauCeti.Probability.Process.StochasticInterval
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Closed-level energy localization of Brownian integrands

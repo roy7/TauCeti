@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.BMWAlgebra.GenericRing.Basic
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 
 /-!
 # Other normalizations of the generic ring of the Birman–Murakami–Wenzl algebras

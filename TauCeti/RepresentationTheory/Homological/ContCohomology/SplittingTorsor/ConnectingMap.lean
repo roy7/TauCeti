@@ -7,12 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.PointwiseHom
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SplittingTorsor.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Graded.Comm
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Unit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The connecting map is the cup product with the splitting class

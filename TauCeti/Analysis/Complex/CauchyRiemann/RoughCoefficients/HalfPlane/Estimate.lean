@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Estimate
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Estimate
 public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Reflection
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Analysis.Complex.Wirtinger.RealBoundary.Reflection
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Analysis.Sobolev.Local.Norm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Estimates up to the real axis for rough Cauchy–Riemann equations

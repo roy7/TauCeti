@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Discrete
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.PlusWeak
 
 /-!

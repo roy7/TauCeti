@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.SkewNormal.Construction
+import TauCeti.Probability.Distributions.SkewNormal.Construction
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.Distributions.Gaussian.Basic
+public import TauCeti.Probability.Distributions.SkewNormal.Basic
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moments and transforms of the skew-normal distribution

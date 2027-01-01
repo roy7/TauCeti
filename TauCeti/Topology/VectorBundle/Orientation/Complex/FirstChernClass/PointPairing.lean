@@ -8,7 +8,10 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Conjugate
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Conjugate
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Point pairings of conjugate universal lines

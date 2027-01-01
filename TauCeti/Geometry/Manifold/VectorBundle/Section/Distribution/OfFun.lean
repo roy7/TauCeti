@@ -9,10 +9,11 @@ public import Mathlib.MeasureTheory.Integral.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Pushforward
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
-import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.BundleTest
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.Topology
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 
 /-!
 # Distribution densities of locally integrable functions on manifolds and their pushforward

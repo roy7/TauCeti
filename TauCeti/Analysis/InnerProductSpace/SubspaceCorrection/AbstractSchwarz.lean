@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Coercive
-public import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import TauCeti.Analysis.InnerProductSpace.Coercive
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The abstract Schwarz theory

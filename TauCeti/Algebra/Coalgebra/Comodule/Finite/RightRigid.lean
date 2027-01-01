@@ -8,9 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Coevaluation
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Dual
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Coevaluation
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Contraction
-import TauCeti.LinearAlgebra.Coevaluation
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Coevaluation
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Contraction
+public import TauCeti.LinearAlgebra.Coevaluation
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 
 /-!

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Contour.ModelSector.Closed
 public import TauCeti.Analysis.Contour.RegularityConditions
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The model sector's crossing angle is its opening angle

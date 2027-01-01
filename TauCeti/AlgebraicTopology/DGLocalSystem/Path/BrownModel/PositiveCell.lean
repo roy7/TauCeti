@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.PositiveCell
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.ReplacementCell
-public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Relative
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.ReplacementCell
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Relative
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.DirectSum
+public import TauCeti.Topology.PathSpace.Moore.Replacement.Append
+import TauCeti.Topology.Homotopy.Cube.Radius
 
 /-!
 # The fibration comparison over the cells of positive dimension

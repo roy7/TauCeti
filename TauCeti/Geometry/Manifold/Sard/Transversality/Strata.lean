@@ -8,8 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.Charts
 public import TauCeti.Geometry.Manifold.Boundary.Interior
 public import TauCeti.Geometry.Manifold.Corners.Stratum
-public import TauCeti.Geometry.Manifold.Sard.Transversality.Basic
+import TauCeti.Geometry.Manifold.Sard.Transversality.Basic
 import TauCeti.Geometry.Manifold.ChartedSpace
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import TauCeti.Geometry.Manifold.Measure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Parametric transversality for sources with boundary or corners

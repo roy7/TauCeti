@@ -7,11 +7,14 @@ module
 
 public import Mathlib.GroupTheory.Perm.Cycle.Type
 public import TauCeti.GroupTheory.AlmostConjugate
-public import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.Permutation
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import TauCeti.GroupTheory.Perm.FixedBy
+public import Mathlib.RepresentationTheory.Character
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples: coset permutation characters of the order-two subgroups of `S₃`

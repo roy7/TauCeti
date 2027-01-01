@@ -9,7 +9,10 @@ public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
 public import TauCeti.CategoryTheory.Sites.Monoidal.KFlat
 public import TauCeti.CategoryTheory.Sites.Point.Basic
-public import TauCeti.CategoryTheory.Sites.Point.Flat
+import TauCeti.CategoryTheory.Sites.Point.Flat
+public import Mathlib.CategoryTheory.Sites.Point.Monoidal
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Monoidal
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Stalks commute with derived tensor products

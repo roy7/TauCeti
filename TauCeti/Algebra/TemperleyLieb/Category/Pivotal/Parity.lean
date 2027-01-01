@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Spherical
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.TwistedTrace
+import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Spherical
+import TauCeti.CategoryTheory.Monoidal.Pivotal.TwistedTrace
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Torsor
+public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Basic
+public import TauCeti.Algebra.TemperleyLieb.Category.Trace
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 
 /-!
 # The spherical structure of the Temperley–Lieb category twisted by the parity

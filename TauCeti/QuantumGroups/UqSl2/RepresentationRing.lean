@@ -10,7 +10,8 @@ public import TauCeti.Algebra.Category.FiniteHopfModuleCat.EssentiallySmall
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Monoidal.Basic
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 public import TauCeti.QuantumGroups.UqSl2.Character
-public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Basic
+import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Basic
+import TauCeti.QuantumGroups.UqSl2.LocallyFinite
 
 /-!
 # The representation ring of `U_q(sl₂)`

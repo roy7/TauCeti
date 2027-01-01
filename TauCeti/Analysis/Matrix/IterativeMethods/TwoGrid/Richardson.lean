@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.EnergyNorm
+import TauCeti.Analysis.Matrix.EnergyNorm
 public import TauCeti.Analysis.Matrix.IterativeMethods.Galerkin
 public import TauCeti.Analysis.Matrix.IterativeMethods.Richardson
 import TauCeti.Algebra.Ring.Commute

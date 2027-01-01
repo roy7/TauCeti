@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Quotient
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Center.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Semisimple.Basic
-public import TauCeti.Geometry.Shimura.ShimuraData.Cocharacter
+import TauCeti.Geometry.Shimura.ShimuraData.Cocharacter
 public import TauCeti.Geometry.Shimura.ShimuraData.Connected.Pure
 public import TauCeti.Geometry.Shimura.ShimuraData.GL2.Basic
 import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.SpecialLinear
+public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Cocharacter
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The connected Shimura datum of `SL₂`

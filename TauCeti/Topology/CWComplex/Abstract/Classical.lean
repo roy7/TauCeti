@@ -14,6 +14,9 @@ import TauCeti.Topology.CWComplex.Abstract.ClosureFinite
 import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 import TauCeti.Topology.Category.TopCat.RelativeCellComplex
 import TauCeti.Topology.Maps.IsInducing
+import TauCeti.Topology.CWComplex.Abstract.OpenCell
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.Limits.Basic
 
 /-!
 # Categorical relative CW complexes are classical relative CW complexes

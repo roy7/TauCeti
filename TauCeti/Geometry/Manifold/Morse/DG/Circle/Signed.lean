@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
-public import TauCeti.Geometry.Manifold.Morse.DG.Unbroken
-public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
+import TauCeti.Geometry.Manifold.Morse.DG.Unbroken
+import TauCeti.Geometry.Manifold.Orientation.AddCircle
 import TauCeti.Geometry.Manifold.Morse.Boundary.AddCircle
+public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Unbroken
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The integral representing chain system of the height function of the circle

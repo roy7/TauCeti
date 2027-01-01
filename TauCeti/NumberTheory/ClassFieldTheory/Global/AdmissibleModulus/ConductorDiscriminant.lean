@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Ramification
+import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Ramification
 public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 import TauCeti.GroupTheory.FiniteAbelian.Duality
 import TauCeti.NumberTheory.LocalField.Discriminant.Conductor
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Discriminant
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The conductor–discriminant formula

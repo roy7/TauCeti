@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.TruncGEHomology
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.Algebra.Homology.Embedding.TruncLE
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.QuasiIso
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.Embedding.TruncLE
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.QuasiIso
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Colimit
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Colimit
+import Mathlib.Algebra.Homology.ShortComplex.FunctorEquivalence
 
 /-!
 # Čech hypercohomology and the cohomology presheaves

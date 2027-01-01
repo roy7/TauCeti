@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.HeisenbergModel.HilbertCompletion
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The vacuum projection on the Hilbert completion of the space of data

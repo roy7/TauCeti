@@ -8,10 +8,14 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Module.Injective
 public import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
-public import TauCeti.Algebra.Module.Injective.Bidual
+import TauCeti.Algebra.Module.Injective.Bidual
 
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import TauCeti.Algebra.Homology.LinearHomComplex.Single
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Biduality on the cohomology of complexes

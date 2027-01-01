@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.UpperLower.Closure
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Basic
-public import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import TauCeti.Data.Finsupp.Order
 

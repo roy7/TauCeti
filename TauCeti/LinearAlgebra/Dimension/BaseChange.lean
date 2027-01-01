@@ -16,6 +16,7 @@ import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.LinearAlgebra.Basis.Submodule
 import TauCeti.LinearAlgebra.TensorProduct.Range
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # The dimension of a base change

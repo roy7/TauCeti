@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Ball.Radial.Equiv
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+import TauCeti.Analysis.Normed.Module.Ball.Radial.Equiv
+import TauCeti.Geometry.Manifold.Boundary.Collar.Local
 import TauCeti.Analysis.Normed.MulAction
+public import TauCeti.Geometry.Manifold.Instances.HalfLine
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A radial collar of the closed unit ball

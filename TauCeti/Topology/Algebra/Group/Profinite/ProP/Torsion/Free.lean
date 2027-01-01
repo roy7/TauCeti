@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Torsion.Basic
 import TauCeti.GroupTheory.Index.NSmul
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Torsion-free abelian profinite groups containing an open pro-`p` subgroup

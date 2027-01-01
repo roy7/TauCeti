@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.CountableStopping
-public import TauCeti.Probability.Process.CountableLevelLocalizer
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Martingale.CountableStopping
+import TauCeti.Probability.Process.CountableLevelLocalizer
+import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Probability.Martingale.Local.Dominated
+public import TauCeti.Probability.Process.StopIndicator
+public import Mathlib.Probability.Martingale.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Bounded localization of continuous local martingales on raw filtrations

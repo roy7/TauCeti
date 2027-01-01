@@ -13,6 +13,7 @@ import Mathlib.MeasureTheory.Measure.Count
 import TauCeti.Dynamics.Ergodic.InducedMap.Kac
 import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 import TauCeti.Examples.Dynamics.Ergodic.ReturnTime
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks for Kac's lemma

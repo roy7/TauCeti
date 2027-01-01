@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Order.SymmetricChainDecomposition.Hook
-public import TauCeti.Order.SymmetricChainDecomposition.Sperner
+import TauCeti.Order.SymmetricChainDecomposition.Sperner
 public import Mathlib.Data.Fintype.Pi
 
 import Mathlib.Algebra.BigOperators.Fin

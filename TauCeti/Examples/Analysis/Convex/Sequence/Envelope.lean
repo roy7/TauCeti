@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Real.Irrational
-public import TauCeti.Analysis.Convex.Sequence.Asymptotic
+import TauCeti.Analysis.Convex.Sequence.Asymptotic
 public import TauCeti.Analysis.Convex.Sequence.Face
 public import TauCeti.Analysis.Convex.Sequence.Interpolation
 public import TauCeti.Analysis.Convex.Sequence.SlopeData.Basic
+public import Mathlib.Analysis.Asymptotics.LinearGrowth
 
 /-!
 # Worked lower convex envelopes

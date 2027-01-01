@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.FiberBundle.Principal.Basic
-public import TauCeti.Topology.FiberBundle.Prod
+import TauCeti.Topology.FiberBundle.Prod
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!

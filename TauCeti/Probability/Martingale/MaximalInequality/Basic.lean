@@ -6,17 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.OptionalStopping
-public import TauCeti.Probability.Martingale.Basic
+import TauCeti.Probability.Martingale.Basic
 public import TauCeti.Probability.Process.HittingTime.Basic
 public import Mathlib.Analysis.SpecificLimits.Basic
-public import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
 public import TauCeti.Probability.Process.RunningMax
 
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.MeasureTheory.Measure.Continuity
 import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+import TauCeti.Topology.Order.LeftRight
 
 /-!
 # Doob's maximal inequality over finite and countable sets and in continuous time

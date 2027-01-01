@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.WeightSpace
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Line
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.WeightSpace
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Line
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Differential
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Integral symplectic adjoint root spaces

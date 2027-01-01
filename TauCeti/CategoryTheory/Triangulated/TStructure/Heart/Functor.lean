@@ -8,10 +8,12 @@ module
 public import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 public import Mathlib.CategoryTheory.Shift.Adjunction
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
-public import TauCeti.CategoryTheory.Adjunction.Triple
+import TauCeti.CategoryTheory.Adjunction.Triple
 public import TauCeti.CategoryTheory.Triangulated.TStructure.Homology.Basic
 public import TauCeti.CategoryTheory.Triangulated.TStructure.TExact
 import Mathlib.CategoryTheory.Monad.Adjunction
+public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounds
+public import Mathlib.CategoryTheory.Adjunction.Triple
 
 /-!
 # The functor on hearts induced by a t-exact functor

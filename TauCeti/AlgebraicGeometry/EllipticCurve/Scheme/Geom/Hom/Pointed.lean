@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GlobalSections
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GlobalSections
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Integral
-public import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Integral
+import TauCeti.AlgebraicGeometry.Rigidity.GroupScheme
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Pointed morphisms of elliptic curves are group homomorphisms

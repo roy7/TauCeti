@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Topology
+import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Topology
 public import Mathlib.Topology.Connected.PathConnected
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+public import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Basic
 
 /-!
 # Products of families of positive scalar curvature metrics

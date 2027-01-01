@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Stabilization.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Stabilization.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Rotation
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Stabilization
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Rotation
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Topology.Path
 
 /-!
 # Open one-block rotation path in compact real Spin stabilization

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
-public import TauCeti.Algebra.Module.Projective.Schanuel
+import TauCeti.Algebra.Module.Projective.Schanuel
 import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Basic
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
 import Mathlib.RingTheory.Finiteness.Prod

@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.JordanDecomposition
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.PointFaithful
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Intertwining
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Jordan decomposition of algebraic-group points

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Curved.Algebra
 public import TauCeti.CategoryTheory.AInfinity.Basic
-public import TauCeti.CategoryTheory.AInfinity.Stasheff
+import TauCeti.CategoryTheory.AInfinity.Stasheff
 
 /-!
 # Curved A-infinity categories

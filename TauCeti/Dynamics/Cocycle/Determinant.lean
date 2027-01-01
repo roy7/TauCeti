@@ -9,7 +9,7 @@ public import Mathlib.Dynamics.BirkhoffSum.Average
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
 public import TauCeti.Dynamics.Cocycle.LyapunovExponent
-public import TauCeti.Dynamics.Cocycle.VolumeGrowth
+import TauCeti.Dynamics.Cocycle.VolumeGrowth
 import TauCeti.Probability.Ergodic.PointwiseErgodic
 
 /-!

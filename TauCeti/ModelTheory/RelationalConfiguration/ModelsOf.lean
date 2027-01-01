@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
-public import TauCeti.ModelTheory.Infinitary.CodedConnectives
+import TauCeti.ModelTheory.Infinitary.CodedConnectives
 public import TauCeti.ModelTheory.Infinitary.FreeVarSupport
 public import TauCeti.ModelTheory.Infinitary.Infinite
 public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
 import TauCeti.Data.Setoid.Countable
 import TauCeti.MeasureTheory.MeasurableSpace.Invariants
 import TauCeti.ModelTheory.Syntax
+import TauCeti.ModelTheory.Infinitary.Equiv
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Model classes of infinitary sentences

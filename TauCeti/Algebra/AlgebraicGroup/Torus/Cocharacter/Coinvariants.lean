@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Basic
-public import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Dual
+public import Mathlib.RepresentationTheory.Coinvariants
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois coinvariants of the cocharacter lattice of a torus

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.SupportFunction
+import TauCeti.Analysis.Convex.FenchelMoreau
 
 /-!
 # Support functions of epigraphs and closed perspectives

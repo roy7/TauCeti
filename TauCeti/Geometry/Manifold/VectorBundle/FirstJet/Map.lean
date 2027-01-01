@@ -8,6 +8,8 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.FirstJet.Basic
 public import TauCeti.Topology.VectorBundle.Coordinates
+public import TauCeti.Analysis.Calculus.Jet.FirstOrder
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # First jets of vector bundle morphisms

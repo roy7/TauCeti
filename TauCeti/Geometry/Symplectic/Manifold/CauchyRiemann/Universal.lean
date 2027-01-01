@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Cokernel
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Duality
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Duality
 -- Private: used only inside proofs.
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Adjoint.UniqueContinuation
 import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Hermitian
@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Existen
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The universal linearized Cauchy–Riemann operator of a simple curve is onto

@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Complex.Isometry
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Mobius.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.UpperHalfSpace
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Borel
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Möbius transformations are isometries of hyperbolic three-space

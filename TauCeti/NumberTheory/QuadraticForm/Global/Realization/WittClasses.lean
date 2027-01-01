@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.Global.CompleteInvariant
 public import TauCeti.NumberTheory.QuadraticForm.Global.WittLocalization
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.Basic
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Brauer
+public import TauCeti.NumberTheory.LocalField.Quaternion.Subgroup
+import Mathlib.FieldTheory.IsRealClosed.Real
 
 /-!
 # The image of the global-to-local map of Witt rings

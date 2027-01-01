@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Isomorphisms of block--cut graphs

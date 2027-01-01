@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.OuterAction
 public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.Relative
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The mapping class action on conjugacy classes of representations

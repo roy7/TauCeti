@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.KS.IndexedWall.Basic
+import TauCeti.Geometry.ScatteringDiagram.KS.Ray
 
 /-!
 # Full hyperplane indexed walls

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Translation
+import TauCeti.Analysis.BoundedVariation.Weighted.Translation
 import TauCeti.Analysis.PDE.HeatKernel.DilationInvariant
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!
 # The Gaussian measure of a translated cone

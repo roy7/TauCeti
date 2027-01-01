@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
-public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # Determinants on finite projective modules of constant rank

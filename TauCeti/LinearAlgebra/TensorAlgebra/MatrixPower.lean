@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Matrix.Mul
-public import TauCeti.LinearAlgebra.TensorAlgebra.ToTensorPower
+import TauCeti.LinearAlgebra.TensorAlgebra.ToTensorPower
+public import Mathlib.LinearAlgebra.TensorAlgebra.Basic
 
 /-!
 # Powers of a matrix over the tensor algebra

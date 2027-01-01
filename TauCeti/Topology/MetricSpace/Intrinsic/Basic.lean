@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.MetricSpace.Length
-public import TauCeti.Topology.Path.Variation
+import TauCeti.Topology.Path.Variation
 public import Mathlib.Topology.EMetricSpace.Lipschitz
 import TauCeti.Topology.Homotopy.Path
 

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.Windows.Bounds
+import TauCeti.Analysis.SpecialFunctions.Pow.Windows.Bounds
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.RayClass
-public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.RayClass
+import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.RayClass
 public import TauCeti.NumberTheory.LFunctions.Hecke.FamilyRieszRemainder
 public import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder.Family
 import TauCeti.NumberTheory.LFunctions.Hecke.RieszRemainder.Rat
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+public import TauCeti.Analysis.SpecialFunctions.Pow.Windows
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Riesz remainders and upper windows for cyclic families

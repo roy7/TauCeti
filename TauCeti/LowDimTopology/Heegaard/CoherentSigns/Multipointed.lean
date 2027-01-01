@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.AlphaComponent
+import TauCeti.LowDimTopology.Heegaard.AlphaComponent
 public import TauCeti.LowDimTopology.Heegaard.CoherentSigns.Unpointed
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coherent sign systems through several basepoints

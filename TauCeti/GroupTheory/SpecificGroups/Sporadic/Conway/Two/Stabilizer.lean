@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Order
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.LeechVectors
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Order
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MinimalVectors
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The stabilizer of a minimal vector of the Leech lattice is `Co₂`

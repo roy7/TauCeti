@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
-public import TauCeti.Algebra.MonoidAlgebra.KrullDimension
-public import TauCeti.Algebra.MvPolynomial.Laurent.FiniteType
-public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.Algebra.MonoidAlgebra.KrullDimension
+import TauCeti.Algebra.MvPolynomial.Laurent.FiniteType
+import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Krull dimension and regularity of Laurent rings

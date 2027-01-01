@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Cellular.CellModule
 public import Mathlib.LinearAlgebra.SesquilinearForm.Star
-public import TauCeti.Algebra.Cellular.Semilinear
+import TauCeti.Algebra.Cellular.Semilinear
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 
 /-!

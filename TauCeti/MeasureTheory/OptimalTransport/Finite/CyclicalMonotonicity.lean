@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+import TauCeti.MeasureTheory.OptimalTransport.Duality.Certificate
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
 
 /-!
 # Cyclical monotonicity of finite optimal transport plans

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 public import Mathlib.RingTheory.RootsOfUnity.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite kernels of maps of split-torus points

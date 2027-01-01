@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Torsor
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Scheme.Opens
 import Mathlib.Algebra.Category.Grp.Limits
 import TauCeti.Order.CompleteBooleanAlgebra
 import TauCeti.Topology.Sheaves.Presheaf

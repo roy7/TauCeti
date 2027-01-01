@@ -9,12 +9,15 @@ module
 -- statement below, and the centralizer computation
 -- `Algebra.TensorProduct.forall_commute_tmul_one_iff` that the forward direction runs on
 -- lives there.
-public import TauCeti.Algebra.Central.TensorProduct
+import TauCeti.Algebra.Central.TensorProduct
 -- Non-public: neither appears in the type of an exported declaration. `Algebra.TensorProduct.comm`
 -- is used only inside the proof of the forward direction, and the retraction
 -- `LinearMap.exists_leftInverse_of_injective` only inside the proof of the converse.
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.TensorProduct.Maps
+public import Mathlib.Algebra.Central.Defs
+public import Mathlib.RingTheory.TensorProduct.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Base change preserves and detects centrality

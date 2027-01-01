@@ -11,6 +11,9 @@ public import TauCeti.LinearAlgebra.TensorProduct.Filtration.Lattice
 import Mathlib.RingTheory.Filtration
 import Mathlib.RingTheory.Localization.Finiteness
 import TauCeti.Algebra.Module.Submodule.Pointwise
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The filtration induced by a lattice in a scalar extension

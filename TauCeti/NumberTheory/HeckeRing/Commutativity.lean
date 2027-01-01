@@ -5,9 +5,10 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Associativity
+import TauCeti.NumberTheory.HeckeRing.Associativity
 import Mathlib.Tactic.Group
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+public import TauCeti.NumberTheory.HeckeRing.Multiplication
 
 /-!
 # Hecke rings: commutativity via an anti-involution

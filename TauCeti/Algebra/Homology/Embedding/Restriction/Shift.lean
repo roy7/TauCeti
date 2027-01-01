@@ -8,9 +8,9 @@ module
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import Mathlib.Algebra.Homology.Embedding.Restriction
 public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.Algebra.Homology.Embedding.Extend
+import TauCeti.Algebra.Homology.Embedding.Extend
 public import TauCeti.Algebra.Homology.Embedding.Add
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 import Mathlib.Tactic.Ring
 
 /-!

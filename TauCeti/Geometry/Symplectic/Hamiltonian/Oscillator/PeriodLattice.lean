@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Oscillator.ActionAngle
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
 public import TauCeti.LinearAlgebra.Matrix.TransposeLattice
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The period lattice of uncoupled harmonic oscillators

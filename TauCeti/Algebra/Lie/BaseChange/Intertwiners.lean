@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BaseChange.Module
-public import TauCeti.Algebra.Lie.BaseChange.MaxTrivSubmodule
-public import TauCeti.LinearAlgebra.TensorProduct.Hom
+import TauCeti.Algebra.Lie.BaseChange.MaxTrivSubmodule
+import TauCeti.LinearAlgebra.TensorProduct.Hom
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+public import Mathlib.RingTheory.Flat.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Scalar extension of Lie-module Hom spaces

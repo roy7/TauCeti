@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.BlockShift
+import TauCeti.Analysis.Fourier.Haar.BlockShift
 import TauCeti.Probability.IndependentSeries.PartialSum
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Basic
+public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Finite Petermichl Haar shifts

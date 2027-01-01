@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.HomotopyEquiv
+import TauCeti.Algebra.Homology.ModuleCat.HomotopyEquiv
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.CircleMappingTorus.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.Reduction
 

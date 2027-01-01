@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.Exact
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # Splittings and naturality of the determinant line of a short exact sequence

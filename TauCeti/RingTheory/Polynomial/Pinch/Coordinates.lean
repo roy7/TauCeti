@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Basis.Prod
-public import TauCeti.Algebra.Polynomial.Basis
+import TauCeti.Algebra.Polynomial.Basis
 public import TauCeti.RingTheory.Polynomial.Pinch
+import TauCeti.RingTheory.Polynomial.QuadraticNormalForm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coordinates on the pinch along a monic quadratic

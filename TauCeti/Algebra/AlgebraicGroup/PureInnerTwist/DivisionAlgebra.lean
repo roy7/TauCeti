@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
 import TauCeti.Algebra.AlgebraicGroup.PureInnerTwist.Hilbert90
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DivisionRing
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Units of algebras without zero divisors are not pure inner forms of GLₙ for n ≥ 2

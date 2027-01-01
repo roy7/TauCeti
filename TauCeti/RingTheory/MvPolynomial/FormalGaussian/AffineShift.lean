@@ -11,6 +11,11 @@ public import TauCeti.RingTheory.PowerSeries.Derivation.MapCoeffs
 import TauCeti.Data.Nat.Factorial.DoubleFactorial
 import TauCeti.RingTheory.MvPowerSeries.BaseChange
 import TauCeti.RingTheory.PowerSeries.Exp.Basic
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Completing the square in the formal Gaussian functional

@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Frequency
 public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Basic
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
-public import TauCeti.Analysis.Fredholm.Prod
-public import TauCeti.Analysis.Fredholm.SemiFredholm
-public import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.SemiFredholm
+import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The frozen normal model at a base frequency on `H¹`

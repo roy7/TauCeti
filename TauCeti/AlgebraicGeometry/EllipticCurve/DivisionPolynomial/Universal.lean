@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp
 public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Omega
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # Division polynomials of the universal curve

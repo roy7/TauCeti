@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ExtendScalars
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.Monoidal
+public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Comparison of two scalar extensions of finite comodules

@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Analysis.InnerProductSpace.ProdL2
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve
-public import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import TauCeti.Geometry.Manifold.MFDeriv.Opens
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Hyperbolic space in the upper half-space model

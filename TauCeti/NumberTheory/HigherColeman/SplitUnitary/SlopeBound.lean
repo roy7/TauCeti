@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HigherColeman.Slope
-public import TauCeti.NumberTheory.HigherColeman.SplitUnitary
+import TauCeti.NumberTheory.HigherColeman.SplitUnitary
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Dominance
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.MaximalParabolic
+public import Mathlib.Algebra.Order.Star.Rat
 
 /-!
 # The small-slope region of `GL₂`

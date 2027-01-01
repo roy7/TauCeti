@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Enriched.Basic
-public import TauCeti.CategoryTheory.Enriched.NaturalTransformation.Composition
+import TauCeti.CategoryTheory.Enriched.Basic
+import TauCeti.CategoryTheory.Enriched.NaturalTransformation.Composition
 public import Mathlib.CategoryTheory.Enriched.EnrichedCat
+public import TauCeti.CategoryTheory.Enriched.NaturalTransformation
 
 /-!
 # Postcomposition of graded natural transformations

@@ -5,12 +5,13 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Divisibility
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Etale
+import TauCeti.AlgebraicGeometry.AbelianScheme.Divisibility
+import TauCeti.AlgebraicGeometry.AbelianScheme.Etale
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Pullback
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Point
 import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
 
 /-!
 # Saturation of homomorphisms of abelian schemes under specialization

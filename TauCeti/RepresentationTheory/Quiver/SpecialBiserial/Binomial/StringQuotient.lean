@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Binomial.NormalForm
+import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Binomial.NormalForm
+public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Binomial.Basic
 
 /-!
 # The string quotient of a special biserial presentation

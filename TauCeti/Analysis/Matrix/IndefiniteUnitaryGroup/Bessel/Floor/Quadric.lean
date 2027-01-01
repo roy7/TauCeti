@@ -8,9 +8,11 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.HyperbolicBasis
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Quadric
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric.Finite
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric.Finite
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+public import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quadric measures of the floors

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KTheory.Relative.Homotopy
-public import TauCeti.Topology.KTheory.Relative.Triple
+import TauCeti.Topology.KTheory.Relative.Homotopy
+import TauCeti.Topology.KTheory.Relative.Triple
 public import TauCeti.Topology.Homotopy.RelativeCylinder
 
 import TauCeti.Data.Set.Function
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.ClosedExtension
+public import TauCeti.Topology.KTheory.Relative.Pullback
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The connecting map in relative topological `K`-theory

@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ConstantLoop
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.ConstantLoop
 public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.RowFinite
-public import TauCeti.Geometry.Manifold.Morse.DG.Fibration.ConstantLoop
-public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.IntegralDegree
+import TauCeti.Geometry.Manifold.Morse.DG.Fibration.ConstantLoop
+import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.IntegralDegree
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.ModTwoDegree
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.NonTorsionKernel
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+public import TauCeti.Geometry.Manifold.Degree.Continuous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A class killed by the constant loops that survives the Umkehr map

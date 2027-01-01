@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
+import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.CentredBall.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Norm
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal changes of the flat metric on the closed ball `D(c, R)`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.AmbientStability
 import TauCeti.Geometry.Manifold.Riemannian.Schrodinger.Constant
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stability of cones over links of constant `|A|²`

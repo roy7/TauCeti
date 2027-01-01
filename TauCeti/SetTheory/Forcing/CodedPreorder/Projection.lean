@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Axioms
-public import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
+import TauCeti.SetTheory.Forcing.CodedPreorder.Axioms
+import TauCeti.SetTheory.Forcing.CodedPreorder.Definable
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Generic
 public import TauCeti.SetTheory.Forcing.CodedPreorder.Name
 public import TauCeti.SetTheory.Forcing.PName.Extension
-public import TauCeti.SetTheory.Forcing.Projection
+import TauCeti.SetTheory.Forcing.Projection
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
 
 /-!
 # Projections of preorders coded in a ground model and quotient forcing

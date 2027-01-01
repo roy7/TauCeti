@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 public import TauCeti.NumberTheory.ModularForms.Newforms.Conjugate
 import TauCeti.NumberTheory.LSeries.AbstractFuncEq.Conjugate
 import TauCeti.NumberTheory.ModularForms.ResToImagAxis
+public import Mathlib.NumberTheory.ModularForms.LFunction
 
 /-!
 # Conjugation of modular-form L-functions

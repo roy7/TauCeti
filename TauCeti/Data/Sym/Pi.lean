@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Permanent
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Data.Sym.Disjoint
+import TauCeti.Data.Sym.Disjoint
 import Mathlib.Basic.Finite.Sigma
+public import TauCeti.Data.Sym.Basic
 
 /-!
 # Unordered tuples with one point in each member of a family

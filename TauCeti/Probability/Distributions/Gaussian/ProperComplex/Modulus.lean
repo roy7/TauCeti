@@ -6,13 +6,17 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
-public import TauCeti.Probability.Distributions.Gamma.Pi
-public import TauCeti.Probability.Distributions.Chi.Gaussian
+import TauCeti.Probability.Distributions.Gamma.Pi
+import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Probability.Distributions.Exponential.Basic
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+public import TauCeti.Probability.Distributions.Chi.Basic
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Moduli of proper complex Gaussian coordinates

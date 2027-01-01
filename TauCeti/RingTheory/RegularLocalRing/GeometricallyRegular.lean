@@ -9,15 +9,20 @@ public import Mathlib.Algebra.Field.Shrink
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.RingTheory.Etale.Field
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
-public import TauCeti.FieldTheory.PurelyInseparable.TensorProduct
-public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.FieldTheory.PurelyInseparable.TensorProduct
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Smooth.Regular
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.FieldTheory.Normal.FixedField
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
 import TauCeti.RingTheory.Flat.Noetherian
 import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Geometrically regular algebras over a field

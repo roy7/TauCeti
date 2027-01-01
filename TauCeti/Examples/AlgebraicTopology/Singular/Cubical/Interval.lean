@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.Homotopy.HomotopyGroup
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Category.TopPair
+public import Mathlib.Topology.Category.TopPair
 
 /-!
 # The fundamental cube of the interval

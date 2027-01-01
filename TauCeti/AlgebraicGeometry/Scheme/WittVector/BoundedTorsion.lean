@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Frobenius.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+import TauCeti.AlgebraicGeometry.Frobenius.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Power
 public import TauCeti.AlgebraicGeometry.Scheme.WittVector.Ideal.Basic
-public import TauCeti.RingTheory.WittVector.BoundedTorsion
+import TauCeti.RingTheory.WittVector.BoundedTorsion
+public import TauCeti.CategoryTheory.Abelian.SerreClass.BoundedTorsion
+public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
+public import Mathlib.CategoryTheory.Sites.Abelian
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.Grp.Abelian
 
 /-!
 # Witt ideal sheaves up to bounded torsion

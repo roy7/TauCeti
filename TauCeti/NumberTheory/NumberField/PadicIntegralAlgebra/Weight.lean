@@ -9,11 +9,13 @@ public import Mathlib.Topology.Algebra.Algebra
 public import Mathlib.Topology.Algebra.Group.CompactOpen
 public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Basic
 public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Prod
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Prod
 import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 import TauCeti.RingTheory.Norm.Congruence
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.CompactOpen
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Geometric and arithmetic Hilbert weights and the inverse-norm pullback

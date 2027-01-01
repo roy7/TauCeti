@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Analysis.Matrix.Ultra.Mul
+import TauCeti.Analysis.Matrix.Ultra.Mul
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gauge
 
 /-!

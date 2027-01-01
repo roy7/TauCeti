@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
 import TauCeti.LinearAlgebra.BilinearForm.DetRatio
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Prod.WarpedBilinear
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
 
 /-!
 # The relative volume density of a warped product

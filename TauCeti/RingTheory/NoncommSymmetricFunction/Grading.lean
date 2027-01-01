@@ -7,6 +7,11 @@ module
 
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import TauCeti.RingTheory.NoncommSymmetricFunction.Basic
+import Mathlib.LinearAlgebra.Basis.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The grading of noncommutative symmetric functions

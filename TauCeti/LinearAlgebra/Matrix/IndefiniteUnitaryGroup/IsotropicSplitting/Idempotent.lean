@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Idempotent
 import Mathlib.Tactic.Module
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cuts of unipotent and Levi elements along a self-adjoint idempotent

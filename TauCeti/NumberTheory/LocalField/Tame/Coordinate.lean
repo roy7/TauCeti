@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Tame.PadicCharacter
-import TauCeti.Topology.Algebra.Module.AutomaticContinuity
+public import TauCeti.Topology.Algebra.Module.AutomaticContinuity
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # The tame coordinate of inertia

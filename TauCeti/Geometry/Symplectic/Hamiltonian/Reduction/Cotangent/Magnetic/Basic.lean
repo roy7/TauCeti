@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LevelShift
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LevelShift
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Fiberwise
+public import TauCeti.Geometry.Manifold.VectorBundle.Translate
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Magnetic cotangent reduction at a coadjoint-fixed value

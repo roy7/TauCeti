@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism
+import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
 
 /-!
 # Worked examples: periodic points of the cat map and of the doubling map

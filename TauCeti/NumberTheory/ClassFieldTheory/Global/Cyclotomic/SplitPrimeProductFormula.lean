@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.UnramifiedProductFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.UnramifiedProductFormula
 import TauCeti.Data.Nat.ModEq
 import TauCeti.NumberTheory.Cyclotomic.Place.Translates
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.AboveLevel
@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
 import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.RingTheory.Valuation.CharZero
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The product formula over a cyclotomic field at a split prime

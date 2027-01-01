@@ -6,15 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.QuantumTorus.Grading
-public import TauCeti.Algebra.PositiveDegrees.Map
-public import TauCeti.Algebra.PositiveDegrees.Grading
+import TauCeti.Algebra.PositiveDegrees.Map
+import TauCeti.Algebra.PositiveDegrees.Grading
 public import TauCeti.RingTheory.FilteredAlgebra.Basic
 public import TauCeti.Algebra.Lie.Derivation.Action
 public import TauCeti.Algebra.Lie.Filtered.Action
 public import TauCeti.Algebra.Lie.Graded.PositiveDegreeHom
 
 import TauCeti.Algebra.DirectSum.Internal
-import TauCeti.Algebra.Lie.RestrictScalars
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Positive subalgebras of based quantum tori and their strictly positive Lie algebras

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.StandardTableau.Order
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau
+import TauCeti.Combinatorics.Young.StandardTableau.Order
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau
+public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Distinguished row-column matchings

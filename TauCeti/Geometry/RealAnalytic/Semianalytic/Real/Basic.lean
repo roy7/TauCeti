@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Sign
+import TauCeti.Analysis.Analytic.Sign
 public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
 public import Mathlib.Topology.DiscreteSubset
 import Mathlib.Topology.Algebra.Module.FiniteDimension

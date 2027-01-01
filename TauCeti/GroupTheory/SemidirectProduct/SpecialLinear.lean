@@ -18,6 +18,9 @@ import TauCeti.GroupTheory.Amenable.FreeGroup
 import TauCeti.GroupTheory.Amenable.SLTwo
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SemidirectProduct
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Stabilizer
+import TauCeti.GroupTheory.Amenable.Average
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `ℤ² ⋊ G` is ICC for nonamenable `G ≤ SL(2, ℤ)`

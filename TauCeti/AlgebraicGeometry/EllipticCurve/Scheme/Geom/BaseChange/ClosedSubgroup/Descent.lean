@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
-public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.FlatDescent
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.FlatDescent
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.GroupLaw
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat descent of closed subgroup schemes of an elliptic curve

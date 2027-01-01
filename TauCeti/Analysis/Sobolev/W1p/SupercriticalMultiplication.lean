@@ -12,6 +12,9 @@ import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Sobolev.WeakDeriv.Limit
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Analysis.Sobolev.Leibniz
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplication in supercritical first-order Sobolev spaces

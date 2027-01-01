@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.ChartedSpace
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Ramification
-public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Transport
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.ChartedSpace
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Ramification
+import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Transport
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.TopBranchedCover.Basic
-public import TauCeti.Topology.Covering.Clopen
+import TauCeti.Topology.Covering.Clopen
+public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Map
 
 /-!
 # The filled cover as a topological branched cover of the sphere

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.CoefficientOrthogonality
+import TauCeti.Analysis.HeisenbergModel.CoefficientOrthogonality
 public import TauCeti.Analysis.HeisenbergModel.Fock.Schroedinger
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orthogonality relation for the Schrödinger model of the Fock datum

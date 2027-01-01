@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ExchangeRelations
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.DoubleCoset
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.ExchangeRelations
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.DoubleCoset
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitElement.Basic
 
 /-!
 # The right coset sums of Popa–Zagier's explicit element

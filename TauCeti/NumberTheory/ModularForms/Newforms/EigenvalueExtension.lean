@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 
 /-!
 # Eigenvalues agreeing outside a finite set agree at every good index

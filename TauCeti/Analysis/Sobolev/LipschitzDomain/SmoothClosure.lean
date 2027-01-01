@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.SmoothChart
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
+import TauCeti.Analysis.Sobolev.Wkp.SmoothChart
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
 import TauCeti.Logic.Equiv.Set
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smoothness from all L² Sobolev orders near a smooth boundary graph

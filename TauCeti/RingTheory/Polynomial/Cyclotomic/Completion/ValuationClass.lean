@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Comaximal
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Expand.Basic
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Localization
 import TauCeti.Data.Nat.Factorization.Basic
@@ -14,6 +14,9 @@ import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Component
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
+import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Valuation classes of orders and the completion over a ring in which `Δ` is a unit

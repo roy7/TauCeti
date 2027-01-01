@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Cell.Examples.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.VectorBundle.Moebius.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Moebius.Basic
 public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
 import TauCeti.Topology.VectorBundle.SphereBundle.Compact
+public import TauCeti.Topology.VectorBundle.Moebius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The lower sublevels of the height on `ℝP²` are Möbius bands

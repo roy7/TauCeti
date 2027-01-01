@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 public import TauCeti.NumberTheory.WeilPolynomial.Basic
-public import TauCeti.RingTheory.Polynomial.Monic.Factorization
+import TauCeti.RingTheory.Polynomial.Monic.Factorization
+import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # Factorization of Weil polynomials

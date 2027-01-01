@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Paraboloid.Normal
 public import TauCeti.Analysis.InnerProductSpace.SecondFundamentalForm
 import TauCeti.Analysis.InnerProductSpace.Calculus
+import TauCeti.Analysis.Calculus.SecondDerivative
 
 /-!
 # The Cartesian second fundamental form of the paraboloid

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.FiniteChange
+import TauCeti.Combinatorics.Tiling.Lozenge.FiniteChange
+public import TauCeti.Combinatorics.Tiling.Lozenge.Tiling
 
 /-!
 # Frozen lozenge tilings

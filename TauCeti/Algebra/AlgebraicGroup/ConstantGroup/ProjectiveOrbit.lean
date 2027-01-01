@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Representation
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
-public import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+import TauCeti.Algebra.MonoidAlgebra.Basis
 public import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Points
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
 
 /-!
 # Projective orbits of finite constant groups

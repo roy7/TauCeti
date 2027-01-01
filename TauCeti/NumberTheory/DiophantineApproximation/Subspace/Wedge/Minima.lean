@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Bounds
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Domain
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Rank
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Wedge.Rank
 
 import TauCeti.LinearAlgebra.LinearIndependent.Unitriangular
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Rank
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.SuccessiveMinima.Basic
 
 /-!
 # The successive minima of the wedge domain

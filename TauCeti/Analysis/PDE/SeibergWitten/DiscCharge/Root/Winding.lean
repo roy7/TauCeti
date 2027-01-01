@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Root.Support
-public import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge.Winding
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Root.Support
+import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge.Winding
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The charged cores of a slice along a pseudoholomorphic disc

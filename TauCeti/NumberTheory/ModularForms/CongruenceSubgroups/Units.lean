@@ -6,7 +6,8 @@ Authors: Chris Birkbeck
 module
 
 public import Mathlib.Data.ZMod.Units
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # The diamond label of `Γ₀(N)` under reduction of the level

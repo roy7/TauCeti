@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.Topology.Homotopy.HSpace
 import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Primitive cohomology classes of an H-space

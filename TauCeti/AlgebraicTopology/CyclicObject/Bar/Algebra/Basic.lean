@@ -16,7 +16,11 @@ import Mathlib.GroupTheory.NoncommCoprod
 import TauCeti.AlgebraicTopology.CyclicCategory.Factorization
 import TauCeti.AlgebraicTopology.SimplicialObject.FaceDegeneracyData
 import TauCeti.LinearAlgebra.PiTensorProduct.Fin
-import TauCeti.LinearAlgebra.PiTensorProduct.TensorProduct
+public import TauCeti.LinearAlgebra.PiTensorProduct.TensorProduct
+import TauCeti.Data.Int.Range
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.Data.Int.Range
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-!
 # The cyclic bar construction of a unital algebra
@@ -194,17 +198,17 @@ lemma objIso_inv_tprod (x : Fin (a.len + 1) → A) :
 lemma mk_update_add (x : Fin (a.len + 1) → A) (i : Fin (a.len + 1)) (u v : A) :
     mk R (Function.update x i (u + v)) =
       mk R (Function.update x i u) + mk R (Function.update x i v) :=
-  (tprod R).map_update_add x i u v
+  (PiTensorProduct.tprod R).map_update_add x i u v
 
 /-- Pure tensors are homogeneous in every entry. -/
 @[simp]
 lemma mk_update_smul (x : Fin (a.len + 1) → A) (i : Fin (a.len + 1)) (c : R) (u : A) :
     mk R (Function.update x i (c • u)) = c • mk R (Function.update x i u) :=
-  (tprod R).map_update_smul x i c u
+  (PiTensorProduct.tprod R).map_update_smul x i c u
 
 /-- A pure tensor with a zero entry is zero. -/
 lemma mk_eq_zero {x : Fin (a.len + 1) → A} (i : Fin (a.len + 1)) (hi : x i = 0) : mk R x = 0 :=
-  (tprod R).map_coord_zero i hi
+  (PiTensorProduct.tprod R).map_coord_zero i hi
 
 variable {R}
 

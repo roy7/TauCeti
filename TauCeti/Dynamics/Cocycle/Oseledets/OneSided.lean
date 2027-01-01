@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Cocycle.SingularValues
+import TauCeti.Dynamics.Cocycle.SingularValues
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Dynamics.Cocycle.Oseledets.Pointwise
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.Probability.Ergodic.IterateGrowth
+public import TauCeti.Dynamics.Cocycle.SlowSubspace
+import TauCeti.Dynamics.Cocycle.FurstenbergKesten
+public import TauCeti.Dynamics.Cocycle.LyapunovExponent
+import TauCeti.Dynamics.Cocycle.Measure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Oseledets' theorem over a measure-preserving map

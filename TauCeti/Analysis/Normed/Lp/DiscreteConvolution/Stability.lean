@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Normed.Operator.Mul
-public import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Bounded-input bounded-output stability of discrete convolution

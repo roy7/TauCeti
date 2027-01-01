@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Adjoint.Classical
-public import TauCeti.Analysis.Pseudodifferential.Adjoint.Continuity
-public import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.Analysis.Pseudodifferential.Adjoint.Classical
+import TauCeti.Analysis.Pseudodifferential.Adjoint.Continuity
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Calculus.CoordinateDeriv.Locality
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Continuity
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Topology
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.Adjoint.Basic
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Adjoints for weighted inner products

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Initial
-public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Terminal
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Initial
+import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Terminal
+public import TauCeti.KnotTheory.Grid.Differential.Square.Repartition
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recutting two-step grid rectangle decompositions with a mixed common side

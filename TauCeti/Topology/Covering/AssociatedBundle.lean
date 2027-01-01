@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Covering.AutomorphyBundle
 public import TauCeti.Topology.VectorBundle.FiniteRank.Monoidal
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Vector bundles associated with representations of a deck group

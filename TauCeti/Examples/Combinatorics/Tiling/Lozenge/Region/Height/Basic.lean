@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Region.Height.Basic
-public import TauCeti.Combinatorics.Tiling.Lozenge.Flip
+import TauCeti.Combinatorics.Tiling.Lozenge.Flip
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Tiling
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Cochain
 

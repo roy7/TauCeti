@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Dynamics.Billiard.GeneratingFunction
-public import TauCeti.Dynamics.Billiard.Inverse
+import TauCeti.Dynamics.Billiard.Inverse
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.InnerProductSpace.Calculus
@@ -16,6 +16,8 @@ import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Analysis.Calculus.JointImplicitFunction
 import TauCeti.Dynamics.Billiard.Continuous
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the billiard map

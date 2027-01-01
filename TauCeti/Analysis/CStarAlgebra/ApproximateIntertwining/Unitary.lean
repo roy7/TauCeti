@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.ApproximateIntertwining.Basic
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
+public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Basic
 
 /-!
 # Elliott's approximate intertwining from approximate unitary equivalence

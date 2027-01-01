@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Topology.Grassmannian.Infinite.ClassifyingCoordinates
 public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
-public import TauCeti.Topology.VectorBundle.HomotopyInvariance
+import TauCeti.Topology.VectorBundle.HomotopyInvariance
 public import Mathlib.CategoryTheory.IsomorphismClasses
 import TauCeti.LinearAlgebra.Finsupp.LMapDomain
 import TauCeti.Topology.Category.TopCat.Limits.Homotopy
+public import TauCeti.Topology.Grassmannian.Orthonormal
+public import TauCeti.Topology.Grassmannian.Plucker
 
 /-!
 # Universal vector bundle classification over paracompact bases

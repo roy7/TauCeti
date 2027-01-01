@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Factors
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Tensor
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Tensor
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.TensorEvaluation
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
 
 /-!
 # The graded self-tensor of a zigzag vertex bimodule

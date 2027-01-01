@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BalancedGammaOne
 public import TauCeti.AlgebraicGeometry.ModularCurve.Gamma.One
-public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Lifts
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Lifts
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The balanced moduli problem `[bal.Γ₁(N)]`

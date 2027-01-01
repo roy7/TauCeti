@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Presentation.Perfect
+import TauCeti.GroupTheory.Presentation.Perfect
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
+public import TauCeti.GroupTheory.Presentation.ExponentSum
+public import Mathlib.GroupTheory.IsPerfect
 
 /-!
 # Perfectness of the presentation of `Ru`

@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.Homotopy.AddCircle
+import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian vector fields in action–angle coordinates

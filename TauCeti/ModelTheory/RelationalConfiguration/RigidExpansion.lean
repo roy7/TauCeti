@@ -7,6 +7,11 @@ module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.WellOrder
 public import TauCeti.SetTheory.Descriptive.Antichain
+import TauCeti.ModelTheory.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Expansions of a fixed well-order by a unary predicate

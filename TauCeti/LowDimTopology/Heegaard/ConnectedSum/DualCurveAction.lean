@@ -8,6 +8,10 @@ module
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Exterior
 public import TauCeti.LowDimTopology.Heegaard.HomologyAction
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import Mathlib.RingTheory.PiTensorProduct
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Algebra.Module.ZMod
 
 /-!
 # The action of curves on `HF̂(#ᵏ (S¹ × S²))`

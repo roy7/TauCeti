@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.DiscriminantAnalysis.Gaussian
-public import TauCeti.Statistics.Learning.Risk.BayesClassifier
+import TauCeti.Statistics.Learning.Risk.BayesClassifier
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bayes rules of Gaussian discriminant analysis

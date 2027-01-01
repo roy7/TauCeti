@@ -8,10 +8,13 @@ module
 public import Mathlib.Algebra.Lie.CartanCriterion
 import TauCeti.Algebra.Lie.Abelian
 import TauCeti.Algebra.Lie.Killing.Perfect
-public import TauCeti.Algebra.Lie.NilpotentExtension
-public import TauCeti.Algebra.Lie.Quotient
-public import TauCeti.Algebra.Lie.SemiDirect.Basic
-public import TauCeti.Algebra.Lie.Solvable.Derived
+import TauCeti.Algebra.Lie.NilpotentExtension
+import TauCeti.Algebra.Lie.Quotient
+import TauCeti.Algebra.Lie.SemiDirect.Basic
+import TauCeti.Algebra.Lie.Solvable.Derived
+public import TauCeti.Algebra.Lie.Nilradical
+public import TauCeti.Algebra.Lie.Solvable.Basic
+public import Mathlib.Algebra.Lie.Derivation.Basic
 
 /-!
 # Derivations carry the solvable radical into the nilradical

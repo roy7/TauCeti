@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.SeeleyParametrix
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
+import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.ChartCompression
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.SeeleyParametrix
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 public import TauCeti.Geometry.Manifold.Sobolev.Completion
 import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.LowerBound
 import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LaplaceType
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LocalParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
 
 /-!
 # Right parametrices of a strongly elliptic operator minus a spectral parameter on a manifold

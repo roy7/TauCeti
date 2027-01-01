@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Dual
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.TensorProduct
 import Mathlib.Data.Set.Card.Arithmetic
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Basis
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Basis
 import TauCeti.Algebra.BigOperators.Finprod
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Weight multiplicities of a real coweight

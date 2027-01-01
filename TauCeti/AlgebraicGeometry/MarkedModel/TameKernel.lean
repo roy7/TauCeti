@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.MarkedModel.RegularProper
 public import TauCeti.AlgebraicGeometry.Scheme.TameKernel
+public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tame kernel of a regular proper model

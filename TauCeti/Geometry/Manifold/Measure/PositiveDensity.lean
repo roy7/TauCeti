@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Measure.AE
-public import TauCeti.Geometry.Manifold.Measure.Chart.Basic
-import Mathlib.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Positive continuous density measures on a manifold

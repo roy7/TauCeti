@@ -6,6 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.RandomMatrices.Ginibre.Basic
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
+public import Mathlib.Probability.Distributions.Gamma
+import TauCeti.MeasureTheory.Constructions.Pi
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gamma marginals of complex Gaussian Gram matrices

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Cut-off local-frame coefficients of smooth sections

@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Adjunction.Reflective
 public import TauCeti.Algebra.Category.DeltaRingCat.Basic
 public import TauCeti.RingTheory.DeltaRing.ColimPerfection
 public import TauCeti.RingTheory.DeltaRing.Perfection
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Perfect `δ`-rings are reflective and coreflective

@@ -11,6 +11,8 @@ public import TauCeti.GroupTheory.BranchTuple.ComponentRing.Basic
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Null-homotopies on the K-complex of the component ring

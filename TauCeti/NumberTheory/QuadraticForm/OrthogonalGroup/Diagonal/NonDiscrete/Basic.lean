@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Finite
-public import TauCeti.LinearAlgebra.QuadraticForm.Transvection.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Transvection.BaseChange
 import TauCeti.Topology.Discrete
 import TauCeti.LinearAlgebra.QuadraticForm.Transvection.Powers
 import TauCeti.Topology.Algebra.QuadraticForm.Transvection
 import TauCeti.NumberTheory.Padics.Factorial
 import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Rational transvections accumulate in the finite adeles

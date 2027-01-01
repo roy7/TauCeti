@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Index.Discriminant
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
 public import TauCeti.NumberTheory.NumberField.IntrinsicLabel
 public import TauCeti.NumberTheory.NumberField.Monogenic
 public import Mathlib.NumberTheory.NumberField.ClassNumber
@@ -14,6 +14,8 @@ public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 import Mathlib.Algebra.Squarefree.Basic
 import TauCeti.NumberTheory.NumberField.ClassNumber.SmallDiscriminant
 import Mathlib.Tactic.NormNum.Prime
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Arithmetic invariants of the cubic of discriminant −23

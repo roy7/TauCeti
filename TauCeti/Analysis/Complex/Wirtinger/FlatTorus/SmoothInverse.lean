@@ -12,6 +12,7 @@ import TauCeti.Analysis.Fourier.Torus.Uniqueness
 import TauCeti.Analysis.Fourier.Torus.Smooth
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
+import TauCeti.NumberTheory.Real.Irrational
 
 /-!
 # The Cauchy–Riemann operator on the smooth sections of a nontrivial flat line over a torus

@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.OpenCell
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Block
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bounds for the frame block of an element of the unipotent Bessel group

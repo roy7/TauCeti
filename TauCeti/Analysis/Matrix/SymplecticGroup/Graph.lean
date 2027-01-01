@@ -8,8 +8,10 @@ module
 public import TauCeti.Analysis.Matrix.SymplecticGroup.Maslov
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.RealImage
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.RealImage
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The graph of a loop of symplectic matrices and its Maslov index

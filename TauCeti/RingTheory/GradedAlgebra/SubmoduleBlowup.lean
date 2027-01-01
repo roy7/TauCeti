@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
-public import TauCeti.Algebra.Ring.Subring.Span
-public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Away
+import TauCeti.Algebra.Ring.Subring.Span
+import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Away
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Basic
+public import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
 
 /-!
 # The graded ring of the blowup of a submodule and its charts

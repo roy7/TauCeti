@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Probability.Distributions.Beta
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.CoinFlips
-public import TauCeti.Probability.PolyaUrn.Limit
+import TauCeti.Probability.PolyaUrn.Limit
 import TauCeti.Probability.Distributions.Dirichlet.Beta
 import TauCeti.Probability.Distributions.Dirichlet.Marginal
+public import TauCeti.Probability.PolyaUrn.Predictive
 
 /-!
 # Pólya urns with two colours: coin flips with a Beta distributed bias

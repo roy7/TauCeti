@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Group
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
-public import TauCeti.Logic.Equiv.Sum
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Logic.Equiv.Sum
+public import TauCeti.Geometry.Manifold.Instances.Sigma
 
 /-!
 # Diffeomorphisms of disjoint unions acting componentwise

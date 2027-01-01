@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.MeasureTheory.Measure.Haar.Quotient.Fubini
 import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Compactness of the additive adelic matrix quotient

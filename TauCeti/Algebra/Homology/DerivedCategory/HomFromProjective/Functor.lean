@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Basic
 public import Mathlib.Algebra.Category.Grp.Ulift
+public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 
 /-!
 # The additive Hom functor from a projective stalk complex

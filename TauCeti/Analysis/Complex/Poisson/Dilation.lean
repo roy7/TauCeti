@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Integral
-public import TauCeti.Analysis.Convolution.Young
+import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.Analysis.Convolution.Young
 import TauCeti.Analysis.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.Analysis.Complex.Poisson.Basic
+public import Mathlib.Analysis.Complex.Poisson
+public import Mathlib.Analysis.Fourier.AddCircle
+public import Mathlib.Analysis.Convolution
 
 /-!
 # Poisson dilation on the circle

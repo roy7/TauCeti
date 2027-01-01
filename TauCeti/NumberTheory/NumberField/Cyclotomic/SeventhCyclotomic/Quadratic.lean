@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.SeventhCyclotomic.Basic
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.RingTheory.RootsOfUnity.Seventh
+import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 
 /-!
 # The Gaussian-period presentation of the seventh cyclotomic quadratic subfield

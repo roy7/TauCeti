@@ -6,9 +6,11 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.RightMod
-public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorIso
-public import TauCeti.CategoryTheory.Monoidal.Mod.Basic
+import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorIso
+import TauCeti.CategoryTheory.Monoidal.Mod.Basic
 public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Basic
+public import TauCeti.CategoryTheory.Monoidal.Action.InternalHom.TensorStrength
+import Mathlib.Tactic.SetLike
 
 /-!
 # The represented internal-Hom comparison with free right modules

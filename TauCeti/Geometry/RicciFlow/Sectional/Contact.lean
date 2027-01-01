@@ -5,11 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Sectional.Evolution
+import TauCeti.Geometry.RicciFlow.Sectional.Evolution
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Sectional
 import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Sectional
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Diffusion
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The sectional-curvature derivative at a spatial minimum

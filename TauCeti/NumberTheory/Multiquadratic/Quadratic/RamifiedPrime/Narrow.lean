@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Product
-public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Narrow
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.RamifiedPrime.Product
+import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Narrow
 import TauCeti.Algebra.Group.Subgroup.TwoTorsionClosure
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Ambiguous.Structure
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Hilbert90
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Norm.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Units
+import TauCeti.NumberTheory.NumberField.Quadratic.RamifiedPrimesClassGroup
+public import TauCeti.NumberTheory.NumberField.Quadratic.Conjugation.Basic
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The narrow relation between the ramified primes of a quadratic field

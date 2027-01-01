@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Flow
-public import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Flow
+import TauCeti.Geometry.Manifold.SmoothSingular.FundamentalClass
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Orientation
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Degree
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+public import TauCeti.Dynamics.Flow.ClosedOrbit
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic curves in the cross summand of a symplectic suspension

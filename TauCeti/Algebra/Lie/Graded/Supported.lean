@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.Graded.Hom
-public import TauCeti.Algebra.DirectSum.Supported
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.DirectSum.Supported
+import TauCeti.Algebra.Lie.Basic
+public import Mathlib.Algebra.Lie.Abelian
 
 /-!
 # Lie subalgebras supported on additive sets of degrees

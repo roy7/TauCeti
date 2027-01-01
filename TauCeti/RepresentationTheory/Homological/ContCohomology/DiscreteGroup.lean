@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Coinduced
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
-public import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.MulAction.Discrete
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
 import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Discrete
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous cohomology of a finite discrete group in every degree

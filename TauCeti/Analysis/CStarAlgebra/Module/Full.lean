@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Ideal
-public import TauCeti.Analysis.CStarAlgebra.Module.Basic
+import TauCeti.Analysis.CStarAlgebra.Ideal
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 public import TauCeti.Analysis.CStarAlgebra.Module.Quotient
 public import TauCeti.Analysis.CStarAlgebra.Module.Self
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # The inner-product ideal and full Hilbert C⋆-modules

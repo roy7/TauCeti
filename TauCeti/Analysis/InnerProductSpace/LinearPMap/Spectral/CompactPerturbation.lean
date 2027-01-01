@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Compact
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.RelativeCompact
 import TauCeti.Analysis.Normed.Operator.LinearPMap.Fredholm
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.SmulSub
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.EssentialSpectrum
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Weyl's theorem: compact perturbations preserve the essential spectrum

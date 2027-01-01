@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Action.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
 import TauCeti.MeasureTheory.Integral.Rectangle
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # The energy of Floer cylinders with a flux term

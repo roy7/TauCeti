@@ -8,6 +8,7 @@ module
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Examples for continuous maps to and from the rooted Gromov–Hausdorff–Prokhorov space

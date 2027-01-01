@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
 import TauCeti.AlgebraicGeometry.VectorBundle.KoszulComplex
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.CategoryTheory.Monoidal.Braided.TensoringLeft
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative generation of regular sheaves on a projective bundle

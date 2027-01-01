@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Star.StarProjection
 public import TauCeti.Analysis.CStarAlgebra.State.Space
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Analysis.CStarAlgebra.PositiveLinearFunctional.Basic
 
 /-!
 # Pure states: minimal projections and pullbacks

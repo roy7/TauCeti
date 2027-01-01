@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Category
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant.Constant
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant.Constant
 
 /-!
 # Constant morphisms of curves

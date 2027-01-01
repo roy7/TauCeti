@@ -10,6 +10,7 @@ import TauCeti.LinearAlgebra.RootSystem.Base.SpanInt
 import TauCeti.LinearAlgebra.RootSystem.Cocharacter
 import TauCeti.LinearAlgebra.RootSystem.CoefficientReflection
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # The character of the root lattice with one value on all simple roots

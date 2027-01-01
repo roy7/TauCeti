@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.NormalizedTrace
-public import TauCeti.NumberTheory.LocalField.Discriminant.LowerBound
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
+import TauCeti.NumberTheory.LocalField.Discriminant.LowerBound
+import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
 public import TauCeti.Topology.Algebra.ValuativeRel.ContinuousRingHom
 import Mathlib.Tactic.Ring
 import TauCeti.NumberTheory.LocalField.DiscreteValuation
 import TauCeti.NumberTheory.LocalField.RealAddValuation
 import TauCeti.RingTheory.Valuation.Discrete.NormalizedTrace
 import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
+public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bounds for normalized traces of local fields

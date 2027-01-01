@@ -6,6 +6,11 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.Signs
+import TauCeti.Algebra.Polynomial.RealClosed.Sign
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Polynomial.Derivative
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Local variation jumps for alternating polynomial chains
 

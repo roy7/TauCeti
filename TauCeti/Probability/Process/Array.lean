@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.PathLaw.Basic
+import TauCeti.Probability.Process.PathLaw.Basic
 public import Mathlib.MeasureTheory.Measure.Map
 
 /-!

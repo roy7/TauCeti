@@ -8,9 +8,12 @@ module
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 public import Mathlib.Topology.Algebra.Module.Equiv.Pi
-public import TauCeti.RepresentationTheory.Isotypic.Decomposition
+import TauCeti.RepresentationTheory.Isotypic.Decomposition
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.RepresentationTheory.Continuous.AsAlgebraHom
+public import TauCeti.RepresentationTheory.Isotypic
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # The isotypic decomposition is topological

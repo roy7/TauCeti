@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Star.Orthogonal
 public import TauCeti.Analysis.CStarAlgebra.TracialFunctional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Positive tracial functionals vanish on infinitely repeated projections

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.RealCoordinates
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regularity of weak solutions of Cauchy–Riemann equations in `W^{1,2}`

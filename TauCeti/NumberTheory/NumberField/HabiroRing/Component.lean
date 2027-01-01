@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HabiroRing
-public import TauCeti.RingTheory.Etale.HabiroRing.Component
+import TauCeti.RingTheory.Etale.HabiroRing.Component
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
 import TauCeti.RingTheory.Localization.Away.Units
+public import TauCeti.RingTheory.Etale.HabiroRing.Orders
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.OrderComponent
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The components of the Habiro ring of a number field

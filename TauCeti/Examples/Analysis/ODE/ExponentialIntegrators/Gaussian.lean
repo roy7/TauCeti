@@ -9,6 +9,7 @@ public import TauCeti.Analysis.ODE.ExponentialIntegrators.ProbabilityFlow
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian probability flow in log signal-to-noise time

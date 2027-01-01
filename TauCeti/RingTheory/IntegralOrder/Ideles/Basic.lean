@@ -7,14 +7,16 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 public import Mathlib.Topology.Algebra.RestrictedProduct.Basic
-public import TauCeti.Algebra.Module.Submodule.Pointwise
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Gluing
 public import TauCeti.RingTheory.IntegralOrder.Basic
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 import Mathlib.Algebra.Algebra.Subalgebra.Pointwise
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.FaithfullyFlat
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Finite ideles of an order and the lattices they define

@@ -19,6 +19,7 @@ import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
 -- `Mathlib.Tactic.Positivity.Finset` lets `positivity` see that `#ι` is positive.
 import Mathlib.Tactic.Positivity.Finset
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # The dyadic maximal function and Euclidean balls

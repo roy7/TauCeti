@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.PointHom
-public import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
 public import TauCeti.LinearAlgebra.TensorProduct.EvalBaseChange
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # The action of arrows on the fibres of a relative Hopf module

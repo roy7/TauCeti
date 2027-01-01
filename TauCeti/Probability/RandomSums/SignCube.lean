@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.SignCube
-public import TauCeti.Probability.RandomSums.AngularProfile
-public import TauCeti.Probability.RandomSums.Realization
+import TauCeti.Analysis.Normed.Module.RademacherSum.SignCube
+import TauCeti.Probability.RandomSums.AngularProfile
+import TauCeti.Probability.RandomSums.Realization
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 import Mathlib.Probability.HasLawExists
 import TauCeti.Analysis.Normed.Module.GaussianSum.Complex
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Probability.RandomSums.Norm.Universe
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.RandomSums.Symmetry
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Circular random sums on sign cubes

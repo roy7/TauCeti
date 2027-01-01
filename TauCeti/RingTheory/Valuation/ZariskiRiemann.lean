@@ -8,9 +8,10 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.Jacobson.Ring
 public import Mathlib.RingTheory.Valuation.Integers
-public import TauCeti.RingTheory.Valuation.Composite.Basic
+import TauCeti.RingTheory.Valuation.Composite.Basic
 import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Valuation subrings with residue field the constants

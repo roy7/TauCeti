@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CharacterVariety.ReductiveHom
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 import TauCeti.GroupTheory.GroupAction.ConjAct.ToConjugacyClass
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Character varieties

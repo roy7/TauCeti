@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupWithZero.Divisibility
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Prime
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Prime
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.DoubleCoset
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.UpperTriCosets
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Gamma1
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.ModularForm
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.ModularForm
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 
 /-!
 # Hecke operators `T_n` on modular forms

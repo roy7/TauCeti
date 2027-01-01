@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Molien
+import TauCeti.RepresentationTheory.Pseudoreflection
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Molien
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.LinearAlgebra.Charpoly.FixedSubmodule
 import TauCeti.LinearAlgebra.End.FiniteOrder
@@ -15,6 +15,13 @@ import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RingTheory.PowerSeries.CoeffProd
 import TauCeti.RingTheory.PowerSeries.Evaluation
 import TauCeti.RingTheory.PowerSeries.Order
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.MvPowerSeries.Inverse
+import TauCeti.Algebra.Polynomial.Reverse
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # The product and the sum of the degrees of a polynomial invariant algebra

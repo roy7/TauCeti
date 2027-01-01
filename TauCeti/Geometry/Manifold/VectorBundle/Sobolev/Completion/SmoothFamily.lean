@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Family
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame.Family
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame.Topology
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Families of smooth sections in the Sobolev spaces of a vector bundle

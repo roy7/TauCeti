@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.DeepCost
+import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.DeepCost
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Edge.Restriction
 import TauCeti.Algebra.CharP.LocalRing
+public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.DivisorConstant
 
 /-!
 # The determinant of an edge restriction against the divisor constant

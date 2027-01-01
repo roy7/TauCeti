@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.FormalGroup.Lie.End
 public import TauCeti.RingTheory.FormalGroup.ZSMul
 import TauCeti.Data.Fin.VecNotation
+import TauCeti.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # Integer multiplication on the formal Lie group of a formal group law

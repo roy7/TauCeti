@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
-public import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
+import TauCeti.NumberTheory.NumberField.Units.Log.Embedding
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Algebra.Module.ZLattice.GaugeBasis
 import TauCeti.Algebra.Order.BigOperators.Factorial
 import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
 import TauCeti.NumberTheory.NumberField.Units.Log.Ball
+import TauCeti.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Fundamental systems of units of bounded height

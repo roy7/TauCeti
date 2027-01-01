@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.LipschitzDomain
+import TauCeti.Analysis.Holder.LipschitzDomain
 public import TauCeti.Analysis.PDE.Ellipticity.Basic
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Extending quasilinear coefficients from `Ω` to `closure Ω`

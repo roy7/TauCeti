@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.Charts
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
 public import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Collar charts on a manifold with boundary

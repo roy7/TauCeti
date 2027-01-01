@@ -13,6 +13,7 @@ import TauCeti.Analysis.Normed.Field.UnitSphere
 import TauCeti.Analysis.Normed.Ring.CompactMonoid
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Which powers `n ↦ a ^ n` extend continuously to `ℤ̂`

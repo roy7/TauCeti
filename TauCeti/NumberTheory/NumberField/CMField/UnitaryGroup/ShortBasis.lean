@@ -10,6 +10,8 @@ public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TraceCoordinates
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SuccessiveMinima
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalDual
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Short field bases of definite Hermitian lattices

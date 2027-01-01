@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Huber.WeightedEval.Perturbation
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The perturbation of the variables of a Tate series ring

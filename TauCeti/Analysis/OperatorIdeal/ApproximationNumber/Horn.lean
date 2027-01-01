@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.StrongConvergence
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.StrongConvergence
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
 import TauCeti.Analysis.InnerProductSpace.SingularValues.Compression
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Horn's inequality for approximation numbers

@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.FractionField
 
 import TauCeti.Analysis.Normed.Module.Dual.Bounded
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.PurelyInseparable
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 
 /-!
 # Characteristic-free weak stability of Gauss-normed Tate fraction fields

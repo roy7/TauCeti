@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Basic
 public import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Pullback
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Continuation cocycles through path chains are natural in the space

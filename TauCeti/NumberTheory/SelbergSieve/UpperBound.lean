@@ -6,7 +6,7 @@ Authors: Arend Mellendijk, The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.SelbergSieve
-public import TauCeti.NumberTheory.SelbergSieve.LambdaSquared
+import TauCeti.NumberTheory.SelbergSieve.LambdaSquared
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 import TauCeti.Algebra.Order.Floor.Ring

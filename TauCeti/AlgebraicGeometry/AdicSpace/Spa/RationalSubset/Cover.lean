@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 
 /-!
 # Standard rational families that cover the adic spectrum

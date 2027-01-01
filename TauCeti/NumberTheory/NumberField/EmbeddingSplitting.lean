@@ -9,9 +9,10 @@ public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.Algebra.TensorProduct.Module
-public import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.RingTheory.Idempotents.Module
 import TauCeti.Algebra.Algebra.Pi
 import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # The embedding splitting of `R ⊗ 𝓞 L` and embedding eigenspaces

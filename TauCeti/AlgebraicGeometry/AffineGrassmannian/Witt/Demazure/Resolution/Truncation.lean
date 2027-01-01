@@ -10,9 +10,10 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Resolut
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.Fibration
 public import TauCeti.RingTheory.Grassmannian.Perfect
 public import TauCeti.RingTheory.Grassmannian.RestrictScalars
-public import TauCeti.RingTheory.Grassmannian.WittVector
+import TauCeti.RingTheory.Grassmannian.WittVector
 import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
 import TauCeti.RingTheory.WittVector.Quotient
+public import TauCeti.Algebra.Category.CommAlgCat.WittVector
 
 /-!
 # Truncating the Demazure resolution

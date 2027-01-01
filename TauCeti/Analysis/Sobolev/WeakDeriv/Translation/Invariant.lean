@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.Lp.Translation
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Sobolev.WeakDeriv.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translation-invariant operators commute with weak derivatives

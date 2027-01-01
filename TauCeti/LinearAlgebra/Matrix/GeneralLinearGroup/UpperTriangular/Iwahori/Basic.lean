@@ -8,9 +8,14 @@ module
 -- `IsLocalRing.residue` and `IsLocalRing.ker_residue`.
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 -- `TauCeti.GL2Borel.index_eq` computes the index of the Borel subgroup of `GL₂(𝔽_q)`.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Borel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Congruence
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Index
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Index
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Lift
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Iwahori subgroups of `GL_m` over a local ring

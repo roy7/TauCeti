@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Full
+import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Full
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The essential image of classical local systems

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Constructions
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.SectionValue
+import TauCeti.Topology.Algebra.PointTopology.Scheme.SectionValue
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 
 /-!
 # Analytic families of points of a scheme

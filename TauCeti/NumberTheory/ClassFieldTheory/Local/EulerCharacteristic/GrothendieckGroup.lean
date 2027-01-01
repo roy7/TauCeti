@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.Algebra.Order.Ring.Units
 public import TauCeti.NumberTheory.ClassFieldTheory.FiniteQuotient
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Additivity
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Additivity
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The local Euler characteristic on the Grothendieck group of a finite Galois quotient

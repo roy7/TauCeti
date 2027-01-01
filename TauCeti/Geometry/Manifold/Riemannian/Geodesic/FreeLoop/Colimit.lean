@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
-public import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Coherence
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Homology
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The colimit of the distance cuts is weakly equivalent to the free loop space

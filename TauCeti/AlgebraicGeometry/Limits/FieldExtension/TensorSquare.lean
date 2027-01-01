@@ -6,6 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Limits.FieldExtension.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Scheme projections of the tensor squares

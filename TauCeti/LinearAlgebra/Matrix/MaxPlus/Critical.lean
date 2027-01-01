@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenvalue
 import Mathlib.Algebra.Group.Fin.Basic
+public import TauCeti.LinearAlgebra.Matrix.MaxPlus.Eigenpair
+public import TauCeti.LinearAlgebra.Matrix.MaxPlus.KleenePlus
+import TauCeti.LinearAlgebra.Matrix.MaxPlus.MaximumCycleMean
+import TauCeti.Algebra.Order.Group.Finset
 
 /-!
 # The critical graph of a max-plus matrix

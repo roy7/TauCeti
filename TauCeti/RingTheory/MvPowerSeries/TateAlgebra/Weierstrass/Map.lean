@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Division
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Preparation
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Division
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Weierstrass.Preparation
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
+public import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coefficient maps and Weierstrass theory in several variables

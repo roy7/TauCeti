@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Algebra.Transitive
-public import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
+import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
 public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Analysis.Convex.SchauderFixedPoint
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lomonosov's invariant-subspace theorem

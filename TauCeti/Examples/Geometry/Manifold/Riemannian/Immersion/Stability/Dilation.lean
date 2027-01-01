@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Cone.JacobiForm.AmbientStability
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Stability.Dilation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 
 /-!
 # Dilation invariance of strict stability with the radial weight

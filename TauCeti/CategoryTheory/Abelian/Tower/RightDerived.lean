@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.RightDerived
-public import TauCeti.CategoryTheory.Abelian.Tower.MittagLeffler
+import TauCeti.CategoryTheory.Abelian.Tower.MittagLeffler
 public import TauCeti.CategoryTheory.Preadditive.FunctorCategory
 public import TauCeti.CategoryTheory.Preadditive.Injective.FunctorCategory
 import TauCeti.CategoryTheory.Abelian.RightDerived.Kernel
+public import TauCeti.CategoryTheory.Functor.MittagLefflerTower
+public import TauCeti.CategoryTheory.Abelian.Tower.SixTerm
+public import TauCeti.CategoryTheory.Limits.Replete
 
 /-!
 # The right derived functors of the limit of a tower

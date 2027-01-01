@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Convex.MongeAmpere.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.Analysis.Convex.Differentiability
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # The Monge–Ampère measure of a cone

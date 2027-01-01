@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Computability.OrdinalNotation.Basic
 import TauCeti.Computability.Primrec.Bitwise
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Examples of Kleene's ordinal notations

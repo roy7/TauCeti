@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Basis.Defs
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.CoefficientLattice
 public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Semilinear
 

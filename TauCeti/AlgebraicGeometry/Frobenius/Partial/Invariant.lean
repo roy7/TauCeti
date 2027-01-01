@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Frobenius.Partial.Clopen
 import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Connected
+import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 
 /-!
 # Morphisms invariant under a partial Frobenius

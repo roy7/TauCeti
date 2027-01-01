@@ -8,12 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
 public import TauCeti.Analysis.AbsoluteValue.LogTwo
 public import TauCeti.Analysis.SpecialFunctions.Log.SoftMaximum.WithBot
-public import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.AbsoluteValue
+import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.AbsoluteValue
 import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 import TauCeti.LinearAlgebra.Matrix.Rank.Matching
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
+public import TauCeti.LinearAlgebra.Matrix.RectangularDiagonal.Basic
 
 /-!
 # Soft maxima of the elementary divisors of a matrix

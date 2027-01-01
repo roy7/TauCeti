@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+public import Mathlib.CategoryTheory.Monoidal.Linear
 
 /-!
 # Additivity and linearity of rigid dual functors

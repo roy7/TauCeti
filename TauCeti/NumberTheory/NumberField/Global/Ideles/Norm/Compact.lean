@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.One
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
 
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne

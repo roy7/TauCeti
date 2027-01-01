@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.BaseChange
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.IntegralParameter
+import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm.BaseChange
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.IntegralParameter
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Discriminant
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The formal group law of a CM lattice over the integers

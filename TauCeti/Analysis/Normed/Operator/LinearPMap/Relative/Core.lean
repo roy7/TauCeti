@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
-public import TauCeti.LinearAlgebra.LinearPMap.Basic
-public import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import Mathlib.Topology.Algebra.Module.LinearPMap
 
 /-!
 # Cores under relatively bounded perturbations

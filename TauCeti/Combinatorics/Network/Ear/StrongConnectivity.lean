@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.DirectedCycle
+import TauCeti.Combinatorics.Network.DirectedCycle
 public import TauCeti.Combinatorics.Network.Ear.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Order.SuccPred.Nat
+import Mathlib.Algebra.Order.Ring.Nat
 
 /-!
 # Directed ear decompositions and strong connectivity

@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Projectivization.CrossRatio
 public import TauCeti.RingTheory.BlochGroup.PreBloch
 import Mathlib.Data.Fin.Tuple.Embedding
 import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
 
 /-!
 # The five-term relation of the pre-Bloch group in terms of cross-ratios

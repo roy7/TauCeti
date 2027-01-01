@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
 public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Cell
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Sphere
 import TauCeti.Geometry.Manifold.Morse.Sphere.Sweep
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chain systems of the fundamental classes on the sphere

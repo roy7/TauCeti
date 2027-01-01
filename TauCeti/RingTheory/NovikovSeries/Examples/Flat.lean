@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
-public import TauCeti.RingTheory.NovikovSeries.Flat
+import TauCeti.RingTheory.NovikovSeries.Flat
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Checks for the flatness of Novikov rings

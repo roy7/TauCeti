@@ -10,6 +10,8 @@ public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Space
 import TauCeti.MeasureTheory.Constructions.UnitInterval.GridApproximation
 import TauCeti.MeasureTheory.Measure.UnitIntervalMap
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Zero
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 /-!
 # Finite uniform kernels and separability of the Gromov–Wasserstein space

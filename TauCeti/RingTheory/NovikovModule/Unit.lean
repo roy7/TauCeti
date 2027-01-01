@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovModule.Grading
+import TauCeti.RingTheory.NovikovModule.Grading
 public import TauCeti.Algebra.Homology.SquareZero.Graded
-public import TauCeti.RingTheory.NovikovModule.Regrade
+import TauCeti.RingTheory.NovikovModule.Regrade
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.NovikovModule.Readout
 
 /-!
 # Unit homotopies of supported kernel products

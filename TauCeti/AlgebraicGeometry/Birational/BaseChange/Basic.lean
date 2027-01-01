@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.Composition
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Birational.Composition
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+public import Mathlib.AlgebraicGeometry.Birational.Composition
 
 /-!
 # Base change of rational maps

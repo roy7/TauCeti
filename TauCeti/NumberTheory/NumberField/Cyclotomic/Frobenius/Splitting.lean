@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Inertia
-public import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Inertia
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.RingTheory.Ideal.LiesOver
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Subfield
+import TauCeti.NumberTheory.RamificationInertia.Galois
 
 /-!
 # Splitting in a cyclotomic subfield via the Frobenius coset

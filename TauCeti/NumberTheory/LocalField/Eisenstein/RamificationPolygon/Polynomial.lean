@@ -7,13 +7,20 @@ module
 
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Algebra.Polynomial.Splits
-public import TauCeti.NumberTheory.LocalField.Different.Eisenstein
-public import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.NumberTheory.LocalField.Different.Eisenstein
+import TauCeti.NumberTheory.LocalField.RealAddValuation
 import Mathlib.FieldTheory.Separable
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 import TauCeti.RingTheory.Valuation.Orthogonality
+import TauCeti.NumberTheory.LocalField.Eisenstein.PowerBasis
+public import TauCeti.NumberTheory.LocalField.Different.Basic
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The ramification polynomial of an Eisenstein extension

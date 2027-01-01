@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Digraph.DeBruijn.Enumeration
+import TauCeti.Combinatorics.Digraph.DeBruijn.Enumeration
 public import TauCeti.Combinatorics.Digraph.DeBruijn.Walk
 public import TauCeti.Combinatorics.Words.DeBruijn
+public import TauCeti.Combinatorics.Network.Eulerian.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Tactic.Bound
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # De Bruijn sequences as Eulerian circuits

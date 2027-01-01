@@ -12,6 +12,9 @@ import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.Algebra.Group.Pow
 import TauCeti.FieldTheory.Galois.Cyclic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
+public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Log
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cyclic cocycles and the powers of `u_g`

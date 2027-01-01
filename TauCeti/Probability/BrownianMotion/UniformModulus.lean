@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.BrownianMotion.NormalizedIncrements
 import TauCeti.Probability.BrownianMotion.Reflection
 import TauCeti.Probability.Distributions.Gaussian.MillsRatio
+import TauCeti.Probability.Cdf
 
 /-!
 # Lévy's exact uniform modulus of continuity of Brownian motion

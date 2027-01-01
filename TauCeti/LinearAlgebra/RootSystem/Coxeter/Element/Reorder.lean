@@ -7,10 +7,10 @@ module
 
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
-public import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.BigOperators.Group.List
 public import TauCeti.Data.List.OneDegenerateOrder
 public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Moves on words in the simple reflections

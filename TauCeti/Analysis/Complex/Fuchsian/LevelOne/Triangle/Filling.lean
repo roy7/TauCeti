@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Triangle.Group
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Triangle.Group
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Principal
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Triangle.Group
+public import TauCeti.NumberTheory.Modular.Generators
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
 
 /-!
 # Filling the cusp of the modular triangle

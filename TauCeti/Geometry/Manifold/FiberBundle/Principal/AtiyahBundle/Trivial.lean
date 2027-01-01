@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.AtiyahBundle.Exact
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # The Atiyah sequence of a trivial principal bundle

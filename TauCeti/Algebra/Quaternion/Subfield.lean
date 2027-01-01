@@ -5,8 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.BaseChange
+import TauCeti.Algebra.Quaternion.BaseChange
 import TauCeti.RingTheory.TensorProduct.IsDomain
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Subfields of a quaternion algebra that stays a division algebra

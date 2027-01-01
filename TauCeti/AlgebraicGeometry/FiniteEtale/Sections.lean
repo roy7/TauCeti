@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
+import TauCeti.RingTheory.Depth.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Basic
+public import TauCeti.AlgebraicGeometry.PuncturedSpectrum
+public import Mathlib.RingTheory.Depth.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Localizations of the sections of a finite étale cover of the punctured spectrum

@@ -9,6 +9,54 @@ public import TauCeti.Examples.RingTheory.Perfectoid.UniformTilt.Plus
 public import TauCeti.RingTheory.Huber.Pair.Complete
 public import Mathlib.Topology.Instances.Real.Lemmas
 public import Mathlib.Topology.Instances.ZMod
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.NumberTheory.Padics.Complex.Basic
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+public import TauCeti.RingTheory.Huber.PowerBounded
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.PerfectRing
+import TauCeti.RingTheory.Huber.Pair.Uniform
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.Algebra.Ring.NonZeroDivisors
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.AdicCompletion.Quotient
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.Teichmuller
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Ideal.Quotient.PowLift
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for the topology on integral tilts

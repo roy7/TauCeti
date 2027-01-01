@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.Examples.GroupTheory.FiniteAbelian.Hall.SmallTypes
+import TauCeti.Examples.GroupTheory.FiniteAbelian.Hall.SmallTypes
 public import TauCeti.GroupTheory.FiniteAbelian.Hall.Steinitz
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 

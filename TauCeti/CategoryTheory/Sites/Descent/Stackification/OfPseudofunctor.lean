@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Prestackification
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 public import TauCeti.CategoryTheory.Sites.Descent.Stackification.StrongTrans
-public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
 
 /-!
 # Stackification of an arbitrary pseudofunctor

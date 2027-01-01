@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Grassmannian.Plucker
+import TauCeti.RingTheory.Grassmannian.Plucker
 public import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 public import TauCeti.Order.Hom.PowersetCard
 import TauCeti.LinearAlgebra.ExteriorPower.Basis

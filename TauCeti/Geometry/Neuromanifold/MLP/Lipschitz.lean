@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Algebra.BigOperators.Fin
 public import Mathlib.Topology.EMetricSpace.Lipschitz
-public import TauCeti.Geometry.Neuromanifold.MLP.Composition
+import TauCeti.Geometry.Neuromanifold.MLP.Composition
 import TauCeti.Data.Fin.PartialProd
+public import TauCeti.Geometry.Neuromanifold.Activation
+public import TauCeti.Geometry.Neuromanifold.Dense
+public import TauCeti.Geometry.Neuromanifold.MLP.Basic
 
 /-!
 # Lipschitz bounds for multilayer perceptrons, layer by layer

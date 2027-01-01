@@ -13,6 +13,9 @@ import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Commute
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ComplexInterpolation.Basic
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev domains of the powers of an elliptic operator on a vector bundle

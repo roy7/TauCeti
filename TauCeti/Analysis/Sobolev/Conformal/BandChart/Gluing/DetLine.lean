@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.ExactSequence
 import TauCeti.Analysis.Fredholm.DeterminantLine.SurjectiveGluing
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 
 /-!
 # The determinant line of a cylinder operator glued into the end of a band-chart domain

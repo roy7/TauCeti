@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.Convolution.UCB
-public import TauCeti.MeasureTheory.Group.OpenSubgroup.Translation
+import TauCeti.MeasureTheory.Group.OpenSubgroup.Translation
+public import TauCeti.MeasureTheory.Group.OpenSubgroup.Basic
+import TauCeti.MeasureTheory.Integral.ComapSubtype
+public import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.MeasureTheory.Group.ModularCharacter
+public import TauCeti.MeasureTheory.Group.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Open-subgroup and coset reduction for group convolutions

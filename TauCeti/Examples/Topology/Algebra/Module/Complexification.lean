@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Module.Complexification
 public import Mathlib.Topology.ContinuousMap.Compact
+import Mathlib.CategoryTheory.Category.Init
 
 /-! # Actual compact-dual clients, including a nonnormed product module -/
 public section

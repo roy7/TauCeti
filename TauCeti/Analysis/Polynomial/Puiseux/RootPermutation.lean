@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Conjugation
+import TauCeti.Analysis.Polynomial.Conjugation
 
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Topology.Covering.PowerSubstitution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-!
 # The conjugation permutation of power-substituted root labels

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
-public import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Basic
-public import TauCeti.RingTheory.Valuation.Discrete.HasExtension
+import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Basic
+import TauCeti.RingTheory.Valuation.Discrete.HasExtension
 
 import Mathlib.RingTheory.Valuation.Integral
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
@@ -16,6 +16,9 @@ import TauCeti.RingTheory.Valuation.Discrete.Basic
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import TauCeti.RingTheory.Valuation.Integral.Basic
 import TauCeti.RingTheory.Valuation.Surjective
+public import TauCeti.RingTheory.Valuation.Ramification.Idx
+public import TauCeti.RingTheory.Valuation.Discrete.Order
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # The normalized extension of a henselian discrete valuation to a finite extension

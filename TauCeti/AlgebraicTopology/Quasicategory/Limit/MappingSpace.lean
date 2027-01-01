@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
 public import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.ConeComposition
+public import TauCeti.AlgebraicTopology.Quasicategory.Slice
 
 /-!
 # The mapping-space criterion for limits and colimits

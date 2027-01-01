@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Module.GradedModule.Reverse
 public import TauCeti.KnotTheory.Khovanov.QuantumGrading
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Opposite grading conventions for the Khovanov Frobenius algebra

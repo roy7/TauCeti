@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.HilbertAdjoint
 public import Mathlib.Topology.MetricSpace.Cover
 import TauCeti.Analysis.Normed.Operator.Compact.Compression
 import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+public import Mathlib.Algebra.Module.LinearMap.FiniteRange
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Compact operators into a Hilbert space are almost finite-rank along a dense subspace

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Fraisse.Basic
+import TauCeti.ModelTheory.Fraisse.Basic
 public import TauCeti.ModelTheory.Fraisse.DirectLimit
 import Mathlib.Data.Nat.Pairing
+import TauCeti.ModelTheory.DirectLimit
 
 /-!
 # Existence of Fraïssé limits

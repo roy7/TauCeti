@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
 public import TauCeti.Topology.LocallyConstant.CompactSupport.OpenClosed
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The equivariant open-closed exact sequence

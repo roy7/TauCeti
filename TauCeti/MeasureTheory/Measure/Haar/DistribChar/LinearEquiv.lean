@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence.Determinant
-public import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence.Determinant
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Matrix
-import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
 
 /-!
 # Additive Haar measure under linear automorphisms

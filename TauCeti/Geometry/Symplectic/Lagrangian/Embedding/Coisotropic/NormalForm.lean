@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.CoisotropicModel
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Coisotropic.Neighborhood
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Coisotropic.Neighborhood
 import TauCeti.Geometry.Symplectic.Lagrangian.Presymplectic
 import TauCeti.Topology.FiberBundle.Countable
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gotay's normal form near a coisotropic submanifold

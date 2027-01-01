@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.LinearAlgebra.Matrix.Condensation
+import TauCeti.LinearAlgebra.Matrix.Condensation
 import TauCeti.LinearAlgebra.SesquilinearForm.TorsionFree
 
 /-!

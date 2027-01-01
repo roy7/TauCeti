@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The torus of the integral form on type-1 weight spaces

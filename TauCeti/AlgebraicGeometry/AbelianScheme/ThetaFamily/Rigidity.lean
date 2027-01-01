@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.ThetaFamily.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.ClassLawsRigidity
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.UnramifiedKernel
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.ClassLawsRigidity
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.UnramifiedKernel
 import TauCeti.AlgebraicGeometry.AbelianScheme.GlobalSections
 import TauCeti.AlgebraicGeometry.LineBundle.SectionLift.BaseChange
 import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
+public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Rigidity of objects of theta families

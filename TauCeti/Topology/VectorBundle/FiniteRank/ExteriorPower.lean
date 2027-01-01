@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Operator.ExteriorPowerCoords
 public import TauCeti.Topology.VectorBundle.FiniteRank.CoordinateFunctor
 public import TauCeti.Topology.VectorBundle.FiniteRank.Monoidal
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Pi.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Exterior powers of finite-rank bundle cores

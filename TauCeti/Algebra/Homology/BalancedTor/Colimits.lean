@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Homology.BalancedTor.Basic
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Colimits
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Tor over a ring and colimits

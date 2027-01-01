@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Minpoly.Lifts
-public import TauCeti.FieldTheory.RatFunc.Galois
+import TauCeti.FieldTheory.Minpoly.Lifts
+import TauCeti.FieldTheory.RatFunc.Galois
+public import TauCeti.FieldTheory.RatFunc.Map
 
 /-!
 # Descending a function field along its minimal polynomial

@@ -6,10 +6,15 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Representability
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
+import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Scheme
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Divisor
 import TauCeti.AlgebraicGeometry.Sites.Big.GroupOpenRepresentability
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gluing the Picard scheme from translates of the nonspecial chart

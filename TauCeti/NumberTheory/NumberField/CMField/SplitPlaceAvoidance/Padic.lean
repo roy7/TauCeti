@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Split.PlaceAvoidance
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.AlgClEmbedding
+import TauCeti.NumberTheory.NumberField.CMField.Split.PlaceAvoidance
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.AlgClEmbedding
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Places above `ℓ` apart from a finite set, induced by complex embeddings

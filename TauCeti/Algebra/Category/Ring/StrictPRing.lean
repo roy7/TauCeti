@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Category.Ring.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.Algebra.Category.Ring.WittVector
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
-public import TauCeti.RingTheory.WittVector.PerfectQuotient
+import TauCeti.RingTheory.WittVector.PerfectQuotient
 
 import Mathlib.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.Ideal.Quotient.Defs
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.Quotient
 import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strict `p`-rings and perfect rings of characteristic `p`

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GKModule.Schur
-public import TauCeti.RepresentationTheory.GL2.CompactCartan.Orthogonal
+import TauCeti.RepresentationTheory.GKModule.Schur
+import TauCeti.RepresentationTheory.GL2.CompactCartan.Orthogonal
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Basic
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo.Circle
+public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
+public import TauCeti.RepresentationTheory.GL2.CompactCartan
+public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+public import TauCeti.Algebra.Lie.Orthogonal.ComplexAd
 
 /-!
 # Compact weight spaces of `(𝔤𝔩₂(ℂ), O(2))`-modules

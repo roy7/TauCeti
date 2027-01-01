@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.Dissection.SDissection
 public import TauCeti.Combinatorics.Tree.Plane.Leaf.Span
-public import TauCeti.Combinatorics.Tree.Plane.STree.Basic
+import TauCeti.Combinatorics.Tree.Plane.STree.Basic
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Algebra.BigOperators.Group.List.ConsecutivePairs
 import TauCeti.Data.List.Chain
+import TauCeti.Data.List.Zip
 
 /-!
 # The plane tree of a dissection of a convex polygon

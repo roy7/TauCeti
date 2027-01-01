@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.End.Exp
-public import TauCeti.LinearAlgebra.End.TensorProduct
+import TauCeti.LinearAlgebra.End.TensorProduct
 public import TauCeti.RingTheory.Nilpotent.Log
 
 /-!

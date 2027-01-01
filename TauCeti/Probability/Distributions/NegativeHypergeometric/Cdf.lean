@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.NegativeHypergeometric.Basic
-public import TauCeti.Probability.Distributions.Hypergeometric.Symmetry
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Distributions.Hypergeometric.Symmetry
+import TauCeti.Probability.Cdf
 import TauCeti.Data.Nat.Choose.Sum
+public import TauCeti.Probability.Distributions.Hypergeometric.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # Negative hypergeometric cumulative probabilities

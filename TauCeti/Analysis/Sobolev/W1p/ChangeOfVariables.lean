@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
-public import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
-public import TauCeti.MeasureTheory.Function.Jacobian
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
-public import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
+import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 import TauCeti.Analysis.Calculus.FDeriv.Smul
@@ -20,6 +20,8 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 
 /-!
 # Change of variables in `W^{1,p}`

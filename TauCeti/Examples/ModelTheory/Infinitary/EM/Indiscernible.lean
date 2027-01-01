@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.EM.Template
-public import TauCeti.ModelTheory.Order
+import TauCeti.ModelTheory.Order
 import Mathlib.Data.Finset.Sort
+public import Mathlib.ModelTheory.Order
 
 /-!
 # Regression examples: indiscernible sequences, templates and the Morley seed

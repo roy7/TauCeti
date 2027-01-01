@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus
-public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Modulus
+import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.HilbertSchmidt
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Columns
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+public import TauCeti.Analysis.InnerProductSpace.Modulus
+public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 
 /-!
 # The canonical trace of a positive operator

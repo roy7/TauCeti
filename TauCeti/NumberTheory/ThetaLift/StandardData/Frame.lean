@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IntegralFrame
 public import TauCeti.NumberTheory.ThetaLift.StandardData.Basic
 import Mathlib.LinearAlgebra.Determinant
 import TauCeti.LinearAlgebra.Matrix.Determinant.FromBlocks
+import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 
 /-!
 # Standard row data in integral frames

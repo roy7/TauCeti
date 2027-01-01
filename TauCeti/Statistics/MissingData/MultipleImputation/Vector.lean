@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Covariance.Basic
-public import TauCeti.Statistics.MissingData.MultipleImputation.Basic
+import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Statistics.MissingData.MultipleImputation.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.Prod
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.Probability.Moments.Basic
 import TauCeti.MeasureTheory.Integral.Bind
 import TauCeti.Probability.Moments.Mixture
+public import Mathlib.Probability.Moments.CovarianceBilin
 
 /-!
 # Rubin's combining rules for a vector estimand

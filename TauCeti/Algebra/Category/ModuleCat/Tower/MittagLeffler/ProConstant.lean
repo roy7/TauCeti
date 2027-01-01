@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
-public import TauCeti.CategoryTheory.Pro.Const.Limit
+import TauCeti.Algebra.Category.ModuleCat.Tower.MittagLeffler.Basic
+import TauCeti.CategoryTheory.Pro.Const.Limit
+public import TauCeti.CategoryTheory.Pro.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
 
 /-!
 # Pro-constant towers of modules have vanishing `lim¹`

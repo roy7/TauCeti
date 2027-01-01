@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.NumberTheory.NumberField.SignApproximation
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
@@ -13,6 +13,10 @@ import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
 import TauCeti.NumberTheory.QuadraticForm.Global.Rank.One
 import TauCeti.NumberTheory.QuadraticForm.Global.Rank.Two
 import TauCeti.NumberTheory.QuadraticForm.Global.Rank.Three
+public import TauCeti.NumberTheory.QuadraticForm.Global.LocalRealization
+public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
+import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
+import Mathlib.Algebra.FiniteSupport.Basic
 
 /-!
 # Realization of admissible global invariant systems

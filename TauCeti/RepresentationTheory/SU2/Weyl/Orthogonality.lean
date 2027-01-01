@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Orthogonality
-public import TauCeti.RepresentationTheory.SU2.Weyl.Character
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Orthogonality
+import TauCeti.RepresentationTheory.SU2.Weyl.Character
+public import TauCeti.RepresentationTheory.SU2.SymmetricPower
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Orthonormality of the `SU(2)` characters over the Weyl chamber

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Strip
-public import TauCeti.Probability.Distributions.Gaussian.MinkowskiContent
+import TauCeti.Probability.Distributions.Gaussian.Strip
+import TauCeti.Probability.Distributions.Gaussian.MinkowskiContent
 import TauCeti.Probability.Distributions.Gaussian.NullSets
 import TauCeti.Probability.Distributions.Gaussian.Scaling
+import TauCeti.Probability.Distributions.Gaussian.Dilation
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.CDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # An integral criterion for the Gaussian S-inequality

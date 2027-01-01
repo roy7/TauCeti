@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.TypeA.Composition
+import TauCeti.LowDimTopology.Bordered.TypeA.Composition
 public import TauCeti.LowDimTopology.Bordered.TypeA.Homology
 public import TauCeti.LowDimTopology.Bordered.TypeA.Homotopy
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of the box tensor product in the type `A` module

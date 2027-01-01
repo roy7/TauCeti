@@ -8,6 +8,8 @@ module
 public import Mathlib.RingTheory.RamificationInertia.Basic
 public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.Henselian
 
 /-!
 # The completed integer rings of an extension of Dedekind domains

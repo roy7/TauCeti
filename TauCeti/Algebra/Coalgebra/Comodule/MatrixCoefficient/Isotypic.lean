@@ -8,13 +8,16 @@ module
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.RingTheory.Bialgebra.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
-public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
-public import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Morphism
+import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+import TauCeti.RingTheory.SimpleModule.Isotypic
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
 import TauCeti.Algebra.Module.Submodule.RestrictScalars
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+public import Mathlib.RingTheory.SimpleModule.Isotypic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
 
 /-!
 # Simple coefficient spaces are isotypic components

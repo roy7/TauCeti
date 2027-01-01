@@ -5,10 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.ResidueFiber
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.ResidueFiber
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme
 import TauCeti.AlgebraicGeometry.ResidueField
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Residue-field criteria for the rigidified Picard functor of a monoid scheme

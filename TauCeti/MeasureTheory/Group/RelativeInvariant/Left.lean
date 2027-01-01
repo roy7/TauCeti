@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.RelativeInvariant.Basic
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.RelativeInvariant.Basic
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Group.ModularCharacter
 
 /-!
 # Left translations of a measure that scales under right translations

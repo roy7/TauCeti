@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.CharacteristicMap
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Neighborhood
+import TauCeti.AlgebraicTopology.Singular.Excision
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+public import Mathlib.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
 
 /-!
 # The skeletal filtration of a Serre fibration over the cells

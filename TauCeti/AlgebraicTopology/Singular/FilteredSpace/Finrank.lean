@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Monomial
-public import TauCeti.Algebra.Homology.SpectralObject.Finrank
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
+import TauCeti.Algebra.Homology.SpectralObject.Finrank
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Basic
 public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.Homological
-public import TauCeti.AlgebraicTopology.Singular.FilteredSpace.SerreClass
-public import TauCeti.AlgebraicTopology.Singular.Triple.Finrank
+import TauCeti.AlgebraicTopology.Singular.FilteredSpace.SerreClass
+import TauCeti.AlgebraicTopology.Singular.Triple.Finrank
 import Mathlib.Algebra.Order.BigOperators.Group.LocallyFinite
 import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Order.SuccPred.Int
+import Mathlib.Data.Sym.Sym2.Init
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Milnor's inequalities along a filtration of a space

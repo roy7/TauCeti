@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.CoverCount
-public import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.Measure.Regular
 import TauCeti.Topology.UniformSpace.Compact
 
 /-!

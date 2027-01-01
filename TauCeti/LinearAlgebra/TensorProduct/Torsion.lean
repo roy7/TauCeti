@@ -18,6 +18,7 @@ import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Torsion in tensor products

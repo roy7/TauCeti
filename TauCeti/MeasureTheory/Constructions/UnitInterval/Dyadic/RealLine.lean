@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Constructions.UnitInterval.Dyadic
-public import TauCeti.MeasureTheory.Integral.ComapSubtype
+import TauCeti.MeasureTheory.Integral.ComapSubtype
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Factorization.Basic
-public import TauCeti.NumberTheory.PrimitivePrimeDivisors.Valuation
+import TauCeti.Data.Nat.Factorization.Basic
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Valuation
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Homogeneous
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Order
 
 /-!
 # Prime divisors of homogeneous cyclotomic values

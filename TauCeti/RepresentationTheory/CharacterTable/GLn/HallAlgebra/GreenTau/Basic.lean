@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.MulChar.ThetaChar.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Basic
 
 import TauCeti.Algebra.GroupWithZero.Basic
 import TauCeti.Algebra.GroupWithZero.Units.Finite
@@ -14,6 +14,10 @@ import TauCeti.Algebra.Polynomial.Coeff.Basic
 import TauCeti.Algebra.Polynomial.Normalize
 import TauCeti.FieldTheory.Finite.Irreducible
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Product
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Adjunction
+import TauCeti.FieldTheory.Finite.Minpoly.Orbit
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Green's cuspidal functions `τ_P` attached to irreducible polynomials

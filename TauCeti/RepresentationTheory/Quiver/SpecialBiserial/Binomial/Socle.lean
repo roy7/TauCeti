@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Binomial.Basic
 import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
+import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.ArrowIdeal
+import TauCeti.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The binomial socle ideal

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Extension
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Prod
 public import TauCeti.Topology.FiberBundle.Principal.Tensor
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Classification
 
 /-!
 # Transition cocycles of inverses and tensor products of smooth principal bundles

@@ -15,6 +15,9 @@ import TauCeti.Analysis.SierpinskiGasket.Renormalisation
 import TauCeti.Data.Nat.Cast.WithTop
 import TauCeti.Probability.MarkovChain.HitBefore
 import TauCeti.Probability.Process.StoppedValue.Basic
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Excursions of the random walk on the Sierpiński gasket

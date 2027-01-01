@@ -7,8 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.BesselDatum
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
-import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.TensorProduct.Range
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
+public import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
 
 /-!
 # Frames of orthogonal relevant pairs

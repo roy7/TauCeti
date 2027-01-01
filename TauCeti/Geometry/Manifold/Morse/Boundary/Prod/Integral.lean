@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
 import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationChange
 import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse complex of a product manifold

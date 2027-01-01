@@ -5,15 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.CoherentHartogs.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Reflexive.Stalk
+import TauCeti.AlgebraicGeometry.Modules.CoherentHartogs.Basic
+import TauCeti.AlgebraicGeometry.Modules.Reflexive.Stalk
 public import TauCeti.CategoryTheory.Adjunction.Restrict
-import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FiniteType
-import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+public import TauCeti.AlgebraicGeometry.Modules.Reflexive.Basic
+import TauCeti.AlgebraicGeometry.Modules.InternalHom.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
+public import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+public import TauCeti.AlgebraicGeometry.Scheme.Depth
+import TauCeti.RingTheory.Depth.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import Mathlib.AlgebraicGeometry.QuasiAffine
+public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Hartogs extension for coherent reflexive sheaves

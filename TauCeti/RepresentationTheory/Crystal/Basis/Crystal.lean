@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Crystal.Basis.String
+import TauCeti.RepresentationTheory.Crystal.Basis.String
 public import TauCeti.RepresentationTheory.Crystal.Kashiwara.Seminormal
 import TauCeti.Basic.PEquiv
+public import TauCeti.RepresentationTheory.Crystal.Basis.Basic
+public import TauCeti.LinearAlgebra.End.OperatorString
 
 /-!
 # The crystal of a crystal basis

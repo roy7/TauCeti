@@ -6,11 +6,16 @@ Authors: Codex
 module
 
 public import Mathlib.FieldTheory.Galois.Infinite
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
-public import TauCeti.NumberTheory.NumberField.Kummer.LocalUnit
-public import TauCeti.RingTheory.Frobenius.PowerResidue
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Power
-public import TauCeti.FieldTheory.Kummer.Degree
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.Kummer.LocalUnit
+import TauCeti.RingTheory.Frobenius.PowerResidue
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Power
+import TauCeti.FieldTheory.Kummer.Degree
+import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.GroupTheory.GroupAction.Closure
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Frobenius power criteria for local units

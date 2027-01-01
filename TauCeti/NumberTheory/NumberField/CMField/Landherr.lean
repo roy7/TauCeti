@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
+import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.RowCol
@@ -13,6 +13,8 @@ import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 import TauCeti.RingTheory.Valuation.Pair.Star
 import TauCeti.NumberTheory.NumberField.CMField.HasseRepresentation
 import TauCeti.LinearAlgebra.Matrix.Hermitian.Diagonalization
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Landherr's theorem in matrix form

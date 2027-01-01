@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Quotient.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.Quotient.Section
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Topology.VectorBundle.Hom
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Descending linear bundle maps through an orbit projection

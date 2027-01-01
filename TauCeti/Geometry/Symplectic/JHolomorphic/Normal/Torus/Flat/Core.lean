@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Cover.Nondegenerate
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Flat.Neighborhood
-public import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
+import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
 import TauCeti.Algebra.Group.AddChar.Order
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.PartialDiffeomorph
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.QuasiPeriodicFrame
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.HolomorphicFamily
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.FlatLine.Frame
+import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 
 /-!
 # The label of the core of a flat tube

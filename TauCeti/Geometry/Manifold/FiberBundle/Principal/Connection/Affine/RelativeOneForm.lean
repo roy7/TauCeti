@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
 
 /-!
 # The one-form of a circle connection relative to a reference connection

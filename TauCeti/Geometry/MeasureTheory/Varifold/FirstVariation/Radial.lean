@@ -9,6 +9,8 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Stationary
 import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 public import TauCeti.Analysis.Distribution.TestFunction.Divergence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Radial first variation on Euclidean varifolds

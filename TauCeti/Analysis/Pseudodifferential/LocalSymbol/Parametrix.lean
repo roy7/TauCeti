@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.AsymptoticSum
+import TauCeti.Analysis.Pseudodifferential.LocalSymbol.AsymptoticSum
 public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.Elliptic
 public import TauCeti.Analysis.Pseudodifferential.LocalSymbol.FormalComposition
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parametrix

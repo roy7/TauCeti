@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.CentralScalars
-public import TauCeti.RingTheory.MvPolynomial.End
+import TauCeti.RingTheory.MvPolynomial.End
+import TauCeti.Algebra.Algebra.Bilinear
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The commutant of coloured polynomial operators

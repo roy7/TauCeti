@@ -9,13 +9,14 @@ public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.Etale.Locus
 public import Mathlib.RingTheory.Smooth.Fiber
 public import Mathlib.RingTheory.Smooth.Flat
-public import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.RingTheory.Unramified.LocalRing
 import Mathlib.RingTheory.Localization.Integral
 import Mathlib.FieldTheory.Perfect
 import Mathlib.RingTheory.Etale.Field
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Flat.Localization
 import TauCeti.RingTheory.Smooth.Fiber.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Étaleness at a prime: flatness and unramifiedness of the local ring

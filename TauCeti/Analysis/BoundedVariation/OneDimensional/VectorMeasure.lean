@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.Basic
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Basic
 public import TauCeti.Analysis.BoundedVariation.VectorMeasure
 import Mathlib.Analysis.BoundedVariation
 import TauCeti.Analysis.Normed.Operator.Mul
 import TauCeti.MeasureTheory.VectorMeasure.Operations
+public import Mathlib.MeasureTheory.VectorMeasure.BoundedVariation
+import Mathlib.MeasureTheory.VectorMeasure.SetIntegral
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The derivative measure on the line is the classical derivative measure

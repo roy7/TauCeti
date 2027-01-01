@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.Topology.CWComplex.Classical.PathComponent
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
+public import TauCeti.Topology.Category.TopPair
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Connectivity of a CW pair from the dimensions of its cells

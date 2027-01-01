@@ -7,7 +7,11 @@ module
 
 public import TauCeti.FieldTheory.SquareClassGroup.Discriminant
 public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The discriminant of an integral basis of an extension of local fields

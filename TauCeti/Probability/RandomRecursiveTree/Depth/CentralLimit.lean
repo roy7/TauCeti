@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomRecursiveTree.Depth.Basic
+import TauCeti.Probability.RandomRecursiveTree.Depth.Basic
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.UniformOn
@@ -17,6 +17,8 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.Probability.Distributions.PoissonBinomial.CentralLimit
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.Probability.RandomRecursiveTree.Growth
+import TauCeti.Probability.Cdf
 
 /-!
 # The central limit theorem for depths in random recursive trees

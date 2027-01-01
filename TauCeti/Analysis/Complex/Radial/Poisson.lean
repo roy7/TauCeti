@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Basic
+import TauCeti.Analysis.Complex.Poisson.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Analysis.Complex.Poisson
 
 /-!
 # Poisson representation from almost everywhere radial boundary values

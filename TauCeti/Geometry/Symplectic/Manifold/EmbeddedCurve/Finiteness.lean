@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
-public import TauCeti.Geometry.Symplectic.Manifold.ComassBound
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+import TauCeti.Geometry.Symplectic.Manifold.ComassBound
 import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.PrescribedPeriods
+import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.Geometry.Manifold.SmoothSingular.Period
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Algebra.Module.ZLattice.LiftBaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gromov's finiteness for configurations of embedded pseudoholomorphic curves

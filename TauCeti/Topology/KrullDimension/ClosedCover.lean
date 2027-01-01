@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KrullDimension.Irreducible
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.Topology.KrullDimension.Basic
 public import Mathlib.Topology.LocallyClosed
+public import Mathlib.Topology.KrullDimension
 
 /-!
 # Krull dimension and closed covers

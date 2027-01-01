@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Homogeneity
-public import TauCeti.Geometry.Diffeomorphism.LocalSection
-public import TauCeti.Topology.MappingSpace.Action
+import TauCeti.Geometry.Diffeomorphism.Homogeneity
+import TauCeti.Geometry.Diffeomorphism.LocalSection
+import TauCeti.Topology.MappingSpace.Action
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+public import TauCeti.Topology.MappingSpace.Evaluation
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Evaluation on mapping spaces into a closed manifold

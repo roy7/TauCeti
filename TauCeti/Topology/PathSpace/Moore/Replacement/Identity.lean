@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
+import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Pullback
 
 /-!

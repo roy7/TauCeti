@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
-public import TauCeti.Algebra.Lie.Sl2.Integration
+import TauCeti.Algebra.Lie.Sl2.Integration
 import TauCeti.LinearAlgebra.Matrix.Step
 import Mathlib.LinearAlgebra.Matrix.Integer
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 
 /-!
 # Long rank-one maps on the short-root F4 module

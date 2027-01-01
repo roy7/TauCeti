@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.StrictComplex.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
-public import TauCeti.Algebra.Homology.Bifunctor.ObjectProperty
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Bounded
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+import TauCeti.Algebra.Homology.Bifunctor.ObjectProperty
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Bounded
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Total
 
 /-!

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.BlockSum
+import TauCeti.Analysis.InnerProductSpace.BlockSum
 public import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Basic
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Norm
 import TauCeti.Analysis.InnerProductSpace.HermitianDilation.Spectrum
 import TauCeti.Analysis.Normed.Lp.ProdLp
+public import TauCeti.Analysis.InnerProductSpace.KyFan
+import TauCeti.Data.Finsupp.Antitone
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Singular values and Ky Fan sums of a Hermitian dilation

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.InnerProductSpace.HyperplaneReflection
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Coordinate hyperplanes of Euclidean space

@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Descent
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.FlatObject
 import TauCeti.AlgebraicGeometry.Descent.Morphism
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The moduli problem of a family of schemes cartesian along flat arrows

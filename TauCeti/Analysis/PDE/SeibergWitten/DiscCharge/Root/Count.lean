@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Root.Support
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Root.Support
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The charge of a vacuum circle counts the roots of the Newton polynomial

@@ -11,6 +11,8 @@ public import TauCeti.Analysis.PDE.Vortex.VacuumOperator.Basic
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.Deriv
 import TauCeti.Analysis.Sobolev.BesselPotential.Laplacian.Power
+import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The vacuum vortex operator on the Sobolev scale

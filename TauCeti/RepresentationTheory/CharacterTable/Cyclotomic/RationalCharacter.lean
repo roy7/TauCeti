@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.Division
 public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.GaloisConj
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.FieldOfValues
+import Mathlib.RepresentationTheory.Maschke
 
 /-!
 # Rational characters and divisions

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Diam
-public import TauCeti.Combinatorics.SetFamily.ConnectedLayerFamily.KalaiKleitman
-public import TauCeti.Combinatorics.SetFamily.ConnectedLayerFamily.Larman
+import TauCeti.Combinatorics.SetFamily.ConnectedLayerFamily.KalaiKleitman
+import TauCeti.Combinatorics.SetFamily.ConnectedLayerFamily.Larman
 public import TauCeti.Combinatorics.SimpleGraph.FacetGraph
 import TauCeti.Combinatorics.SimpleGraph.Metric
+public import TauCeti.Combinatorics.SetFamily.ConnectedLayerFamily
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Diameters of normal complexes

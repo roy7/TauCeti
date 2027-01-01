@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.TestFunction
-public import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Chart
+import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Chart
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Topology
 import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
 import TauCeti.Analysis.Pseudodifferential.Quantization.Continuity
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Complete
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.ClosedGraph
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Complete
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Evaluation
+public import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Expansion
 
 /-!
 # The change of coordinates of symbols as a continuous linear map

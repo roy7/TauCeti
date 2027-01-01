@@ -12,6 +12,8 @@ public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
 
 import TauCeti.NumberTheory.NumberField.Global.Orders.Overorder
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Integral
+import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The class number of an order

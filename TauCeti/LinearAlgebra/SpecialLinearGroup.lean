@@ -12,6 +12,7 @@ import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The special linear group of a module

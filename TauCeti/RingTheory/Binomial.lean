@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.RingTheory.Binomial
 public import Mathlib.Data.Nat.Choose.Central
-public import TauCeti.Algebra.Ring.Subgroup
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Algebra.Ring.Subgroup
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Algebra.Algebra.Operations
 import Mathlib.Data.Nat.Multiplicity
 import TauCeti.Algebra.Module.Submodule.Lattice
@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Polynomial.Pochhammer
 import Mathlib.Algebra.Module.Torsion.Field
 -- Proof-only: `ℕ`-scalars associate with multiplication in a nonassociative semiring.
 import Mathlib.GroupTheory.GroupAction.Ring
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Products of generalized binomial coefficients

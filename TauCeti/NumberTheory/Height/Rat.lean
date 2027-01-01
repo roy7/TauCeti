@@ -11,6 +11,7 @@ public import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Algebra.GCDMonoid.FinsetLemmas
 import TauCeti.NumberTheory.Padics.PadicVal.Nat
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.NumberTheory.Height.Finsupp
 
 /-!
 # Heights of integer tuples and integer polynomials over `ℚ`

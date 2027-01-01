@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ExponentP
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ExponentP
 public import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import Mathlib.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Testing cohomological dimension on finite simple modules

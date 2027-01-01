@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Wave.Duhamel.Basic
-public import TauCeti.Analysis.PDE.Wave.HomogeneousStrichartz
-public import TauCeti.Analysis.PDE.Wave.InhomogeneousStrichartz
+import TauCeti.Analysis.PDE.Wave.HomogeneousStrichartz
+import TauCeti.Analysis.PDE.Wave.InhomogeneousStrichartz
 import TauCeti.Analysis.PDE.Wave.Sobolev.Strichartz
 import TauCeti.Analysis.PDE.Wave.TimeExponentTwo
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
+import TauCeti.Analysis.PDE.Wave.Endpoint
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
 
 /-!
 # Strichartz estimates for the forced wave equation on a time interval

@@ -5,10 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Interpolation
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Interpolation
 public import TauCeti.Geometry.RicciFlow.Surgery.Conformal.Profile
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Convex.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A metric interpolating from a surgery neck to a cap

@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Central
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.TensorPower
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Central
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.TensorPower
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarPoint
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Center.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+import Mathlib.RingTheory.Smooth.Flat
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The grading of the representations of `SLₙ` by the characters of the centre

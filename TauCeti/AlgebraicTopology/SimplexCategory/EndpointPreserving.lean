@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplexCategory.Basic
 public import Mathlib.CategoryTheory.Widesubcategory
-public import TauCeti.AlgebraicTopology.SimplexCategory.Basic
+import TauCeti.AlgebraicTopology.SimplexCategory.Basic
 
 /-!
 # Endpoint-preserving maps in the simplex category

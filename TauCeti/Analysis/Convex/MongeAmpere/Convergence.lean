@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.MongeAmpere.Basic
-public import TauCeti.Analysis.Convex.Function.Topology
+import TauCeti.Analysis.Convex.Function.Topology
 public import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.Analysis.Convex.Extrema
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.Analysis.Convex.Subgradient.Image
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 
 /-!
 # Weak continuity of the Monge–Ampère measure

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
+import TauCeti.LinearAlgebra.ExponentialPolynomial.RealPath
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+public import TauCeti.LinearAlgebra.ExponentialPolynomial.MatrixFamily
+public import TauCeti.Algebra.ExponentialPolynomial.Characters
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # The positive split factor

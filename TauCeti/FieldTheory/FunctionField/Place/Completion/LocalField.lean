@@ -7,8 +7,8 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 public import TauCeti.NumberTheory.LocalField.Uniformizer
-public import TauCeti.Topology.Algebra.Valued.WithVal
-public import TauCeti.Topology.Algebra.ValuativeRel.Completion
+import TauCeti.Topology.Algebra.Valued.WithVal
+import TauCeti.Topology.Algebra.ValuativeRel.Completion
 import TauCeti.RingTheory.Valuation.Surjective
 import TauCeti.Topology.Algebra.Valued.DiscreteValuationRing
 

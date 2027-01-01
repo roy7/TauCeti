@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.EigenExpansion
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.EigenExpansion
 public import TauCeti.Examples.Analysis.InnerProductSpace.Variational.WeightedPair.Basic
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
 
 /-!
 # Examples: eigenvector expansions on the weighted pair

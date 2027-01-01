@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.Topology.Algebra.Quaternion.Unitary
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The third homotopy group of `SU(2)`

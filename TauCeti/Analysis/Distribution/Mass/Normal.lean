@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Mass.SmulLeft
-public import TauCeti.Analysis.Distribution.Mass.Support
+import TauCeti.Analysis.Distribution.Mass.SmulLeft
+import TauCeti.Analysis.Distribution.Mass.Support
 public import TauCeti.Analysis.Distribution.TestFunction.Pullback
+public import TauCeti.Analysis.Distribution.Mass.Measure
+import TauCeti.Analysis.Distribution.Support
+public import Mathlib.Analysis.Distribution.Support
 
 /-!
 # Normal and locally normal currents

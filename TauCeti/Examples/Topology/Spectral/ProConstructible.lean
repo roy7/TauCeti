@@ -8,6 +8,10 @@ module
 import TauCeti.Topology.Spectral.ProConstructible
 import Mathlib.Topology.Order.UpperLowerSetTopology
 import Mathlib.Topology.WithTopology
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.Prespectral
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # Worked examples: the constructible topology of the Sierpiński space

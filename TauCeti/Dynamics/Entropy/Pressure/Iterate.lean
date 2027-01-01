@@ -6,8 +6,8 @@ Authors: Claude
 module
 
 public import TauCeti.Dynamics.Entropy.Pressure
-public import TauCeti.Dynamics.BirkhoffSum.Basic
-public import TauCeti.Dynamics.TopologicalEntropy.Iterate
+import TauCeti.Dynamics.BirkhoffSum.Basic
+import TauCeti.Dynamics.TopologicalEntropy.Iterate
 public import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 import TauCeti.Data.EReal.Operations

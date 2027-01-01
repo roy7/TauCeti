@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Digraph.ArrowWalk
-public import TauCeti.Combinatorics.Network.Connectivity.Degree
+import TauCeti.Combinatorics.Network.Connectivity.Degree
+public import TauCeti.Combinatorics.Network.Connectivity.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Directed connectivity of digraphs

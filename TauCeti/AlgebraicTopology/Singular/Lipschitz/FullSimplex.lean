@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Basic
 public import TauCeti.Geometry.Convex.FullSimplex
+import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Lipschitz simplices in full simplex coordinates

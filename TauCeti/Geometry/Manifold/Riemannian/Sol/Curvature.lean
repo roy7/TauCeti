@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sol.Connection
+import TauCeti.Geometry.Manifold.Riemannian.Sol.Connection
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import Mathlib.LinearAlgebra.Basis.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
 
 /-!
 # Curvature and Ricci curvature of Sol

@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType
 public import Mathlib.Algebra.DirectSum.Decomposition
 public import Mathlib.Algebra.DirectSum.Internal
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.AlmostComplexType
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The bigrading of the smooth forms of an almost complex manifold

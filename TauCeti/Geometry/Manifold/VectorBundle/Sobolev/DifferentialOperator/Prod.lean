@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
 import TauCeti.Geometry.Manifold.DifferentialOperator.DirectSum
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Equiv
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev spaces of a direct sum of vector bundles

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Restriction
 public import TauCeti.GroupTheory.Perm.Coxeter
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.DynkinType
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.DynkinType
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+public import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Weyl group of type `Aₙ` is the symmetric group

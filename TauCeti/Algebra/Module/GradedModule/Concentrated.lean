@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Coarsen
+public import TauCeti.Algebra.Module.GradedModule.Trivial
 
 /-!
 # The grading of a module concentrated in one degree

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
+import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
 import TauCeti.Algebra.Polynomial.Laurent.Symmetric
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Perfect.Colimit
@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Perfect.PerfectClosure
 import Mathlib.RingTheory.Valuation.ValuationRing
 import Mathlib.Tactic.Algebraize
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Algebra.Category.CommAlgCat.Perfect
 
 /-!
 # Exactness of perfected divisibility charts

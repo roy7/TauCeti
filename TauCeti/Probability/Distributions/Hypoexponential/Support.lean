@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Hypoexponential.Operations
+import TauCeti.Probability.Distributions.Hypoexponential.Operations
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.Probability.Distributions.Exponential.Support
+public import TauCeti.Probability.Distributions.Hypoexponential.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Support and atoms of hypoexponential laws

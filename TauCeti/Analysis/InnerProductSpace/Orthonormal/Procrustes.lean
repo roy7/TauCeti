@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Overlap
+public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Aligned orthonormal families and the orthogonal Procrustes bound

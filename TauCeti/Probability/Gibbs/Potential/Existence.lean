@@ -13,6 +13,8 @@ import TauCeti.Probability.Gibbs.Potential.Compactness
 import TauCeti.Probability.Gibbs.Potential.MarginalBounds
 import TauCeti.Probability.Gibbs.Potential.Quasilocal
 import TauCeti.Dynamics.SymbolicDynamics.Subshift.LocalConvergence
+public import TauCeti.Probability.Gibbs.Closed
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Existence and compactness of Gibbs measures

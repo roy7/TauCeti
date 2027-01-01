@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SelmerData.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Comparison
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Discrete Selmer structures as Selmer data over `ℤ`

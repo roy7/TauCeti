@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.RelativeTrace
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Naturality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.DegreeOne
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.DegreeTwo
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Naturality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.DegreeOne
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.DegreeTwo
 public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Explicit Shapiro is compatible with corestriction

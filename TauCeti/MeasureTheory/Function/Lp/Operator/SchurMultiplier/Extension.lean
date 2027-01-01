@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Extension
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Norm
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Elementary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The bounded extension of a Schur multiplier to `S_p`

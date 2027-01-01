@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Differential
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
-public import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
-public import TauCeti.Geometry.Manifold.Morse.EulerCharacteristic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Differential
+import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
+import TauCeti.Geometry.Manifold.Morse.EulerCharacteristic
 public import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 import TauCeti.Data.Finsupp.MapDomain
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # The mod-two Morse chain complex of a compact manifold

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.LocalRing
+import TauCeti.Algebra.MonoidAlgebra.LocalRing
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
-public import TauCeti.Algebra.Module.ProjectiveCover.Surjection
+import TauCeti.Algebra.Module.ProjectiveCover.Surjection
+import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Relation modules of a finite group over a local ring

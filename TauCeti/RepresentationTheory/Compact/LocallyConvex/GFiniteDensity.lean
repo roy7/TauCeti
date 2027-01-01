@@ -13,6 +13,7 @@ public import TauCeti.RepresentationTheory.GFinite
 import TauCeti.Analysis.LocallyConvex.Separation
 import TauCeti.RepresentationTheory.Compact.Averaging
 import TauCeti.RepresentationTheory.Compact.RepresentativeDensity
+import TauCeti.RepresentationTheory.Compact.ApproximateIdentity
 
 /-!
 # Density of the `G`-finite vectors in a locally convex representation of a compact group

@@ -14,6 +14,7 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Annulus
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Basic
 
 /-!
 # The commutator of a Bessel potential with a paraproduct

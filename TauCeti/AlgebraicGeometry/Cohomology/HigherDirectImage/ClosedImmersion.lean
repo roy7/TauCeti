@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pushforward.ClosedEmbedding
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.ClosedEmbedding
+import TauCeti.CategoryTheory.Abelian.RightDerived
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # Higher direct images along closed immersions

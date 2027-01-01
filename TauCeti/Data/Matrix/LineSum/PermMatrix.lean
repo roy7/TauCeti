@@ -12,6 +12,7 @@ public import TauCeti.Data.Matrix.LineSum.Component
 public import TauCeti.Data.Matrix.TotalSupport
 import TauCeti.Combinatorics.Enumerative.MagicSquare.Basic
 import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Sums of permutation matrices

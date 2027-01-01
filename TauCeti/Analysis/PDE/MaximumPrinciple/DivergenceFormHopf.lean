@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Morrey
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Morrey
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
 import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.Basic
 import TauCeti.Analysis.PDE.MaximumPrinciple.LpDrift
@@ -26,6 +26,21 @@ import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
 import TauCeti.Analysis.Sobolev.W1p.VanishingBoundary
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundedDomain
+public import TauCeti.MeasureTheory.Function.Morrey
+import TauCeti.Analysis.PDE.MaximumPrinciple.Weak
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.Truncation
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Order.Field.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.FinCategory.Basic
+import Mathlib.CategoryTheory.Category.Preorder
 
 /-!
 # Hopf's boundary-point lemma on the unit annulus

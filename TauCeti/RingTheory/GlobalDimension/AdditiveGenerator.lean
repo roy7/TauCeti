@@ -17,6 +17,8 @@ import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
 import TauCeti.Logic.Small.Opposite
 import TauCeti.RingTheory.GlobalDimension.MulOpposite
 import TauCeti.RingTheory.Morita.GlobalDimension
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Global dimension of the endomorphism ring of an additive generator

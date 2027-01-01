@@ -5,8 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Spectrum
-public import TauCeti.Analysis.PDE.Parabolic.Eigenbasis
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Spectrum
+import TauCeti.Analysis.PDE.Parabolic.Eigenbasis
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SobolevH1
+import TauCeti.Analysis.PDE.Parabolic.Eigenmode
+public import TauCeti.Analysis.ODE.ScalarLinear.Forcing
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Forced heat coefficients for the rough Laplacian

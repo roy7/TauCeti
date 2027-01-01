@@ -5,8 +5,8 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.CategoryTheory.Enriched.Basic
-public import TauCeti.CategoryTheory.Enriched.EnrichedCat
+import TauCeti.CategoryTheory.Enriched.Basic
+import TauCeti.CategoryTheory.Enriched.EnrichedCat
 public import TauCeti.CategoryTheory.Enriched.TensorProduct.Basic
 import TauCeti.CategoryTheory.Monoidal.Braided.TensorMu
 

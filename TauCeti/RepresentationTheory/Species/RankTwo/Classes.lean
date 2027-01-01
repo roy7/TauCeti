@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Reflection
+import TauCeti.Algebra.Category.FGModuleCat.Reflection
 public import TauCeti.RepresentationTheory.Species.Adjunction
+public import TauCeti.Algebra.Category.FGModuleCat.Vertex
+public import TauCeti.CategoryTheory.Comma.Reflection.Adjunction
+public import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Indecomposable classes of an arrow and its right dual

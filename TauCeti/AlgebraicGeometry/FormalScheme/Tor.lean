@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Tor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Tor
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Tor
 public import TauCeti.AlgebraicGeometry.FormalScheme.Derived.Tensor
 public import TauCeti.AlgebraicGeometry.FormalScheme.Dimension
 public import TauCeti.AlgebraicGeometry.FormalScheme.FormalSupport.Coherent
-public import TauCeti.AlgebraicGeometry.FormalScheme.Regular
+import TauCeti.AlgebraicGeometry.FormalScheme.Regular
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
 
 /-!
 # Tor sheaves of coherent modules on formal schemes

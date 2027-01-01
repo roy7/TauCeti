@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Data.Matrix.Basis
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Vector
+import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Vector
 import Mathlib.Tactic.FinCases
+public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Basic
 
 /-!
 # A quantum cofactor contraction in characteristic two

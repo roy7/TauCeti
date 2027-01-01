@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.VertexBasis
+import TauCeti.Analysis.Convex.Polyhedron.VertexBasis
 public import TauCeti.LinearAlgebra.Basis.NonnegRepr.Incidence
+public import TauCeti.Analysis.Convex.Polyhedron.Extreme
 
 /-!
 # Vertices of two translated dual chambers

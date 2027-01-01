@@ -8,11 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.LinearAlgebra.Isomorphisms
-public import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Projectivization.Basic
 
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Pi
+public import Mathlib.LinearAlgebra.Projectivization.Subspace
 
 /-!
 # The line through two points, marked at its point on a hyperplane

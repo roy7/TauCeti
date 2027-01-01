@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct
-public import TauCeti.CategoryTheory.Monoidal.Mod.Cofree
-public import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
-public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Lifting
+import TauCeti.CategoryTheory.Monoidal.Mod.Cofree
+import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+import TauCeti.CategoryTheory.Monoidal.Mod.Free.Lifting
 import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
+public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Basic
 
 /-!
 # Underlying maps of projective simplicial actions

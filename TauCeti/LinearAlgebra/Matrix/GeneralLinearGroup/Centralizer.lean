@@ -7,15 +7,15 @@ module
 
 -- `Subgroup.centralizer` occurs in the statements below, and
 -- `TauCeti.mem_centralizer_singleton_iff_commute_val` reads membership in it on matrices.
-public import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 -- `TauCeti.commute_fin_two_iff` is the engine of the centralizer computations below.
-public import TauCeti.LinearAlgebra.Matrix.Commute
+import TauCeti.LinearAlgebra.Matrix.Commute
 -- `ConjClasses.carrier` occurs in the statements below, `ConjClasses.ncard_carrier_mk`
 -- is what turns a centralizer order into a class size, and
 -- `ConjClasses.ncard_carrier_mk_of_mem_center` is what does it for a central element.
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 -- `Matrix.GeneralLinearGroup.diagonal` and `TauCeti.diagonalTorus` occur in the statements below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.GL2NonSplitTorus` occurs in the statements below.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
 -- `TauCeti.jordanGL` and `TauCeti.GL2ScalarUnipotent` occur in the statements below.
@@ -29,7 +29,7 @@ import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
 
-public import TauCeti.RingTheory.Norm.Units
+import TauCeti.RingTheory.Norm.Units
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import TauCeti.LinearAlgebra.End.Regular
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Resultant

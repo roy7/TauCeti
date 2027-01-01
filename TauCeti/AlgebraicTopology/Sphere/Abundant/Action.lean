@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Sphere.Abundant.Basic
 public import TauCeti.Topology.MappingSpace.Action
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.TensorMk
 import TauCeti.AlgebraicTopology.Singular.Homotopy.BasedMapStabilizer
 import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology
@@ -18,6 +18,8 @@ import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
 import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 import TauCeti.Topology.MappingSpace.Sphere.PathComponent
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.CategoryTheory.Limits.Sifted
 
 /-!
 # Abundance with 2-spheres from a group action

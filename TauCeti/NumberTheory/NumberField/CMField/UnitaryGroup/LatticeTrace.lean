@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.FrameMatrix
-public import TauCeti.NumberTheory.NumberField.TorsionPoints
-public import TauCeti.NumberTheory.NumberField.CMType.Trace
+import TauCeti.NumberTheory.NumberField.TorsionPoints
+import TauCeti.NumberTheory.NumberField.CMType.Trace
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Algebra.Module.Torsion.Int
 
 /-!
 # Relative trace pairing of a Weil lattice

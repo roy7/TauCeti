@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
 import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Vector-functional slice maps (Fubini maps) on completed Hilbert tensor products

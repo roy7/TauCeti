@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Valuation.ValuationSubring
 public import Mathlib.Topology.KrullDimension
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
-public import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Normed
 public import TauCeti.RingTheory.Huber.Pair
 public import Mathlib.Topology.MetricSpace.Ultra.Basic
 import Mathlib.Order.Hom.WithTopBot
@@ -17,6 +17,9 @@ import Mathlib.Topology.Sober
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
+import TauCeti.RingTheory.Huber.Pair.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Topology.Connected.Separation
 
 /-!
 # The Krull dimension of the adic spectrum of a nontrivially normed field

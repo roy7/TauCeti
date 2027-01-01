@@ -12,8 +12,8 @@ public import Mathlib.Topology.Algebra.LinearMapCompletion
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
 public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
-public import TauCeti.Topology.Algebra.Nonarchimedean.Lattice
-public import TauCeti.Topology.Algebra.UniformMulAction
+import TauCeti.Topology.Algebra.Nonarchimedean.Lattice
+import TauCeti.Topology.Algebra.UniformMulAction
 
 /-!
 # The completed tensor product of topological modules

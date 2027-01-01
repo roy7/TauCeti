@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.CanonicalCycle
 public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # Positive cycles of simple curves in the canonical class and in good classes

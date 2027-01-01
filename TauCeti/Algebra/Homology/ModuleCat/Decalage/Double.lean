@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Double
+import TauCeti.Algebra.Homology.HomologicalComplex.Double
 public import TauCeti.Algebra.Homology.ModuleCat.Decalage.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Double
+import TauCeti.Algebra.Homology.ModuleCat.Double
+public import Mathlib.Algebra.Homology.Double
 
 /-!
 # The principal décalage of a two-term complex

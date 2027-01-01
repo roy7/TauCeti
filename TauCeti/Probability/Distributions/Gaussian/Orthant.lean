@@ -8,6 +8,7 @@ module
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Maximum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The equicorrelated Gaussian orthant with correlation one half

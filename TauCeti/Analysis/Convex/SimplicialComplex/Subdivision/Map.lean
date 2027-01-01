@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Convex.SimplicialComplex.Map
 public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
+import TauCeti.Analysis.Convex.Combination
 
 /-!
 # Subdivisions under a simplexwise affine injection

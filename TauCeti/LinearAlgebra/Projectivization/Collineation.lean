@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Collinear
+import TauCeti.LinearAlgebra.Projectivization.Collinear
+public import TauCeti.LinearAlgebra.Projectivization.Basic
 
 /-!
 # Line preservation in projective space

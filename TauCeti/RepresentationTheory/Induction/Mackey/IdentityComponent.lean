@@ -7,9 +7,11 @@ module
 
 public import TauCeti.GroupTheory.DoubleCoset.Identity
 public import TauCeti.RepresentationTheory.Induction.Mackey.Hom
-import TauCeti.CategoryTheory.Linear.FullyFaithful
+public import TauCeti.CategoryTheory.Linear.FullyFaithful
 import TauCeti.RepresentationTheory.Coinduced
 import TauCeti.RepresentationTheory.FiniteIndex
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The identity component of the Mackey Hom decomposition

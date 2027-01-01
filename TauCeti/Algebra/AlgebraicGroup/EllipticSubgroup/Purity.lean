@@ -10,14 +10,15 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
 public import TauCeti.GroupTheory.Subgroup.Elliptic
-public import TauCeti.LinearAlgebra.Eigenspace.Weight.Filtration
+import TauCeti.LinearAlgebra.Eigenspace.Weight.Filtration
 public import TauCeti.NumberTheory.WeilNumber.GradedPure
-public import TauCeti.NumberTheory.WeilNumber.IotaWeight
+import TauCeti.NumberTheory.WeilNumber.IotaWeight
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Eigenvalue
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Purity
 import TauCeti.Algebra.AlgebraicGroup.EllipticSubgroup.Criterion
 import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Eigenvalue
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Purity for elliptic subgroups

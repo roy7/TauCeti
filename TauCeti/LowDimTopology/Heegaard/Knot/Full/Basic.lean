@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Finsupp.BaseChange
 public import TauCeti.LowDimTopology.Heegaard.MinusDifferential
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.BigOperators.Ring.Int
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # The full multi-pointed differential of a Heegaard diagram

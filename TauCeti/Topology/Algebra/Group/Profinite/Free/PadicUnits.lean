@@ -10,6 +10,7 @@ public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Connected.TotallyDisconnected
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters of a free pro-`p` group into `ℤ_pˣ`

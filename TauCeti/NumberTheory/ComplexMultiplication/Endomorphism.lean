@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ComplexMultiplication.CurveClass
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Endomorphism
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Algebraic endomorphisms of CM curves

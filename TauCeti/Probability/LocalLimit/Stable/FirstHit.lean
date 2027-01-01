@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
+import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
 public import TauCeti.Analysis.Bochner.CharFun.Inversion
 public import TauCeti.Probability.InfinitelyDivisible.Stable
 public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
@@ -16,6 +16,9 @@ import TauCeti.Probability.LocalLimit.FirstHit
 import TauCeti.Probability.LocalLimit.Stable.Lattice
 import TauCeti.Probability.LocalLimit.Stable.SlowVariation
 import TauCeti.Probability.Moments.Tail.Basic
+public import TauCeti.MeasureTheory.Integral.TruncatedMoment
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
+import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # First passage of left-continuous walks in a stable domain of attraction

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PhragmenLindelof.VerticalStrip
+import TauCeti.Analysis.Complex.PhragmenLindelof.VerticalStrip
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+public import TauCeti.Analysis.Complex.FiniteOrder
 
 /-!
 # Polynomial edge bounds in the Phragmén–Lindelöf strip principle

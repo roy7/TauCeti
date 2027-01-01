@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.EpiMono
 public import Mathlib.CategoryTheory.Limits.Cones
 public import TauCeti.Algebra.Homology.SpectralInvariant
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Spectral invariants of filtered complexes

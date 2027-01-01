@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineSpace.Linear
-public import TauCeti.RingTheory.NoetherNormalization
+import TauCeti.RingTheory.NoetherNormalization
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.MvPolynomial.Basic

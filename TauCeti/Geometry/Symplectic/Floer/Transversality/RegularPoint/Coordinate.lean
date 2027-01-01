@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint
+import TauCeti.Geometry.Symplectic.Floer.Transversality.RegularPoint
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.StdComplexLine
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The cylindrical coordinate Floer equation: zeros of `∂ₛu` and competitors on slices

@@ -5,16 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Logarithm
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Logarithm
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Commute
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Uniqueness
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.BaseChange
 import TauCeti.Algebra.Coalgebra.Convolution.BaseChange
 import TauCeti.Algebra.Group.ForwardDiff.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The exponential of a tangent vector with values in an algebra

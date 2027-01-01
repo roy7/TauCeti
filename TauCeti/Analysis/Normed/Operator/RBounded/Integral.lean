@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RBounded.Hull
+import TauCeti.Analysis.Normed.Operator.RBounded.Hull
 public import TauCeti.MeasureTheory.Integral.Bochner.Orbit
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Integral means of operator families

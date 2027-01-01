@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+public import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 
 /-!
 # Lifts from a geometric fibre to base-changed étale neighbourhoods

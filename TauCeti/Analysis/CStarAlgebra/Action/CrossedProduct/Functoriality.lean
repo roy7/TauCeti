@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Full
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Comap
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Functoriality of full crossed products

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Restrict
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain
-public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+public import TauCeti.Algebra.Homology.DG.Twisted.Functor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Strict sublevel and superlevel DG Morse complexes

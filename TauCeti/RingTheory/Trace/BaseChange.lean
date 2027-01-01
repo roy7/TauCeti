@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
-public import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
+import TauCeti.RingTheory.NormTrace.BaseChange
 public import Mathlib.RingTheory.DedekindDomain.Different
 public import Mathlib.RingTheory.Localization.Module
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Complementary modules under scalar extension

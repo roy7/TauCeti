@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Submodule.Independent
-public import TauCeti.Algebra.Lie.Sl2.RangeKer
-public import TauCeti.Algebra.Lie.Sl2.Spectrum
-public import TauCeti.LinearAlgebra.Eigenspace.Anticommute
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Submodule.Independent
+import TauCeti.Algebra.Lie.Sl2.RangeKer
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.LinearAlgebra.Eigenspace.Separation
+public import Mathlib.Algebra.Lie.Sl2
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The raising and lowering operators between eigenspaces of the Cartan element

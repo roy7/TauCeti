@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Gumbel.Basic
 import TauCeti.Probability.Distributions.Relations
 import TauCeti.Probability.Independence.Lattice
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Maxima of Gumbel variables

@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.VectorMeasure.Basic
 import TauCeti.MeasureTheory.VectorMeasure.WithDensity
 import TauCeti.Probability.Martingale.Convergence.UniformIntegrable
 import TauCeti.Probability.Martingale.WithDensity
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Absolute continuity and uniform integrability of a density process

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.GaussCode.Polygon.Basic
+import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.LinearAlgebra.Determinant.Basic
 
 /-!
 # Reversing a polygonal knot reverses its Gauss code

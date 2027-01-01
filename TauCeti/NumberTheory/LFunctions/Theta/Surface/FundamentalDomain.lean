@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Invariance
+import TauCeti.NumberTheory.LFunctions.Theta.Surface.Invariance
 public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Cone
 
 /-!

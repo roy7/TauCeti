@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.HookLength.Basic
+import TauCeti.Combinatorics.Young.HookLength.Basic
+public import TauCeti.Combinatorics.Young.Corner
+public import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # Addable cells of a Young diagram and their contents

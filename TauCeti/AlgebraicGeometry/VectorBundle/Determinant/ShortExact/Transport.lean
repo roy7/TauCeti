@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
-public import TauCeti.CategoryTheory.Monoidal.TensorIso
+import TauCeti.CategoryTheory.Monoidal.TensorIso
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Comparing determinants of two extensions by the same bundle

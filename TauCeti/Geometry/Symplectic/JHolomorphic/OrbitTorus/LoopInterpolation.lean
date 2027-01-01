@@ -15,6 +15,7 @@ import TauCeti.Analysis.ODE.DysonSeries.SymmetricLoop
 import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Trivialization
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Joining loops with the same return map

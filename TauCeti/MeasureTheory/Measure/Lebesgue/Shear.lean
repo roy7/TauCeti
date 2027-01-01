@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.MeasureTheory.Group.Prod
+import TauCeti.MeasureTheory.Group.Prod
 import Mathlib.Analysis.Complex.Isometry
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 

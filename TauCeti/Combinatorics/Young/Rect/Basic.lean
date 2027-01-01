@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.HookLength.Basic
-public import TauCeti.Combinatorics.Young.Kostka
+import TauCeti.Combinatorics.Young.Kostka
 public import TauCeti.Order.Hom.Basic
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.Combinatorics.Young.SemistandardTableau
+public import Mathlib.Algebra.Group.End
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Rectangular Young diagrams and column chains of semistandard tableaux

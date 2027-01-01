@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Distribution.Distribution
 public import TauCeti.Analysis.Distribution.InnerPairing
 public import TauCeti.Analysis.Distribution.TestFunction.Inner
 public import TauCeti.Analysis.Distribution.TestFunction.Schwartz
-public import TauCeti.Analysis.Pseudodifferential.Adjoint.Basic
+import TauCeti.Analysis.Pseudodifferential.Adjoint.Basic
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
 public import TauCeti.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.SchwartzSpace.SupportedIn
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Properly supported pseudodifferential operators on test functions and distributions

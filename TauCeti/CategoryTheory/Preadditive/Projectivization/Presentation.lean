@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
+import TauCeti.CategoryTheory.Preadditive.Projectivization.Basic
 public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
-public import TauCeti.Algebra.Homology.Ext.PreadditiveYoneda
+import TauCeti.Algebra.Homology.Ext.PreadditiveYoneda
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.Algebra.Homology.ShortComplex.Exact
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+import TauCeti.CategoryTheory.Functor.MapBijective
 
 /-!
 # Projectivization on a right perpendicular category

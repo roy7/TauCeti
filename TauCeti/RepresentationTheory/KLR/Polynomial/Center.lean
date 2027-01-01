@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Scalars
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
+import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Centrality of polynomial families in the quiver Hecke algebra

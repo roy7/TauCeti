@@ -7,12 +7,17 @@ module
 
 public import Mathlib.GroupTheory.PushoutI
 public import TauCeti.RingTheory.MvPolynomial.Automorphism.Degree
-public import TauCeti.RingTheory.MvPolynomial.Automorphism.Plane
+import TauCeti.RingTheory.MvPolynomial.Automorphism.Plane
 import TauCeti.Algebra.MvPolynomial.AffineMap
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.GroupTheory.PushoutI.Basic
 import TauCeti.GroupTheory.PushoutI.Reduced
 import TauCeti.RingTheory.MvPolynomial.Automorphism.Basic
+public import TauCeti.RingTheory.MvPolynomial.Automorphism.Tame
+public import TauCeti.RingTheory.MvPolynomial.Automorphism.Triangular
+import TauCeti.Algebra.Polynomial.Coeff.ToMvPolynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The tame automorphisms of the plane form an amalgamated product

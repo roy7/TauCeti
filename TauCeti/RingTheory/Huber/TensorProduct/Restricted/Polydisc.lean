@@ -8,7 +8,7 @@ module
 public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Adic
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
-public import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 
 /-!

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal
+import TauCeti.Analysis.Sobolev.Conformal
 public import TauCeti.Analysis.Sobolev.Conformal.W1p
-public import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.JetOperator
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Function.WeightL2Isometry
+import TauCeti.Analysis.Fredholm.Basic
 
 /-!
 # The conformal jet and the orthonormal jet in `L²`

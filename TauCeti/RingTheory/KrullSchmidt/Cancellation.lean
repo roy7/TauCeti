@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Existence
 
 import TauCeti.LinearAlgebra.Prod
+public import Mathlib.RingTheory.FiniteLength
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.LocalRing.Defs
 
 /-!
 # Cancellation of direct summands

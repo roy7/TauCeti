@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
 public import TauCeti.Topology.Homotopy.Quasifibration.Basic
 
 /-!

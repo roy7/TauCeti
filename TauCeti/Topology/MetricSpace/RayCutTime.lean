@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.MetricSpace.Lipschitz
 public import Mathlib.Topology.Semicontinuity.Basic
-public import TauCeti.Topology.MetricSpace.HausdorffDistance
-public import TauCeti.Topology.MetricSpace.Pseudo.Defs
+import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Cut times of `1`-Lipschitz rays

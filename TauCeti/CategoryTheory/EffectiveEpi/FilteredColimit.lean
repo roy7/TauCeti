@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Basic
-public import TauCeti.CategoryTheory.EffectiveEpi.Sheaf
-public import TauCeti.CategoryTheory.EffectiveEpi.Colimit
+import TauCeti.CategoryTheory.EffectiveEpi.Sheaf
+import TauCeti.CategoryTheory.EffectiveEpi.Colimit
+public import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Filtered colimits with monic legs

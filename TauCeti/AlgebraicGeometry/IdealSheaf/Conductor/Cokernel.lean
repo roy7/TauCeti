@@ -7,16 +7,25 @@ module
 
 public import Mathlib.AlgebraicGeometry.Artinian
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Basic
-public import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
-public import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
+import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
+import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
-public import TauCeti.AlgebraicGeometry.Noetherian
-public import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.Topology.KrullDimension.Irreducible
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
 import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
+public import TauCeti.AlgebraicGeometry.Modules.Annihilator
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The conductor as the annihilator of the structure-sheaf cokernel

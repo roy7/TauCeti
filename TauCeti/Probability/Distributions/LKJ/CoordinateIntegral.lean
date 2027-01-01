@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PartialCorrelation.Basic
+import TauCeti.Analysis.Matrix.PartialCorrelation.Basic
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Correlation
 public import TauCeti.Probability.Distributions.LKJ.Normalizer
 import Mathlib.MeasureTheory.Integral.Pi
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 
 /-!
 # The LKJ integral in partial-correlation coordinates

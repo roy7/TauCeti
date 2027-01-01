@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Euclidean
+import TauCeti.Analysis.Pseudodifferential.Manifold.Elliptic.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Euclidean
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
 
 /-!
 # Examples: orders of operators on the line and operators of Laplace type

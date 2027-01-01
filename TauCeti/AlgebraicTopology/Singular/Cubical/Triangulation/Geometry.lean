@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.Fin
-public import TauCeti.Geometry.Convex.ConvexSpace.AffineMap
+import TauCeti.Geometry.Convex.ConvexSpace.AffineMap
 public import Mathlib.Geometry.Convex.ConvexSpace.ModuleTopology
 public import Mathlib.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 import Mathlib.Tactic
 
 /-!

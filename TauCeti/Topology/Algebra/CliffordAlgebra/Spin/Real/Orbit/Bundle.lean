@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SphereSection
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SphereSection
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Orbit.Homeomorph
-public import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Orbit.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.UnitLevel
+public import Mathlib.Topology.FiberBundle.Trivialization
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The compact Spin sphere bundle

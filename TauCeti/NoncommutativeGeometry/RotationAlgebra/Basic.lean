@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Action.ContinuousMap
+import TauCeti.Analysis.CStarAlgebra.Action.ContinuousMap
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Discrete
 public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unitary
 import TauCeti.Algebra.Group.Action.SemiconjBy
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The rotation C⋆-algebras

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.ScalarChange
-public import TauCeti.Algebra.Module.Opposite
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.ScalarChange
+import TauCeti.Algebra.Module.Opposite
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MoritaK1
 public import Mathlib.RingTheory.Norm.Defs
 -- `TauCeti.unitsLeftMulMatrix` is used in a proof.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LeftMulMatrix
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 
 /-!
 # The transfer on `K₁` along a finite projective ring homomorphism

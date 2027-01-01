@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Protected.Duality
+import TauCeti.NumberTheory.GaloisRepresentation.Protected.Duality
 import TauCeti.Algebra.CharP.LinearMaps
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import TauCeti.RepresentationTheory.OfGL.SpecialLinear
+import TauCeti.RepresentationTheory.OfGL.UpperUnipotent
+public import TauCeti.NumberTheory.GaloisRepresentation.Protected
+import TauCeti.NumberTheory.LocalField.Tame.Cohomology
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Coordinates on the first cohomology at a protected place with scalar Frobenius

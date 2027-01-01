@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Points
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Character
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.CharacterLattice
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
 import TauCeti.Algebra.Bialgebra.Hom.Convolution
+import TauCeti.RingTheory.TotallySplit
 
 /-!
 # The cocharacters of the multiplicative group of a Weil restriction

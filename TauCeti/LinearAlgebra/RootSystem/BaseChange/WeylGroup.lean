@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Comparison
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Comparison
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Sign
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Weyl group under extension of scalars

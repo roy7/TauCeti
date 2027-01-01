@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
-public import TauCeti.Geometry.Manifold.Etale.Proper.Slice
+import TauCeti.Geometry.Lie.Subgroup.NormalQuotient
+import TauCeti.Geometry.Manifold.Etale.Proper.Slice
 public import TauCeti.Geometry.Manifold.Instances.Sigma
-public import TauCeti.Topology.Algebra.GroupAction.Effective
+import TauCeti.Topology.Algebra.GroupAction.Effective
 public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.Slice.Cover
 import TauCeti.Geometry.Manifold.GroupAction.Slice.FiniteIsotropy
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+public import TauCeti.Geometry.Manifold.InducedCategory
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+import TauCeti.Topology.Algebra.GroupAction.SliceChart
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+public import TauCeti.GroupTheory.GroupAction.Effective
 
 /-!
 # Orbit spaces of proper actions with finite effective isotropy

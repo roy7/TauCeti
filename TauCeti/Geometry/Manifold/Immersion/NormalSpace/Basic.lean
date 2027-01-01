@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Immersion
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Module.Quotient
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!

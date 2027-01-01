@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.NumberTheory.SelbergSieve.FiniteFamily
+import TauCeti.NumberTheory.SelbergSieve.FiniteFamily
 import Mathlib.Data.ZMod.Basic
 import TauCeti.Data.Nat.Periodic.Card
 import TauCeti.Data.Nat.Squarefree
@@ -16,6 +16,7 @@ import TauCeti.Data.ZMod.Count
 import TauCeti.NumberTheory.ArithmeticFunction.Misc
 import TauCeti.NumberTheory.ArithmeticFunction.Moebius
 import TauCeti.NumberTheory.SelbergSieve.Legendre
+public import Mathlib.NumberTheory.SelbergSieve
 
 /-!
 # Sieving arbitrary residue classes

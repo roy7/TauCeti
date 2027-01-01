@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Analysis.InnerProductSpace.Positive
-public import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.Normed.Operator.Banach
 public import TauCeti.Analysis.InnerProductSpace.Complexification
 
 /-!

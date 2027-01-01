@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.GaussianElimination
 import TauCeti.LinearAlgebra.Matrix.PosDef.Sylvester
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.Ortho
 import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # The diagonals of the LDL decomposition

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralObject.StrongConvergence
+import TauCeti.Algebra.Homology.SpectralObject.StrongConvergence
 public import TauCeti.Algebra.Homology.SpectralObject.Tower.Continuity
+public import TauCeti.Algebra.Homology.SpectralObject.FilteredAbutment
+public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
 
 /-!
 # Classical convergence of a spectral object bounded below

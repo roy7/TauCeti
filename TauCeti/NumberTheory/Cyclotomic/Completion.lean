@@ -6,17 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
-public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 public import TauCeti.RingTheory.Cyclotomic.ComplexField
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
-public import TauCeti.RingTheory.RootsOfUnity.Henselian
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.RingTheory.RootsOfUnity.Henselian
 
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 import TauCeti.NumberTheory.NumberField.FinitePlace.IntoComplete
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # Completions of a cyclotomic field at a place over `p`

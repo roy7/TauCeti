@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterio
 import TauCeti.Geometry.Lie.FundamentalVectorField.Adjoint
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The exterior covariant derivative of forms with values in the adjoint bundle

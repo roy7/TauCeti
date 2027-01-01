@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Basic
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Basic
 public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Standard
 import TauCeti.RepresentationTheory.CharacterTable.Completeness
 import TauCeti.RepresentationTheory.AsModule
+import TauCeti.GroupTheory.Perm.AlternatingCharacter
+import Mathlib.GroupTheory.Abelianization.Finite
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The four irreducible representations of `A₄`

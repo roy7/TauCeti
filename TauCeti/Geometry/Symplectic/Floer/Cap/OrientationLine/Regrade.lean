@@ -8,6 +8,13 @@ module
 public import TauCeti.Algebra.Homology.LinearHomComplex.Coevaluation
 public import TauCeti.Geometry.Symplectic.Floer.Cap.OrientationLine.Basic
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Algebra.Homology.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cap pairing of a regraded orientation line

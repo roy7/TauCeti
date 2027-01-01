@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Brauer
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.Brauer
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.BaseChange
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import Mathlib.LinearAlgebra.CliffordAlgebra.Equivs
 import TauCeti.Algebra.BrauerGroup.Splitting
@@ -21,6 +21,11 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Scaling
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.CliffordAlgebra.QuaternionPlane
 import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Semiring
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Hasse.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Basic
+import TauCeti.Algebra.Quaternion.BaseChange
+public import TauCeti.Algebra.BrauerGroup.BaseChange
 
 /-!
 # The Clifford invariant of a regular quadratic form

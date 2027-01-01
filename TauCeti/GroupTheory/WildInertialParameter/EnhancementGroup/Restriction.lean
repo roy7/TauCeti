@@ -7,7 +7,8 @@ module
 
 public import TauCeti.GroupTheory.WildInertialParameter.EnhancementGroup.Basic
 public import TauCeti.RepresentationTheory.Langlands.EnhancementGroup
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import Mathlib.RepresentationTheory.Rep.Res
 
 /-!
 # Restriction of enhancements to wild inertia

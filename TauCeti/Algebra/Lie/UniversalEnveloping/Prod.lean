@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.Lie.TensorProduct
+import TauCeti.Algebra.Lie.TensorProduct
 import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Functoriality
+public import Mathlib.Algebra.Lie.Prod
 
 /-!
 # Universal enveloping algebras of products

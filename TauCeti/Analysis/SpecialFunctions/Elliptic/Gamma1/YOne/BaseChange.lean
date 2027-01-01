@@ -14,6 +14,9 @@ import TauCeti.AlgebraicGeometry.ModularCurve.YOne.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.DensePoints
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.AlgebraicGeometry.RationalPoint.ClosedPoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.AlgebraicGeometry.ResidueField
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The complex curve `Y₁(N)_ℂ` and its points `u₁(z)`

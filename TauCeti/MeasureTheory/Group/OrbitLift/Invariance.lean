@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitLift.Finite
+import TauCeti.MeasureTheory.Group.OrbitLift.Finite
 import TauCeti.MeasureTheory.Group.ModularCharacter.Normal
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Group.OrbitSection
 import TauCeti.MeasureTheory.Group.RelativeInvariant.Left
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariance from a normal subgroup and a stabilizer

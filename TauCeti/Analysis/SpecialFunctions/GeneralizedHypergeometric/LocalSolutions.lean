@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.IteratedDeriv.Wronskian
-public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Derivative
 import TauCeti.Analysis.ODE.Complex.Wronskian
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Equation
 import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.LinearEquation
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.IncongruentExponents
+import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.EulerIntegral
+public import TauCeti.Analysis.SpecialFunctions.GeneralizedHypergeometric.Basic
+public import TauCeti.Analysis.Calculus.EulerDeriv.ThetaShift.Basic
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+import Mathlib.Analysis.Analytic.IsolatedZeros
 
 /-!
 # The solutions of the generalized hypergeometric equation at `0`

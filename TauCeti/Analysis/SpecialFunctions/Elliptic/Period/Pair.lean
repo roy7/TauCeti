@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Module.ZLattice.Complex
+import TauCeti.Algebra.Module.ZLattice.Complex
 public import TauCeti.Topology.Algebra.Module.Submodule
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Tactic.FinCases
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.LinearAlgebra.Complex.Determinant
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Period pairs and removable singularities along a period lattice

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.SchurComplement
+import TauCeti.Analysis.Normed.Operator.SchurComplement
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Operator.Surjective
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.SchurComplement
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Block operators with a slow block of size `h`

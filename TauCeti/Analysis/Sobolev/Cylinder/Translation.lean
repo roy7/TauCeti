@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Cylinder
-public import TauCeti.Analysis.Sobolev.Strip.Translation
+import TauCeti.Analysis.Sobolev.Strip.Translation
 
 /-!
 # Differentiating the translation action on `W^{1,p}` of the cylinder

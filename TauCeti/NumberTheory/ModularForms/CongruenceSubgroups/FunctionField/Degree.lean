@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.QExpansion.LinearDisjoint
 import Mathlib.Algebra.Group.Subgroup.Finite
 import Mathlib.FieldTheory.RatFunc.IntermediateField
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 
 /-!
 # Finiteness of arithmetic modular function fields over `K(j)`

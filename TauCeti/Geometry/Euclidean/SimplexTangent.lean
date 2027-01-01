@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.InformationTheory.Coding.Elementary.Basic
+import TauCeti.InformationTheory.Coding.Elementary.Basic
 
 /-!
 # The Euclidean tangent space of the probability simplex

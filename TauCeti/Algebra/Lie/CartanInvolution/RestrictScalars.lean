@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Classical
-public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import TauCeti.Algebra.Lie.CartanInvolution.Matrix
 public import TauCeti.Algebra.Lie.Orthogonal.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.ConjTranspose
 public import TauCeti.Algebra.Lie.Subalgebra.RestrictScalars
@@ -14,6 +14,9 @@ public import TauCeti.Algebra.Lie.Symplectic.Basic
 import TauCeti.Algebra.Lie.GeneralLinear.Radical
 import TauCeti.Algebra.Lie.Orthogonal.Killing
 import TauCeti.Algebra.Lie.Symplectic.Killing
+public import TauCeti.Algebra.Lie.CartanInvolution.Basic
+public import TauCeti.Algebra.Lie.Matrix.NegConjTranspose
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Cartan involutions of complex matrix Lie algebras viewed as real

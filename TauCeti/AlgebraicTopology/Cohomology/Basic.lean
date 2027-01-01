@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.Basic
-public import TauCeti.Algebra.Category.ModuleCat.RatAddCircle
+import TauCeti.Algebra.Category.ModuleCat.RatAddCircle
 public import TauCeti.Algebra.Homology.LinearYoneda
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic

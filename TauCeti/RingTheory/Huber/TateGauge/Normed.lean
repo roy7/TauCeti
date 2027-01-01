@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.Huber.TateGauge.NormDatum
 public import TauCeti.Analysis.Normed.Ring.CompatibleNorm
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Compatible normed Tate structures

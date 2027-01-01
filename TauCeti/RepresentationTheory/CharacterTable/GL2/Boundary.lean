@@ -17,6 +17,8 @@ import TauCeti.RepresentationTheory.CharacterTable.Determined
 import Mathlib.Analysis.Complex.Polynomial.Basic
 -- Mathlib's character-norm criterion packages the irreducibility of the two constituents.
 import Mathlib.RepresentationTheory.FinGroupCharZero
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # The boundary principal series of `GL₂` splits

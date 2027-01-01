@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.TorsionBy
-public import TauCeti.RepresentationTheory.QuotSMulTop
+import TauCeti.RepresentationTheory.TorsionBy
+import TauCeti.RepresentationTheory.QuotSMulTop
 public import TauCeti.RepresentationTheory.Smooth.Admissible
 public import TauCeti.RepresentationTheory.Smooth.Category
 public import Mathlib.RingTheory.AdicCompletion.Basic
@@ -15,6 +15,7 @@ public import Mathlib.Algebra.Module.LocalizedModule.Basic
 import TauCeti.Algebra.Module.Torsion.IsomorphismCriterion
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Uniformizer-adically admissible representations

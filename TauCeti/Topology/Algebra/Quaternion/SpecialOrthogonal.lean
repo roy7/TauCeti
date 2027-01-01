@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Quaternion
 public import TauCeti.Topology.Algebra.Quaternion.Unitary
 import TauCeti.RepresentationTheory.SU2.Adjoint
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # `SO(3)` is the unit quaternions modulo `±1`, which is `ℝP³`

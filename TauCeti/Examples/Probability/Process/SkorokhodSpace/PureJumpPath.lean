@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.Process.SkorokhodSpace.CountingPath
-public import TauCeti.Probability.Process.SkorokhodSpace.PureJumpPath
+import TauCeti.Probability.Process.SkorokhodSpace.PureJumpPath
 import Mathlib.Data.NNRat.Encodable
 import TauCeti.Topology.Algebra.InfiniteSum.Extend
+public import TauCeti.Probability.Process.SkorokhodSpace.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 
 /-!
 # Checks: càdlàg paths with infinitely many jumps in a bounded interval

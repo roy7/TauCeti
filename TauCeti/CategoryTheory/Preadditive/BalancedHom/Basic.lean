@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.Opposite
 public import Mathlib.CategoryTheory.CommSq
-public import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
+public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
+public import Mathlib.Algebra.Module.LinearMap.End
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.Group.Subgroup.Defs
 
 /-!
 # Balanced maps from a right module into the morphisms out of an object with a ring action

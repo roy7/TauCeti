@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.Montel
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complete
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+import TauCeti.Analysis.LocallyConvex.Montel
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complete
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.ContinuousMap.Ascoli
+public import Mathlib.Analysis.LocallyConvex.Montel
+import TauCeti.Topology.ContinuousMap.CompactConvergence.Group
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth maps on a manifold form a Montel space

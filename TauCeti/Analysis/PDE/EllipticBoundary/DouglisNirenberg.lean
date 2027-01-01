@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EllipticBoundary.ProperEllipticity
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.Analysis.PDE.EllipticBoundary.ProperEllipticity
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
 import TauCeti.Data.Finsupp.Weight.NatCast
 import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+public import TauCeti.Analysis.Polynomial.UpperRootCount
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Douglis–Nirenberg principal symbols

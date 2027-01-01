@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Inverse
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Inverse
 
 /-!
 # The inverse of an injective bounded self-adjoint operator

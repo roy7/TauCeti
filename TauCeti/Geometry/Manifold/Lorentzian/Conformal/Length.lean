@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Conformal.Basic
 public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Length.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lorentzian length under conformal changes

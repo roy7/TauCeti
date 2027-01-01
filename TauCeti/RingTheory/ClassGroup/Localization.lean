@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Localization
+import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.SInteger.Localization
 import TauCeti.RingTheory.ClassGroup.Extension
 import TauCeti.RingTheory.DedekindDomain.Localization.Basic
 import TauCeti.RingTheory.Localization.Defs
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
+public import TauCeti.RingTheory.ClassGroup.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The class group of a localization of a Dedekind domain

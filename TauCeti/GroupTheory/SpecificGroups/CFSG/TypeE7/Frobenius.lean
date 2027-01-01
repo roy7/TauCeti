@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.E7.Minuscule.Frobenius
 public import TauCeti.GroupTheory.FixedPointCandidate
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE7.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Steinberg endomorphism and candidate group of `E₇(q)`

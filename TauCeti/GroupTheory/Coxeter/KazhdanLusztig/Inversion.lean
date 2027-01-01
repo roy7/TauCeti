@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Reciprocity
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Reciprocity
 public import TauCeti.GroupTheory.Coxeter.Hecke.Bar
 public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RPolynomial
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Degree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The inversion formula for R-polynomials

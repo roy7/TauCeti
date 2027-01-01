@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.Reduction
-public import TauCeti.RingTheory.Perfectoid.AMax.Theta
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Contraction
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
+import TauCeti.RingTheory.Perfectoid.AMax.Reduction
+import TauCeti.RingTheory.Perfectoid.AMax.Theta
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Contraction
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
 
 import TauCeti.Algebra.Divisibility.Hom
 import TauCeti.RingTheory.AdicCompletion.Quotient
@@ -18,6 +18,10 @@ import TauCeti.RingTheory.Perfectoid.AMax.Frobenius.Twist
 import TauCeti.RingTheory.Perfectoid.Ainf
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
 import TauCeti.RingTheory.Regular.PrimePair
+public import TauCeti.RingTheory.Perfectoid.AMax
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.Topology.Algebra.Valued.NormedValued
 
 /-!
 # Descent and contraction for `A_inf ⊆ A_max ⊆ B⁺_max`

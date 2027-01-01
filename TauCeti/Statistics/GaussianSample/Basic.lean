@@ -6,12 +6,18 @@ Authors: Codex
 module
 
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Analysis.InnerProductSpace.Projection.Constant
-public import TauCeti.Probability.Distributions.Gaussian.Isotropic
-public import TauCeti.Probability.Distributions.StudentT.ChiSquared
+import TauCeti.Analysis.InnerProductSpace.Projection.Constant
+import TauCeti.Probability.Distributions.Gaussian.Isotropic
+import TauCeti.Probability.Distributions.StudentT.ChiSquared
 
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Moments.Sample.Mean
+public import TauCeti.Probability.Distributions.StudentT.Basic
+public import TauCeti.Analysis.Convex.FiniteMean
+public import TauCeti.Probability.Distributions.ChiSquared.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sample mean and residuals of a Gaussian sample

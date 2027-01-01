@@ -9,6 +9,7 @@ public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.Distributions.Gumbel.Basic
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # The density of the Gumbel distribution

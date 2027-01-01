@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Unramified
-public import TauCeti.NumberTheory.LocalField.Unramified.Existence
+import TauCeti.NumberTheory.LocalField.Unramified.Existence
 import TauCeti.LinearAlgebra.Submodule.DirectedUnion
 import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Tower
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.Algebra.AddCircle
 
 /-!
 # The invariant of the unramified Brauer group

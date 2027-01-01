@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Analysis.Calculus.FDeriv.Adjugate
-public import TauCeti.Analysis.Calculus.FDeriv.Matrix
+import TauCeti.Analysis.Calculus.FDeriv.Adjugate
+import TauCeti.Analysis.Calculus.FDeriv.Matrix
 public import TauCeti.Analysis.Calculus.Morse.Linearization
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # The Hessian Piola identity

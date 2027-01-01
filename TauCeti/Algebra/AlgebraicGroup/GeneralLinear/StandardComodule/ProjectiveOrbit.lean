@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Transitive
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Transitive
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.LinearAlgebra.Unimodular
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Projective orbits of the standard representation of `GL_N`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Expansion.PowerSeries
+import TauCeti.Analysis.Asymptotics.Expansion.PowerSeries
 public import TauCeti.RingTheory.PowerSeries.ComplexPower
 
 import Mathlib.Analysis.Complex.Asymptotics
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Analytic.Binomial
 import TauCeti.Analysis.Asymptotics.Expansion.Poincare
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Basic
 import TauCeti.Topology.Algebra.Order.Group
+public import TauCeti.Analysis.Asymptotics.Expansion.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Principal complex powers and logarithms of asymptotic power series

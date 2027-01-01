@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.FiniteTorAmplitude
-public import TauCeti.Examples.Algebra.Homology.ModuleCat.TorAmplitude
+import TauCeti.Examples.Algebra.Homology.ModuleCat.TorAmplitude
+public import TauCeti.Examples.Algebra.Homology.UnboundedFlat
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # A constructible sheaf which is not of finite Tor amplitude

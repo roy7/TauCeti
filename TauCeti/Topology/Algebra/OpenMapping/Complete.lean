@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.OpenMapping.Sequence
+import TauCeti.Topology.Algebra.OpenMapping.Sequence
 public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
 public import Mathlib.Topology.UniformSpace.Cauchy
 import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Topology.Algebra.Group.Pointwise
 
 /-!
 # Removing the closure from Henkel's approximation

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
-public import TauCeti.Analysis.SpecialFunctions.Bessel.PlaneWave
+import TauCeti.Analysis.SpecialFunctions.Bessel.PlaneWave
 import TauCeti.Analysis.Fourier.AngularMode
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.MeasureTheory.Integral.EuclideanPlane
+public import TauCeti.Geometry.Euclidean.Circle
+public import Mathlib.Analysis.SpecialFunctions.Bessel
+public import Mathlib.Analysis.Fourier.AddCircle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hankel transform and the Fourier transform of an angular mode

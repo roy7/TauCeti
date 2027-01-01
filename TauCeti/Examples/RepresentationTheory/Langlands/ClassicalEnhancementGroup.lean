@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Topology
-public import TauCeti.RepresentationTheory.Langlands.Classical.EnhancementGroup
+import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Topology
+import TauCeti.RepresentationTheory.Langlands.Classical.EnhancementGroup
 public import TauCeti.Topology.Algebra.Group.Semidirect.Product
+public import TauCeti.RepresentationTheory.Langlands.EnhancementGroup
+public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.PointsSubgroup
+public import Mathlib.Topology.Algebra.Group.Units
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Enhancement groups for special orthogonal and unitary groups

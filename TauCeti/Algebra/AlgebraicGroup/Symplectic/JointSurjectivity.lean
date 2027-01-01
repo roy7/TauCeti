@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Surjectivity
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Surjectivity
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Connected
 import TauCeti.GroupTheory.NormalSubgroup.Perfect.Product
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Algebra.Lie.Prod
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Lifting a finite tuple of symplectic points

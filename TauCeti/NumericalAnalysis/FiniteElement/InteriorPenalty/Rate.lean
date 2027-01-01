@@ -12,6 +12,9 @@ import TauCeti.NumericalAnalysis.FiniteElement.InteriorPenalty.Approximation
 import TauCeti.NumericalAnalysis.FiniteElement.InteriorPenalty.Consistency
 import TauCeti.NumericalAnalysis.FiniteElement.InteriorPenalty.Duality
 import TauCeti.NumericalAnalysis.FiniteElement.NormalGradientTrace
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Error rates of the symmetric interior penalty method

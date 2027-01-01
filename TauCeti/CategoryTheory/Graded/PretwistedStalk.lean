@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Graded.MultiplicityFiltration
 import TauCeti.Algebra.DirectSum.Submodule
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Pretwisted stalks and triangularity

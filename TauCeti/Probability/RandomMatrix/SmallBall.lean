@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors, Claude
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Probability.Independence.LeastCommonDenominator
-public import TauCeti.Probability.Independence.SmallBall
+import TauCeti.Probability.Independence.LeastCommonDenominator
+import TauCeti.Probability.Independence.SmallBall
 import TauCeti.Analysis.Matrix.EuclideanLin.Rows
 import TauCeti.Probability.Independence.Matrix
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.LeastCommonDenominator
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Small-ball bounds for the image of a fixed vector

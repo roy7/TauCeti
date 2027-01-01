@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.MeasurableSpace.Embedding
-public import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.TransportationDistance.Basic
-public import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.Topology.MetricSpace.Thickening
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric.Coupling
 
 /-!

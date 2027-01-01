@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.CondExpPartitionEntropy
-public import TauCeti.InformationTheory.PartitionEntropy
+import TauCeti.InformationTheory.PartitionEntropy
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import TauCeti.Analysis.SpecialFunctions.Log.MulLog
 import TauCeti.MeasureTheory.Measure.Real

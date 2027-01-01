@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Permutation
+import TauCeti.Probability.Distributions.Uniform.Permutation
 public import TauCeti.Probability.PopulationSampling.Finite
+import TauCeti.Probability.Distributions.Uniform.Action
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Permutation representation and invariance of finite population sampling

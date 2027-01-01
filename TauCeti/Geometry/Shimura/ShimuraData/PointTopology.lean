@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Shimura.ShimuraData.Pure
 public import TauCeti.Topology.Algebra.GroupAction.Transitive
 import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The topology on a Shimura conjugacy class

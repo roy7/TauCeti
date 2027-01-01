@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Grp.Basic
-public import TauCeti.CategoryTheory.ConcreteCategory.ChainInduction
+import TauCeti.CategoryTheory.ConcreteCategory.ChainInduction
+public import Mathlib.CategoryTheory.Category.Preorder
+public import Mathlib.Order.Preorder.Chain
 
 /-!
 # Injectivity and surjectivity by downward Zorn induction for abelian groups

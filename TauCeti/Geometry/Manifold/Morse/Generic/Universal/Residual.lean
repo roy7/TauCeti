@@ -10,6 +10,9 @@ import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Banach
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.SecondCountable
 import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Generic `C^k` functions are Morse, by the Sard–Smale theorem

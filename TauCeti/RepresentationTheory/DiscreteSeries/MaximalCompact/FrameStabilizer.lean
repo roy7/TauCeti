@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Frame.Stabilizer
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
 
 /-!
 # The compact stabilizer of a frame

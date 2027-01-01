@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.AlgebraicSet
+import TauCeti.GroupTheory.GroupAlgGeom.AlgebraicSet
 public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Solutions
 public import TauCeti.GroupTheory.GroupAlgGeom.Twist
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+public import TauCeti.GroupTheory.BigPowers
+import TauCeti.GroupTheory.FreeGroup.CSA
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Twists of a point in an extension of a centralizer

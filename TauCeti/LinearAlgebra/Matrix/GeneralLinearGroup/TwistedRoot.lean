@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 public import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Shintani.Norm
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.FieldTheory.Galois.FixedField

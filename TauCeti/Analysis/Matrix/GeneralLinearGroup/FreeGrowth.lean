@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Data.Set.Card
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.GroupTheory.FreeGroup.Growth
+import TauCeti.GroupTheory.FreeGroup.Growth
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Counting matrices of bounded norm in a subgroup containing a free family

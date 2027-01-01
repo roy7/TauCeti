@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Fiber
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.FiniteIndex
-public import TauCeti.GroupTheory.DoubleCoset.Fiber
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.Fiber
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.FiniteIndex
+import TauCeti.GroupTheory.DoubleCoset.Fiber
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Map
+public import TauCeti.GroupTheory.DoubleCoset.Orbits
 
 /-!
 # Fibres of compactified quotient maps

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Local
-public import TauCeti.RingTheory.Henselization.Local
+import TauCeti.RingTheory.StrictHenselization.Local
+import TauCeti.RingTheory.Henselization.Local
 import TauCeti.RingTheory.Etale.Basic
+public import TauCeti.RingTheory.Henselization.Lift
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # From ordinary to strict henselization

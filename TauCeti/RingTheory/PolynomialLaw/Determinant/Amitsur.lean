@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PolynomialLaw.Determinant
-public import TauCeti.RingTheory.Polynomial.Truncated.Basic
+import TauCeti.RingTheory.Polynomial.Truncated.Basic
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The order-two Amitsur expansion

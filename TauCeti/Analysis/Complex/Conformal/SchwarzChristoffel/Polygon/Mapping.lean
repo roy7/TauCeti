@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Image
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.SupportLine
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Image
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.SupportLine
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Covering
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Boundary
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 
 /-!
 # The convex Schwarz--Christoffel polygon mapping theorem

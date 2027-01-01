@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.RepresentationTheory.SubgroupCharSum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Garnir relations

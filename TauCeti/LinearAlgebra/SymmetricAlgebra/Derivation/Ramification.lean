@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.DividedDifference
-public import TauCeti.RingTheory.Invariant.SemiInvariant
+import TauCeti.LinearAlgebra.SymmetricAlgebra.DividedDifference
+import TauCeti.RingTheory.Invariant.SemiInvariant
 import TauCeti.LinearAlgebra.Determinant.RankOne
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Hyperplane factors in Jacobians of invariant polynomials

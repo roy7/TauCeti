@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Basic
-public import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.LocalRing.Residue
 -- Non-public: the dimension theory of a module over a division ring, and the left-right symmetry
 -- of the Jacobson radical, are used only inside proofs; the statements below mention only
 -- `Module.rank` and Mathlib's `Ring.jacobson` of an opposite ring.

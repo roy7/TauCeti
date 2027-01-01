@@ -8,6 +8,7 @@ module
 public import TauCeti.NoncommutativeGeometry.UniversalDifferential.Complex
 public import Mathlib.Algebra.DirectSum.Algebra
 public import Mathlib.Algebra.Ring.NegOnePow
+import TauCeti.LinearAlgebra.TensorPower.Basic
 
 /-!
 # The graded algebra of universal forms and the graded Leibniz rule

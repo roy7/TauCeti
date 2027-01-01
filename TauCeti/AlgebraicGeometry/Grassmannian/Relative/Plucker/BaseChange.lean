@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Plucker.ProjectiveBundle
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.BaseChange
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.BaseChange
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.OfIso
 import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Pullback.Coherence
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.RankOne.Naturality
 
 /-!
 # Base change of the Plücker embedding

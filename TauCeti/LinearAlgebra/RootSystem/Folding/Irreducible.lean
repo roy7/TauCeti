@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Rigidity
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.SimplyLaced
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classification
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Automorphism
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # Simple orbits of based automorphisms of irreducible root pairings

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.Basic
 public import Mathlib.Data.ZMod.Basic
 import TauCeti.RingTheory.Flat.NonZeroDivisors
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # A nonzero finite cyclic group in a single degree is not K-flat over the integers

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.TensorProduct
+import TauCeti.LinearAlgebra.QuadraticForm.TensorProduct
 
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tensor products of regular-form classes

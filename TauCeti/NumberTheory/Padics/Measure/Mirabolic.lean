@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.Padics.MirabolicPsiModule.Restriction
 public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
 import TauCeti.Data.ZMod.FinEquiv
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measures on `ℤ_p` as a `(P(ℤ_p), φ, ψ)`-module

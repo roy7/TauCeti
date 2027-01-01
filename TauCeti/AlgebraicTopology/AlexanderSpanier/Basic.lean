@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.Topology.LocallyConstant.Algebra
-public import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
+import TauCeti.AlgebraicTopology.AlternatingCofaceMapComplex
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.Topology.LocallyConstant.Connected

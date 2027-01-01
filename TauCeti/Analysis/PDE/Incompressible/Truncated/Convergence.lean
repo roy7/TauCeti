@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Truncated.Stability
+import TauCeti.Analysis.PDE.Incompressible.Truncated.Stability
 import TauCeti.Algebra.Order.Ring.TimeStep
 import TauCeti.Analysis.Sobolev.BesselPotential.Ehrling
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+public import TauCeti.Analysis.PDE.Incompressible.Truncated.Solution
+import TauCeti.Analysis.Sobolev.BesselPotential.FourierTruncation.BandLimited
 
 /-!
 # Convergence of the Fourier-truncated Navier–Stokes equations

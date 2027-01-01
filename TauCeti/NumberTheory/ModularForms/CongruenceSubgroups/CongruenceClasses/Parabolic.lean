@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.CongruenceClasses.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Trace
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Trace
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.Gamma0
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Principal
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parabolic congruence characters

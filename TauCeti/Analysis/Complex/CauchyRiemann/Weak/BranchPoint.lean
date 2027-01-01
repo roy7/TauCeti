@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
-public import TauCeti.Analysis.Complex.PowSubstitution
+import TauCeti.Analysis.Complex.PowSubstitution
 public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Puncture
 import TauCeti.Analysis.Sobolev.WeakDeriv.Removable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weak Cauchy–Riemann solutions across a branch point

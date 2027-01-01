@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.ZMultiples
+import TauCeti.Algebra.Group.ZMultiples
 public import TauCeti.RingTheory.NovikovSeries.Functoriality
-public import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+import TauCeti.RingTheory.NovikovSeries.LeadingTerm
 public import Mathlib.RingTheory.Localization.FractionRing
 
 /-!

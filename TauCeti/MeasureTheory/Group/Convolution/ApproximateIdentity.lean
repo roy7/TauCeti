@@ -8,6 +8,9 @@ module
 public import TauCeti.MeasureTheory.Function.Lp.GroupConvolution
 import TauCeti.MeasureTheory.Function.Lp.RCLike
 import TauCeti.MeasureTheory.Integral.PeakFunction
+import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Approximate identities for `L¹` convolution on a locally compact group

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Combinatorics.Young.Diagram
+public import Mathlib.Combinatorics.Young.YoungDiagram
 
 /-!
 # The shifted weights of the orthogonal groups

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.Basic
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.FlatPullback
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.FlatPullback
 import TauCeti.AlgebraicGeometry.Chow.FirstChernClass.FlatPullback
+public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
 
 /-!
 # Flat pullback of intersections with a function

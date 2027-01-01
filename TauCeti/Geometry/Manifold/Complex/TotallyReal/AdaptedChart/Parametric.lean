@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Calculus.AdaptedChart.Parametric
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.AdaptedChart
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Adapted charts along a totally real embedding, depending on a parameter

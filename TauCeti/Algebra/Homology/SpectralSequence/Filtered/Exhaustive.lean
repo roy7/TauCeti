@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Comparison
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.CategoryTheory.Abelian.CommSq
+import TauCeti.Algebra.Homology.SpectralObject.ConvergingComparison
+public import TauCeti.Algebra.Homology.SpectralObject.FilteredAbutment
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stabilization
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Convergence for exhaustive filtrations

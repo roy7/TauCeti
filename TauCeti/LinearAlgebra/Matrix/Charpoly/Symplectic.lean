@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.SymplecticGroup
-public import TauCeti.Algebra.Polynomial.Derivative
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
-public import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.Algebra.Polynomial.Derivative
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 
 /-!
 # The reciprocal characteristic polynomial of a symplectic matrix

@@ -13,6 +13,10 @@ import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.LinearAlgebra.Matrix.RowCol
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Boosts and the Cartan decomposition of `U(1, q)`

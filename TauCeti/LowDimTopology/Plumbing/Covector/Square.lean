@@ -7,13 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.Data.Rat.Defs
-public import TauCeti.LowDimTopology.Plumbing.SpinC
+import TauCeti.LowDimTopology.Plumbing.SpinC
 public import TauCeti.LowDimTopology.Plumbing.Weight.Sublevel
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Data.Rat.Floor
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.Linarith
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The rational square of a plumbing covector and the lattice correction term

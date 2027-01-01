@@ -7,7 +7,7 @@ module
 
 public import TauCeti.MeasureTheory.Measure.Contiguity
 public import TauCeti.MeasureTheory.Measure.LikelihoodRatioLaw
-public import TauCeti.MeasureTheory.Integral.PositiveTruncation
+import TauCeti.MeasureTheory.Integral.PositiveTruncation
 public import TauCeti.Probability.Distributions.LogNormal.Basic
 import Mathlib.MeasureTheory.Measure.Decomposition.IntegralRNDeriv
 import TauCeti.MeasureTheory.Integral.Bochner.Basic

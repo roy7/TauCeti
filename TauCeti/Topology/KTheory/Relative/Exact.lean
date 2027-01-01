@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Topology.KTheory.Reduced
 public import TauCeti.Topology.KTheory.Relative.Basic
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
 
 import TauCeti.CategoryTheory.GrothendieckGroup.Relative.Boundary
 import TauCeti.CategoryTheory.GrothendieckGroup.Relative.Exact
+public import TauCeti.CategoryTheory.Functor.SummandDense
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The exact sequence `K(X, Y) → K⁰(X) → K⁰(Y)` of a pair

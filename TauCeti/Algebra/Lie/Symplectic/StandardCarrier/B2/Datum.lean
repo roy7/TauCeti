@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Datum
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.B2.Pinned
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootNormalization
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The rank-two symplectic Chevalley datum of type B₂

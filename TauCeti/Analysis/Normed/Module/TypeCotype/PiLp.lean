@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Probability.RandomSums.Norm.PiLp
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Type and cotype lower bounds from isometric copies of `ℓʳₙ`

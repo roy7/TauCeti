@@ -6,16 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.DominatedConvergence
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Map
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.MatrixElement
-public import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.MatrixElement
+import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.VectorMeasure.Integral
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Variation
+public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Polarization
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensityVec
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
 
 /-!
 # Unbounded spectral integration against a projection-valued measure

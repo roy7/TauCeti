@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.ExternalProduct.Basic
 public import TauCeti.Analysis.Matrix.ProjectionKZero.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The external product on `K₀(ℂ)` is multiplication of integers

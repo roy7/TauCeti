@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Argument.Cycle
-public import TauCeti.Analysis.Contour.Argument.CyclePV
-public import TauCeti.Analysis.Contour.Cauchy.HomologyFormula
-public import TauCeti.Analysis.Contour.Cycle.HungerbuhlerWasem
-public import TauCeti.Analysis.Contour.Winding.StarConvex
+import TauCeti.Analysis.Contour.Argument.Cycle
+import TauCeti.Analysis.Contour.Argument.CyclePV
+import TauCeti.Analysis.Contour.Cauchy.HomologyFormula
+import TauCeti.Analysis.Contour.Cycle.HungerbuhlerWasem
+import TauCeti.Analysis.Contour.Winding.StarConvex
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.StarConvex
 import TauCeti.Analysis.Calculus.ContDiff.PiecewiseC1On.AbsolutelyContinuous
+public import TauCeti.Analysis.Contour.Cycle.PrincipalValue
+import TauCeti.Analysis.Contour.HungerbuhlerWasem
+public import TauCeti.Analysis.Contour.PwC1ImmersionOn
+import TauCeti.Analysis.Contour.Residue.Cycle
+import TauCeti.Analysis.Contour.HomologyCauchy
+public import TauCeti.Analysis.Contour.Residue.Basic
+import TauCeti.Analysis.Contour.Cycle.HomologyCauchy
 
 /-!
 # Contour integration in a star-shaped domain

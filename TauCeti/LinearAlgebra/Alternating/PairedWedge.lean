@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Alternating.DomCoprod
 public import Mathlib.LinearAlgebra.Alternating.Curry
-import Mathlib.LinearAlgebra.StdBasis
+public import Mathlib.LinearAlgebra.StdBasis
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.LinearAlgebra.Alternating.Alternatization
 

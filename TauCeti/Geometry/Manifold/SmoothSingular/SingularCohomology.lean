@@ -13,6 +13,8 @@ public import TauCeti.Geometry.Manifold.SmoothSingular.Smoothing
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import TauCeti.Algebra.Module.Equiv.IntLinear
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The de Rham homomorphism into singular cohomology

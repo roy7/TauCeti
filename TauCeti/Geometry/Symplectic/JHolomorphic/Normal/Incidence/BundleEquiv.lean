@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign under isomorphisms of complex normal bundles

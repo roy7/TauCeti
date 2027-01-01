@@ -7,11 +7,15 @@ module
 
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.Topology.Algebra.Module.ModuleTopology
-public import TauCeti.NumberTheory.Padics.ContinuousMapLattice
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.Localization.Basic
+import TauCeti.NumberTheory.Padics.ContinuousMapLattice
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.Localization.Basic
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
 import TauCeti.Algebra.Module.LocalizedModule.Kernel
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.NumberTheory.Padics.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Rationalisation of lattice cohomology

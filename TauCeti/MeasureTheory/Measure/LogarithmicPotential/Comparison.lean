@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
 public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Potential
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Comparison of extended-real and planar logarithmic potentials on `ℂ`

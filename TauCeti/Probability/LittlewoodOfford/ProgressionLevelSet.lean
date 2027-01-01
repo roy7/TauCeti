@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors, Claude
 -/
 module
 
-public import TauCeti.Combinatorics.Additive.LacunaryProgression
-public import TauCeti.Probability.LittlewoodOfford.DualProgression
+import TauCeti.Combinatorics.Additive.LacunaryProgression
+import TauCeti.Probability.LittlewoodOfford.DualProgression
 
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Probability.LittlewoodOfford.XNorm
+public import TauCeti.Combinatorics.Additive.GeneralizedProgression
 
 /-!
 # The level-set estimate for progressions

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Algebra.Defs
+import TauCeti.Algebra.Homology.DG.Algebra.Defs
+public import Mathlib.RingTheory.GradedAlgebra.Basic
+public import Mathlib.Algebra.Ring.NegOnePow
+public import Mathlib.Data.Matrix.Mul
 
 /-!
 # Twisting cocycles over a differential graded algebra

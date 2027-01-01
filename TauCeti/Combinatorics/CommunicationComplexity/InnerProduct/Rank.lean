@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.CommunicationComplexity.InnerProduct.Basic
 public import TauCeti.Combinatorics.CommunicationComplexity.Rank
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 import TauCeti.LinearAlgebra.Matrix.Rank
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # The communication complexity of the inner product

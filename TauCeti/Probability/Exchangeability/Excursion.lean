@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.ExcursionProcess
+import TauCeti.Combinatorics.Enumerative.ExcursionProcess
 public import TauCeti.Probability.Exchangeability.MarkovExchangeable
+public import TauCeti.Combinatorics.Enumerative.LoopWord
 
 /-!
 # Reordering the excursions of a Markov exchangeable path

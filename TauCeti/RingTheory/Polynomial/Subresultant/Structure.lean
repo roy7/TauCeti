@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Subresultant.Scaling
+import TauCeti.RingTheory.Polynomial.Subresultant.Scaling
 import TauCeti.Data.List.GetElem
+import TauCeti.Algebra.Polynomial.Sturm.Sequence
+public import Mathlib.Algebra.Polynomial.Sturm.Sequence
+import TauCeti.RingTheory.Polynomial.Subresultant.Euclidean
+public import TauCeti.RingTheory.Polynomial.Subresultant.Polynomial
 
 /-!
 # The structure theorem for subresultants

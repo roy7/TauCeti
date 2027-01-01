@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Enumeration.Domain
+public import Mathlib.Computability.RE
 
 /-!
 # Immune and simple sets

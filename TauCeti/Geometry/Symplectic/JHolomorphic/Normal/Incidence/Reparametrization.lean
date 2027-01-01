@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence.BundleEquiv
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization.Pullback
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The incidence sign does not depend on the parametrization

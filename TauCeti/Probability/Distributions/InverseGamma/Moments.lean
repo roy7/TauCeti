@@ -11,6 +11,8 @@ public import Mathlib.Probability.Moments.Variance
 import TauCeti.Probability.GeneratingFunction
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Moments of the inverse-gamma distribution

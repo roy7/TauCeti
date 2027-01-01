@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.RealClosed.RootsBelow
+import TauCeti.Algebra.Polynomial.RealClosed.RootsBelow
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.RingTheory.Polynomial.Reductum
 import TauCeti.RingTheory.Polynomial.Subresultant.CauchyIndex
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.Polynomial.Roots
 
 /-!
 # Root counts of polynomial families are semialgebraic

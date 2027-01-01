@@ -7,8 +7,14 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import TauCeti.Algebra.Lie.Oper.Miura.Basic
-public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.Algebra.Lie.Derivation.Gauge.Horizontal
+import Mathlib.Algebra.Order.Star.Int
+import TauCeti.Algebra.Lie.BaseChange.Hom
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The regular Miura transformation

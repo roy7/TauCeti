@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.SupSeminorm
+import TauCeti.RingTheory.Dagger.SupSeminorm
 
 import TauCeti.RingTheory.Affinoid.Integral.Equation
 import TauCeti.RingTheory.Algebraic.Basic
-import TauCeti.RingTheory.Dagger.AnalyticSubst
+public import TauCeti.RingTheory.Dagger.AnalyticSubst
 import TauCeti.RingTheory.Dagger.FaithfullyFlat
 import TauCeti.RingTheory.Dagger.NoetherNormalization
 import TauCeti.RingTheory.Dagger.Noetherian
 import TauCeti.RingTheory.Dagger.Weierstrass
 import TauCeti.RingTheory.RingHom.Flat
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra
+import TauCeti.RingTheory.Affinoid.MaximumModulus
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weak completeness of dagger algebras

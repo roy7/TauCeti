@@ -13,7 +13,7 @@ public import Mathlib.Topology.ContinuousMap.Algebra
 public import TauCeti.Condensed.Discrete.Module
 
 import Mathlib.Algebra.Category.ModuleCat.Limits
-import TauCeti.Topology.LocallyConstant.Algebra
+public import TauCeti.Topology.LocallyConstant.Algebra
 
 /-!
 # Condensed sets and modules of continuous maps to a topological space

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Coinduced
-public import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
+import TauCeti.Analysis.SpecialFunctions.Complex.CpowCharacter
 public import TauCeti.LinearAlgebra.SesquilinearForm.Doubling.Siegel.Modulus
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.Smooth.Basic
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 
 /-!
 # The degenerate principal series of the Siegel parabolic of a doubled hermitian space

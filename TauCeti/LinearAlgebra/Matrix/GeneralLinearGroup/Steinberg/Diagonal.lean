@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.StarProduct
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.StarProduct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol.NormalClosure
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
 
 /-!
 # Diagonal elements of `K₂` are products of Steinberg symbols

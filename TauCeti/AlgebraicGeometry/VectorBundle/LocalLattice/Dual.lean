@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.Modules.InternalHom.FinitePresentation
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Bidual
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
 public import TauCeti.LinearAlgebra.Dual.Lattice
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Local lattices of dual bundles

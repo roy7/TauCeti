@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.ExponentialPolynomial
-public import TauCeti.NumberTheory.Transcendental.GelfondSchneider.SchneiderAuxiliary
+import TauCeti.Analysis.SpecialFunctions.Exp.ExponentialPolynomial
+import TauCeti.NumberTheory.Transcendental.GelfondSchneider.SchneiderAuxiliary
 
 import TauCeti.Algebra.CharZero.RatCast
 import TauCeti.LinearAlgebra.Vandermonde
+import TauCeti.NumberTheory.NumberField.SiegelsLemma
+public import Mathlib.NumberTheory.NumberField.House
 
 /-!
 # Gelfond's auxiliary function and its first nonvanishing derivative

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
 
 import Mathlib.LinearAlgebra.Basis.Basic
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral generators at totally ramified places

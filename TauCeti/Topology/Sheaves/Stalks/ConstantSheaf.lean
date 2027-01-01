@@ -8,8 +8,14 @@ module
 public import Mathlib.CategoryTheory.Filtered.Connected
 public import Mathlib.CategoryTheory.Limits.Connected
 public import Mathlib.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.Topology.Sheaves.Functors
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Sheaves.Stalks
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Filtered
+public import Mathlib.Topology.Sheaves.Stalks
+public import Mathlib.Topology.Sheaves.Functors
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Stalks of constant sheaves

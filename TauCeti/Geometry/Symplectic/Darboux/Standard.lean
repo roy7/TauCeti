@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Darboux.Basic
+import TauCeti.Geometry.Symplectic.Darboux.Basic
 public import TauCeti.Geometry.Symplectic.Standard.Compatible
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Symplectic.WittExtension
-import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Geometry.Symplectic.ContinuousAlternatingMap
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # Standard Euclidean Darboux coordinates

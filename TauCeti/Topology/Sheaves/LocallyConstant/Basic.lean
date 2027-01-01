@@ -12,7 +12,7 @@ public import Mathlib.Topology.LocallyConstant.Algebra
 public import Mathlib.Topology.Sheaves.LocalPredicate
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 public import Mathlib.Topology.Sheaves.Stalks
-public import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.LocallyConstant.Fiber
 
 /-!
 # Sheaves of `R`-modules as modules over the sheaf of locally constant functions

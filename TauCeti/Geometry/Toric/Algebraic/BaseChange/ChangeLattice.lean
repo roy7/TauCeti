@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cover.Open
+import TauCeti.AlgebraicGeometry.Cover.Open
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Morphism
-public import TauCeti.Geometry.Toric.Algebraic.ChangeLattice
+import TauCeti.Geometry.Toric.Algebraic.ChangeLattice
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Finite toric morphisms of a change of lattice over an arbitrary ring

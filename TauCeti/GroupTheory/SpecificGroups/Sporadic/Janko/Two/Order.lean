@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Orbits
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Orbits
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Janko.Two.Basic
 
 /-!
 # The order of the second Janko permutation model

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.BaseChange
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.BaseChange
+import TauCeti.Algebra.Category.ModuleCat.Basic
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Comparing the coefficient functors of a scalar extension

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Coorientation
-public import TauCeti.Geometry.Contact.Transition
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
+import TauCeti.Geometry.Contact.Coorientation
+import TauCeti.Geometry.Contact.Transition
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Geometry.Contact.Pullback
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
+public import TauCeti.Geometry.Contact.Distribution
+public import TauCeti.Geometry.Manifold.Distribution.Coorientation
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # The space of contact elements of the plane

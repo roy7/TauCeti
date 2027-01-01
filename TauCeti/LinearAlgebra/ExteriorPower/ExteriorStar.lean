@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.HodgeStar
 public import TauCeti.LinearAlgebra.ExteriorPower.Volume
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.LinearAlgebra.ExteriorPower.Basic

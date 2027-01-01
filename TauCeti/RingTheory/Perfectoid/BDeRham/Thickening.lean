@@ -12,6 +12,7 @@ public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 
 import TauCeti.RingTheory.Etale.Lifting
 import TauCeti.RingTheory.Ideal.Maps
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Infinitesimal Fontaine thickenings

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Inverse presentations of algebraic Hecke characters

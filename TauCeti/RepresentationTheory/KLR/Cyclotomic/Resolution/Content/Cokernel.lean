@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Content.Scalars
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Annihilator
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Annihilator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # A monic annihilator for fixed-content cyclotomic cokernels

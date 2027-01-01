@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
-public import TauCeti.Topology.VectorBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Topology.VectorBundle.Associated.Basic
+public import TauCeti.Topology.FiberBundle.Associated.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Smoothness of sections under maps of associated bundles over a change of structure group

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.IntegerIntegrals
-public import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
-public import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.SmoothSingular.Stokes
+import TauCeti.Geometry.Manifold.DeRham.Basic
 import TauCeti.Topology.Circle.AddCircle
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Differential characters

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Sphere
+import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Sphere
 import Mathlib.Analysis.Complex.Liouville
 import TauCeti.Analysis.Complex.PhragmenLindelof.TwoLines
+public import TauCeti.Analysis.SpecialFunctions.Bessel.Zonal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Bounded zonal Bessel functions

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
 public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
 import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Comparison
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Comparison
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.Ordered
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A finite projective complex computing the canonical base change maps

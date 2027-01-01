@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Simple
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Simple
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import TauCeti.Algebra.DirectSum.Module
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Balanced
 
 /-!
 # Direct sums of coefficient spaces

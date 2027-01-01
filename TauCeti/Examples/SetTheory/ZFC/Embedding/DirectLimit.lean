@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.SetTheory.ZFC.Embedding.DirectLimit
+import TauCeti.ModelTheory.SetTheory.DirectLimit
 
 /-!
 # Examples: direct limits of elementary embeddings between transitive classes

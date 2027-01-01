@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Cofinality.Club
-public import TauCeti.Order.Filter.CountableInter
+import TauCeti.Order.Filter.CountableInter
 public import TauCeti.SetTheory.Cardinal.Measurable.Basic
 import Mathlib.Order.Interval.Set.Infinite
 import TauCeti.SetTheory.Cardinal.Inaccessible
 import TauCeti.SetTheory.Ordinal.ToType
+import TauCeti.Order.Filter.Ultrafilter
 
 /-!
 # Normal ultrafilters

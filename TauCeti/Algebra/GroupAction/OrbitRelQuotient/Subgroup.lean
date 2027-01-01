@@ -9,6 +9,7 @@ public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Normalizer
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Orbit spaces of subgroups

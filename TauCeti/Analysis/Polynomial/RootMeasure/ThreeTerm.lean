@@ -15,6 +15,10 @@ import TauCeti.Analysis.Matrix.SpectralMeasure.Scaling
 import TauCeti.Analysis.Matrix.SpectralMeasure.WeakConvergence
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Arcsine.Zeros
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Measure
+import TauCeti.Analysis.Matrix.Frobenius
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The zeros of recurrence polynomials with convergent coefficients

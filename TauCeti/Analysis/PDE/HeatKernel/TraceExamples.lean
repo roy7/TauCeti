@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
-public import TauCeti.Basic.Real.Sign
+import TauCeti.Basic.Real.Sign
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Analysis.Calculus.MeanValue.SecondDerivative
@@ -16,6 +16,9 @@ import TauCeti.Analysis.PDE.HeatKernel.ApproximateIdentity
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.PlaneWave
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.Sign
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+public import Mathlib.Basic.Real.Sign
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Uniform attainment of the initial datum by the heat flow: examples

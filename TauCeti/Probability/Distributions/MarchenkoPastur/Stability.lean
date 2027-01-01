@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MarchenkoPastur.ResolventTransform
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+import TauCeti.Probability.Distributions.MarchenkoPastur.ResolventTransform
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
 import TauCeti.Probability.Distributions.MarchenkoPastur.Continuity
 import TauCeti.Basic.Complex.OfRealSub
+public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Stability of the Marchenko–Pastur equation

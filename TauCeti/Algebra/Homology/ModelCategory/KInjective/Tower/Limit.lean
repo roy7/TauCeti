@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModelCategory.KInjective.Tower.Basic
-public import TauCeti.Algebra.Homology.ModelCategory.KInjective.ModelStructure
-public import TauCeti.CategoryTheory.LiftingProperties.OfOpSequence
+import TauCeti.Algebra.Homology.ModelCategory.KInjective.ModelStructure
+import TauCeti.CategoryTheory.LiftingProperties.OfOpSequence
 
 /-!
 # Limits of towers of injective complexes

@@ -8,13 +8,17 @@ module
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.Algebra.Module.BigOperators
-public import TauCeti.Algebra.Homology.CochainComplex.OfDegreeZero
+import TauCeti.Algebra.Homology.CochainComplex.OfDegreeZero
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
-public import TauCeti.CategoryTheory.Category.QuiverTotal
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.CategoryTheory.Category.QuiverTotal
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.Algebra.BigOperators.Finprod
+public import Mathlib.Combinatorics.Quiver.Covering
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cutoff contraction of the cochains of a groupoid nerve

@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Gram
 import TauCeti.RingTheory.PicardGroup.Contraction
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 
 /-!
 # The degree of a hermitian bundle in a basis

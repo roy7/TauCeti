@@ -7,8 +7,13 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Cointegral
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.Algebra.HopfAlgebra.Integral.Sweedler
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Decomposition
+public import Mathlib.Algebra.Homology.Homotopy
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Algebraic averaging on Hochschild cochains

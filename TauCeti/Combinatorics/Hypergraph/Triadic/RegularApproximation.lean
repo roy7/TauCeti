@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Triadic.InducedCounting
+import TauCeti.Combinatorics.Hypergraph.Triadic.InducedCounting
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Recoloring.Basic
 public import TauCeti.Combinatorics.Hypergraph.Triadic.RegularityLemma
 import Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise
+public import TauCeti.Combinatorics.Hypergraph.Triadic.Nontransversal
+public import TauCeti.Combinatorics.Hypergraph.Triadic.CountingParameters
 
 /-!
 # Strong regular approximation of colorings of triples

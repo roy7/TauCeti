@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.P
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # The twisted cohomology `H^k(B; 𝔷_P)` and the central curvature class

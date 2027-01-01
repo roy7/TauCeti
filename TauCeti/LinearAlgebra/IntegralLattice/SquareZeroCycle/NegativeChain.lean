@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Chain
 import TauCeti.Data.ZMod.Basic
 import TauCeti.Data.ZMod.FinEquiv
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Square-zero cycles from chains of type A

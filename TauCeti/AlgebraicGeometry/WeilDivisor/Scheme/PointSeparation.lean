@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PicZero
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
-public import TauCeti.FieldTheory.FunctionField.Consequences.PointSeparation
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.FieldTheory.FunctionField.Consequences.PointSeparation
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Space
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Abel–Jacobi point separation on curves of positive genus

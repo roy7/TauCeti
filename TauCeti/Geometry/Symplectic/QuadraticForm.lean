@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Finrank
-public import TauCeti.LinearAlgebra.TotallyReal.QuadraticForm
+import TauCeti.LinearAlgebra.TotallyReal.QuadraticForm
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quadratic forms and almost complex structures

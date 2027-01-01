@@ -9,6 +9,13 @@ public import TauCeti.AlgebraicTopology.JamesReducedProduct.TensorAlgebra
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.GradedAlgebra
 public import TauCeti.CategoryTheory.GradedObject.PreservesColimits
 public import TauCeti.CategoryTheory.Monoidal.TensorAlgebra.Lift
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homology algebra of the James reduced product

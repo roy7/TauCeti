@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
+import TauCeti.Topology.MetricSpace.GromovHausdorff.MetricCoupling
+public import Mathlib.Topology.MetricSpace.GromovHausdorff
+public import TauCeti.Topology.EMetricSpace.MetricCoupling
 
 /-!
 # Gromov–Hausdorff distance through metric couplings

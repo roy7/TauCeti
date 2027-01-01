@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Etale.HabiroRing
 
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.RingTheory.AdicCompletion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Checks for the arithmetic Habiro ring

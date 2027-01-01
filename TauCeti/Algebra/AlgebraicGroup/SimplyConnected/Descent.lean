@@ -9,6 +9,12 @@ public import TauCeti.Algebra.AlgebraicGroup.SimplyConnected.Basic
 import TauCeti.Algebra.AlgebraicGroup.Semisimple.Isogeny.Source
 import TauCeti.RingTheory.TensorProduct.Descent
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Descent
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of simple connectivity

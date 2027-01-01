@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Constraint
 import TauCeti.Analysis.Normed.Group.Pointwise
 import TauCeti.Analysis.Normed.Operator.BallBound
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
@@ -17,6 +17,13 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Translation.Sobolev
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.Topology.ContinuousMap.Bounded.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Error
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The one-parameter family of PSS planes glued from a broken plane

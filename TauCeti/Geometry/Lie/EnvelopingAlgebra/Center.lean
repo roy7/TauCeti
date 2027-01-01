@@ -12,6 +12,7 @@ public import TauCeti.Geometry.Lie.Exponential.Basic
 import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Exponential.Generation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The centre of the enveloping algebra is the algebra of adjoint invariants

@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.LagrangianAction.FirstVari
 import TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange.Covariance
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Euler–Lagrange covector in an arbitrary chart

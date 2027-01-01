@@ -5,10 +5,16 @@ Authors: Chris Birkbeck, Claude
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Triangular
-public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
 
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.NumberTheory.HeckeRing.GLn.Basic
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # Upper-triangular representatives for a diagonal double coset

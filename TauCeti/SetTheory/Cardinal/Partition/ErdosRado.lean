@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SetTheory.Cardinal.Partition.EndHomogeneous
-public import TauCeti.SetTheory.Cardinal.Partition.Pigeonhole
+import TauCeti.SetTheory.Cardinal.Partition.EndHomogeneous
+import TauCeti.SetTheory.Cardinal.Partition.Pigeonhole
 public import TauCeti.SetTheory.Cardinal.Beth
 import TauCeti.Order.Fin.Tuple
 import TauCeti.Order.Hom.Basic
+public import TauCeti.SetTheory.Cardinal.Partition.Basic
 
 /-!
 # The Erdős–Rado theorem

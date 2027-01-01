@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Besov regularity of distributions on manifolds

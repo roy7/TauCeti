@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CharP.Frobenius.Nilpotent
+import TauCeti.Algebra.CharP.Frobenius.Nilpotent
 public import Mathlib.RingTheory.Artinian.Ring
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 import Mathlib.RingTheory.Filtration
+public import Mathlib.Algebra.CharP.Lemmas
 
 /-!
 # Frobenius on local rings

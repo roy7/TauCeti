@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Relative
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.FullSubcategory
+import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Relative
+import TauCeti.CategoryTheory.Exact.YonedaExt.Abelian.FullSubcategory
 import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import TauCeti.CategoryTheory.AlmostSplit.Relative
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Endpoints of relative almost split sequences

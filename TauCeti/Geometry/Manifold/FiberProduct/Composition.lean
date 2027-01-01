@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberProduct.Identity
-public import TauCeti.Geometry.Manifold.FiberProduct.Manifold
+import TauCeti.Geometry.Manifold.FiberProduct.Manifold
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.Graph
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Composites over transverse fibre products

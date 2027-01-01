@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
+import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
 public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.RingTheory.Ideal.Pointwise
 import TauCeti.RingTheory.RamificationInertia.Inertia
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Restriction of arithmetic Frobenius

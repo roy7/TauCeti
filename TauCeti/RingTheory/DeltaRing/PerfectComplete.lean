@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DeltaRing.WittVector
+import TauCeti.RingTheory.DeltaRing.WittVector
 
 import TauCeti.RingTheory.AdicCompletion.ModPrime
 import TauCeti.RingTheory.DeltaRing.Torsion
 import TauCeti.RingTheory.Ideal.Quotient.Frobenius
 import TauCeti.RingTheory.WittVector.Defs
 import TauCeti.RingTheory.WittVector.PerfectQuotient
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+public import TauCeti.RingTheory.DeltaRing.Basic
+public import Mathlib.RingTheory.WittVector.Frobenius
+public import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Perfect `p`-complete `δ`-rings are rings of Witt vectors

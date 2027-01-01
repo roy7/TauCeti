@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.QuasiIso
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.QuasiIso
 import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Attach.Relative
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Submodule
 
 /-!
 # Semi-free models along a filtration, one stage of cells at a time

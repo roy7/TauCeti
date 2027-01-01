@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Field.Basic
+import TauCeti.Algebra.Field.Basic
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
-public import TauCeti.NumberTheory.LocalField.Unramified.Quadratic
+import TauCeti.NumberTheory.LocalField.Unramified.Quadratic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The integral basis of `K(√u)` for a unit of maximal quadratic defect

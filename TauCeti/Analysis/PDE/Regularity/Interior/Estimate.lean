@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.Analysis.PDE.Regularity.Interior.Basic
+import TauCeti.Analysis.PDE.Regularity.Interior.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 public import TauCeti.MeasureTheory.Function.MemLpLoc
 import TauCeti.Analysis.PDE.Caccioppoli.LowerOrder
@@ -16,6 +16,8 @@ import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Thickening
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The interior `H²` estimate in terms of the forcing and the solution

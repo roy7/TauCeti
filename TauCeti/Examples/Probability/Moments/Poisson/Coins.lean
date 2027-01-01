@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.BinaryRelativeEntropy
-public import TauCeti.Probability.Distributions.Binomial.Chernoff
-public import TauCeti.Probability.Distributions.Poisson.Chernoff
-public import TauCeti.Probability.Moments.Poisson.Tail
+import TauCeti.Probability.Concentration.BinaryRelativeEntropy
+import TauCeti.Probability.Distributions.Binomial.Chernoff
+import TauCeti.Probability.Distributions.Poisson.Chernoff
+import TauCeti.Probability.Moments.Poisson.Tail
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Probability.Independence.Integration
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Poisson.Tail
+public import TauCeti.Probability.Moments.Poisson.MGF
+public import TauCeti.InformationTheory.KullbackLeibler.Bernoulli
+import TauCeti.Probability.Distributions.Binomial.Basic
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Chernoff bounds on coins and on the Poisson law

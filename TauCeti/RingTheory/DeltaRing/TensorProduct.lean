@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.DeltaRing.WittSection
+import TauCeti.RingTheory.DeltaRing.WittSection
+public import TauCeti.RingTheory.DeltaRing.Basic
 
 /-!
 # Tensor products of `δ`-rings

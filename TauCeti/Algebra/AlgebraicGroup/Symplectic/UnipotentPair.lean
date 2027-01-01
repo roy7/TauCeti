@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Standard
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.Product
-public import TauCeti.Algebra.Lie.Symplectic.UnipotentPair
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Standard
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent.Product
+import TauCeti.Algebra.Lie.Symplectic.UnipotentPair
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.Connected
 import TauCeti.Algebra.AlgebraicGroup.Connected.Product
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Dominant
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.Algebra.Lie.Prod
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # An unbalanced unipotent pair in a product of symplectic groups

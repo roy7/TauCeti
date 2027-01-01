@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Correlation
+import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Correlation
 public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
+public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.PartitionFunction
+public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
 
 /-!
 # Checks: correlations of torus tilings

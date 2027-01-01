@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Isotopy.Manifold
+import TauCeti.Topology.Homotopy.Isotopy.Manifold
 
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+public import TauCeti.Topology.Homotopy.AmbientIsotopic.Basic
+public import Mathlib.Geometry.Manifold.ChartedSpace
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Isotopies of homeomorphisms of compact manifolds are ambient

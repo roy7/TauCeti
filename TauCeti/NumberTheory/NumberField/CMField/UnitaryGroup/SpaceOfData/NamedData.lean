@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SchrodingerModel.LocalInner
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SchrodingerModel.LocalInner
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SchrodingerModel
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.LocalInner
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Data named by Schwartz–Bruhat functions

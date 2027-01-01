@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Distribution.Convolution
-public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Residue
+import TauCeti.NumberTheory.Padics.Distribution.Convolution
+import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Residue
 public import TauCeti.NumberTheory.Padics.Distribution.Mul.Coord
 public import TauCeti.NumberTheory.Padics.Measure.Residue
-public import TauCeti.NumberTheory.Padics.Distribution.Topology
+import TauCeti.NumberTheory.Padics.Distribution.Topology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restricting locally analytic distributions to residue classes

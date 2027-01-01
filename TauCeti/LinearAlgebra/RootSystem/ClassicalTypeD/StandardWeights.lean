@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.DotProduct
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.RootDatum
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The weights of the standard representation of `SO_{2n}`

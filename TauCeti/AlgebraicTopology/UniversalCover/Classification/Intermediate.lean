@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
-public import TauCeti.Topology.Covering.Factorization
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+import TauCeti.Topology.Covering.Factorization
+import TauCeti.Topology.Homotopy.Monodromy.Basic
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.GroupTheory.Index
 
 /-!
 # The Galois correspondence is a correspondence of towers of covers

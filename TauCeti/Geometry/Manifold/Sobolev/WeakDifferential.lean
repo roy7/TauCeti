@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.Geometry.Manifold.Measure.AE
 import TauCeti.Analysis.Sobolev.WeakDeriv.LevelSet.FDeriv
 import TauCeti.Geometry.Manifold.Measure.Atlas
+import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The weak differential of a function on a manifold

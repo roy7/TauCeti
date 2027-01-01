@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
 import TauCeti.NumberTheory.Cyclotomic.FixingSubgroup
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Norm quotients under a base change of coprime degree

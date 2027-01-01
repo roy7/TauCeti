@@ -8,10 +8,15 @@ module
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.FiberPair
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.CyclicCover
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import Mathlib.Algebra.Homology.HomologySequence
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Wang sequence of a mapping torus

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.SubsetSelection
+import TauCeti.Probability.Concentration.SubsetSelection
 public import TauCeti.Probability.Concentration.WeightedEventCount
-public import TauCeti.Probability.Distributions.Bernoulli.Basic
+import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import Mathlib.Probability.Distributions.Bernoulli
 
 /-!
 # Prescribed selection profiles with weighted bad events

@@ -11,6 +11,12 @@ import TauCeti.FieldTheory.FunctionField.Differential.LocalComponent
 import TauCeti.FieldTheory.FunctionField.Differential.RatFunc.Residue
 import TauCeti.FieldTheory.FunctionField.Different.Divisor
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Trace
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The local components of `dt` at a zero of `t - a` are residues

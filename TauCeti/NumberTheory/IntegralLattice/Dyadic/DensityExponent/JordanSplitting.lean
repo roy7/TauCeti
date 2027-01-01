@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Parity
-public import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
+import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Parity
+import TauCeti.NumberTheory.IntegralLattice.JordanSplitting
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.DensityExponent.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Genus
-public import TauCeti.LinearAlgebra.IntegralLattice.Even
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Even
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
 public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Unimodular
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.IntegralLattice.Localization.Ideals
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The density profile of a dyadic Jordan splitting

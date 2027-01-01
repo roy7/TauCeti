@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.Algebra.Polynomial.Taylor
-public import TauCeti.FieldTheory.Minpoly.PowDvd
+import TauCeti.FieldTheory.Minpoly.PowDvd
 
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.RingTheory.Polynomial.HasseWronskian
 import TauCeti.RingTheory.Polynomial.Wronskian
+public import Mathlib.FieldTheory.Minpoly.Basic
 
 /-!
 # Nonvanishing derivatives of Thue's auxiliary polynomials

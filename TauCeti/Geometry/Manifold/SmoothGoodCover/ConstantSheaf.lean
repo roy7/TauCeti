@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.SmoothGoodCover.Basic
 public import TauCeti.Topology.Sheaves.Cech.ConstantSection
 import TauCeti.CategoryTheory.Limits.Lattice
 import TauCeti.Topology.Sheaves.SheafCondition.Sites
+import TauCeti.Topology.Sheaves.Flasque.ConstantSheaf
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Constant sheaves on the tuple intersections of a smooth good cover

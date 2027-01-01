@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.Augmentation
 public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Direct sums of surjective and of augmented maps

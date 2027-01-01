@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Connected
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Connected
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Local
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.ConnectedComponents
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Connected components of locally semialgebraic sets

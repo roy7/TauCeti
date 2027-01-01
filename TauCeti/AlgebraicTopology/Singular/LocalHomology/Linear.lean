@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
-public import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
+import TauCeti.Analysis.Normed.Operator.PositiveDeterminant
 public import TauCeti.Topology.Category.TopPair.ContinuousLinearEquiv
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 
 /-!
 # Linear maps act on local homology by the sign of their determinant

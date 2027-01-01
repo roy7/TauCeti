@@ -7,6 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.GroupConvolution
 public import TauCeti.MeasureTheory.Function.Lp.SMulMeasure
+import TauCeti.MeasureTheory.Function.Lp.Star
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pointwise `star`, modular involution, and measure rescaling for `L¹`–`Lᵖ` group convolution

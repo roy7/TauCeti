@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Data.Fin.Sum
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 
 -- Supplies `GLSymplecticFin.reindexGL_transvectionUnit` for the symplectic-membership proofs.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Long
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # Short-root one-parameter subgroups of the symplectic group

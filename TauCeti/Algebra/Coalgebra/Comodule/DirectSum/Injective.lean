@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.DirectSum
+import TauCeti.Algebra.Coalgebra.Comodule.EnoughInjectives
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.DirectSum
 import Mathlib.Algebra.Group.Ext
+public import TauCeti.Algebra.Coalgebra.Comodule.DirectSum.Basic
+import TauCeti.Algebra.Category.ModuleCat.Injective.Semisimple
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Direct sums of injective comodules

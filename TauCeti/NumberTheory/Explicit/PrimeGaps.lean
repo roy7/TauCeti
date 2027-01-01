@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.PrimeCounting
+import TauCeti.NumberTheory.PrimeCounting
 import Mathlib.Tactic.IntervalCases
+public import Mathlib.Data.Nat.Nth
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.Algebra.Ring.Parity
 
 /-!
 # First occurrences of prime gaps

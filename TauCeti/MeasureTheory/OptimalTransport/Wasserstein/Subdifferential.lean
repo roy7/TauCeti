@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.Analysis.Convex.Strong
-public import TauCeti.Analysis.GradientFlow.GeodesicConvex
-public import TauCeti.Analysis.GradientFlow.Slope
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.EulerLagrange
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.GeneralizedGeodesic.Stability
+import TauCeti.Analysis.Convex.Strong
+import TauCeti.Analysis.GradientFlow.GeodesicConvex
+import TauCeti.Analysis.GradientFlow.Slope
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.EulerLagrange
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.GeneralizedGeodesic.Stability
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InteractionEnergy
 import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.Probability.Moments.Variance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Wasserstein subdifferential

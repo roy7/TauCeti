@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.Matrix
 public import TauCeti.LowDimTopology.Bordered.TypeD
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `A` module with a type `D` structure

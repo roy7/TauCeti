@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import Mathlib.Data.Int.GCD
-public import TauCeti.CategoryTheory.Linear.Int
-public import TauCeti.CategoryTheory.Monoidal.Limits
+import TauCeti.CategoryTheory.Linear.Int
+import TauCeti.CategoryTheory.Monoidal.Limits
 
 /-!
 # Negatives, differences and integer multiples in a monoidal preadditive category

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.HochschildCohomology.Separable
+import TauCeti.RingTheory.HochschildCohomology.Separable
 import Mathlib.Algebra.Central.Basic
 import Mathlib.Algebra.Central.Matrix
 import TauCeti.LinearAlgebra.Matrix.Derivation
+public import TauCeti.RingTheory.HochschildCohomology.Bimodule
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Derivations and centre of a matrix algebra as Hochschild cocycles

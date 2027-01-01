@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.GradientFlow.GDelta
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+import TauCeti.Geometry.Manifold.Morse.GradientFlow.GDelta
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.Flow.Parametric
@@ -17,6 +17,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FixedLocus
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Smoothing
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithGradient
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.NegGradientFlow
+public import TauCeti.Geometry.Manifold.Flow.StableTransversality
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.SectionTopology
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Morse–Smale metrics are residual

@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.GaltonWatson.MaximalDiscrepancy
 import TauCeti.Probability.GaltonWatson.OffspringSum.Donsker
 import TauCeti.Probability.GaltonWatson.Regeneration
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # The Brownian limit of the walk and the height process of a critical forest

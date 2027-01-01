@@ -11,7 +11,7 @@ public import Mathlib.Order.Setoid.Partition
 public import Mathlib.Topology.Algebra.Ring.Basic
 public import Mathlib.Topology.Instances.Real.Lemmas
 public import Mathlib.Topology.LocallyClosed
-public import TauCeti.Topology.Connected.Prod
+import TauCeti.Topology.Connected.Prod
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import Mathlib.Algebra.Order.Interval.Set.Monoid
 import TauCeti.Topology.Homeomorph.IsEmbedding

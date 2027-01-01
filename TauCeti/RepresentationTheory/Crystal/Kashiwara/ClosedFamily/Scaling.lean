@@ -11,6 +11,7 @@ import Mathlib.Order.SuccPred.Int
 import TauCeti.Algebra.Order.SuccPred.WithBot
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Dominant
 import TauCeti.RepresentationTheory.Crystal.Kashiwara.Tensor.String
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Similarity maps of closed families of crystals

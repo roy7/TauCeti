@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.OfRowLens
+import TauCeti.Combinatorics.Young.OfRowLens
 import Mathlib.Order.SuccPred.Nat
 import TauCeti.Data.Fintype.Fin
 import TauCeti.Order.SuccPred.IntermediateValue
+public import Mathlib.Combinatorics.Young.YoungDiagram
 
 /-!
 # Young diagrams with distinct row lengths and the values `rowLen j + j`

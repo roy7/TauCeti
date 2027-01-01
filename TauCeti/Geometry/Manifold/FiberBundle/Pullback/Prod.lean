@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # The pullback of a fibre bundle to a product, and its slices

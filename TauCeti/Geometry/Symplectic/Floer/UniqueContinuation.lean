@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.DifferentialInequality
-public import TauCeti.Analysis.Complex.EquivRealProd
+import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.DifferentialInequality
+import TauCeti.Analysis.Complex.EquivRealProd
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Adjoint
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.StdComplexLine
 import TauCeti.Topology.Codiscrete
+import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation.VariableStructure
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Unique continuation for the linearized Floer operator, its formal adjoint and Floer solutions

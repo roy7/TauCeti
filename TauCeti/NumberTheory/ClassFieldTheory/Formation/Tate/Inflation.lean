@@ -8,7 +8,10 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Character
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Theorem
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ChangeOfGroup
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.ChangeOfGroup
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.ChangeOfGroup
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Inflation, the Tate isomorphism and character classes of a class formation

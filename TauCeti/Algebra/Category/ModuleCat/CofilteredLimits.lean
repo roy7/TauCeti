@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Finiteness.Defs
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Category.ModuleCat.FiniteGeneration
 import TauCeti.Algebra.Category.ModuleCat.Lcomp
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 
 /-!
 # Nonzero sections of cofiltered diagrams of vector spaces

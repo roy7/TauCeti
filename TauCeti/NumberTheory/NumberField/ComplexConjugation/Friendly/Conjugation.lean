@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Inertia
+import TauCeti.NumberTheory.NumberField.CMField.Inertia
 public import TauCeti.NumberTheory.NumberField.ComplexConjugation.Friendly.Basic
 import TauCeti.RingTheory.RamificationInertia.Bijective
+public import TauCeti.RingTheory.IntegralClosure.Subfield
 
 /-!
 # Friendly places through complex conjugation

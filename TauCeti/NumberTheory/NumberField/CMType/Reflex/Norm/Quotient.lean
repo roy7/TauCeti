@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Hom.Rat
-public import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange
+import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation.Quotient
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Basic
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Representation.Quotient
 
 /-!
 # The components of the reflex norm of a CM algebra

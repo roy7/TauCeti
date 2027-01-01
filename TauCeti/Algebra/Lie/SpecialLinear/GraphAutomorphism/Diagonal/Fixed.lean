@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.Diagonal.Basic
+import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism.Diagonal.Basic
 public import Mathlib.LinearAlgebra.FixedSubmodule
+public import TauCeti.Algebra.Lie.SpecialLinear.GraphAutomorphism
+public import TauCeti.Algebra.Lie.SpecialLinear.Diagonal
 
 /-!
 # Fixed diagonal matrices for the type-A graph automorphism

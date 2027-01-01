@@ -7,8 +7,13 @@ module
 
 public import Mathlib.ModelTheory.Definability
 public import Mathlib.SetTheory.ZFC.Cardinal
-public import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.SetTheory.Definable
 import TauCeti.ModelTheory.SetTheory.Class.Axioms
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.ModelTheory.SetTheory.Pair
+public import TauCeti.ModelTheory.SetTheory.Class
+import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.Semantics
 
 /-!
 # Formulas for functions, injections and surjections, and their absoluteness

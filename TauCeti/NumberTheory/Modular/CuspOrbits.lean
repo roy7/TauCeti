@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
-public import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
 public import TauCeti.NumberTheory.Modular.Invariants
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Count
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Width
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The cusps of a subgroup of `PSL(2, ℤ)` are its cusp orbits

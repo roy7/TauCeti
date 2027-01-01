@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.CompStruct
-public import TauCeti.AlgebraicTopology.Quasicategory.InnerFibration
+import TauCeti.AlgebraicTopology.Quasicategory.InnerFibration
 public import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Basic
 
 /-!

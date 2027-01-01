@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Positive
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Complement
 import TauCeti.Geometry.Lie.RealReductive.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Comparison of an arbitrary Iwasawa subgroup `N` with `N₊`

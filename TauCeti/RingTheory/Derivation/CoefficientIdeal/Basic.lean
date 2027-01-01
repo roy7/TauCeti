@@ -8,11 +8,15 @@ module
 public import Mathlib.Data.Nat.Factorial.Basic
 public import Mathlib.RingTheory.Adjoin.Basic
 public import TauCeti.RingTheory.Derivation.DerivationIdeal
-public import TauCeti.RingTheory.Derivation.Projective
+import TauCeti.RingTheory.Derivation.Projective
 public import TauCeti.RingTheory.FilteredAlgebra.Basic
 public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Basic
 public import TauCeti.RingTheory.Ideal.Order.Basic
 import TauCeti.RingTheory.Derivation.Order.Bound
+public import Mathlib.RingTheory.Kaehler.Basic
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity
 
 /-!
 # Coefficient algebras and coefficient ideals

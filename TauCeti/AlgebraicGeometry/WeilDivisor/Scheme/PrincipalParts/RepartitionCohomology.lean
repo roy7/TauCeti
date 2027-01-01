@@ -7,11 +7,15 @@ module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.FirstCohomology
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.Repartition
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.FieldTheory.FunctionField.Differential.Weil
-public import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
+import TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
 public import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocallyPrincipal
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # First cohomology as a repartition quotient

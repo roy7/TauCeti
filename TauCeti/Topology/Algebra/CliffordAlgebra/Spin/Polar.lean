@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Equiv
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.RealPower
-public import TauCeti.Topology.Algebra.CliffordAlgebra.RealPower
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.RealPower
+import TauCeti.Topology.Algebra.CliffordAlgebra.RealPower
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.RealPower
+import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Adjoint
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.Analysis.Matrix.LeftMulMatrixRpow
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # The polar deformation retraction of a complex Spin group

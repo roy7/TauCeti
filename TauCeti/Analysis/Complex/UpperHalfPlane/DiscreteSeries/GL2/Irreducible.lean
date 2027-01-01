@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.GL2.Basic
-public import TauCeti.RepresentationTheory.Continuous.Irreducible
+import TauCeti.RepresentationTheory.Continuous.Irreducible
 import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.Irreducible
 import TauCeti.Analysis.Complex.UpperHalfPlane.DiscreteSeries.KType
 import TauCeti.RepresentationTheory.Continuous.Unitary.Induced.Irreducible
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Irreducibility of the discrete series of `GL(2, ℝ)`

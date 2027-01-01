@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.OrbitQuotient
+import TauCeti.MeasureTheory.Constructions.BorelSpace.OrbitQuotient
 public import TauCeti.MeasureTheory.Group.QuotientMeasure.Basic
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.NNReal
 import TauCeti.Topology.Compactness.LocallyCompact
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quotient measures of proper actions

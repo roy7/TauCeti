@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.Mutation
-public import TauCeti.Algebra.Cluster.BasedChart.Exchange
+import TauCeti.Algebra.Cluster.BasedChart.Exchange
 
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+public import TauCeti.Algebra.Cluster.BasedChart.Subalgebra
 
 /-!
 # Constructing and reversing seed mutation

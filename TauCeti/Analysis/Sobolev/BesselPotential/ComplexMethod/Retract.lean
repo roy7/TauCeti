@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 public import TauCeti.Analysis.Normed.Operator.RangeClosure
-public import TauCeti.Analysis.Sobolev.BesselPotential.ComplexMethod.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.ComplexMethod.Basic
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.PiLp
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Complex interpolation of retracts of Hilbert sums of Bessel-potential spaces

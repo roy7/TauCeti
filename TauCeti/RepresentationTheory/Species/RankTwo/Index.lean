@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Species.RankTwo.DimensionOrbit
+import TauCeti.RepresentationTheory.Species.RankTwo.DimensionOrbit
+import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
+public import TauCeti.RepresentationTheory.Species.RankTwo.Classes
+import TauCeti.RepresentationTheory.Species.Necessity.Basic
+import TauCeti.RepresentationTheory.Species.Necessity.Index
+import TauCeti.RepresentationTheory.Species.Necessity.Reflection
+public import TauCeti.RepresentationTheory.Species.Necessity.Order
+public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
 
 /-!
 # Numbering the indecomposable classes of a representation-finite arrow

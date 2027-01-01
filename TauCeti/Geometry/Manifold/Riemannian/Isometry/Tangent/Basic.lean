@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
 public import TauCeti.Geometry.Manifold.Diffeomorph.Tangent
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # Tangent maps of Riemannian isometries

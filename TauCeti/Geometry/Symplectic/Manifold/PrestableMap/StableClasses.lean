@@ -7,12 +7,19 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.DualGraph
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.MapGroupoid
-public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.StableRange
-public import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Effective
-public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Finite
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.StableRange
+import TauCeti.AlgebraicTopology.Singular.SurfaceGenus
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Effective
+import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Finite
 public import TauCeti.RingTheory.NovikovSeries.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap.Class
+public import TauCeti.Geometry.Symplectic.Manifold.PrestableMap
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Effective classes of stable maps and their areas

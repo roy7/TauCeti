@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Category.ModuleCat.ExteriorPower
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Comp
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
-public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.BaseChange
+public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.BaseChange
 
 /-!
 # Extension of scalars, exterior powers, and determinant lines

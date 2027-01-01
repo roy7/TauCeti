@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
 public import TauCeti.AlgebraicGeometry.FormalScheme.Dimension
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 
@@ -14,6 +14,10 @@ import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalBasis
 import TauCeti.Algebra.Homology.HomologicalComplex.Replacement
 import TauCeti.AlgebraicGeometry.VectorBundle.ResolutionProperty.Basic
 import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.AlgebraicGeometry.FormalScheme.Modules
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 
 /-!
 # The resolution property of a formal scheme

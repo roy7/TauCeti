@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Distributions.Bernoulli
 public import TauCeti.Examples.Probability.GaltonWatson.ConditionedTree
-public import TauCeti.Probability.Distributions.Poisson.SizeBias
+import TauCeti.Probability.Distributions.Poisson.SizeBias
 public import TauCeti.Probability.GaltonWatson.KestenTree.Basic
 import TauCeti.Examples.Probability.GaltonWatson.SubtreeIndependence
 import TauCeti.Probability.Distributions.Bernoulli.Basic

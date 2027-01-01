@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.RationalMap.Preperiodic
+import TauCeti.Dynamics.RationalMap.Preperiodic
 import TauCeti.NumberTheory.Height.FiniteOrder
+public import TauCeti.Dynamics.RationalMap.AbsoluteCanonicalHeight
+import TauCeti.NumberTheory.Height.Projectivization
+import TauCeti.NumberTheory.Height.NumberField
 
 /-!
 # Checks for the canonical height and preperiodic points of rational maps

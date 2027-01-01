@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
-public import TauCeti.Algebra.Quaternion.Split
+import TauCeti.Algebra.Quaternion.Split
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Odd
 import Mathlib.Tactic.FinCases
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
+public import Mathlib.Algebra.QuaternionBasis
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The even Clifford algebra of the split ternary form

@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 public import Mathlib.Topology.Algebra.UniformFilterBasis
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
+import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
 public import TauCeti.Analysis.Pseudodifferential.Amplitude.Basic
 import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The topological vector space of amplitudes

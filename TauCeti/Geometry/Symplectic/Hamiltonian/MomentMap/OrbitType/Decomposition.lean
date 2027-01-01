@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.OrbitPreimage
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Normalizer
-public import TauCeti.Topology.Algebra.GroupAction.Effective
+import TauCeti.Topology.Algebra.GroupAction.Effective
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.Conjugate
@@ -18,6 +18,10 @@ import TauCeti.Geometry.Manifold.Riemannian.Invariant
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.GroupTheory.GroupAction.Effective
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # The orbit-type decomposition of a singular reduced space

@@ -14,6 +14,8 @@ import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Order.Interval.Set.Infinite
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev spaces on nonempty domains are infinite-dimensional

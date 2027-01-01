@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Oscillator.Basic
 public import Mathlib.LinearAlgebra.Matrix.Kronecker
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The oscillator action of Kronecker factors

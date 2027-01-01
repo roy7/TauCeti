@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.ScoreBasedDiffusion.Denoiser.Basic
 
 import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The exact velocity of a Gaussian interpolant

@@ -7,9 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.Basic
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Smooth
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Smooth
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.InvariantDescent
 import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.UniversalProperty
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coarse moduli schemes of quotient problems

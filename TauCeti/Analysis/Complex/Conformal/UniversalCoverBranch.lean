@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
-public import TauCeti.Analysis.Complex.Conformal.Continuation.Trans
-public import TauCeti.Analysis.Complex.Conformal.Monodromy
+import TauCeti.Analysis.Complex.Conformal.Continuation.Trans
+import TauCeti.Analysis.Complex.Conformal.Monodromy
 import Mathlib.Analysis.Analytic.Composition
 import Mathlib.Analysis.Analytic.Linear
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.Topology.ContinuousMap.Compact
+public import TauCeti.Analysis.Complex.Conformal.Continuation.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # The branch of a continuable germ on the universal cover

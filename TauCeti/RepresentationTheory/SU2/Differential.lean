@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Analytic
+import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Analytic
 public import TauCeti.RepresentationTheory.SU2.HolomorphicExtension
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.RepresentationTheory.ClassicalGroups.Differential.Basic
 
 /-!
 # The differential of the holomorphic symmetric-power extension

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Height
-public import TauCeti.RingTheory.Length.MinimalPrimes
+import TauCeti.RingTheory.Length.MinimalPrimes
 import Mathlib.Data.ENat.BigOperators
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 import TauCeti.Algebra.Module.Torsion.Snake
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Localization
 import TauCeti.RingTheory.QuotSMulTop
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The intersection of two principal divisors

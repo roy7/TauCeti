@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.PrimeField
-public import TauCeti.Algebra.AlgebraicGroup.Representation.GeneratedFlag
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.PrimeField
+import TauCeti.Algebra.AlgebraicGroup.Representation.GeneratedFlag
+import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
-public import TauCeti.Algebra.Module.Submodule.Quotient.Basic
-public import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Algebra.Coalgebra.Subcomodule.Transport
+import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import TauCeti.Algebra.Module.Submodule.Map
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Flag.Span
+public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # The represented flag as a comodule of the prime-field F4 carrier

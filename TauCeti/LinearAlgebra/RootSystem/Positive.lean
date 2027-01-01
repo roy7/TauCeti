@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.LinearIndependent.AddSubmonoidClosure
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.LinearAlgebra.Span.AddMonoidHom
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Positive and negative roots

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.BridgeTuple
 public import TauCeti.Combinatorics.Tree.Plane.Labelling.Basic
-public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 public import Mathlib.Data.Nat.Choose.Multinomial
 import TauCeti.Combinatorics.Tree.Plane.Enumeration
 import TauCeti.SetTheory.Cardinal.Finite

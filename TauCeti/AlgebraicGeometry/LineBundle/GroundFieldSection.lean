@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.FieldTheory.IsSepClosed
 public import TauCeti.AlgebraicGeometry.BaseChangeSection
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Dual
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.FinitePresentation
@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.Modules.Dual
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
 
 /-!
 # Nonvanishing sections at points descended from the ground field

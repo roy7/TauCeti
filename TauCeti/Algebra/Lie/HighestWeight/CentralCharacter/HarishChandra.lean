@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
+import TauCeti.Algebra.Lie.UniversalEnveloping.Abelian
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Triangular
+import TauCeti.Algebra.Lie.UniversalEnveloping.Triangular
 -- Non-public: an element of `U(𝔟)` is congruent to its character value modulo the induced
 -- relations, used only inside the proof of the evaluation formula.
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
@@ -17,6 +17,7 @@ import Mathlib.Algebra.CharZero.Infinite
 -- Non-public: elements of `S(H)` are separated by their values at weights, used only to prove
 -- that the projection is multiplicative on the centre.
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Harish-Chandra projection

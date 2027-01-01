@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.Probability.Distributions.Semicircle.PDF
+import TauCeti.Probability.Distributions.Semicircle.PDF
 import TauCeti.MeasureTheory.Function.PolynomialMemLp
+public import TauCeti.Probability.Distributions.Semicircle.Basic
+import TauCeti.Probability.Distributions.Affine
 
 /-!
 # Semicircle laws with prescribed centre and variance

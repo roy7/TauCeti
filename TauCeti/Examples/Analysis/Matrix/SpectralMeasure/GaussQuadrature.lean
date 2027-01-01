@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos.GaussQuadrature
+import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos.GaussQuadrature
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.Moments.CompactDeterminacy
+public import TauCeti.Analysis.OrthogonalPolynomials.GaussQuadrature
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
 
 /-!
 # Checks for the Gauss rules of a spectral measure

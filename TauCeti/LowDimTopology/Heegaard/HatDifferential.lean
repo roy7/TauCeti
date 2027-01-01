@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Data.Set.Card
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Order.Pi
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.LinearAlgebra.Finsupp.Supported
-public import TauCeti.LowDimTopology.Heegaard.Admissibility
+import TauCeti.Algebra.Order.Pi
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.LowDimTopology.Heegaard.Admissibility
 public import TauCeti.LowDimTopology.Heegaard.Nice
 public import TauCeti.LowDimTopology.Heegaard.RelativeGrading
 public import TauCeti.LowDimTopology.Heegaard.SpincAdmissibility

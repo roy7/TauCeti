@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homeomorph.ClosedBall.Basic
-public import TauCeti.Topology.Homotopy.Isotopy.Restrict
+import TauCeti.Topology.Homotopy.Isotopy.Restrict
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
 
 /-!
 # Alexander's trick

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.AdelicSpinorNorm.Basic
 public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Isometry
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Isometric transport of the adelic spinor norm

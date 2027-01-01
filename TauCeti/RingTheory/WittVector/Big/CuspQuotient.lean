@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.CuspTruncationSet.PTypicalIndex
-public import TauCeti.RingTheory.WittVector.Big.PTypical.Decomposition
+import TauCeti.RingTheory.WittVector.Big.PTypical.Decomposition
 public import TauCeti.RingTheory.WittVector.Big.RestrictionKernel
+public import TauCeti.RingTheory.WittVector.Big.Frobenius
+public import TauCeti.RingTheory.WittVector.Truncated.Ghost
 
 /-!
 # Big Witt vectors on the cusp truncation sets

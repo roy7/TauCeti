@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.Character.Rows
+import TauCeti.RepresentationTheory.GroupAlgebra.Character.Rows
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.ClassTriangleCost
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Tied rows for the characters, with hypotheses on character classes

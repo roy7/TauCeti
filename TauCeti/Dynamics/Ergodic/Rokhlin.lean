@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.MeasurableSpace.CountablyGenerated
-public import TauCeti.Dynamics.Ergodic.InducedMap.Kac
-public import TauCeti.Logic.Function.Iterate
+import TauCeti.Dynamics.Ergodic.InducedMap.Kac
+import TauCeti.Logic.Function.Iterate
+public import Mathlib.Dynamics.Ergodic.Ergodic
 
 /-!
 # The Rokhlin lemma

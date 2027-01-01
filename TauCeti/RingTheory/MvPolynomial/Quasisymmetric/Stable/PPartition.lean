@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Basis
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Basis
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Reverse
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The P-partition enumerator as a quasisymmetric function

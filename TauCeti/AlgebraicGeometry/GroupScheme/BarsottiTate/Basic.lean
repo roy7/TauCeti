@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Functor.OfSequence
-public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
+import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
 public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Tower
 import all TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat
-import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Iterated
+public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Iterated
 import TauCeti.CategoryTheory.Functor.InverseSystem
 import TauCeti.CategoryTheory.Functor.OfSequence
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono

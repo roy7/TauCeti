@@ -17,6 +17,11 @@ import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Smooth
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Degree
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Divisor
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The scheme of rank-one nonspecial divisors represents the rank-one nonspecial Picard classes

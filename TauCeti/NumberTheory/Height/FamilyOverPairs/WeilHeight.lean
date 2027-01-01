@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.FamilyOverPairs.ProductFormula
+import TauCeti.NumberTheory.Height.FamilyOverPairs.ProductFormula
 import TauCeti.NumberTheory.Height.NumberField
+public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Constant families of equal Weil height with different height bounds

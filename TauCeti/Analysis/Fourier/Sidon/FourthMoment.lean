@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.AdditiveEnergy
-public import TauCeti.Analysis.Fourier.Sidon.Comparison
-public import TauCeti.Probability.Distributions.Steinhaus.FourthMoment
+import TauCeti.Analysis.Fourier.AdditiveEnergy
+import TauCeti.Analysis.Fourier.Sidon.Comparison
+import TauCeti.Probability.Distributions.Steinhaus.FourthMoment
+public import TauCeti.Analysis.Fourier.Sidon.Basic
+public import Mathlib.Combinatorics.Additive.Energy
+public import TauCeti.Probability.Distributions.Steinhaus.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # A fourth-moment obstruction to Sidon comparison

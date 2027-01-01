@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Laplacian
-public import TauCeti.Analysis.Calculus.DerivativeTest
+import TauCeti.Analysis.Calculus.DerivativeTest
 
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Laplacian at an interior local extremum

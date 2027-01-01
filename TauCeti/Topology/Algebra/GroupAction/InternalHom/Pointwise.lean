@@ -8,6 +8,10 @@ module
 public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.Topology.Algebra.Group.CompactOpen
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pointwise homomorphisms with the conjugation action

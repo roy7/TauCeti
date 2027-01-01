@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
-public import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.WeightedSumSquares
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The equivariance defect of a shifted angular momentum

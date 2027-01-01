@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
+import TauCeti.Analysis.Complex.UpperHalfPlane.HalfPlane
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.VertexAngle
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.ConjJ
 import Mathlib.Analysis.Calculus.Deriv.Star
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle.Between
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Reflections in hyperbolic geodesics

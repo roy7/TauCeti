@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.DividedPowerAlgebra.Exp
 public import TauCeti.RingTheory.DividedPowerAlgebra.Grading
-public import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Component
 
 /-!
 # Base change of divided power algebras

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.MellinTransform.Convolution
 import TauCeti.Analysis.MellinTransform.Decay
 import TauCeti.Topology.Instances.Real.TSupport
+import TauCeti.Analysis.MellinTransform.Basic
 
 /-!
 # The Mellin cutoff kernel

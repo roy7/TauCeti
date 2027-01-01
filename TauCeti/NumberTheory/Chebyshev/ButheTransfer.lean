@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebyshev.ThetaTransfer
+import TauCeti.NumberTheory.Chebyshev.ThetaTransfer
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Unoffset
+public import Mathlib.NumberTheory.Chebyshev
 
 /-!
 # Büthe's `√x`-normalised transfer from `θ` to `π`

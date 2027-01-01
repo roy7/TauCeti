@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.CrossedProduct.Regular
-public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Discrete
+import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Discrete
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.Indicator
 import Mathlib.Analysis.Normed.Operator.Extend
+import TauCeti.MeasureTheory.Group.ModularCharacter
+public import TauCeti.MeasureTheory.Measure.Count.Topology
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Fourier coefficients of discrete regular crossed products

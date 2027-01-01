@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.Pullback
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.Jacobson.Basic
 public import TauCeti.RingTheory.TwoSidedIdeal.Quotient
+public import Mathlib.RingTheory.Jacobson.Radical
 
 /-!
 # The double of a ring along a two-sided ideal

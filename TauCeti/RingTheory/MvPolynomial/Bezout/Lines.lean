@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.MvPolynomial.Finrank
+import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.Algebra.MvPolynomial.AffineMap
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.AffineSpace.Transverse

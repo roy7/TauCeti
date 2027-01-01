@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Geometry.Manifold.ContMDiff.Defs
 import Mathlib.Basic.Sign.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Reparametrization of signed geodesic curvature

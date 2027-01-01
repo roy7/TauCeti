@@ -7,9 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.Topology.Algebra.PointTopology.Separation
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.Topology.Algebra.IsOpenUnits
 
 /-!
 # Second-countable spaces of points of schemes

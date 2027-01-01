@@ -10,6 +10,9 @@ public import Mathlib.Analysis.RCLike.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
 import TauCeti.Analysis.InnerProductSpace.GramSchmidt.BlockTriangular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weighted block-triangular `QR` factorization of an invertible matrix

@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Cochain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.OrientationChange
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
 public import TauCeti.LinearAlgebra.Finsupp.IntLinearMap
 import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse cochain complex

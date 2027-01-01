@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Sl2.Kostant.Multiplication
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
 import TauCeti.Algebra.Ring.Subgroup
 import Mathlib.Tactic.FinCases
+public import TauCeti.RingTheory.Binomial
 
 /-!
 # The ordered span of the rank-one Kostant form

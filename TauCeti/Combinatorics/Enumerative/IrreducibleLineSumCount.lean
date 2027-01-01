@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Enumerative.MarginMatrix
 public import TauCeti.Data.Matrix.LineSum.Component
 import TauCeti.Data.Matrix.LineSum.PermMatrix
 import TauCeti.GroupTheory.Perm.PrescribedCycles
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Counting irreducible matrices with constant line sums

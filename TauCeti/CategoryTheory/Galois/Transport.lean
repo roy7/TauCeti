@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Galois.IsFundamentalgroup
-public import TauCeti.CategoryTheory.Galois.Connected
+import TauCeti.CategoryTheory.Galois.Connected
 
 /-!
 # Transporting the Galois-category axioms along an equivalence

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Coding
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Mixture
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Mixture
 import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Joint.Representation
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Correspondence
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Measurable
 
 /-!
 # Aldous–Hoover codings and graphon mixing measures

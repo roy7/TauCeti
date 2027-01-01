@@ -12,6 +12,7 @@ import TauCeti.RingTheory.Henselian.Quotient
 import TauCeti.RingTheory.StrictHenselization.Etale
 import TauCeti.RingTheory.StrictHenselization.Henselian
 import TauCeti.RingTheory.StrictHenselization.Lift
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The strict henselization of a quotient

@@ -11,6 +11,10 @@ import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Geometry.Diffeomorphism.Rectangle.IsometricAtPoint
 import TauCeti.Geometry.Symplectic.Annulus.Exp.Reduction
 import TauCeti.Geometry.Symplectic.Annulus.PlaneIsotopy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The strict annulus fixed-point theorem

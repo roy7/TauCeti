@@ -7,10 +7,10 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.Topology.Algebra.ValuativeRel.Completion
-public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
-public import TauCeti.NumberTheory.LocalField.Unramified.ZHat
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+import TauCeti.NumberTheory.LocalField.Unramified.ZHat
+import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 public import TauCeti.Topology.Algebra.UniformRing
 
 /-!

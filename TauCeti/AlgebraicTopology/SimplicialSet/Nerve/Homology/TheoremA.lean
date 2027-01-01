@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Terminal
 import Mathlib.CategoryTheory.Limits.EssentiallySmall
 import TauCeti.Algebra.Homology.Functor.AsFunctor
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.CostructuredArrow
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.DerivedColimit
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Homology.Homotopy
 import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Adjunction.Evaluation
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 
 /-!
 # Quillen's Theorem A in homology

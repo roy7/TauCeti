@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
-public import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+import TauCeti.CategoryTheory.Monoidal.Closed.Kernels
+public import Mathlib.CategoryTheory.Limits.Shapes.Kernels
 
 /-!
 # Internal-Hom comparisons and cokernel presentations

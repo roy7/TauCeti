@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LocalProperties.Exactness
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.Algebra.Module.LocalizedModule.Map
+import TauCeti.Algebra.Module.LocalizedModule.Map
 
 import Mathlib.Algebra.Module.LocalizedModule.Away
 import TauCeti.Algebra.Algebra.IsUnit

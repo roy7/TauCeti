@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Splitting
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Splitting
 
 /-!
 # The norm coefficient of `ℚ(i)` at `5`

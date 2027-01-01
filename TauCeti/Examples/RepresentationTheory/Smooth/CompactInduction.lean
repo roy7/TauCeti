@@ -7,8 +7,12 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
-public import TauCeti.RepresentationTheory.Smooth.CompactInduction.Compact
+import TauCeti.RepresentationTheory.Smooth.CompactInduction.Compact
 import TauCeti.NumberTheory.LocalField.UnitFiltration.UnitProOrder
+public import TauCeti.RepresentationTheory.Smooth.CompactInduction
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 
 /-!
 # A compact induction that is not a compact object

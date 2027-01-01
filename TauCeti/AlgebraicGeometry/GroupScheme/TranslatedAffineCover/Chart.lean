@@ -6,7 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.TranslatedAffineCover.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Chart
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Chart
 
 import Mathlib.RingTheory.Localization.InvSubmonoid
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant

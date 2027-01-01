@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
-public import TauCeti.NumberTheory.DirichletCharacter.GaussSum
+import TauCeti.NumberTheory.DirichletCharacter.GaussSum
 import Mathlib.NumberTheory.ZetaValues
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Basic
@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Even
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Cotangent
 import TauCeti.NumberTheory.LSeries.ZMod
+import Mathlib.NumberTheory.LSeries.Nonvanishing
+public import Mathlib.Analysis.Fourier.ZMod
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Generalized Bernoulli numbers and primitive character sums

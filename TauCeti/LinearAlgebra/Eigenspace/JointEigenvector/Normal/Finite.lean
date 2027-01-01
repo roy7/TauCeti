@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Normal.Basic
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+public import Mathlib.GroupTheory.Index
 
 /-!
 # Finiteness of the normal-subgroup joint-weight action

@@ -7,16 +7,18 @@ module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.Topology.MetricSpace.Ultra.ContinuousMaps
-public import TauCeti.Algebra.Polynomial.Binomial
-public import TauCeti.Analysis.Normed.Module.InfiniteSum
+import TauCeti.Algebra.Polynomial.Binomial
+import TauCeti.Analysis.Normed.Module.InfiniteSum
 public import TauCeti.NumberTheory.Padics.Disc
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.NatLERec
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 import TauCeti.Data.ZMod.Cast
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Curry
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
+public import Mathlib.Analysis.Normed.Group.Ultra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Analytic stages on `ℤ_p` and their evaluation
