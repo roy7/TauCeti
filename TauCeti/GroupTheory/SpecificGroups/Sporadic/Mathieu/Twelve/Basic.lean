@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.Perm.Cycle.Concrete
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift.Generators
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 
@@ -47,15 +47,16 @@ particular the presented group is nontrivial.
 
 Finally it computes the order of the model, `95040`. Along the base `0, 1, 2, 3, 4` the model has
 basic orbits of lengths `12`, `11`, `10`, `9` and `8`: for each `i < 5` an explicit list of elements
-of the model fixes `0, …, i - 1` and sends `i` to each of `i, …, 11`. The two generators, and every
-product `s * r` of an element `s` of the `j`-th list with an element `r` of the `i`-th list for
-`i ≤ j`, sift through these lists from the `i`-th on, which by
-`Subgroup.natCard_eq_prod_length_of_siftCheck` pins the order to the product of their lengths. The
-sifts are run by `decide` in the kernel. To keep them cheap, every listed element is a product of at
-most two of ten permutations given by tables of images: the ATLAS generators and eight further
-elements of the model, each checked to be a word in the ATLAS generators. The same argument shows
-that `0, 1, 2, 3, 4` is a base: only the identity of the model fixes these five points. The first
-list, whose `12` elements send `0` to every point, shows that the model is transitive.
+of the model fixes `0, …, i - 1` and sends `i` to each of `i, …, 11`. For each `i` a few elements of
+the model that fix `0, …, i - 1` generate a subgroup containing the lists from the `i`-th on, and
+the product `s * r` of each of these generators `s` with each element `r` of the `i`-th list sifts
+through the lists from the `i`-th on, which by `Subgroup.natCard_eq_prod_length_of_sift_generators`
+pins the order to the product of their lengths. The sifts are run by `decide` in the kernel. To keep
+them cheap, every listed element is a product of at most two of ten permutations given by tables of
+images: the ATLAS generators and eight further elements of the model, each checked to be a word in
+the generators of the level before. The same argument shows that `0, 1, 2, 3, 4` is a base: only the
+identity of the model fixes these five points. The first list, whose `12` elements send `0` to every
+point, shows that the model is transitive.
 
 The surjection and the model order give a lower bound of `95040` on the order of the presented
 group whenever its `Nat.card` is positive. This condition excludes the junk value `0` for an
@@ -281,8 +282,8 @@ namespace M12
 /- The kernel evaluates a permutation given by its tables of images and inverse images much faster
 than a product of cycles or a long word, so the sifting computations below run on such tables: the
 two ATLAS generators, and for each `1 ≤ i ≤ 4` two elements of `M12` fixing `0, …, i - 1`. Each of
-the latter is checked once to be a word in the ATLAS generators, and the representatives along the
-base are products of at most two of these ten tables, so that sifting stays cheap. -/
+the latter is checked once to be a word in the two of the level before, and the representatives
+along the base are products of at most two of these ten tables, so that sifting stays cheap. -/
 
 /-- The generator `M12.a`, given by its table of images; it is an involution. -/
 private def aTable : Equiv.Perm (Fin 12) where
@@ -314,48 +315,48 @@ private def h1 : Equiv.Perm (Fin 12) where
   left_inv := by decide
   right_inv := by decide
 
-/-- A permutation fixing `0, 1`, given by its tables of images and inverse images; by
-`g2_eq` it is a word in the ATLAS generators. -/
+/-- A permutation fixing `0, 1`, given by its tables of images and inverse images; by `g2_eq` it is
+a word in `g1` and `h1`. -/
 private def g2 : Equiv.Perm (Fin 12) where
   toFun := ![0, 1, 8, 11, 6, 5, 2, 10, 4, 9, 3, 7]
   invFun := ![0, 1, 6, 10, 8, 5, 4, 11, 2, 9, 7, 3]
   left_inv := by decide
   right_inv := by decide
 
-/-- A permutation fixing `0, 1`, given by its tables of images and inverse images; by
-`h2_eq` it is a word in the ATLAS generators. -/
+/-- A permutation fixing `0, 1`, given by its tables of images and inverse images; by `h2_eq` it is
+a word in `g1` and `h1`. -/
 private def h2 : Equiv.Perm (Fin 12) where
   toFun := ![0, 1, 11, 4, 6, 10, 9, 7, 8, 3, 2, 5]
   invFun := ![0, 1, 10, 9, 3, 11, 4, 7, 8, 6, 5, 2]
   left_inv := by decide
   right_inv := by decide
 
-/-- A permutation fixing `0, 1, 2`, given by its tables of images and inverse images; by
-`g3_eq` it is a word in the ATLAS generators. -/
+/-- A permutation fixing `0, 1, 2`, given by its tables of images and inverse images; by `g3_eq` it
+is a word in `g2` and `h2`. -/
 private def g3 : Equiv.Perm (Fin 12) where
   toFun := ![0, 1, 2, 9, 3, 5, 7, 11, 6, 10, 4, 8]
   invFun := ![0, 1, 2, 4, 10, 5, 8, 6, 11, 3, 9, 7]
   left_inv := by decide
   right_inv := by decide
 
-/-- A permutation fixing `0, 1, 2`, given by its tables of images and inverse images; by
-`h3_eq` it is a word in the ATLAS generators. -/
+/-- A permutation fixing `0, 1, 2`, given by its tables of images and inverse images; by `h3_eq` it
+is a word in `g2` and `h2`. -/
 private def h3 : Equiv.Perm (Fin 12) where
   toFun := ![0, 1, 2, 4, 5, 11, 7, 8, 9, 6, 10, 3]
   invFun := ![0, 1, 2, 11, 3, 4, 9, 6, 7, 8, 10, 5]
   left_inv := by decide
   right_inv := by decide
 
-/-- A permutation fixing `0, 1, 2, 3`, given by its tables of images and inverse images; by
-`g4_eq` it is a word in the ATLAS generators. -/
+/-- A permutation fixing `0, 1, 2, 3`, given by its tables of images and inverse images; by `g4_eq`
+it is a word in `g3` and `h3`. -/
 private def g4 : Equiv.Perm (Fin 12) where
   toFun := ![0, 1, 2, 3, 9, 11, 4, 5, 6, 8, 7, 10]
   invFun := ![0, 1, 2, 3, 6, 7, 8, 10, 9, 4, 11, 5]
   left_inv := by decide
   right_inv := by decide
 
-/-- A permutation fixing `0, 1, 2, 3`, given by its tables of images and inverse images; by
-`h4_eq` it is a word in the ATLAS generators. -/
+/-- A permutation fixing `0, 1, 2, 3`, given by its tables of images and inverse images; by `h4_eq`
+it is a word in `g3` and `h3`. -/
 private def h4 : Equiv.Perm (Fin 12) where
   toFun := ![0, 1, 2, 3, 7, 9, 5, 8, 11, 10, 6, 4]
   invFun := ![0, 1, 2, 3, 11, 6, 10, 4, 7, 5, 9, 8]
@@ -373,55 +374,55 @@ private theorem h1_eq :
       bTable⁻¹ * aTable * bTable * aTable * bTable * aTable * bTable⁻¹ * aTable := by
   decide +kernel
 
-private theorem g2_eq :
-    g2 = bTable⁻¹ * aTable * bTable * aTable * bTable⁻¹ * aTable * bTable * aTable * bTable *
-      aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable * aTable := by
+private theorem g2_eq : g2 = h1⁻¹ * g1⁻¹ * h1⁻¹ * g1⁻¹ * g1⁻¹ * h1⁻¹ := by
   decide +kernel
 
-private theorem h2_eq :
-    h2 = bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable⁻¹ *
-      aTable * bTable * aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable * aTable *
-      bTable⁻¹ * aTable * bTable * aTable * bTable * aTable * bTable⁻¹ * aTable * bTable⁻¹ *
-      aTable * bTable * aTable * bTable⁻¹ := by
+private theorem h2_eq : h2 = g1 * g1 * h1⁻¹ * g1⁻¹ * h1 * g1 := by
   decide +kernel
 
-private theorem g3_eq :
-    g3 = aTable * bTable⁻¹ * aTable * bTable * aTable * bTable * aTable * bTable⁻¹ * aTable *
-      bTable⁻¹ * aTable * bTable * aTable * bTable * aTable * bTable * aTable * bTable⁻¹ * aTable *
-      bTable * aTable * bTable⁻¹ * aTable * bTable⁻¹ := by
+private theorem g3_eq : g3 = g2 * h2⁻¹ * g2 * h2 * g2 * h2⁻¹ * g2⁻¹ := by
   decide +kernel
 
-private theorem h3_eq :
-    h3 = aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable * aTable * bTable * aTable *
-      bTable * aTable * bTable * aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable * aTable *
-      bTable * aTable * bTable * aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable⁻¹ *
-      aTable := by
+private theorem h3_eq : h3 = g2 * g2 * h2⁻¹ * g2 * g2 * h2 * g2⁻¹ * h2⁻¹ * g2⁻¹ := by
   decide +kernel
 
-private theorem g4_eq :
-    g4 = aTable * bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable * aTable * bTable⁻¹ * aTable *
-      bTable * aTable * bTable * aTable * bTable⁻¹ * aTable * bTable * aTable * bTable * aTable *
-      bTable⁻¹ * aTable := by
+private theorem g4_eq : g4 = g3 * g3 * h3⁻¹ * g3⁻¹ * h3 := by
   decide +kernel
 
-private theorem h4_eq :
-    h4 = aTable * bTable * aTable * bTable * aTable * bTable * aTable * bTable * aTable * bTable⁻¹ *
-      aTable * bTable⁻¹ * aTable * bTable * aTable * bTable * aTable * bTable⁻¹ * aTable *
-      bTable⁻¹ * aTable * bTable⁻¹ * aTable * bTable * aTable * bTable⁻¹ * aTable * bTable := by
+private theorem h4_eq : h4 = g3 * g3 * h3⁻¹ * g3 * g3 := by
   decide +kernel
 
 private theorem aTable_eq : aTable = a := by decide +kernel
 
 private theorem bTable_eq : bTable = b := by decide +kernel
 
-/-- The ten tables lie in `M12`. -/
-private theorem tables_mem :
-    aTable ∈ M12 ∧ bTable ∈ M12 ∧ g1 ∈ M12 ∧ h1 ∈ M12 ∧ g2 ∈ M12 ∧ h2 ∈ M12 ∧ g3 ∈ M12 ∧
-      h3 ∈ M12 ∧ g4 ∈ M12 ∧ h4 ∈ M12 := by
-  have ha : aTable ∈ M12 := aTable_eq ▸ a_mem
-  have hb : bTable ∈ M12 := bTable_eq ▸ b_mem
-  simp only [g1_eq, h1_eq, g2_eq, h2_eq, g3_eq, h3_eq, g4_eq, h4_eq, mul_mem_cancel_right ha,
-    mul_mem_cancel_right hb, mul_mem_cancel_right (inv_mem hb), ha, hb, inv_mem hb, and_self]
+/-- Generators along the base: for `i < 5`, the list `generators i` consists of tables that fix
+`0, …, i - 1`. -/
+private def generators : ℕ → List (Equiv.Perm (Fin 12))
+  | 0 => [aTable, bTable]
+  | 1 => [g1, h1]
+  | 2 => [g2, h2]
+  | 3 => [g3, h3]
+  | 4 => [g4, h4]
+  | _ => []
+
+/-- The generators of level `i + 1` are words in those of level `i`. -/
+private theorem generators_succ_mem : ∀ i, i + 1 < 5 → ∀ s ∈ generators (i + 1),
+    s ∈ Subgroup.closure {g | g ∈ generators i} := by
+  intro i hi
+  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
+    fun g hg ↦ Subgroup.subset_closure hg
+  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
+  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  replace hi : i < 4 := by omega
+  interval_cases i
+  all_goals
+    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
+      and_true] at h ⊢
+  · simp [g1_eq, h1_eq, mul_mem_cancel_right, h]
+  · simp [g2_eq, h2_eq, mul_mem_cancel_right, h]
+  · simp [g3_eq, h3_eq, mul_mem_cancel_right, h]
+  · simp [g4_eq, h4_eq, mul_mem_cancel_right, h]
 
 /-- Representatives along the base `0, 1, 2, 3, 4`: for `i < 5`, the list `transversal i` consists
 of elements of `M12`, written as products of at most two of the tables above and their inverses,
@@ -435,27 +436,21 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 12))
   | 4 => [1, h4⁻¹ * g4, g4⁻¹, h4, g4 * g4, g4, h4 * g4, h4⁻¹]
   | _ => []
 
-private theorem mem_of_mem_transversal {i : ℕ} {r : Equiv.Perm (Fin 12)} (hr : r ∈ transversal i) :
-    r ∈ M12 := by
-  obtain ⟨ha, hb, hg1, hh1, hg2, hh2, hg3, hh3, hg4, hh4⟩ := tables_mem
-  revert r
-  match i with
-  | 0 | 1 | 2 | 3 | 4 =>
-    simp only [transversal, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff,
-      implies_true, and_true, mul_mem_cancel_right ha, mul_mem_cancel_right hb,
-      mul_mem_cancel_right hg1, mul_mem_cancel_right hh1, mul_mem_cancel_right hg2,
-      mul_mem_cancel_right hh2,
-      mul_mem_cancel_right (inv_mem hg2), mul_mem_cancel_right hg3,
-      mul_mem_cancel_right (inv_mem hg3), mul_mem_cancel_right hg4, inv_mem_iff, ha, hb, hg1,
-      hh1, hg2, hh2, hg3, hh3, hg4, hh4, one_mem]
-  | _ + 5 => simp [transversal]
+private theorem mem_transversal : ∀ i < 5, ∀ r ∈ transversal i,
+    r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} := by
+  intro i hi
+  have h : ∀ j < 5, i ≤ j → ∀ g ∈ generators j,
+      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} :=
+    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
+  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} = K at h ⊢
+  interval_cases i <;>
+  · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
+      List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,
+      true_and, true_imp_iff] at h ⊢
+    simp [mul_mem_cancel_right, h]
 
-private theorem mem_transversal : ∀ i < 5, ∀ r ∈ transversal i, r ∈ M12 :=
-  fun _ _ _ ↦ mem_of_mem_transversal
-
-private theorem le_closure_tables : M12 ≤ Subgroup.closure {g | g ∈ [aTable, bTable]} := by
-  rw [M12_def, aTable_eq, bTable_eq]
-  exact Subgroup.closure_mono (by simp [Set.insert_subset_iff])
+private theorem eq_closure_generators : M12 = Subgroup.closure {g | g ∈ generators 0} := by
+  simp [generators, M12_def, aTable_eq, bTable_eq, Set.insert_def]
 
 private theorem transversalCheck_eq_true :
     TauCeti.transversalCheck (Fin.ofNat 12) transversal 5 = true := by
@@ -463,23 +458,21 @@ private theorem transversalCheck_eq_true :
 
 /-- The model acts transitively on the `12` points. -/
 instance isPretransitive : MulAction.IsPretransitive M12 (Fin 12) :=
-  Subgroup.isPretransitive_of_transversalCheck (by decide) (mem_transversal 0 (by decide))
+  Subgroup.isPretransitive_of_transversalCheck (by decide)
+    (fun _ hr ↦ eq_closure_generators ▸ Subgroup.mem_closure_of_mem_transversal generators_succ_mem
+      mem_transversal le_rfl (by decide) hr)
     transversalCheck_eq_true (by simp [transversal])
 
-private theorem sift_tables :
-    [aTable, bTable].all (TauCeti.sift (Fin.ofNat 12) transversal 0 5 1) = true := by
-  decide +kernel
-
-private theorem siftCheck_eq_true :
-    ∀ i < 5, TauCeti.siftCheck (Fin.ofNat 12) transversal 5 i = true := by
+private theorem sift_generators : ∀ i < 5, ((generators i).all fun s ↦ (transversal i).all fun r ↦
+    TauCeti.sift (Fin.ofNat 12) transversal i (5 - i) 1 (s * r)) = true := by
   intro i hi
   interval_cases i <;> decide +kernel
 
 /-- **The points `0, 1, 2, 3, 4` form a base of `M12`**: no element of `M12` other than `1` fixes
 all of them. -/
 theorem stabilizerChain_five_eq_bot : M12.stabilizerChain (Fin.ofNat 12) 5 = ⊥ :=
-  Subgroup.stabilizerChain_eq_bot_of_siftCheck le_closure_tables
-    transversalCheck_eq_true sift_tables siftCheck_eq_true
+  Subgroup.stabilizerChain_eq_bot_of_sift_generators (by decide) eq_closure_generators.le
+    generators_succ_mem mem_transversal (by decide) sift_generators
 
 end M12
 
@@ -487,8 +480,8 @@ end M12
 elements: along the base `0, 1, 2, 3, 4` its basic orbits have lengths `12`, `11`, `10`, `9` and
 `8`. -/
 theorem card_M12 : Nat.card M12 = 95040 := by
-  rw [Subgroup.natCard_eq_prod_length_of_siftCheck M12.mem_transversal M12.le_closure_tables
-    M12.transversalCheck_eq_true M12.sift_tables M12.siftCheck_eq_true]
+  rw [Subgroup.natCard_eq_prod_length_of_sift_generators (by decide) M12.eq_closure_generators
+    M12.generators_succ_mem M12.mem_transversal M12.transversalCheck_eq_true M12.sift_generators]
   decide
 
 /-- The group presented by the transcribed `M₁₂` presentation, when finite, has at least `95040`

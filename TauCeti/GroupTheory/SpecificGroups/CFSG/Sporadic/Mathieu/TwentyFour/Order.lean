@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift.Generators
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.PermutationModel
 
 /-!
@@ -21,11 +21,12 @@ Along the base `0, 1, 2, 3, 4, 5, 6` the model has basic orbits of lengths `24`,
 `0, 1, 2, 3, 4` has order `48`, with orbits of lengths `3` (the points `10, 16, 23`, which complete
 `0, …, 4` to an octad of the Steiner system `S(5, 8, 24)`) and `16` on the remaining points. For
 each `i < 7` an explicit list of elements of the model fixes `0, …, i - 1` and sends `i` to each
-point of its basic orbit. The two generators, and every product `s * r` of an element `s` of the
-`j`-th list with an element `r` of the `i`-th list for `i ≤ j`, sift through these lists from the
-`i`-th on, which by `Subgroup.natCard_eq_prod_length_of_siftCheck` pins the order to the product of
-their lengths. The same argument shows that `0, 1, 2, 3, 4, 5, 6` is a base: only the identity of
-the model fixes these seven points.
+point of its basic orbit. For each `i` a few elements of the model that fix `0, …, i - 1` generate a
+subgroup containing the lists from the `i`-th on, and the product `s * r` of each of these
+generators `s` with each element `r` of the `i`-th list sifts through the lists from the `i`-th on,
+which by `Subgroup.natCard_eq_prod_length_of_sift_generators` pins the order to the product of their
+lengths. The same argument shows that `0, 1, 2, 3, 4, 5, 6` is a base: only the identity of the
+model fixes these seven points.
 
 The sifts are run by `decide` in the kernel. To keep them cheap, every listed element is a product
 of at most three of fourteen permutations given by tables of images: the two ATLAS generators and
@@ -218,45 +219,37 @@ private theorem aTable_eq : aTable = a := by decide +kernel
 
 private theorem bTable_eq : bTable = b := by decide +kernel
 
-/-- The fourteen tables lie in `M24`. -/
-private theorem tables_mem :
-    aTable ∈ M24 ∧ bTable ∈ M24 ∧ g1 ∈ M24 ∧ h1 ∈ M24 ∧ g2 ∈ M24 ∧ h2 ∈ M24 ∧ g3 ∈ M24 ∧
-      h3 ∈ M24 ∧ g4 ∈ M24 ∧ h4 ∈ M24 ∧ g5 ∈ M24 ∧ h5 ∈ M24 ∧ k5 ∈ M24 ∧ g6 ∈ M24 := by
-  have ha : aTable ∈ M24 := aTable_eq ▸ a_mem
-  have hb : bTable ∈ M24 := bTable_eq ▸ b_mem
-  have hg1 : g1 ∈ M24 := by
-    simp only [g1_eq, mul_mem_cancel_right ha, inv_mem_iff, hb]
-  have hh1 : h1 ∈ M24 := by
-    simp only [h1_eq, mul_mem_cancel_right ha, mul_mem_cancel_right hb,
-      mul_mem_cancel_right (inv_mem hb), hb]
-  have hg2 : g2 ∈ M24 := by
-    simp only [g2_eq, mul_mem_cancel_right hg1, mul_mem_cancel_right (inv_mem hg1),
-      mul_mem_cancel_right hh1, hh1]
-  have hh2 : h2 ∈ M24 := by
-    simp only [h2_eq, mul_mem_cancel_right hg1, mul_mem_cancel_right (inv_mem hg1),
-      mul_mem_cancel_right hh1, inv_mem_iff, hg1]
-  have hg3 : g3 ∈ M24 := by
-    simp only [g3_eq, mul_mem_cancel_right hg2, mul_mem_cancel_right (inv_mem hg2),
-      mul_mem_cancel_right hh2, hg2]
-  have hh3 : h3 ∈ M24 := by
-    simp only [h3_eq, mul_mem_cancel_right hg2, mul_mem_cancel_right hh2, hg2]
-  have hg4 : g4 ∈ M24 := by
-    simp only [g4_eq, mul_mem_cancel_right hg3, mul_mem_cancel_right (inv_mem hg3),
-      mul_mem_cancel_right hh3, mul_mem_cancel_right (inv_mem hh3), inv_mem_iff, hh3]
-  have hh4 : h4 ∈ M24 := by
-    simp only [h4_eq, mul_mem_cancel_right (inv_mem hg3), mul_mem_cancel_right hh3, hh3]
-  have hg5 : g5 ∈ M24 := by
-    simp only [g5_eq, mul_mem_cancel_right (inv_mem hg4), mul_mem_cancel_right hh4, inv_mem_iff,
-      hg4]
-  have hh5 : h5 ∈ M24 := by
-    simp only [h5_eq, mul_mem_cancel_right hg4, mul_mem_cancel_right (inv_mem hg4),
-      mul_mem_cancel_right hh4, inv_mem_iff, hg4]
-  have hk5 : k5 ∈ M24 := by
-    simp only [k5_eq, mul_mem_cancel_right (inv_mem hg4), mul_mem_cancel_right hh4,
-      mul_mem_cancel_right (inv_mem hh4), inv_mem_iff, hh4]
-  have hg6 : g6 ∈ M24 := by
-    simp only [g6_eq, mul_mem_cancel_right hh5, mul_mem_cancel_right (inv_mem hk5), hg5]
-  exact ⟨ha, hb, hg1, hh1, hg2, hh2, hg3, hh3, hg4, hh4, hg5, hh5, hk5, hg6⟩
+/-- Generators along the base: for `i < 7`, the list `generators i` consists of tables that fix
+`0, …, i - 1`. -/
+private def generators : ℕ → List (Equiv.Perm (Fin 24))
+  | 0 => [aTable, bTable]
+  | 1 => [g1, h1]
+  | 2 => [g2, h2]
+  | 3 => [g3, h3]
+  | 4 => [g4, h4]
+  | 5 => [g5, h5, k5]
+  | 6 => [g6]
+  | _ => []
+
+/-- The generators of level `i + 1` are words in those of level `i`. -/
+private theorem generators_succ_mem : ∀ i, i + 1 < 7 → ∀ s ∈ generators (i + 1),
+    s ∈ Subgroup.closure {g | g ∈ generators i} := by
+  intro i hi
+  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
+    fun g hg ↦ Subgroup.subset_closure hg
+  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
+  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  replace hi : i < 6 := by omega
+  interval_cases i
+  all_goals
+    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
+      and_true] at h ⊢
+  · simp [g1_eq, h1_eq, mul_mem_cancel_right, h]
+  · simp [g2_eq, h2_eq, mul_mem_cancel_right, h]
+  · simp [g3_eq, h3_eq, mul_mem_cancel_right, h]
+  · simp [g4_eq, h4_eq, mul_mem_cancel_right, h]
+  · simp [g5_eq, h5_eq, k5_eq, mul_mem_cancel_right, h]
+  · simp [g6_eq, mul_mem_cancel_right, h]
 
 /-- Representatives along the base `0, 1, 2, 3, 4, 5, 6`: for `i < 7`, the list `transversal i`
 consists of elements of `M24`, written as products of at most three of the tables above and their
@@ -284,162 +277,36 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 24))
   | 6 => [1, g6⁻¹, g6]
   | _ => []
 
-private theorem mem_transversal : ∀ i < 7, ∀ r ∈ transversal i, r ∈ M24 := by
-  obtain ⟨ha, hb, hg1, hh1, hg2, hh2, hg3, hh3, hg4, hh4, hg5, hh5, hk5, hg6⟩ := tables_mem
+private theorem mem_transversal : ∀ i < 7, ∀ r ∈ transversal i,
+    r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 7 ∧ g ∈ generators j} := by
   intro i hi
+  have h : ∀ j < 7, i ≤ j → ∀ g ∈ generators j,
+      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 7 ∧ g ∈ generators j} :=
+    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
+  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 7 ∧ g ∈ generators j} = K at h ⊢
   interval_cases i <;>
-  simp only [transversal, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
-    mul_mem_cancel_right ha, mul_mem_cancel_right (inv_mem hb), mul_mem_cancel_right hg1,
-    mul_mem_cancel_right (inv_mem hg1), mul_mem_cancel_right hh1,
-    mul_mem_cancel_right (inv_mem hh1), mul_mem_cancel_right hg2,
-    mul_mem_cancel_right (inv_mem hg2), mul_mem_cancel_right hh2,
-    mul_mem_cancel_right (inv_mem hh2), mul_mem_cancel_right hg3,
-    mul_mem_cancel_right (inv_mem hg3), mul_mem_cancel_right hh3,
-    mul_mem_cancel_right (inv_mem hh3), mul_mem_cancel_right hg4,
-    mul_mem_cancel_right (inv_mem hg4), mul_mem_cancel_right hh4,
-    mul_mem_cancel_right (inv_mem hh4), mul_mem_cancel_right hg5,
-    mul_mem_cancel_right (inv_mem hg5), mul_mem_cancel_right hh5,
-    mul_mem_cancel_right (inv_mem hh5), inv_mem_iff, one_mem, ha, hb, hg1, hh1, hg2, hh2, hg3, hh3,
-    hg4, hh4, hg5, hh5, hk5, hg6, and_self]
+  · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
+      List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,
+      true_and, true_imp_iff] at h ⊢
+    simp [mul_mem_cancel_right, h]
 
-private theorem le_closure_tables : M24 ≤ Subgroup.closure {g | g ∈ [aTable, bTable]} := by
-  rw [M24_def, aTable_eq, bTable_eq]
-  exact Subgroup.closure_mono (by simp [Set.insert_subset_iff])
+private theorem eq_closure_generators : M24 = Subgroup.closure {g | g ∈ generators 0} := by
+  simp [generators, M24_def, aTable_eq, bTable_eq, Set.insert_def]
 
 private theorem transversalCheck_eq_true :
     TauCeti.transversalCheck (Fin.ofNat 24) transversal 7 = true := by
   decide +kernel
 
-private theorem sift_tables :
-    [aTable, bTable].all (TauCeti.sift (Fin.ofNat 24) transversal 0 7 1) = true := by
-  decide +kernel
-
-/- Split the sifting checks by both levels `i` and `j`, so each kernel computation checks only
-one pair of transversal lists and keeps its reduction cache small. The separate lemmas also keep
-the total work of each proof within the default heartbeat budget. -/
-private def siftPairCheck (i j : ℕ) : Bool :=
-  (transversal j).all fun s ↦ (transversal i).all fun r ↦
-    TauCeti.sift (Fin.ofNat 24) transversal i (7 - i) 1 (s * r)
-
-private theorem siftPairCheck_0_0 : siftPairCheck 0 0 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_0_1 : siftPairCheck 0 1 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_0_2 : siftPairCheck 0 2 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_0_3 : siftPairCheck 0 3 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_0_4 : siftPairCheck 0 4 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_0_5 : siftPairCheck 0 5 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_0_6 : siftPairCheck 0 6 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_1_1 : siftPairCheck 1 1 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_1_2 : siftPairCheck 1 2 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_1_3 : siftPairCheck 1 3 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_1_4 : siftPairCheck 1 4 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_1_5 : siftPairCheck 1 5 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_1_6 : siftPairCheck 1 6 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_2_2 : siftPairCheck 2 2 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_2_3 : siftPairCheck 2 3 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_2_4 : siftPairCheck 2 4 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_2_5 : siftPairCheck 2 5 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_2_6 : siftPairCheck 2 6 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_3_3 : siftPairCheck 3 3 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_3_4 : siftPairCheck 3 4 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_3_5 : siftPairCheck 3 5 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_3_6 : siftPairCheck 3 6 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_4_4 : siftPairCheck 4 4 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_4_5 : siftPairCheck 4 5 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_4_6 : siftPairCheck 4 6 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_5_5 : siftPairCheck 5 5 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_5_6 : siftPairCheck 5 6 = true := by
-  decide +kernel
-
-private theorem siftPairCheck_6_6 : siftPairCheck 6 6 = true := by
-  decide +kernel
-
-private theorem siftCheck_eq_true :
-    ∀ i < 7, TauCeti.siftCheck (Fin.ofNat 24) transversal 7 i = true := by
+private theorem sift_generators : ∀ i < 7, ((generators i).all fun s ↦ (transversal i).all fun r ↦
+    TauCeti.sift (Fin.ofNat 24) transversal i (7 - i) 1 (s * r)) = true := by
   intro i hi
-  -- By definition, `TauCeti.siftCheck … 7 i` is `((List.range 7).filter (i ≤ ·)).all
-  -- (siftPairCheck i)`. At each numeral `i` the filtered range reduces to the literal list
-  -- `[i, …, 6]`, so each `change` below only unfolds that definition.
-  interval_cases i
-  · change [0, 1, 2, 3, 4, 5, 6].all (siftPairCheck 0) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_0_0, siftPairCheck_0_1,
-      siftPairCheck_0_2, siftPairCheck_0_3, siftPairCheck_0_4, siftPairCheck_0_5,
-      siftPairCheck_0_6, Bool.true_and]
-  · change [1, 2, 3, 4, 5, 6].all (siftPairCheck 1) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_1_1, siftPairCheck_1_2,
-      siftPairCheck_1_3, siftPairCheck_1_4, siftPairCheck_1_5, siftPairCheck_1_6,
-      Bool.true_and]
-  · change [2, 3, 4, 5, 6].all (siftPairCheck 2) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_2_2, siftPairCheck_2_3,
-      siftPairCheck_2_4, siftPairCheck_2_5, siftPairCheck_2_6, Bool.true_and]
-  · change [3, 4, 5, 6].all (siftPairCheck 3) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_3_3, siftPairCheck_3_4,
-      siftPairCheck_3_5, siftPairCheck_3_6, Bool.true_and]
-  · change [4, 5, 6].all (siftPairCheck 4) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_4_4, siftPairCheck_4_5,
-      siftPairCheck_4_6, Bool.true_and]
-  · change [5, 6].all (siftPairCheck 5) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_5_5, siftPairCheck_5_6,
-      Bool.true_and]
-  · change [6].all (siftPairCheck 6) = true
-    simp only [List.all_cons, List.all_nil, siftPairCheck_6_6, Bool.true_and]
+  interval_cases i <;> decide +kernel
 
 /-- **The points `0, 1, 2, 3, 4, 5, 6` form a base of `M24`**: no element of `M24` other than `1`
 fixes all of them. -/
 theorem stabilizerChain_seven_eq_bot : M24.stabilizerChain (Fin.ofNat 24) 7 = ⊥ :=
-  Subgroup.stabilizerChain_eq_bot_of_siftCheck le_closure_tables
-    transversalCheck_eq_true sift_tables siftCheck_eq_true
+  Subgroup.stabilizerChain_eq_bot_of_sift_generators (by decide) eq_closure_generators.le
+    generators_succ_mem mem_transversal (by decide) sift_generators
 
 end M24
 
@@ -447,8 +314,8 @@ end M24
 `244823040 = 24 * 23 * 22 * 21 * 20 * 16 * 3` elements: along the base `0, 1, 2, 3, 4, 5, 6` its
 basic orbits have lengths `24`, `23`, `22`, `21`, `20`, `16` and `3`. -/
 theorem card_M24 : Nat.card M24 = 244823040 := by
-  rw [Subgroup.natCard_eq_prod_length_of_siftCheck M24.mem_transversal M24.le_closure_tables
-    M24.transversalCheck_eq_true M24.sift_tables M24.siftCheck_eq_true]
+  rw [Subgroup.natCard_eq_prod_length_of_sift_generators (by decide) M24.eq_closure_generators
+    M24.generators_succ_mem M24.mem_transversal M24.transversalCheck_eq_true M24.sift_generators]
   decide
 
 /-- The group presented by the presentation of `M₂₄`, when finite, has at least `244823040`
