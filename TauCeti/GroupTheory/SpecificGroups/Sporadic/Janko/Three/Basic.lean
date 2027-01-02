@@ -822,6 +822,7 @@ A number below `6156` is the number of a point, so the orders of the generators 
 between `aImage` and `bImage` there. -/
 
 /-- The values of `aImage` are numbers of points. -/
+@[simp]
 theorem aImage_lt (k : ℕ) : aImage k < 6156 := by
   -- `aImage` calls `Nat.mod`, the function behind `%`
   have hmod (m n : ℕ) : Nat.mod m n = m % n := rfl
@@ -829,6 +830,7 @@ theorem aImage_lt (k : ℕ) : aImage k < 6156 := by
   exact Nat.mod_lt _ (by norm_num)
 
 /-- The values of `bImage` are numbers of points. -/
+@[simp]
 theorem bImage_lt (k : ℕ) : bImage k < 6156 := by
   -- `bImage` calls `Nat.mod`, the function behind `%`
   have hmod (m n : ℕ) : Nat.mod m n = m % n := rfl
@@ -836,11 +838,13 @@ theorem bImage_lt (k : ℕ) : bImage k < 6156 := by
   exact Nat.mod_lt _ (by norm_num)
 
 /-- The generator `a` is an involution on the numbers of the points. -/
+@[simp]
 theorem aImage_aImage {k : ℕ} (hk : k < 6156) : aImage (aImage k) = k := by
   have h := congrArg (fun σ : Equiv.Perm (Fin 6156) ↦ (σ ⟨k, hk⟩ : ℕ)) (pow_orderOf_eq_one a)
   simpa only [orderOf_a, pow_two, Equiv.Perm.mul_apply, Equiv.Perm.one_apply, a_apply_val] using h
 
 /-- The third iterate of the generator `b` fixes the numbers of the points. -/
+@[simp]
 theorem iterate_three_bImage {k : ℕ} (hk : k < 6156) : bImage^[3] k = k := by
   have h := congrArg (fun σ : Equiv.Perm (Fin 6156) ↦ (σ ⟨k, hk⟩ : ℕ)) (pow_orderOf_eq_one b)
   simpa only [orderOf_b, pow_succ, pow_zero, one_mul, Equiv.Perm.mul_apply, Equiv.Perm.one_apply,

@@ -38,7 +38,8 @@ fewer reduction steps than `Nat.testBit`; `Nat.land_one_shiftRight` and
 mask can be accumulated over the numbers below `n` by `Nat.rec` with the operations `Nat.lor` and
 `Nat.land` themselves; `Nat.testBit_rec_lor` and `Nat.testBit_rec_land` read the bits of the
 result. `List.bitMask g l` is the mask of the values of `g` on a list `l`, accumulated by `List.rec`
-in the same form; `List.testBit_bitMask` says that its bits are these values.
+in the same form; `List.testBit_bitMask` says that its bits are these values, and
+`List.bitMask_map` and `List.bitMask_append` compute it on an image and on a concatenation.
 
 A natural number is nonzero exactly when one of its bits is set (`Nat.ne_zero_iff_exists_testBit`),
 which reads a test that a mask is nonzero as the existence of a point of the set it encodes;
@@ -280,6 +281,25 @@ theorem bitMask_nil (g : α → ℕ) : bitMask g [] = 0 := by
 theorem bitMask_cons (g : α → ℕ) (y : α) (l : List α) :
     bitMask g (y :: l) = bitMask g l ||| 1 <<< g y := by
   simp only [bitMask, Nat.lor_eq, Nat.shiftLeft_eq']
+
+/-- The mask of the values of `g` on the image of a list under `f` is the mask of the values of
+`g ∘ f` on the list. -/
+@[simp]
+theorem bitMask_map {β : Type*} (g : β → ℕ) (f : α → β) (l : List α) :
+    bitMask g (l.map f) = bitMask (g ∘ f) l := by
+  induction l with
+  | nil => simp
+  | cons y l ih => simp [ih]
+
+/-- The mask of a concatenation is the union of the masks of the two lists. -/
+@[simp]
+theorem bitMask_append (g : α → ℕ) (l r : List α) :
+    bitMask g (l ++ r) = bitMask g l ||| bitMask g r := by
+  induction l with
+  | nil => simp
+  | cons y l ih =>
+    rw [cons_append, bitMask_cons, bitMask_cons, ih, Nat.lor_assoc, Nat.lor_assoc,
+      Nat.lor_comm (bitMask g r)]
 
 /-- A bit of the mask of the values of `g` on a list is set exactly when it is one of these
 values. -/

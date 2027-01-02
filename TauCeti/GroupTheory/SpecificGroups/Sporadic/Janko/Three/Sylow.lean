@@ -32,7 +32,8 @@ the order of a group in the simplicity criterion
 
 ## The proof
 
-An element of the model whose order is a power of `19` and that fixes a point is trivial. So a
+An element of the model whose order is a power of `19` and that fixes a point is trivial
+(`TauCeti.Sporadic.J3.eq_one_of_smul_eq`). So a
 subgroup of order `19 ^ 2` would act freely, and `19 ^ 2` would divide the number `6156` of points
 (`TauCeti.dvd_natCard_of_forall_eq_one_of_smul_eq`), which it does not.
 
@@ -66,6 +67,8 @@ were found.
 
 ## Main declarations
 
+* `TauCeti.Sporadic.J3.eq_one_of_smul_eq`: an element of the model of `19`-power order that fixes a
+  point is trivial.
 * `TauCeti.Sporadic.not_nineteen_sq_dvd_natCard_J3`: the square of `19` does not divide the order
   of the model.
 * `TauCeti.Sporadic.J3.mem_zpowers_a_mul_b_of_commute`: an element of the model of `19`-power
@@ -476,28 +479,25 @@ private theorem reflTransGen_adj (x y : Fin 6156) : Relation.ReflTransGen adj x 
   have h := hlift hg (h0 (Set.mem_univ (g⁻¹ y)))
   rwa [← Equiv.Perm.mul_apply, mul_inv_cancel, Equiv.Perm.one_apply] at h
 
-/-- An element of the model of `19`-power order that fixes a point is trivial: it fixes the
-neighbours of every point that it fixes, and the graph is connected. -/
-private theorem eq_one_of_apply_eq {h : Equiv.Perm (Fin 6156)} (hh : h ∈ J3) {n : ℕ}
-    (hn : h ^ 19 ^ n = 1) {x : Fin 6156} (hx : h x = x) : h = 1 := by
-  refine Equiv.ext fun y ↦ ?_
-  rw [Equiv.Perm.one_apply]
+/-- An element of the model of `J₃` whose order is a power of `19` and that fixes a point is
+trivial: it fixes the neighbours of every point that it fixes, and the graph is connected. -/
+theorem eq_one_of_smul_eq {g : J3} {n : ℕ} (hn : g ^ 19 ^ n = 1) {x : Fin 6156}
+    (hx : g • x = x) : g = 1 := by
+  refine Subtype.ext (Equiv.ext fun y ↦ ?_)
+  rw [Subgroup.coe_one, Equiv.Perm.one_apply, ← Equiv.Perm.smul_def, ← Subgroup.smul_def]
   induction reflTransGen_adj x y with
   | refl => exact hx
   | @tail y z _ hyz hy =>
-    obtain ⟨g, hg, rfl⟩ := exists_apply_zero_eq y
-    obtain ⟨z, rfl⟩ := g.surjective z
-    have h1 : (g⁻¹ * h * g⁻¹⁻¹) • z = z :=
-      Nat.Prime.smul_eq_of_rel_of_ncard_lt (n := n) (by decide : Nat.Prime 19)
-        (by rw [conj_pow, hn, mul_one, mul_inv_cancel])
-        (by simpa only [Equiv.Perm.smul_def] using
-          adj_apply (mul_mem (mul_mem (inv_mem hg) hh) (inv_mem (inv_mem hg))))
-        (by simpa only [Equiv.Perm.smul_def, inv_inv, Equiv.Perm.mul_apply,
-          Equiv.Perm.inv_eq_iff_eq] using hy)
-        (Set.toFinite _) ncard_clique_lt.1 ((adj_apply hg 0 z).mp hyz)
-        (ncard_clique_lt.2 z ((adj_apply hg 0 z).mp hyz))
-    simpa only [Equiv.Perm.smul_def, inv_inv, Equiv.Perm.mul_apply,
-      Equiv.Perm.inv_eq_iff_eq] using h1
+    obtain ⟨k, rfl⟩ := MulAction.exists_smul_eq J3 0 y
+    obtain ⟨z, rfl⟩ := MulAction.surjective k z
+    -- the conjugate of `g` by `k⁻¹` fixes a point exactly when `g` fixes its image under `k`
+    have hconj (w : Fin 6156) : (k⁻¹ * g * k⁻¹⁻¹) • w = w ↔ g • k • w = k • w := by
+      rw [inv_inv, mul_smul, mul_smul, inv_smul_eq_iff]
+    have hz : adj 0 z := (adj_apply k.property 0 z).mp hyz
+    exact (hconj z).mp <| Nat.Prime.smul_eq_of_rel_of_ncard_lt (n := n) (by decide : Nat.Prime 19)
+      (by rw [conj_pow, hn, mul_one, mul_inv_cancel])
+      (fun u v ↦ (adj_apply (k⁻¹ * g * k⁻¹⁻¹).property u v).mpr) ((hconj 0).mpr hy)
+      (Set.toFinite _) ncard_clique_lt.1 hz (ncard_clique_lt.2 z hz)
 
 end J3
 
@@ -506,9 +506,7 @@ group: otherwise it would divide the number `6156 = 19 * 324` of points. -/
 theorem not_nineteen_sq_dvd_natCard_J3 : ¬ 19 ^ 2 ∣ Nat.card J3 := by
   intro h
   have h1 := dvd_natCard_of_forall_eq_one_of_smul_eq (X := Fin 6156)
-    (fun g x hg hgx ↦ Subtype.ext (J3.eq_one_of_apply_eq g.property (n := 2)
-      (by rw [← Subgroup.coe_pow, hg, Subgroup.coe_one])
-      (by rwa [Subgroup.smul_def, Equiv.Perm.smul_def] at hgx))) h
+    (fun _ _ hg hgx ↦ J3.eq_one_of_smul_eq hg hgx) h
   rw [Nat.card_fin] at h1
   norm_num at h1
 
