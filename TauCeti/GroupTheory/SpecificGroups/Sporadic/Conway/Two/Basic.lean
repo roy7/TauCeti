@@ -808,12 +808,12 @@ noncomputable instance : Equiv.Perm.HasTable 12 46 50 b⁻¹ := .ofPerm _ (by de
 /-- The first generator has order twenty-three. -/
 theorem orderOf_a : orderOf a = 23 :=
   have : Fact (Nat.Prime 23) := ⟨by decide⟩
-  orderOf_eq_prime (by decide +kernel) (by decide +kernel)
+  orderOf_eq_prime (Equiv.Perm.eq_one_of_table (by decide +kernel)) (by decide +kernel)
 
 /-- The second generator has order twenty-three. -/
 theorem orderOf_b : orderOf b = 23 :=
   have : Fact (Nat.Prime 23) := ⟨by decide⟩
-  orderOf_eq_prime (by decide +kernel) (by decide +kernel)
+  orderOf_eq_prime (Equiv.Perm.eq_one_of_table (by decide +kernel)) (by decide +kernel)
 
 end Co2
 
