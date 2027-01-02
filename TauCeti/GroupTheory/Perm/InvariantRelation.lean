@@ -5,6 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
+public import Mathlib.Algebra.Group.Action.Pretransitive
 public import Mathlib.Data.Finset.Card
 import Mathlib.GroupTheory.Perm.Finite
 
@@ -28,10 +29,17 @@ On a finite type, the hypothesis that a permutation preserves a relation need on
 one direction: a permutation that maps a relation into itself preserves it
 (`Equiv.Perm.rel_apply_iff_of_imp`).
 
+For a map that carries the action of each element of a transitive group preserving `r` to the action
+of an element of that group, the invariance of `r` need only be checked at the pairs with one fixed
+first point (`TauCeti.rel_apply_apply_of_forall_exists_smul`).
+
 ## Main declarations
 
 * `Equiv.Perm.rel_apply_iff_of_imp`: a permutation of a finite type that maps a relation into
   itself preserves it.
+* `TauCeti.rel_apply_apply_of_forall_exists_smul`: a map compatible with a transitive group
+  preserving a binary valuation preserves the valuation, when it does so at the pairs with one
+  fixed first point.
 * `TauCeti.relationProfile`, `TauCeti.relationProfile_apply`: anchor profiles of a binary valuation
   and their invariance under relation-preserving injective maps fixing the anchors.
 * `TauCeti.commonNeighborCount`, `TauCeti.commonNeighborCount_apply`: common-neighbor counts for a
@@ -51,6 +59,19 @@ theorem _root_.Equiv.Perm.rel_apply_iff_of_imp {α : Type*} [Finite α] {R : α 
   -- the permutation of the pairs induced by `g` maps the finite set of related pairs into itself
   simpa using Equiv.Perm.perm_symm_on_of_perm_on_finite (f := g.prodCongr g)
     (p := fun q : α × α ↦ R q.1 q.2) (fun q ↦ h q.1 q.2) (x := (g x, g y)) hxy
+
+/-- Let `G` be a group that acts transitively and preserves the binary valuation or relation `r`,
+and let `τ` be a map that carries the action of each `g : G` to that of some `g' : G`. If `τ`
+preserves `r` at the pairs with one fixed first point `s`, then it preserves `r`. For a permutation
+`τ` that conjugates a group of permutations into itself, take `g' = τ * g * τ⁻¹`. -/
+theorem rel_apply_apply_of_forall_exists_smul {G α : Type*} {β : Sort*} [Group G] [MulAction G α]
+    [MulAction.IsPretransitive G α] {r : α → α → β}
+    (hr : ∀ (g : G) (x y : α), r (g • x) (g • y) = r x y) {τ : α → α}
+    (hτ : ∀ g : G, ∃ g' : G, ∀ x, τ (g • x) = g' • τ x) {s : α}
+    (hs : ∀ y, r (τ s) (τ y) = r s y) (x y : α) : r (τ x) (τ y) = r x y := by
+  obtain ⟨g, rfl⟩ := MulAction.exists_smul_eq G s x
+  obtain ⟨g', h⟩ := hτ g
+  rw [← smul_inv_smul g y, h, h, hr, hs, hr]
 
 /-- The profile of `x` relative to a binary valuation `r` and an ordered list `l` of anchor
 points: for each `z ∈ l`, whether `x = z` together with `r z x`. Recording equality alongside

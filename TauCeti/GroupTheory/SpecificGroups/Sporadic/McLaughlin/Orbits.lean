@@ -30,11 +30,13 @@ orbit consists of the points in the row at `2` absent from both rows at `0` and 
 The six points `0, …, 5` form a base, and the stabilizer of `0, …, 4` has order two:
 its orbit of `5` is exactly `{5, 215}`.
 
-For the last two statements, an element fixing some points preserves the adjacency to these points
-and the parities of the numbers of neighbours in the sets which the adjacencies cut out
-(`TauCeti.bitRowCell`). For the points `0, …, 4` this restricts the image of `5` to two
-possibilities. An element fixing `0, …, 5` fixes sixteen points whose rows tell all 275 points
-apart, so it is the identity.
+For the last two statements, an automorphism of the graph fixing some points preserves the adjacency
+to these points and the parities of the numbers of neighbours in the sets which the adjacencies cut
+out (`TauCeti.bitRowCell`). For the points `0, …, 4` this restricts the image of `5` to two
+possibilities. An automorphism fixing `0, …, 5` fixes sixteen points whose rows tell all 275 points
+apart, so it is the identity. Hence every automorphism of the graph fixing `0, …, 4` lies in `McL`.
+The same argument leaves ten possible images of `4` for an automorphism fixing `0, …, 3`;
+`McLaughlin.Order` finds out which of them are images of `4` under elements of `McL`.
 
 The words are evaluated through the tables of the inverse generators in `McLaughlin.Basic`
 (`Equiv.Perm.binaryWord_apply_eq_iff`), and the generators act on the rows of the relation, kept as
@@ -487,6 +489,12 @@ theorem related_apply_apply {g : Equiv.Perm (Fin 275)} (hg : g ∈ McL) :
     ∀ x y, related (g x) (g y) = related x y := by
   simpa only [related_eq] using testBit_row_apply_apply hg
 
+/- The form of the invariance of `related` that the criteria for bit masks use. -/
+private theorem testBit_row_of_related {g : Equiv.Perm (Fin 275)}
+    (hg : ∀ x y, related (g x) (g y) = related x y) (x y : Fin 275) :
+    (row (g x)).testBit (g y) = (row x).testBit y := by
+  simpa only [related_eq] using hg x y
+
 /-- An element of the McLaughlin model fixing `s` preserves adjacency to `s`. -/
 theorem related_apply_of_apply_eq {g : Equiv.Perm (Fin 275)} {s : Fin 275}
     (hg : g ∈ McL) (hs : g s = s) (x : Fin 275) :
@@ -815,7 +823,21 @@ theorem card_eq_89812800_mul_card_fixingSubgroup :
 
 /-! ### Rigidity and the last basic orbit -/
 
-/- An element fixing `0, …, 4` moves `5` only to a point with the same adjacency to these five
+/-- An automorphism of the McLaughlin graph that fixes `0, 1, 2, 3` moves `4` only to one of ten
+points: those with the same adjacency to these four points and the same parities of the numbers of
+neighbours in the sets that these adjacencies cut out. -/
+theorem apply_four_mem_of_related_apply_apply_of_apply_eq {g : Equiv.Perm (Fin 275)}
+    (hg : ∀ x y, related (g x) (g y) = related x y) (hfix : ∀ x : Fin 275, x.val < 4 → g x = x) :
+    g 4 ∈ ({4, 37, 40, 70, 102, 117, 119, 245, 267, 272} : Finset (Fin 275)) := by
+  have hcell : ∀ y : Fin 275,
+      (bitRowCell row 1 ([0, 1, 2, 3] : List (Fin 275)) 4).testBit y = true →
+        y ∈ ({4, 37, 40, 70, 102, 117, 119, 245, 267, 272} : Finset (Fin 275)) := by
+    decide +kernel
+  have hseeds : ∀ s ∈ ([0, 1, 2, 3] : List (Fin 275)), s.val < 4 := by simp
+  exact hcell _ (testBit_bitRowCell_apply (testBit_row_of_related hg)
+    (fun s hs ↦ hfix s (hseeds s hs)) 1 4)
+
+/- An automorphism fixing `0, …, 4` moves `5` only to a point with the same adjacency to these five
 points and the same parities of the numbers of neighbours in the sets that these adjacencies cut
 out: to `5` or `215`. -/
 private theorem testBit_bitRowCell_five : ∀ y : Fin 275,
@@ -823,10 +845,11 @@ private theorem testBit_bitRowCell_five : ∀ y : Fin 275,
       y = 5 ∨ y = 215 := by
   decide +kernel
 
-private theorem image_five {g : Equiv.Perm (Fin 275)} (hg : g ∈ McL)
+private theorem image_five {g : Equiv.Perm (Fin 275)}
+    (hg : ∀ x y, related (g x) (g y) = related x y)
     (hfix : ∀ x : Fin 275, x.val < 5 → g x = x) : g 5 = 5 ∨ g 5 = 215 := by
   have hseeds : ∀ s ∈ ([0, 1, 2, 3, 4] : List (Fin 275)), s.val < 5 := by simp
-  exact testBit_bitRowCell_five _ (testBit_bitRowCell_apply (testBit_row_apply_apply hg)
+  exact testBit_bitRowCell_five _ (testBit_bitRowCell_apply (testBit_row_of_related hg)
     (fun s hs ↦ hfix s (hseeds s hs)) 1 5)
 
 /- The points `0, …, 5`. -/
@@ -834,15 +857,16 @@ private def seeds : List (Fin 275) := [0, 1, 2, 3, 4, 5]
 
 /- Points whose rows tell all the points apart. Each of them is told apart from all the other points
 by its adjacency to `0, …, 5` and the parities of its numbers of neighbours in the sets that these
-adjacencies cut out, so an element fixing `0, …, 5` fixes it. -/
+adjacencies cut out, so an automorphism fixing `0, …, 5` fixes it. -/
 private def fixedPts : List (Fin 275) :=
   [0, 1, 2, 3, 6, 41, 38, 16, 215, 85, 181, 5, 54, 27, 12, 39]
 
-private theorem eq_one_of_fix_six {g : Equiv.Perm (Fin 275)} (hg : g ∈ McL)
+private theorem eq_one_of_fix_six {g : Equiv.Perm (Fin 275)}
+    (hg : ∀ x y, related (g x) (g y) = related x y)
     (hfix : ∀ x : Fin 275, x.val < 6 → g x = x) : g = 1 := by
   have hseeds : ∀ s ∈ seeds, s.val < 6 := by simp [seeds]
   exact eq_one_of_bitRowCell_of_bitPlanesCell (row := row) (k := 1) (F := fixedPts)
-    (testBit_row_apply_apply hg) (fun s hs ↦ hfix s (hseeds s hs)) (by decide +kernel)
+    (testBit_row_of_related hg) (fun s hs ↦ hfix s (hseeds s hs)) (by decide +kernel)
     (by decide +kernel)
 
 /-- The points `0, 1, 2, 3, 4, 5` form a base of the exact ATLAS McLaughlin model. -/
@@ -850,7 +874,7 @@ theorem stabilizerChain_six_eq_bot : McL.stabilizerChain (Fin.ofNat 275) 6 = ⊥
   apply (Subgroup.eq_bot_iff_forall _).mpr
   intro g hg
   obtain ⟨hg, hfix⟩ := (Subgroup.mem_stabilizerChain_iff _ _).mp hg
-  apply eq_one_of_fix_six hg
+  apply eq_one_of_fix_six (related_apply_apply hg)
   intro x hx
   simpa only [Equiv.Perm.smul_def, Fin.ofNat_eq_cast, Fin.cast_val_eq_self] using hfix x.val hx
 
@@ -867,6 +891,26 @@ private theorem tailWord_spec :
   simp only [tailWord, Equiv.Perm.binaryWord_apply_eq_iff]
   decide +kernel
 
+/-- Every automorphism of the McLaughlin graph that fixes `0, 1, 2, 3, 4` lies in `McL`. The
+whole automorphism group of the graph is `McL:2` in the ATLAS; this is not proved here. -/
+theorem mem_of_related_apply_apply_of_apply_eq {g : Equiv.Perm (Fin 275)}
+    (hg : ∀ x y, related (g x) (g y) = related x y) (hfix : ∀ x : Fin 275, x.val < 5 → g x = x) :
+    g ∈ McL := by
+  have hsix (h : Equiv.Perm (Fin 275)) (hh : ∀ x : Fin 275, x.val < 5 → h x = x) (h5 : h 5 = 5)
+      (x : Fin 275) (hx : x.val < 6) : h x = x := by
+    obtain hx | hx := Nat.lt_succ_iff_lt_or_eq.mp hx
+    · exact hh x hx
+    · rwa [show x = 5 from Fin.ext hx]
+  rcases image_five hg hfix with h5 | h5
+  · exact eq_one_of_fix_six hg (hsix g hfix h5) ▸ McL.one_mem
+  · -- `g` and the element `tailWord` of `McL` agree on `0, …, 5`.
+    have h := eq_one_of_fix_six (g := tailWord⁻¹ * g)
+      (fun x y ↦ (related_apply_apply (McL.inv_mem tailWord_mem) _ _).trans (hg x y))
+      (hsix _ (fun x hx ↦ by
+          rw [Equiv.Perm.mul_apply, hfix x hx, Equiv.Perm.inv_eq_iff_eq, tailWord_spec.1 x hx])
+        (by rw [Equiv.Perm.mul_apply, h5, Equiv.Perm.inv_eq_iff_eq, tailWord_spec.2]))
+    exact inv_mul_eq_one.mp h ▸ tailWord_mem
+
 /-- The orbit of `5` under the pointwise stabilizer of `{0, 1, 2, 3, 4}` is `{5, 215}`. -/
 theorem orbit_fixing_zero_one_two_three_four_five :
     orbit ↥(McL ⊓ fixingSubgroup (Equiv.Perm (Fin 275)) ({0, 1, 2, 3, 4} : Set (Fin 275)))
@@ -874,7 +918,7 @@ theorem orbit_fixing_zero_one_two_three_four_five :
   ext x
   constructor
   · rintro ⟨g, rfl⟩
-    apply image_five g.property.1
+    apply image_five (related_apply_apply g.property.1)
     intro z hz
     have hfix := (mem_fixingSubgroup_iff (Equiv.Perm (Fin 275))).mp g.property.2
     apply hfix
