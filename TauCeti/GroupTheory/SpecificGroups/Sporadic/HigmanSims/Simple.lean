@@ -69,10 +69,9 @@ instance isSimpleGroup_HS : IsSimpleGroup HS := by
     have h : ∀ d ∈ Nat.divisors 100, d ≡ 1 [MOD 5] → d = 1 := by decide
     intro d hd
     exact h d (Nat.mem_divisors.mpr ⟨by simpa using hd, by norm_num⟩)
-  have hpow : (⟨HS.a, HS.a_mem⟩ * ⟨HS.b, HS.b_mem⟩ : HS) ^ 11 = 1 := by
-    apply Subtype.ext
-    rw [Subgroup.coe_pow, Subgroup.coe_mul, Subgroup.coe_one]
-    decide +kernel
+  have hpow : (⟨HS.a, HS.a_mem⟩ * ⟨HS.b, HS.b_mem⟩ : HS) ^ 11 = 1 :=
+    orderOf_dvd_iff_pow_eq_one.mp
+      (by rw [MulMemClass.mk_mul_mk, Subgroup.orderOf_mk, HS.orderOf_a_mul_b])
   exact isSimpleGroup_of_normalClosure_eq_top_of_prime_dvd_card_orbit_stabilizer
     (X := Fin 100) 0 4 Nat.prime_eleven hdvd hcard
     (fun N _ _ ↦ stabilizer_ne_bot_of_forall_dvd_natCard_modEq_one (q := 5) (r := 2)
