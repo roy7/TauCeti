@@ -54,11 +54,12 @@ the `i`-th on, and the product `s * r` of each of these generators `s` with each
 `i`-th list sifts through the lists from the `i`-th on, which by
 `Subgroup.natCard_eq_prod_length_of_sift_generators` pins the order to the product of their lengths.
 The sifts are run by `decide` in the kernel. To keep them cheap, every listed element is a product
-of at most three of ten permutations given by tables of images: the ATLAS generators and eight
-further elements of the model, each checked to be a word in the generators of an earlier level. The
-same argument shows that `0, 1, 2, 3, 4` is a base: only the identity of the model fixes these five
-points. Through the surjection, the presented group has at least `443520` elements whenever it is
-finite. The first two lists also establish double transitivity of the model on its `22` points.
+of at most three factors, chosen from ten permutations given by tables of images and their inverses.
+The ten are the ATLAS generators and eight further elements of the model, each checked to be a word
+in the generators of an earlier level. The same argument shows that `0, 1, 2, 3, 4` is a base: only
+the identity of the model fixes these five points. Through the surjection, the presented group has
+at least `443520` elements whenever it is finite. The first two lists also establish double
+transitivity of the model on its `22` points.
 
 ## Main declarations
 
@@ -426,16 +427,9 @@ private def generators : ℕ → List (Equiv.Perm (Fin 22))
 /-- The generators of level `i + 1` are words in those of level `i`. -/
 private theorem generators_succ_mem : ∀ i, i + 1 < 5 → ∀ s ∈ generators (i + 1),
     s ∈ Subgroup.closure {g | g ∈ generators i} := by
-  intro i hi
-  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
-    fun g hg ↦ Subgroup.subset_closure hg
-  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
-  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  refine Subgroup.succ_mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   replace hi : i < 4 := by omega
-  interval_cases i
-  all_goals
-    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
-      and_true] at h ⊢
+  interval_cases i <;> simp only [generators, List.forall_mem_cons] at h ⊢
   · simp [g1_eq, h1_eq, h2_eq, mul_mem_cancel_right, h]
   · simp [g2_eq, mul_mem_cancel_right, h]
   · simp [g3_eq, h3_eq, k3_eq, mul_mem_cancel_right, h]
@@ -462,11 +456,7 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 22))
 
 private theorem mem_transversal : ∀ i < 5, ∀ r ∈ transversal i,
     r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} := by
-  intro i hi
-  have h : ∀ j < 5, i ≤ j → ∀ g ∈ generators j,
-      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} :=
-    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
-  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} = K at h ⊢
+  refine Subgroup.mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   interval_cases i <;>
   · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
       List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,
@@ -497,12 +487,10 @@ private theorem mem_of_mem_transversal {i : ℕ} (hi : i < 5) {r : Equiv.Perm (F
     mem_transversal i.zero_le hi hr
 
 /-- The model acts transitively on the `22` points. -/
-instance isPretransitive : MulAction.IsPretransitive M22 (Fin 22) := by
-  have h : ∀ x : Fin 22, ∃ r ∈ transversal 0, r 0 = x := by decide +kernel
-  refine MulAction.IsPretransitive.of_orbit (x₀ := 0) fun x ↦ ?_
-  obtain ⟨r, hr, hx⟩ := h x
-  exact ⟨⟨r, mem_of_mem_transversal (by decide) hr⟩,
-    by simpa only [Subgroup.mk_smul, Equiv.Perm.smul_def] using hx⟩
+instance isPretransitive : MulAction.IsPretransitive M22 (Fin 22) :=
+  Subgroup.isPretransitive_of_transversalCheck (by decide)
+    (fun _ ↦ mem_of_mem_transversal (by decide))
+    transversalCheck_eq_true (by simp [transversal])
 
 /-- The model acts doubly transitively on its `22` points. -/
 instance isMultiplyPretransitive_two : MulAction.IsMultiplyPretransitive M22 (Fin 22) 2 := by

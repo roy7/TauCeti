@@ -52,11 +52,12 @@ the model that fix `0, …, i - 1` generate a subgroup containing the lists from
 the product `s * r` of each of these generators `s` with each element `r` of the `i`-th list sifts
 through the lists from the `i`-th on, which by `Subgroup.natCard_eq_prod_length_of_sift_generators`
 pins the order to the product of their lengths. The sifts are run by `decide` in the kernel. To keep
-them cheap, every listed element is a product of at most two of ten permutations given by tables of
-images: the ATLAS generators and eight further elements of the model, each checked to be a word in
-the generators of the level before. The same argument shows that `0, 1, 2, 3, 4` is a base: only the
-identity of the model fixes these five points. The first list, whose `12` elements send `0` to every
-point, shows that the model is transitive.
+them cheap, every listed element is a product of at most two factors, chosen from ten permutations
+given by tables of images and their inverses. The ten are the ATLAS generators and eight further
+elements of the model, each checked to be a word in the generators of the level before. The same
+argument shows that `0, 1, 2, 3, 4` is a base: only the identity of the model fixes these five
+points. The first list, whose `12` elements send `0` to every point, shows that the model is
+transitive.
 
 The surjection and the model order give a lower bound of `95040` on the order of the presented
 group whenever its `Nat.card` is positive. This condition excludes the junk value `0` for an
@@ -283,7 +284,8 @@ namespace M12
 than a product of cycles or a long word, so the sifting computations below run on such tables: the
 two ATLAS generators, and for each `1 ≤ i ≤ 4` two elements of `M12` fixing `0, …, i - 1`. Each of
 the latter is checked once to be a word in the two of the level before, and the representatives
-along the base are products of at most two of these ten tables, so that sifting stays cheap. -/
+along the base are products of at most two of these ten tables and their inverses, so that sifting
+stays cheap. -/
 
 /-- The generator `M12.a`, given by its table of images; it is an involution. -/
 private def aTable : Equiv.Perm (Fin 12) where
@@ -409,16 +411,9 @@ private def generators : ℕ → List (Equiv.Perm (Fin 12))
 /-- The generators of level `i + 1` are words in those of level `i`. -/
 private theorem generators_succ_mem : ∀ i, i + 1 < 5 → ∀ s ∈ generators (i + 1),
     s ∈ Subgroup.closure {g | g ∈ generators i} := by
-  intro i hi
-  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
-    fun g hg ↦ Subgroup.subset_closure hg
-  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
-  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  refine Subgroup.succ_mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   replace hi : i < 4 := by omega
-  interval_cases i
-  all_goals
-    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
-      and_true] at h ⊢
+  interval_cases i <;> simp only [generators, List.forall_mem_cons] at h ⊢
   · simp [g1_eq, h1_eq, mul_mem_cancel_right, h]
   · simp [g2_eq, h2_eq, mul_mem_cancel_right, h]
   · simp [g3_eq, h3_eq, mul_mem_cancel_right, h]
@@ -438,11 +433,7 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 12))
 
 private theorem mem_transversal : ∀ i < 5, ∀ r ∈ transversal i,
     r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} := by
-  intro i hi
-  have h : ∀ j < 5, i ≤ j → ∀ g ∈ generators j,
-      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} :=
-    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
-  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 5 ∧ g ∈ generators j} = K at h ⊢
+  refine Subgroup.mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   interval_cases i <;>
   · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
       List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,

@@ -29,11 +29,11 @@ lengths. The same argument shows that `0, 1, 2, 3, 4, 5, 6` is a base: only the 
 model fixes these seven points.
 
 The sifts are run by `decide` in the kernel. To keep them cheap, every listed element is a product
-of at most three of fourteen permutations given by tables of images: the two ATLAS generators and
-twelve further elements of the model, each checked to be a word in the tables of the previous level
-of the stabilizer chain. Through the surjection `TauCeti.Sporadic.exists_surjective_M24`, the group
-presented by the ATLAS presentation `M24G1-P1` has at least `244823040` elements whenever it is
-finite.
+of at most three factors, chosen from fourteen permutations given by tables of images and their
+inverses. The fourteen are the two ATLAS generators and twelve further elements of the model, each
+checked to be a word in the tables of the previous level of the stabilizer chain. Through the
+surjection `TauCeti.Sporadic.exists_surjective_M24`, the group presented by the ATLAS presentation
+`M24G1-P1` has at least `244823040` elements whenever it is finite.
 
 ## Main declarations
 
@@ -234,16 +234,9 @@ private def generators : ℕ → List (Equiv.Perm (Fin 24))
 /-- The generators of level `i + 1` are words in those of level `i`. -/
 private theorem generators_succ_mem : ∀ i, i + 1 < 7 → ∀ s ∈ generators (i + 1),
     s ∈ Subgroup.closure {g | g ∈ generators i} := by
-  intro i hi
-  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
-    fun g hg ↦ Subgroup.subset_closure hg
-  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
-  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  refine Subgroup.succ_mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   replace hi : i < 6 := by omega
-  interval_cases i
-  all_goals
-    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
-      and_true] at h ⊢
+  interval_cases i <;> simp only [generators, List.forall_mem_cons] at h ⊢
   · simp [g1_eq, h1_eq, mul_mem_cancel_right, h]
   · simp [g2_eq, h2_eq, mul_mem_cancel_right, h]
   · simp [g3_eq, h3_eq, mul_mem_cancel_right, h]
@@ -279,11 +272,7 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 24))
 
 private theorem mem_transversal : ∀ i < 7, ∀ r ∈ transversal i,
     r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 7 ∧ g ∈ generators j} := by
-  intro i hi
-  have h : ∀ j < 7, i ≤ j → ∀ g ∈ generators j,
-      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 7 ∧ g ∈ generators j} :=
-    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
-  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 7 ∧ g ∈ generators j} = K at h ⊢
+  refine Subgroup.mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   interval_cases i <;>
   · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
       List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,

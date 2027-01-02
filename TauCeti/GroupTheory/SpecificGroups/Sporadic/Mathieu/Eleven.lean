@@ -51,13 +51,13 @@ model that fix `0, …, i - 1` generate a subgroup containing the lists from the
 product `s * r` of each of these generators `s` with each element `r` of the `i`-th list sifts
 through the lists from the `i`-th on, which by `Subgroup.natCard_eq_prod_length_of_sift_generators`
 pins the order to the product of their lengths. The sifts are run by `decide` in the kernel. To keep
-them cheap, every listed element is a product of at most two of eight permutations given by tables
-of images: the ATLAS generators and six further elements of the model, each checked to be a word in
-the generators of the level before. The same argument shows that `0, 1, 2, 3` is a base: only the
-identity of the model fixes these four points. Through the surjection, the presented group, whenever
-it is finite, has at least `7920` elements; the positivity hypothesis of
-`TauCeti.Sporadic.le_natCard_group_M11` rules out the junk value `Nat.card = 0` of an infinite
-group, whose finiteness the surjection alone does not give.
+them cheap, every listed element is a product of at most two factors, chosen from eight permutations
+given by tables of images and their inverses. The eight are the ATLAS generators and six further
+elements of the model, each checked to be a word in the generators of the level before. The same
+argument shows that `0, 1, 2, 3` is a base: only the identity of the model fixes these four points.
+Through the surjection, the presented group, whenever it is finite, has at least `7920` elements;
+the positivity hypothesis of `TauCeti.Sporadic.le_natCard_group_M11` rules out the junk value
+`Nat.card = 0` of an infinite group, whose finiteness the surjection alone does not give.
 
 Lastly it proves that the model is simple. The powers of the element `a * b` of order `11` move
 `0` to every point, so the model is transitive of prime degree `11`. As `11 ^ 2` does not divide
@@ -380,16 +380,9 @@ private def generators : ℕ → List (Equiv.Perm (Fin 11))
 /-- The generators of level `i + 1` are words in those of level `i`. -/
 private theorem generators_succ_mem : ∀ i, i + 1 < 4 → ∀ s ∈ generators (i + 1),
     s ∈ Subgroup.closure {g | g ∈ generators i} := by
-  intro i hi
-  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
-    fun g hg ↦ Subgroup.subset_closure hg
-  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
-  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  refine Subgroup.succ_mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   replace hi : i < 3 := by omega
-  interval_cases i
-  all_goals
-    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
-      and_true] at h ⊢
+  interval_cases i <;> simp only [generators, List.forall_mem_cons] at h ⊢
   · simp [g1_eq, h1_eq, mul_mem_cancel_right, h]
   · simp [g2_eq, h2_eq, mul_mem_cancel_right, h]
   · simp [g3_eq, h3_eq, mul_mem_cancel_right, h]
@@ -407,11 +400,7 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 11))
 
 private theorem mem_transversal : ∀ i < 4, ∀ r ∈ transversal i,
     r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 4 ∧ g ∈ generators j} := by
-  intro i hi
-  have h : ∀ j < 4, i ≤ j → ∀ g ∈ generators j,
-      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 4 ∧ g ∈ generators j} :=
-    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
-  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 4 ∧ g ∈ generators j} = K at h ⊢
+  refine Subgroup.mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   interval_cases i <;>
   · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
       List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,

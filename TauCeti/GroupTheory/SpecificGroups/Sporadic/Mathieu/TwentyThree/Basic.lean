@@ -417,16 +417,9 @@ private def generators : ℕ → List (Equiv.Perm (Fin 23))
 /-- The generators of level `i + 1` are words in those of level `i`. -/
 private theorem generators_succ_mem : ∀ i, i + 1 < 6 → ∀ s ∈ generators (i + 1),
     s ∈ Subgroup.closure {g | g ∈ generators i} := by
-  intro i hi
-  have h : ∀ g ∈ generators i, g ∈ Subgroup.closure {g | g ∈ generators i} :=
-    fun g hg ↦ Subgroup.subset_closure hg
-  -- hide the generators of level `i`, so that only those of level `i + 1` are rewritten
-  generalize Subgroup.closure {g | g ∈ generators i} = K at h ⊢
+  refine Subgroup.succ_mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   replace hi : i < 5 := by omega
-  interval_cases i
-  all_goals
-    simp only [generators, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true,
-      and_true] at h ⊢
+  interval_cases i <;> simp only [generators, List.forall_mem_cons] at h ⊢
   · simp [g1_eq, h1_eq, mul_mem_cancel_right, h]
   · simp [g2_eq, h2_eq, mul_mem_cancel_right, h]
   · simp [g3_eq, h3_eq, mul_mem_cancel_right, h]
@@ -458,11 +451,7 @@ private def transversal : ℕ → List (Equiv.Perm (Fin 23))
 
 private theorem mem_transversal : ∀ i < 6, ∀ r ∈ transversal i,
     r ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 6 ∧ g ∈ generators j} := by
-  intro i hi
-  have h : ∀ j < 6, i ≤ j → ∀ g ∈ generators j,
-      g ∈ Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 6 ∧ g ∈ generators j} :=
-    fun j hj hij g hg ↦ Subgroup.subset_closure ⟨j, hij, hj, hg⟩
-  generalize Subgroup.closure {g | ∃ j, i ≤ j ∧ j < 6 ∧ g ∈ generators j} = K at h ⊢
+  refine Subgroup.mem_closure_of_forall_subgroup fun i hi K h ↦ ?_
   interval_cases i <;>
   · simp only [Nat.forall_lt_succ_right, Nat.not_lt_zero, Nat.reduceLeDiff, generators, transversal,
       m5_eq, List.forall_mem_cons, List.not_mem_nil, IsEmpty.forall_iff, implies_true, and_true,
@@ -487,18 +476,12 @@ theorem stabilizerChain_six_eq_bot : M23.stabilizerChain (Fin.ofNat 23) 6 = ⊥ 
   Subgroup.stabilizerChain_eq_bot_of_sift_generators (by decide) eq_closure_generators.le
     generators_succ_mem mem_transversal (by decide) sift_generators
 
-private theorem mem_of_mem_transversal {i : ℕ} (hi : i < 6) {r : Equiv.Perm (Fin 23)}
-    (hr : r ∈ transversal i) : r ∈ M23 :=
-  eq_closure_generators ▸ Subgroup.mem_closure_of_mem_transversal generators_succ_mem
-    mem_transversal i.zero_le hi hr
-
 /-- The model acts transitively on the `23` points. -/
-instance isPretransitive : MulAction.IsPretransitive M23 (Fin 23) := by
-  have h : ∀ x : Fin 23, ∃ r ∈ transversal 0, r 0 = x := by decide +kernel
-  refine MulAction.IsPretransitive.of_orbit (x₀ := 0) fun x ↦ ?_
-  obtain ⟨r, hr, hx⟩ := h x
-  exact ⟨⟨r, mem_of_mem_transversal (by decide) hr⟩,
-    by simpa only [Subgroup.mk_smul, Equiv.Perm.smul_def] using hx⟩
+instance isPretransitive : MulAction.IsPretransitive M23 (Fin 23) :=
+  Subgroup.isPretransitive_of_transversalCheck (by decide)
+    (fun _ hr ↦ eq_closure_generators ▸ Subgroup.mem_closure_of_mem_transversal generators_succ_mem
+      mem_transversal le_rfl (by decide) hr)
+    transversalCheck_eq_true (by simp [transversal])
 
 end M23
 
